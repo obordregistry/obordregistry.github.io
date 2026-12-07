@@ -1,23 +1,36 @@
 # OBORD indexing report
 
-Run 2026-12-07T18:55:13.775Z. Window: works published from 2000-01-01.
+Run 2026-12-07T19:35:12.459Z. Window: works published from 2026-11-23.
 
 ## Totals
 
-- Europe PMC: 2397 returned
-- Crossref: 6000 returned
-- OpenAlex: 4000 returned
-- Unique after merging sources: 9982
-- Already in the registry: 17
-- Already in the screening queue: 1309
-- Set aside as off topic: 8009
-- Added to the queue this run: 647 (human 342, preclinical 220, unclassified 85)
-- Pending screening in total: 1935
+- Europe PMC: 2 returned
+- Crossref: 4061 returned
+- OpenAlex: 707 returned
+- Unique after merging sources: 3679
+- Already in the registry: 0
+- Already in the screening queue: 9
+- Set aside as off topic: 3652
+- Added to the queue this run: 18 (human 13, preclinical 1, unclassified 4)
+- Pending screening in total: 1953
 
 ## Added this run, human studies
 
+- 2026 | Ageing-induced auto-deactivation of hydrogen peroxide based on-site mixture (OSM) explosives and its consequences for explosive performance and safety | Materiały Wysokoenergetyczne / High Energy Materials | https://doi.org/10.22211/matwys/0278 | OpenAlex
 - 2026 | Incidence and correlates of mild cognitive impairment, Alzheimer's disease, and related dementias among post-9/11 veterans: Findings from the Millennium Cohort Study. | Alzheimer's & dementia : the journal of the Alzheimer's Association | https://doi.org/10.1002/alz.72047 | Europe PMC
+- 2026 | A High-Throughput Deep Learning Pipeline for Dual-Scale Quantification of Rice Blast Symptoms from Standardized Scanner Images | The Plant Pathology Journal | https://doi.org/10.5423/ppj.oa.05.2026.0072 | Crossref
+- 2026 | Internal Blast Load Characteristics and Pressure Relief Ratio Effects in a T-Shaped Cabin | Journal of Physics: Conference Series | https://doi.org/10.1088/1742-6596/3353/4/042137 | Crossref
+- 2026 | Effects of Graphene Oxide on the Hydration Behaviour and Mechanical Performance of GGBS–Limestone Modified Low-Carbon Cementitious Composites | Developments in the Built Environment | https://doi.org/10.1016/j.dibe.2026.101142 | OpenAlex
+- 2026 | THE LAW OF OMNIDIRECTIONAL PRESSURE / The Law of The Determinant Weight of the Matter / ‌The Law of Intransposability of Relative Resistance‌ / The End of The Centenary Gravitational Mythology / Electricity — The Non-Negotiable Law of Primary Air Shockwave Propagation / THE END OF THE INVISIBLE PARTICLES CHASING ERA by Sam Coole - 1 December 2026 | Zenodo (CERN European Organization for Nuclear Research) | https://doi.org/10.5281/zenodo.24731057 | OpenAlex
+- 2026 | Disruption of Phospholipid Acyl-Chain Pairing Order, Four-Peak Pancreatic Cancer Blood Diagnostics, Cross-Omic Microbiome Artifacts, and Statin-Response Vulnerabilities in Human Solid Tumors: Three Companion Studies | Zenodo (CERN European Organization for Nuclear Research) | https://doi.org/10.5281/zenodo.24730453 | OpenAlex | preprint
 - 2026 | Real-time Detection of Blast Overpressure Effects on Human Brain Function Using Portable Electroencephalography | medRxiv | https://doi.org/10.64898/2026.11.25.26369003 | Europe PMC | preprint
+- 2026 | Host Specificity of Blast and Brown Spot Pathogens and Its Management in Foxtail Millet (Setaria italica (L.) P. Beauv.) | Journal of Scientific Research and Reports | https://doi.org/10.9734/jsrr/2026/v32i124785 | Crossref
+- 2026 | Evolution of the Deformation Behavior of Alkali-Activated Cement/Metakaolin-Based Mortar Incorporating Alkali-Susceptible Sand as Fine Aggregate Replacement | Advances in transdisciplinary engineering | https://doi.org/10.3233/atde261669 | OpenAlex
+- 2026 | Female-specific characteristics of UBA1 variants among VEXAS and myeloid malignancy | Leukemia | https://doi.org/10.1038/s41375-026-03188-7 | OpenAlex
+- 2026 | Blast Trauma Severity Scale for Combat-Related Extremity Injuries: Development and Internal Validation in 387 Military Patients | Military Medicine | https://doi.org/10.1093/milmed/usag538 | Crossref
+- 2026 | OUTPUT-LEVEL RESIDUAL CORRECTION VERSUS PARAMETER-LEVEL PHYSICS GUIDANCE FOR BLAST FRAGMENTATION PREDICTION: A CONTROLLED COMPARATIVE STUDY | Journal of Al-Azhar University Engineering Sector | https://doi.org/10.21608/auej.2026.526180.2230 | Crossref
+- 2026 | Sulodexide for the Treatment of Provoked Deep Vein Thrombosis after Lower Limb Amputation Following a Combat Gunshot Injury | Journal of Venous Disorders | https://doi.org/10.17116/flebo202620041355 | OpenAlex
+- 2026 | Gtarru ghost transport and rapid reconnaissance unit | Zenodo (CERN European Organization for Nuclear Research) | https://doi.org/10.5281/zenodo.24544753 | OpenAlex
 - 2026 | Enduring DNA Methylation Marks of Blast and Trauma Exposures in Warfighters. | Military medicine | https://doi.org/10.1093/milmed/usag525 | Europe PMC
 - 2026 | Auditory Symptom Severity: Contributions of Noise Exposure Symptoms and Blast History in Normal-Hearing Service Members. | Ear and hearing | https://doi.org/10.1097/aud.0000000000001916 | Europe PMC
 - 2026 | Mechanosensitive cardiac responses to repeated low-level blast exposure: Mechanisms and cardiovascular consequences | Eurasian Journal of Medicine and Oncology | https://doi.org/10.36922/ejmo025430444 | OpenAlex
@@ -990,6 +1003,10 @@ Run 2026-12-07T18:55:13.775Z. Window: works published from 2000-01-01.
 
 ## Added this run, unclassified (no abstract)
 
+- 2027 | Enhanced blast mitigation of hard–soft dual-phase auxetic architected material by augmenting transverse inertia | International Journal of Impact Engineering | https://doi.org/10.1016/j.ijimpeng.2026.105986 | Crossref
+- 2027 | Coupling leaf electrical impedance spectroscopy with defense-hormone dynamics for pre-symptomatic rice blast detection | Computers and Electronics in Agriculture | https://doi.org/10.1016/j.compag.2026.112391 | Crossref
+- 2026 | Cylindrical explosion containment vessels with locally filled solid mitigants: Dynamic response and blast mitigation mechanisms | Thin-Walled Structures | https://doi.org/10.1016/j.tws.2026.115442 | Crossref
+- 2026 | Research on engineering measures to mitigate the intensity of blast wave reflection in confined spaces | Results in Engineering | https://doi.org/10.1016/j.rineng.2026.113354 | Crossref
 - 2026 | Transient neurobiological responses to low-level blast during Swedish military special forces breacher training. | BMJ military health | https://doi.org/10.1136/military-2026-003325 | Europe PMC
 - 2026 | Neurocognitive consequences of blast injuries in military personnel with mild traumatic brain injury: evaluation with the ImPACT quick test. | BMJ military health | https://doi.org/10.1136/military-2025-003012 | Europe PMC
 - 2026 | Oculometric Assessment of Military Populations With Repetitive Low-level Blast Exposure. | Military medicine | https://doi.org/10.1093/milmed/usag242 | Europe PMC
@@ -1103,6 +1120,7 @@ Run 2026-12-07T18:55:13.775Z. Window: works published from 2000-01-01.
 
 ## Added this run, preclinical
 
+- 2026 | Repeated Low-Level Blast Exposure Preferentially Downregulates Mechanosensitive Ion Channels and Their Force-Transmitting Scaffold in Rat Ventricular Cardiomyocytes | International Journal of Molecular Sciences | https://doi.org/10.3390/ijms272311105 | Crossref
 - 2026 | Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury | Frontiers in Neurology | https://doi.org/10.3389/fneur.2026.1935479 | OpenAlex
 - 2026 | Deterioration of auditory function and cochlear histopathology in blast-induced perilymphatic fistula in mice. | Hearing research | https://doi.org/10.1016/j.heares.2026.109878 | Europe PMC
 - 2026 | Research Progress on Translational Mechanisms of Bidirectional Cascading Lung-Brain Injury Induced by Blast Shockwaves: Insights from the "Lung-Brain Axis". | Biomolecules | https://doi.org/10.3390/biom16111639 | Europe PMC
