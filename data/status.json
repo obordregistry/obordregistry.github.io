@@ -1,24 +1,22 @@
 {
- "lastRun": "2026-12-07T18:20:50.455Z",
+ "lastRun": "2026-12-07T18:55:13.775Z",
  "since": "2000-01-01",
  "fetched": {
   "Europe PMC": 2397,
   "Crossref": 6000,
-  "OpenAlex": 0
+  "OpenAlex": 4000
  },
- "errors": {
-  "OpenAlex": "HTTP 401 https://api.openalex.org/works?per_page=200&filter=from_publication_date:2000-01-01,title_and_abstract.search:blast%20ov"
- },
+ "errors": {},
  "counts": {
-  "unique": 7128,
+  "unique": 9982,
   "alreadyInRegistry": 17,
-  "alreadyQueued": 0,
-  "offTopic": 5823,
-  "added": 1288,
-  "addedHuman": 629,
-  "addedPreclinical": 634,
-  "addedUnclear": 25
+  "alreadyQueued": 1309,
+  "offTopic": 8009,
+  "added": 647,
+  "addedHuman": 342,
+  "addedPreclinical": 220,
+  "addedUnclear": 85
  },
- "pending": 1288,
+ "pending": 1935,
  "records": 17
 }
