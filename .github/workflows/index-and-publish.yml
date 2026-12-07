@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 7 * * *"   # daily, 07:17 UTC
+    - cron: "17 7 * * 1,4"   # Mondays and Thursdays, 07:17 UTC
   workflow_dispatch:
     inputs:
       since:
@@ -24,6 +24,7 @@ jobs:
   index:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,12 +39,18 @@ jobs:
           else
             node indexer/obord-indexer.mjs
           fi
-      - name: Commit the updated queue and status
+      - name: Screen the queue
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: node indexer/obord-screener.mjs
+      - name: Commit the updated queue, screened records, and status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/candidates.json data/status.json data/index-report.md
-          if git diff --cached --quiet; then echo "No changes."; else git commit -m "Indexing run $(date -u +%Y-%m-%d)" && git push; fi
+          git add -A data/
+          if git diff --cached --quiet; then echo "No changes."; else git commit -m "Indexing and screening run $(date -u +%Y-%m-%d)" && git push; fi
 
   deploy:
     needs: index

@@ -1,0 +1,283 @@
+// OBORD screener.
+//
+// Screens the pending works in data/candidates.json against the inclusion rules
+// in Section 3 of the research and architecture memo. For each work it:
+//   1. confirms the DOI resolves (the verification gate in memo 1.5),
+//   2. takes the bibliographic fields from Crossref,
+//   3. fetches the abstract from Europe PMC, OpenAlex, or Crossref (abstracts
+//      are read for screening only and are never stored or published),
+//   4. asks Claude to apply the PECO rules and assign tags from the fixed
+//      vocabulary.
+// Included works go to data/screened.json with status "screened", which the site
+// shows as machine-screened and not yet appraised. Risk of bias is never set
+// here. Every decision, with its reason, is logged on the queue item, and
+// data/screening-report.md carries a random sample for human audit.
+//
+// Usage:
+//   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
+//   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
+//
+// Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
+// Needs Node 18 or later. No packages.
+
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+
+const ROOT = new URL("../", import.meta.url);
+const P = f => new URL(f, ROOT);
+const UA = "OBORD-screener/1.0 (https://obordregistry.org)";
+const MODEL = process.env.OBORD_MODEL || "claude-haiku-5-5";
+const MAX = +(process.env.SCREEN_MAX || 2500);
+const CONCURRENCY = +(process.env.SCREEN_CONCURRENCY || 3);
+const MOCK = process.argv.includes("--mock");
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const strip = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const today = () => new Date().toISOString().slice(0, 10);
+
+// ---- Controlled vocabulary (memo Sections 1 and 2) ----
+const V = {
+  setting: ["Military", "Law enforcement", "Military and law enforcement", "Civilian occupational", "Not setting-specific", "Not stated in abstract"],
+  exposure: ["High-level blast", "Repetitive low-level blast", "High-level and low-level blast", "Occupational proxy", "High-level blast and occupational proxy", "Blast exposure, multiple definitions", "Not stated in abstract"],
+  stream: ["Exposure and outcome", "Diagnostic accuracy", "Mitigation", "Epidemiology"],
+  category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
+  type: ["Prospective cohort", "Retrospective cohort", "Cross-sectional", "Case-control", "Randomized trial", "Field study, exposed and control", "Field study, repeated measures", "Field exposure measurement", "Validation study", "Laboratory or field test", "Modeling or simulation", "Animal study", "Case series or case report", "Systematic review or meta-analysis", "Scoping review", "Narrative review", "Secondary analysis", "Technical or surveillance report", "Other"],
+  cond: ["Traumatic brain injury", "Cognitive problems and memory loss", "Headache", "Tinnitus", "Hearing loss", "Sleep disturbance", "PTSD", "Adjustment disorder",
+    "Depressive disorders", "Anxiety disorders", "Bipolar disorder", "Migraine", "Dizziness, vertigo, and balance", "Post-concussive syndrome", "Delirium and dementia", "Vision problems", "Syncope", "Fatigue"]
+};
+
+const SYSTEM = `You screen studies for OBORD, the Occupational Blast Overpressure Research Database, a public registry used by clinicians and researchers. You read one study's title and abstract and apply the registry's inclusion rules exactly. Accuracy matters more than coverage: when the abstract does not establish a point, say so rather than guess.
+
+INCLUSION RULES (PECO)
+Population: people exposed in the course of work in military occupational, civilian occupational, or law-enforcement settings. Preclinical work (animal, cadaver or post-mortem human surrogate, cell or tissue, computational or physical head and body models) is also included but must be flagged preclinical=true.
+Exposure: blast overpressure, whether a discrete high-level event or repetitive low-level exposure from weapons fire, explosive breaching, demolition, or training. Studies that use occupational assignment as a proxy for exposure are included and labeled as proxy studies.
+Comparator: an unexposed or lower-exposed group, or the same people before and after exposure; mitigation studies may compare protected and unprotected conditions. Reviews and exposure-measurement studies need no comparator.
+Outcome: traumatic brain injury, cognitive, auditory, vestibular, psychiatric, sleep, headache, or other conditions in the vocabulary; biomarker, imaging, neurocognitive, auditory, or vestibular measures. Studies that measure exposure itself (sensor dosimetry, blast gauges, overpressure measurement around weapons or breaching) are included under the exposure-assessment topic without an outcome. Engineering and test studies of protective equipment against blast overpressure are included under mitigation.
+
+ADMIT: peer-reviewed primary studies of any design; systematic, scoping, and narrative reviews; preprints; government technical, surveillance, and conference reports.
+
+EXCLUDE (decision "exclude"):
+- Not about blast overpressure (for example "blast" in another sense, gas or dust explosions in industry without a health or exposure focus on people, structural or materials engineering with no link to human protection, oncology, cell biology terms).
+- Blast injury limited to organs other than the brain and the auditory and vestibular systems (for example lung, abdomen, extremity amputation, burns).
+- Non-occupational populations only: civilian victims of terrorist attacks, war, or accidents, or children, unless the population is studied as workers.
+- Editorials, commentary, letters without data, news, errata, and conference announcements.
+
+HOLD (decision "hold"): use only when the title and abstract cannot establish eligibility, for example when no abstract is available and the title is ambiguous.
+
+TAGGING (only for "include"):
+- Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
+- Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured.
+- report=true only for government technical, surveillance, or conference reports.
+- The reason is one plain sentence a reviewer can check against the abstract.`;
+
+const TOOL = {
+  name: "record_screening",
+  description: "Record the screening decision and tags for one study.",
+  input_schema: {
+    type: "object",
+    properties: {
+      decision: { type: "string", enum: ["include", "exclude", "hold"] },
+      reason: { type: "string", description: "One sentence explaining the decision, checkable against the abstract." },
+      preclinical: { type: "boolean" },
+      report: { type: "boolean" },
+      setting: { type: "string", enum: V.setting },
+      exposure: { type: "string", enum: V.exposure },
+      stream: { type: "string", enum: V.stream },
+      category: { type: "string", enum: V.category },
+      type: { type: "string", enum: V.type },
+      conditions: { type: "array", items: { type: "string", enum: V.cond } }
+    },
+    required: ["decision", "reason", "preclinical"]
+  }
+};
+
+// ---- HTTP ----
+async function get(url, json = true) {
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
+      if (r.status === 404) return null;
+      if (r.status === 429 || r.status >= 500) { await sleep(3000 * (i + 1)); continue; }
+      if (!r.ok) return null;
+      return json ? await r.json() : await r.text();
+    } catch (e) { if (i === 3) return null; await sleep(2000 * (i + 1)); }
+  }
+  return null;
+}
+
+async function doiResolves(doi) {
+  const d = await get("https://doi.org/api/handles/" + encodeURIComponent(doi));
+  return !!(d && d.responseCode === 1);
+}
+
+async function crossrefWork(doi) {
+  const d = await get("https://api.crossref.org/works/" + encodeURIComponent(doi));
+  return d?.message || null;
+}
+
+async function abstractFor(c, cr) {
+  if (c.doi) {
+    const e = await get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=" + encodeURIComponent(`DOI:"${c.doi}"`));
+    const a = strip(e?.resultList?.result?.[0]?.abstractText);
+    if (a) return a;
+    const key = process.env.OPENALEX_API_KEY ? "?api_key=" + encodeURIComponent(process.env.OPENALEX_API_KEY) : "";
+    const o = await get("https://api.openalex.org/works/doi:" + encodeURIComponent(c.doi) + key);
+    if (o?.abstract_inverted_index) {
+      const pos = []; for (const [w, ix] of Object.entries(o.abstract_inverted_index)) ix.forEach(i => (pos[i] = w));
+      const s = pos.join(" ").trim(); if (s) return s;
+    }
+  }
+  return strip(cr?.abstract) || "";
+}
+
+// ---- Bibliographic record from Crossref, falling back to the queue fields ----
+function authorsFrom(cr, c) {
+  if (cr?.author?.length) return cr.author.map(a => a.family ? [a.family, a.given || ""] : [a.name || "", ""]).filter(a => a[0]);
+  // Europe PMC style "Family AB, Family CD." or a plain comma list
+  return String(c.authors || "").replace(/\.$/, "").split(/,\s*/).filter(Boolean).map(s => {
+    const m = s.match(/^(.*\S)\s+([A-Z]{1,4})$/); return m ? [m[1], m[2]] : [s, ""];
+  });
+}
+function bib(c, cr) {
+  const p = cr?.issued?.["date-parts"]?.[0] || cr?.published?.["date-parts"]?.[0] || [];
+  const groupAuthor = (cr?.author || []).find(a => !a.family && a.name);
+  return {
+    year: p[0] || c.year || null,
+    title: strip(cr?.title?.[0]) || c.title,
+    authors: authorsFrom(cr, c).filter(a => !(groupAuthor && a[0] === groupAuthor.name)),
+    group: groupAuthor ? groupAuthor.name : "",
+    journal: strip(cr?.["container-title"]?.[0]) || c.journal || "",
+    volume: cr?.volume || "", issue: cr?.issue || "", pages: cr?.page || cr?.["article-number"] || "",
+    doi: c.doi, pmid: c.pmid || "", url: "https://doi.org/" + c.doi
+  };
+}
+
+// ---- Classifier ----
+async function classify(c, b, abstract) {
+  if (MOCK) {
+    const t = (b.title + " " + abstract).toLowerCase();
+    const inc = /blast|overpressure|breach/.test(t);
+    return { decision: inc ? "include" : "exclude", reason: "Mock classifier: keyword match only.", preclinical: c.lane === "preclinical", report: false,
+      setting: "Not stated in abstract", exposure: "Not stated in abstract", stream: "Exposure and outcome", category: "Occupational blast and health outcomes", type: "Other", conditions: [] };
+  }
+  const user = `Title: ${b.title}\nJournal: ${b.journal || "not given"}\nYear: ${b.year || "not given"}\nPublication note: ${c.preprint ? "preprint" : "not flagged as preprint"}\n\nAbstract:\n${abstract || "(No abstract available.)"}`;
+  const body = {
+    model: MODEL, max_tokens: 600, system: SYSTEM,
+    tools: [TOOL], tool_choice: { type: "tool", name: "record_screening" },
+    messages: [{ role: "user", content: user }]
+  };
+  for (let i = 0; i < 6; i++) {
+    const r = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
+      body: JSON.stringify(body)
+    });
+    if (r.status === 429 || r.status === 529 || r.status >= 500) { await sleep((+r.headers.get("retry-after") || 5 * (i + 1)) * 1000); continue; }
+    const d = await r.json();
+    if (!r.ok) throw new Error("Claude API " + r.status + ": " + (d?.error?.message || "error"));
+    usage.input += d.usage?.input_tokens || 0; usage.output += d.usage?.output_tokens || 0;
+    const t = (d.content || []).find(x => x.type === "tool_use");
+    if (!t) throw new Error("Claude returned no screening record");
+    return t.input;
+  }
+  throw new Error("Claude API kept returning rate-limit or server errors");
+}
+
+// Keep tags inside the vocabulary whatever comes back.
+function clean(x) {
+  const pick = (k, v) => (V[k].includes(v) ? v : "");
+  return {
+    decision: ["include", "exclude", "hold"].includes(x.decision) ? x.decision : "hold",
+    reason: strip(x.reason).slice(0, 400),
+    preclinical: !!x.preclinical, report: !!x.report,
+    setting: pick("setting", x.setting), exposure: pick("exposure", x.exposure), stream: pick("stream", x.stream),
+    category: pick("category", x.category), type: pick("type", x.type),
+    conditions: [...new Set((x.conditions || []).filter(c => V.cond.includes(c)))]
+  };
+}
+
+// ---- Run ----
+const usage = { input: 0, output: 0 };
+if (!MOCK && !process.env.ANTHROPIC_API_KEY) { console.log("ANTHROPIC_API_KEY is not set. Screening skipped."); process.exit(0); }
+
+const records = JSON.parse(readFileSync(P("data/records.json"), "utf8"));
+const queue = JSON.parse(readFileSync(P("data/candidates.json"), "utf8"));
+const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P("data/screened.json"), "utf8"))
+  : { schema: "obord-records/1", license: "CC BY 4.0", note: "", records: [] };
+
+let nextNo = Math.max(0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
+const have = new Set([...records.records, ...screened.records].map(r => (r.doi || "").toLowerCase()).filter(Boolean));
+const todo = queue.items.filter(i => i.screening === "pending").slice(0, MAX);
+const now = today();
+const tally = { screened: 0, included: 0, includedPreclinical: 0, excluded: 0, held: 0, noDoi: 0, doiUnresolved: 0, errors: 0 };
+let fatal = "";
+
+async function screenOne(c) {
+  if (fatal) return;
+  if (!c.doi) { c.screening = "held"; c.screenReason = "No DOI. The verification gate needs a DOI that resolves."; c.screenedOn = now; c.screenedBy = "rules"; tally.noDoi++; return; }
+  if (have.has(c.doi.toLowerCase())) { c.screening = "included"; c.screenReason = "Already in the registry."; c.screenedOn = now; c.screenedBy = "rules"; return; }
+  if (!(await doiResolves(c.doi))) { c.screening = "held"; c.screenReason = "DOI did not resolve at screening."; c.screenedOn = now; c.screenedBy = "rules"; tally.doiUnresolved++; return; }
+  const cr = await crossrefWork(c.doi);
+  const b = bib(c, cr);
+  const abstract = await abstractFor(c, cr);
+  let x;
+  try { x = clean(await classify(c, b, abstract)); }
+  catch (e) { tally.errors++; if (/Claude API 4\d\d/.test(e.message)) fatal = e.message; return; }
+  tally.screened++;
+  c.screenedOn = now; c.screenedBy = MOCK ? "mock" : MODEL; c.screenReason = x.reason; c.abstractSeen = !!abstract;
+  if (x.decision === "exclude") { c.screening = "excluded"; tally.excluded++; return; }
+  if (x.decision === "hold") { c.screening = "held"; tally.held++; return; }
+  c.screening = "included"; tally.included++; if (x.preclinical) tally.includedPreclinical++;
+  const rec = {
+    no: nextNo++, ...b,
+    setting: x.setting, exposure: x.exposure, stream: x.stream, category: x.category, type: x.type,
+    population: "", finding: "", cond: x.conditions,
+    preclinical: x.preclinical, preprint: !!c.preprint, report: x.report,
+    status: "screened", screenedBy: c.screenedBy, screenedOn: now, indexedFrom: (c.sources || []).join(", ")
+  };
+  c.recordNo = rec.no;
+  screened.records.push(rec); have.add(c.doi.toLowerCase());
+}
+
+// Run with limited concurrency.
+let idx = 0;
+await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
+  while (idx < todo.length && !fatal) { const c = todo[idx++]; await screenOne(c); }
+}));
+
+screened.updated = now;
+screened.note = "Machine-screened records. Bibliographic fields from Crossref. Tags assigned automatically from the title and abstract and not yet verified against the full text. Risk of bias not assessed. Records move to records.json when a curator appraises them.";
+screened.records.sort((a, b) => a.no - b.no);
+writeFileSync(P("data/screened.json"), JSON.stringify(screened, null, 1) + "\n");
+queue.updated = now;
+writeFileSync(P("data/candidates.json"), JSON.stringify(queue, null, 1) + "\n");
+
+// Status for the site
+const statusPath = P("data/status.json");
+const status = existsSync(statusPath) ? JSON.parse(readFileSync(statusPath, "utf8")) : {};
+status.pending = queue.items.filter(i => i.screening === "pending").length;
+status.held = queue.items.filter(i => i.screening === "held").length;
+status.screened = screened.records.length;
+status.lastScreen = { at: new Date().toISOString(), model: MOCK ? "mock" : MODEL, ...tally, tokens: usage, error: fatal || undefined };
+writeFileSync(statusPath, JSON.stringify(status, null, 1) + "\n");
+
+// Audit report with a random sample of this run's decisions
+const thisRun = queue.items.filter(i => i.screenedOn === now && (i.screenedBy === MODEL || i.screenedBy === "mock"));
+const sample = (arr, frac) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, Math.min(a.length, Math.max(5, Math.min(40, Math.ceil(a.length * frac))))); };
+const L = i => `- ${i.year ?? ""} | ${i.title} | https://doi.org/${i.doi}${i.recordNo ? " | record No. " + i.recordNo : ""}\n  Reason: ${i.screenReason}${i.abstractSeen ? "" : " (no abstract found)"}`;
+const inc = thisRun.filter(i => i.screening === "included"), exc = thisRun.filter(i => i.screening === "excluded"), held = thisRun.filter(i => i.screening === "held");
+const md = [
+  `# OBORD screening report`, ``,
+  `Run ${status.lastScreen.at}. Model: ${status.lastScreen.model}.`, ``,
+  `## Totals`, ``,
+  `- Screened by model this run: ${tally.screened}`,
+  `- Included: ${tally.included} (preclinical ${tally.includedPreclinical})`,
+  `- Excluded: ${tally.excluded}`,
+  `- Held for a person: ${tally.held + tally.noDoi + tally.doiUnresolved} (model hold ${tally.held}, no DOI ${tally.noDoi}, DOI did not resolve ${tally.doiUnresolved})`,
+  `- Errors: ${tally.errors}${fatal ? " (run stopped: " + fatal + ")" : ""}`,
+  `- Still pending: ${status.pending}`,
+  `- Tokens: ${usage.input} in, ${usage.output} out`, ``,
+  `## Audit sample, included`, ``, `Check each against its abstract. Correct a record by editing data/screened.json or moving it to data/records.json.`, ``, ...sample(inc, 0.1).map(L), ``,
+  `## Audit sample, excluded`, ``, ...sample(exc, 0.05).map(L), ``,
+  `## Held this run (all)`, ``, ...held.map(L), ``
+].join("\n");
+writeFileSync(P("data/screening-report.md"), md + "\n");
+console.log(md.split("## Audit sample")[0]);

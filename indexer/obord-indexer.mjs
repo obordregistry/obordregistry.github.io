@@ -3,8 +3,8 @@
 // Runs the OBORD search strategy against Europe PMC, Crossref, and OpenAlex,
 // merges what the three return, drops works already in the registry, sorts the
 // rest into lanes, and adds new works to the screening queue in
-// data/candidates.json. It never edits data/records.json: a curator decides
-// what enters the registry. It also writes data/status.json for the site and
+// data/candidates.json for indexer/obord-screener.mjs to decide. It never edits
+// data/records.json, which holds curator-appraised records. It also writes data/status.json for the site and
 // data/index-report.md for people.
 //
 // Usage:
@@ -181,7 +181,7 @@ for (const w of merged.values()) {
 
 queue.items.sort((a, b) => String(b.date || b.year).localeCompare(String(a.date || a.year)));
 queue.updated = now;
-queue.note = "Screening queue. 'screening' is pending, included, or excluded. Records enter data/records.json only by curator decision.";
+queue.note = "Screening queue. 'screening' is pending, included, excluded, or held. The screener (indexer/obord-screener.mjs) decides pending works and logs each reason. Included works go to data/screened.json; data/records.json holds curator-appraised records.";
 writeFileSync(P("data/candidates.json"), JSON.stringify(queue, null, 1) + "\n");
 
 const pending = queue.items.filter(i => i.screening === "pending").length;
