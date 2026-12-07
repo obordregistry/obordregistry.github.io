@@ -16,6 +16,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|every   return earlier model decisions to the queue first ("every" = all model decisions)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -27,7 +28,7 @@ const P = f => new URL(f, ROOT);
 const UA = "OBORD-screener/1.0 (https://obordregistry.org)";
 const MODEL = process.env.OBORD_MODEL || "claude-haiku-5-5";
 const MAX = +(process.env.SCREEN_MAX || 2500);
-const CONCURRENCY = +(process.env.SCREEN_CONCURRENCY || 3);
+const CONCURRENCY = +(process.env.SCREEN_CONCURRENCY || 6);
 const MOCK = process.argv.includes("--mock");
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const strip = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -40,6 +41,7 @@ const V = {
   stream: ["Exposure and outcome", "Diagnostic accuracy", "Mitigation", "Epidemiology"],
   category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
   type: ["Prospective cohort", "Retrospective cohort", "Cross-sectional", "Case-control", "Randomized trial", "Field study, exposed and control", "Field study, repeated measures", "Field exposure measurement", "Validation study", "Laboratory or field test", "Modeling or simulation", "Animal study", "Case series or case report", "Systematic review or meta-analysis", "Scoping review", "Narrative review", "Secondary analysis", "Technical or surveillance report", "Other"],
+  organ: ["Brain and nervous system", "Auditory", "Vestibular", "Visual and ocular", "Pulmonary", "Cardiovascular", "Abdominal and gastrointestinal", "Musculoskeletal and extremity", "Skin and burns", "Not stated in abstract"],
   cond: ["Traumatic brain injury", "Cognitive problems and memory loss", "Headache", "Tinnitus", "Hearing loss", "Sleep disturbance", "PTSD", "Adjustment disorder",
     "Depressive disorders", "Anxiety disorders", "Bipolar disorder", "Migraine", "Dizziness, vertigo, and balance", "Post-concussive syndrome", "Delirium and dementia", "Vision problems", "Syncope", "Fatigue"]
 };
@@ -50,20 +52,27 @@ INCLUSION RULES (PECO)
 Population: people exposed in the course of work in military occupational, civilian occupational, or law-enforcement settings. Preclinical work (animal, cadaver or post-mortem human surrogate, cell or tissue, computational or physical head and body models) is also included but must be flagged preclinical=true.
 Exposure: blast overpressure, whether a discrete high-level event or repetitive low-level exposure from weapons fire, explosive breaching, demolition, or training. Studies that use occupational assignment as a proxy for exposure are included and labeled as proxy studies.
 Comparator: an unexposed or lower-exposed group, or the same people before and after exposure; mitigation studies may compare protected and unprotected conditions. Reviews and exposure-measurement studies need no comparator.
-Outcome: traumatic brain injury, cognitive, auditory, vestibular, psychiatric, sleep, headache, or other conditions in the vocabulary; biomarker, imaging, neurocognitive, auditory, or vestibular measures. Studies that measure exposure itself (sensor dosimetry, blast gauges, overpressure measurement around weapons or breaching) are included under the exposure-assessment topic without an outcome. Engineering and test studies of protective equipment against blast overpressure are included under mitigation.
+Outcome: traumatic brain injury, cognitive, auditory, vestibular, psychiatric, sleep, headache, or other conditions in the vocabulary; biomarker, imaging, neurocognitive, auditory, or vestibular measures; and blast injury to any other organ system, such as the eye, lungs, heart, abdomen, extremities, or skin. Studies that measure exposure itself (sensor dosimetry, blast gauges, overpressure measurement around weapons or breaching) are included under the exposure-assessment topic without an outcome. Engineering and test studies of protective equipment against blast overpressure are included under mitigation.
 
 ADMIT: peer-reviewed primary studies of any design; systematic, scoping, and narrative reviews; preprints; government technical, surveillance, and conference reports.
 
 EXCLUDE (decision "exclude"):
 - Not about blast overpressure (for example "blast" in another sense, gas or dust explosions in industry without a health or exposure focus on people, structural or materials engineering with no link to human protection, oncology, cell biology terms).
-- Blast injury limited to organs other than the brain and the auditory and vestibular systems (for example lung, abdomen, extremity amputation, burns).
 - Non-occupational populations only: civilian victims of terrorist attacks, war, or accidents, or children, unless the population is studied as workers.
 - Editorials, commentary, letters without data, news, errata, and conference announcements.
 
-HOLD (decision "hold"): use only when the title and abstract cannot establish eligibility, for example when no abstract is available and the title is ambiguous.
+HOW TO APPLY THE RULES:
+- Preclinical studies never fail the population criterion. An animal, cadaver, cell, tissue, or computational study of blast overpressure with a biological, injury, or protective outcome is included with preclinical=true.
+- Reviews (narrative, scoping, systematic, meta-analyses) and clinical guidance on the effects of blast overpressure in military or other occupational groups are included. They need no comparator and need not report new data.
+- Studies of people defined by their occupational blast exposure or blast-related injury (for example service members, veterans, breachers, or operators with blast-related TBI) meet the population and exposure criteria even when exposure was not measured directly; this includes treatment and rehabilitation studies in those groups.
+- Engineering, materials, vehicle, and test studies are included only when they concern protecting people from blast overpressure (helmets, eyewear, body armor, hearing protection, occupant overpressure in vehicles or shelters). Structural, vessel, or materials work with no stated link to protecting people is excluded.
+- Your decision must agree with your reason. If your reason says a required criterion is not met, the decision is "exclude"; if it says the criteria are met, the decision is "include".
+
+HOLD (decision "hold"): use only when the title and abstract together cannot establish eligibility. When no abstract is available but the title by itself establishes blast overpressure exposure in an occupational or preclinical setting and an in-scope outcome or protective purpose, include it and mark unstated tags "Not stated in abstract".
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
+- Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured.
 - report=true only for government technical, surveillance, or conference reports.
 - The reason is one plain sentence a reviewer can check against the abstract.`;
@@ -83,6 +92,7 @@ const TOOL = {
       stream: { type: "string", enum: V.stream },
       category: { type: "string", enum: V.category },
       type: { type: "string", enum: V.type },
+      organs: { type: "array", items: { type: "string", enum: V.organ } },
       conditions: { type: "array", items: { type: "string", enum: V.cond } }
     },
     required: ["decision", "reason", "preclinical"]
@@ -156,7 +166,7 @@ async function classify(c, b, abstract) {
     const t = (b.title + " " + abstract).toLowerCase();
     const inc = /blast|overpressure|breach/.test(t);
     return { decision: inc ? "include" : "exclude", reason: "Mock classifier: keyword match only.", preclinical: c.lane === "preclinical", report: false,
-      setting: "Not stated in abstract", exposure: "Not stated in abstract", stream: "Exposure and outcome", category: "Occupational blast and health outcomes", type: "Other", conditions: [] };
+      setting: "Not stated in abstract", exposure: "Not stated in abstract", stream: "Exposure and outcome", category: "Occupational blast and health outcomes", type: "Other", organs: ["Not stated in abstract"], conditions: [] };
   }
   const user = `Title: ${b.title}\nJournal: ${b.journal || "not given"}\nYear: ${b.year || "not given"}\nPublication note: ${c.preprint ? "preprint" : "not flagged as preprint"}\n\nAbstract:\n${abstract || "(No abstract available.)"}`;
   const body = {
@@ -190,6 +200,7 @@ function clean(x) {
     preclinical: !!x.preclinical, report: !!x.report,
     setting: pick("setting", x.setting), exposure: pick("exposure", x.exposure), stream: pick("stream", x.stream),
     category: pick("category", x.category), type: pick("type", x.type),
+    organs: [...new Set((x.organs || []).filter(c => V.organ.includes(c)))],
     conditions: [...new Set((x.conditions || []).filter(c => V.cond.includes(c)))]
   };
 }
@@ -205,15 +216,26 @@ const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P
 
 let nextNo = Math.max(0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
 const have = new Set([...records.records, ...screened.records].map(r => (r.doi || "").toLowerCase()).filter(Boolean));
+// --rescreen returns earlier model decisions to the queue: "organ" for exclusions
+// that cited organ scope, "included" for model-included works (to refresh tags).
+const RS = process.argv.includes("--rescreen") ? process.argv[process.argv.indexOf("--rescreen") + 1] : "";
+const ORGAN_REASON = /organ|lung|pulmon|thora|abdom|gastro|bowel|extremit|amput|limb|burn|skin|ocular|eye|retin|vision|cardi|heart|vascular|musculo|orthop/i;
+if (RS) for (const i of queue.items) {
+  const byModel = i.screenedBy && !["rules", "mock"].includes(i.screenedBy);
+  if (!byModel) continue;
+  if ((RS === "organ" || RS === "all") && i.screening === "excluded" && ORGAN_REASON.test(i.screenReason || "")) i.screening = "pending";
+  if ((RS === "included" || RS === "all") && i.screening === "included" && i.recordNo) i.screening = "pending";
+  if (RS === "every" && ["included", "excluded", "held"].includes(i.screening)) i.screening = "pending";
+}
 const todo = queue.items.filter(i => i.screening === "pending").slice(0, MAX);
 const now = today();
-const tally = { screened: 0, included: 0, includedPreclinical: 0, excluded: 0, held: 0, noDoi: 0, doiUnresolved: 0, errors: 0 };
+const tally = { screened: 0, included: 0, includedPreclinical: 0, excluded: 0, held: 0, withdrawn: 0, noDoi: 0, doiUnresolved: 0, errors: 0 };
 let fatal = "";
 
 async function screenOne(c) {
   if (fatal) return;
   if (!c.doi) { c.screening = "held"; c.screenReason = "No DOI. The verification gate needs a DOI that resolves."; c.screenedOn = now; c.screenedBy = "rules"; tally.noDoi++; return; }
-  if (have.has(c.doi.toLowerCase())) { c.screening = "included"; c.screenReason = "Already in the registry."; c.screenedOn = now; c.screenedBy = "rules"; return; }
+  if (!c.recordNo && have.has(c.doi.toLowerCase())) { c.screening = "included"; c.screenReason = "Already in the registry."; c.screenedOn = now; c.screenedBy = "rules"; return; }
   if (!(await doiResolves(c.doi))) { c.screening = "held"; c.screenReason = "DOI did not resolve at screening."; c.screenedOn = now; c.screenedBy = "rules"; tally.doiUnresolved++; return; }
   const cr = await crossrefWork(c.doi);
   const b = bib(c, cr);
@@ -223,18 +245,23 @@ async function screenOne(c) {
   catch (e) { tally.errors++; if (/Claude API 4\d\d/.test(e.message)) fatal = e.message; return; }
   tally.screened++;
   c.screenedOn = now; c.screenedBy = MOCK ? "mock" : MODEL; c.screenReason = x.reason; c.abstractSeen = !!abstract;
-  if (x.decision === "exclude") { c.screening = "excluded"; tally.excluded++; return; }
-  if (x.decision === "hold") { c.screening = "held"; tally.held++; return; }
+  const prev = c.recordNo ? screened.records.findIndex(r => r.no === c.recordNo) : -1;
+  if (x.decision !== "include") {
+    if (prev >= 0) { screened.records.splice(prev, 1); c.recordNo = undefined; tally.withdrawn++; }
+    if (x.decision === "exclude") { c.screening = "excluded"; tally.excluded++; } else { c.screening = "held"; tally.held++; }
+    return;
+  }
   c.screening = "included"; tally.included++; if (x.preclinical) tally.includedPreclinical++;
   const rec = {
-    no: nextNo++, ...b,
+    no: prev >= 0 ? c.recordNo : nextNo++, ...b,
     setting: x.setting, exposure: x.exposure, stream: x.stream, category: x.category, type: x.type,
-    population: "", finding: "", cond: x.conditions,
+    population: "", finding: "", organs: x.organs, cond: x.conditions,
     preclinical: x.preclinical, preprint: !!c.preprint, report: x.report,
     status: "screened", screenedBy: c.screenedBy, screenedOn: now, indexedFrom: (c.sources || []).join(", ")
   };
   c.recordNo = rec.no;
-  screened.records.push(rec); have.add(c.doi.toLowerCase());
+  if (prev >= 0) screened.records[prev] = rec; else screened.records.push(rec);
+  have.add(c.doi.toLowerCase());
 }
 
 // Run with limited concurrency.
@@ -270,6 +297,7 @@ const md = [
   `## Totals`, ``,
   `- Screened by model this run: ${tally.screened}`,
   `- Included: ${tally.included} (preclinical ${tally.includedPreclinical})`,
+  `- Withdrawn on re-screening: ${tally.withdrawn}`,
   `- Excluded: ${tally.excluded}`,
   `- Held for a person: ${tally.held + tally.noDoi + tally.doiUnresolved} (model hold ${tally.held}, no DOI ${tally.noDoi}, DOI did not resolve ${tally.doiUnresolved})`,
   `- Errors: ${tally.errors}${fatal ? " (run stopped: " + fatal + ")" : ""}`,

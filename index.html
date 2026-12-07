@@ -227,6 +227,7 @@
           <div class="field"><label for="f-stream">Evidence stream</label><select id="f-stream"><option value="">All streams</option></select></div>
           <div class="field"><label for="f-topic">Topic</label><select id="f-topic"><option value="">All topics</option></select></div>
           <div class="field"><label for="f-type">Study type</label><select id="f-type"><option value="">All study types</option></select></div>
+          <div class="field"><label for="f-organ">Organ system</label><select id="f-organ"><option value="">All organ systems</option></select></div>
         </div>
 
         <div class="grp">
@@ -291,20 +292,21 @@ function obordStart(){
   DATA.forEach(function(d){
     d.status=d.status||"appraised";
     ["setting","exposure","stream","category","type","population","finding"].forEach(function(k){ if(d[k]==null) d[k]=""; });
-    d.cond=d.cond||[];
+    d.cond=d.cond||[]; d.organs=d.organs||[];
   });
 
   var byNo={}; DATA.forEach(function(d){ byNo[d.no]=d; });
   var condState="", pclOnly=false;
   var $=function(id){ return document.getElementById(id); };
   var elResults=$("results"), elEmpty=$("empty"), elCount=$("count-n"), q=$("q");
-  var fSetting=$("f-setting"), fExp=$("f-exp"), fStream=$("f-stream"), fTopic=$("f-topic"), fType=$("f-type");
+  var fSetting=$("f-setting"), fExp=$("f-exp"), fStream=$("f-stream"), fTopic=$("f-topic"), fType=$("f-type"), fOrgan=$("f-organ");
   var incPre=$("inc-pre"), incRep=$("inc-rep"), incPcl=$("inc-pcl"), yrFrom=$("yr-from"), yrTo=$("yr-to");
 
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
   function uniq(key){ var s={},o=[]; DATA.forEach(function(d){ if(d[key] && !s[d[key]]){s[d[key]]=1;o.push(d[key]);} }); return o.sort(); }
   function fill(sel,vals){ vals.forEach(function(v){ var o=document.createElement("option"); o.value=v; o.textContent=v; sel.appendChild(o); }); }
   fill(fSetting,uniq("setting")); fill(fExp,uniq("exposure")); fill(fStream,uniq("stream")); fill(fTopic,uniq("category")); fill(fType,uniq("type"));
+  (function(){ var s={},o=[]; DATA.forEach(function(d){ d.organs.forEach(function(g){ if(g!=="Not stated in abstract"&&!s[g]){s[g]=1;o.push(g);} }); }); fill(fOrgan,o.sort()); })();
 
   // Linked-condition chips by tier
   var condCount={};
@@ -340,7 +342,7 @@ function obordStart(){
     return d.year>=parseInt(t,10);
   }
   function authorText(d){ return d.authors.map(function(a){return a[0]+" "+a[1];}).join(" "); }
-  function hay(d){ return (d.title+" "+authorText(d)+" "+d.journal+" "+d.setting+" "+d.exposure+" "+d.stream+" "+d.category+" "+d.type+" "+d.population+" "+d.finding+" "+(d.cond||[]).join(" ")+" "+d.year).toLowerCase(); }
+  function hay(d){ return (d.title+" "+authorText(d)+" "+d.journal+" "+d.setting+" "+d.exposure+" "+d.stream+" "+d.category+" "+d.type+" "+d.population+" "+d.finding+" "+(d.cond||[]).join(" ")+" "+d.organs.join(" ")+" "+d.year).toLowerCase(); }
   function matches(d){
     var term=q.value.trim().toLowerCase();
     if(term && hay(d).indexOf(term)===-1) return false;
@@ -352,6 +354,7 @@ function obordStart(){
     if(fStream.value && d.stream!==fStream.value) return false;
     if(fTopic.value && d.category!==fTopic.value) return false;
     if(fType.value && d.type!==fType.value) return false;
+    if(fOrgan.value && d.organs.indexOf(fOrgan.value)===-1) return false;
     if(!incPre.checked && d.preprint) return false;
     if(!incRep.checked && d.report) return false;
     if(!incPcl.checked && d.preclinical) return false;
@@ -443,6 +446,7 @@ function obordStart(){
       var li=document.createElement("li"); li.className="entry";
       var url=link(d);
       var conds=(d.cond||[]).map(function(c){return '<span class="pill cond">'+esc(c)+'</span>';}).join('');
+      var orgs=d.organs.filter(function(g){return g!=="Not stated in abstract";});
       var by=d.authors.map(function(a){return a[0]+" "+initials(a[1],false);}).join(", ")+(d.group?", "+d.group.replace(/^the /,""):"");
       var loc=[d.volume?("vol. "+d.volume):"",d.issue?("no. "+d.issue):"",d.pages?d.pages:""].filter(Boolean).join(", ");
       var appraised=d.status==="appraised", machine=d.status==="screened";
@@ -467,6 +471,7 @@ function obordStart(){
           '<h3><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(d.title)+'</a></h3>'+
           '<p class="byline">'+esc(by)+'</p>'+
           '<p class="venue">'+esc(d.journal)+', '+d.year+(loc?', '+esc(loc):'')+(d.category?' &middot; '+esc(d.category):'')+'</p>'+
+          (orgs.length?'<p class="venue">Organ systems: '+esc(orgs.join(", "))+'</p>':'')+
           (appraised?'<div class="facts"><span><b>Population:</b> '+esc(d.population)+'</span></div><p class="finding">'+esc(d.finding)+'</p>':'')+
           (conds?'<div class="tags">'+conds+'</div>':'')+
           '<div class="actions">'+
@@ -515,13 +520,13 @@ function obordStart(){
   }
 
   q.addEventListener("input",render);
-  [$("f-status"),fSetting,fExp,fStream,fTopic,fType,incPre,incRep].forEach(function(el){ el.addEventListener("change",render); });
+  [$("f-status"),fSetting,fExp,fStream,fTopic,fType,fOrgan,incPre,incRep].forEach(function(el){ el.addEventListener("change",render); });
   incPcl.addEventListener("change",function(){ if(!incPcl.checked) pclOnly=false; render(); });
   document.querySelectorAll('input[name="time"],input[name="sort"]').forEach(function(el){ el.addEventListener("change",render); });
   $("yr-apply").addEventListener("click",function(){ $("t-custom").checked=true; render(); });
   [yrFrom,yrTo].forEach(function(el){ el.addEventListener("input",function(){ if(timeVal()==="custom") render(); }); });
   $("clear").addEventListener("click",function(){
-    q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType].forEach(function(s){ s.value=""; });
+    q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType,fOrgan].forEach(function(s){ s.value=""; });
     incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; yrFrom.value=""; yrTo.value="";
     $("t-any").checked=true; $("s-rel").checked=true; $("alert-note").textContent="";
     condState=""; allChips().forEach(function(ch){ ch.setAttribute("aria-pressed","false"); });
@@ -607,7 +612,7 @@ function obordStart(){
   var CATALOG_AS_OF=fmtDate(window.OBORD_RECORDS&&window.OBORD_RECORDS.updated);
   function showStatus(v){
     $("clear").click(); if(v==="preclinical"){ incPcl.checked=true; pclOnly=true; } else { $("f-status").value=v; } render();
-    $("results").scrollIntoView({behavior:"smooth",block:"start"});
+    var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches; $("results").scrollIntoView({behavior:rm?"auto":"smooth",block:"start"});
   }
   (function(){
     var HUM=DATA.filter(function(d){return !d.preclinical;}), pcl=DATA.length-HUM.length;

@@ -10,6 +10,9 @@ on:
       since:
         description: "Backfill from this date (YYYY-MM-DD). Leave blank for an incremental run."
         required: false
+      rescreen:
+        description: "Re-screen earlier model decisions first: organ, included, all, or every. Leave blank for none."
+        required: false
 
 permissions:
   contents: write
@@ -44,7 +47,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: node indexer/obord-screener.mjs
+          RESCREEN: ${{ github.event.inputs.rescreen }}
+        run: |
+          case "$RESCREEN" in
+            organ|included|all|every) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
+            *) node indexer/obord-screener.mjs ;;
+          esac
       - name: Commit the updated queue, screened records, and status
         run: |
           git config user.name "github-actions[bot]"
