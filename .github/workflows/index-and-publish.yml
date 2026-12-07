@@ -30,6 +30,8 @@ jobs:
         with:
           node-version: "22"
       - name: Run the indexer
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           if [ -n "${{ github.event.inputs.since }}" ]; then
             node indexer/obord-indexer.mjs --since "${{ github.event.inputs.since }}"

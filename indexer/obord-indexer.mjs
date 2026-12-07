@@ -46,7 +46,7 @@ async function getJSON(url) {
     try {
       const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
       if (r.status === 429 || r.status >= 500) { await sleep(3000 * (i + 1)); continue; }
-      if (!r.ok) throw new Error("HTTP " + r.status + " " + url.slice(0, 120));
+      if (!r.ok) throw new Error("HTTP " + r.status + " " + url.replace(/([?&]api_key=)[^&]*/, "$1***").slice(0, 120));
       return await r.json();
     } catch (e) { if (i === 3) throw e; await sleep(2000 * (i + 1)); }
   }
@@ -104,7 +104,8 @@ async function openAlex(since, capPerTerm = 5) {
     let cursor = "*";
     for (let page = 0; page < capPerTerm; page++) {
       const url = "https://api.openalex.org/works?per_page=200&filter=from_publication_date:" + since +
-        ",title_and_abstract.search:" + encodeURIComponent(term) + "&cursor=" + encodeURIComponent(cursor);
+        ",title_and_abstract.search:" + encodeURIComponent(term) + "&cursor=" + encodeURIComponent(cursor) +
+        (process.env.OPENALEX_API_KEY ? "&api_key=" + encodeURIComponent(process.env.OPENALEX_API_KEY) : "");
       const d = await getJSON(url);
       for (const it of d?.results || []) {
         let abs = "";
