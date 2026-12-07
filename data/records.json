@@ -1,0 +1,805 @@
+{
+ "schema": "obord-records/1",
+ "updated": "2026-12-06",
+ "license": "CC BY 4.0",
+ "records": [
+  {
+   "no": 1,
+   "year": 2025,
+   "title": "Blast exposure and long-term diagnoses among veterans: A Millennium Cohort Study investigation of high-level blast and low-level blast",
+   "authors": [
+    [
+     "Martindale",
+     "Sarah L."
+    ],
+    [
+     "Kolaja",
+     "Claire A."
+    ],
+    [
+     "Belding",
+     "Jennifer N."
+    ],
+    [
+     "Liu",
+     "Lynne"
+    ],
+    [
+     "Rull",
+     "Rudolph P."
+    ],
+    [
+     "Trone",
+     "Daniel W."
+    ],
+    [
+     "Rowland",
+     "Jared A."
+    ]
+   ],
+   "group": "the Millennium Cohort Study Team",
+   "journal": "Frontiers in Neurology",
+   "volume": "16",
+   "issue": "",
+   "pages": "1599351",
+   "doi": "10.3389/fneur.2025.1599351",
+   "setting": "Military",
+   "exposure": "High-level blast and occupational proxy",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Prospective cohort",
+   "population": "36,641 veterans who used VHA care",
+   "finding": "High-level blast was associated with several TBI, TBI-related, and mental-health diagnoses. Low-level blast was associated with moderate TBI, eight TBI-related conditions, PTSD, and adjustment disorder.",
+   "cond": [
+    "Traumatic brain injury",
+    "Cognitive problems and memory loss",
+    "Headache",
+    "Tinnitus",
+    "Hearing loss",
+    "Sleep disturbance",
+    "PTSD",
+    "Adjustment disorder",
+    "Depressive disorders",
+    "Anxiety disorders",
+    "Bipolar disorder",
+    "Migraine",
+    "Dizziness, vertigo, and balance",
+    "Post-concussive syndrome",
+    "Delirium and dementia",
+    "Vision problems",
+    "Syncope",
+    "Fatigue"
+   ],
+   "status": "appraised"
+  },
+  {
+   "no": 2,
+   "year": 2026,
+   "title": "Health outcomes of U.S. active component service members working in high risk occupations for blast overpressure exposure: A retrospective cohort study",
+   "authors": [
+    [
+     "Gildehaus",
+     "Jordan E."
+    ],
+    [
+     "Skellington",
+     "Carlie N."
+    ],
+    [
+     "Baker Miller",
+     "Symone M."
+    ],
+    [
+     "Nieh",
+     "Chiping"
+    ],
+    [
+     "Stahlman",
+     "Shauna L."
+    ]
+   ],
+   "journal": "Medical Surveillance Monthly Report",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://health.mil/News/Articles/2026/09/01/MSMR-Blast-Overpressure",
+   "setting": "Military",
+   "exposure": "Occupational proxy",
+   "stream": "Epidemiology",
+   "category": "Policy, official reports and surveillance",
+   "type": "Retrospective cohort",
+   "population": "831,050 service members in high-risk occupations; 2,229,594 in low-risk occupations",
+   "finding": "Adjusted incidence of TBI (aIRR 1.43) and noise-induced hearing injury (aIRR 1.39) was higher in high-risk occupations. Depressive or anxiety disorders and migraine were slightly lower; insomnia was comparable.",
+   "cond": [
+    "Traumatic brain injury",
+    "Hearing loss",
+    "Sleep disturbance",
+    "Migraine",
+    "Depressive disorders",
+    "Anxiety disorders"
+   ],
+   "report": true,
+   "status": "appraised"
+  },
+  {
+   "no": 3,
+   "year": 2023,
+   "title": "Single and repeated high-level blast, low-level blast, and new-onset self-reported health conditions in the U.S. Millennium Cohort Study: An exploratory investigation",
+   "authors": [
+    [
+     "Belding",
+     "Jennifer N."
+    ],
+    [
+     "Kolaja",
+     "Claire A."
+    ],
+    [
+     "Rull",
+     "Rudolph P."
+    ],
+    [
+     "Trone",
+     "Daniel W."
+    ]
+   ],
+   "journal": "Frontiers in Neurology",
+   "volume": "14",
+   "issue": "",
+   "pages": "1110717",
+   "doi": "10.3389/fneur.2023.1110717",
+   "setting": "Military",
+   "exposure": "High-level blast and occupational proxy",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Prospective cohort",
+   "population": "Millennium Cohort Study participants, N = 138,949",
+   "finding": "Single and repeated high-level blast were associated with 25 and 29 new-onset conditions. Occupational risk of low-level blast was associated with 11, including PTSD and significant hearing loss.",
+   "cond": [
+    "PTSD",
+    "Hearing loss"
+   ],
+   "status": "appraised"
+  },
+  {
+   "no": 4,
+   "year": 2023,
+   "title": "Repetitive low-level blast exposure and neurocognitive effects in Army Ranger mortarmen",
+   "authors": [
+    [
+     "Woodall",
+     "Julia L. A."
+    ],
+    [
+     "Sak",
+     "Jordyn A."
+    ],
+    [
+     "Cowdrick",
+     "Kyle R."
+    ],
+    [
+     "Bove Muñoz",
+     "Brady M."
+    ],
+    [
+     "McElrath",
+     "Jessica H."
+    ],
+    [
+     "Trimpe",
+     "Grace R."
+    ],
+    [
+     "Mei",
+     "Yajun"
+    ],
+    [
+     "Myhre",
+     "Remington L."
+    ],
+    [
+     "Rains",
+     "James K."
+    ],
+    [
+     "Hutchinson",
+     "Charles R."
+    ]
+   ],
+   "journal": "Military Medicine",
+   "volume": "188",
+   "issue": "3–4",
+   "pages": "e771–e779",
+   "doi": "10.1093/milmed/usab394",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Field study, exposed and control",
+   "population": "U.S. Army Ranger mortarmen (n = 11) and controls (n = 4); 81 mm and 120 mm mortar training",
+   "finding": "Mortarmen showed a high prevalence of mTBI-like symptoms and smaller, slower pupillary light reflex responses than controls.",
+   "cond": [],
+   "status": "appraised"
+  },
+  {
+   "no": 5,
+   "year": 2021,
+   "title": "Neuropsychological, neurocognitive, vestibular, and neuroimaging correlates of exposure to repetitive low-level blast waves: Evidence from four nonoverlapping samples of Canadian breachers",
+   "authors": [
+    [
+     "Vartanian",
+     "Oshin"
+    ],
+    [
+     "Coady",
+     "Lori"
+    ],
+    [
+     "Blackler",
+     "Kristen"
+    ],
+    [
+     "Fraser",
+     "Brenda"
+    ],
+    [
+     "Cheung",
+     "Bob"
+    ]
+   ],
+   "journal": "Military Medicine",
+   "volume": "186",
+   "issue": "3–4",
+   "pages": "e393–e400",
+   "doi": "10.1093/milmed/usaa332",
+   "setting": "Not stated in abstract",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Field study, repeated measures",
+   "population": "Canadian breachers across four breacher training exercises; total not stated in abstract",
+   "finding": "Balance, ataxia, and postural tremor were not sensitive to acute blast effects in the field. Self-report measures and structural MRI showed promise for cumulative effects. The authors call the results exploratory.",
+   "cond": [
+    "Dizziness, vertigo, and balance"
+   ],
+   "status": "appraised"
+  },
+  {
+   "no": 6,
+   "year": 2022,
+   "title": "Long-term effects of low-level blast exposure and high-caliber weapons use in military special operators",
+   "authors": [
+    [
+     "Hunfalvay",
+     "Melissa"
+    ],
+    [
+     "Murray",
+     "Nicholas P."
+    ],
+    [
+     "Creel",
+     "William T."
+    ],
+    [
+     "Carrick",
+     "Frederick R."
+    ]
+   ],
+   "journal": "Brain Sciences",
+   "volume": "12",
+   "issue": "5",
+   "pages": "679",
+   "doi": "10.3390/brainsci12050679",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Two-group comparison",
+   "population": "26 members of an elite military unit, exposed and control groups",
+   "finding": "Smooth pursuit, saccades, and fixations differed significantly between exposed and control groups, and poorer oculomotor performance correlated with higher symptom severity.",
+   "cond": [],
+   "status": "appraised"
+  },
+  {
+   "no": 7,
+   "year": 2024,
+   "title": "Significant mitigation of blast overpressure exposure during training by adjustment of body position as demonstrated with field data",
+   "authors": [
+    [
+     "Wiri",
+     "Suthee"
+    ],
+    [
+     "Wagner",
+     "Christina"
+    ],
+    [
+     "Longwell",
+     "Jasmyne"
+    ],
+    [
+     "Adams",
+     "Tasha"
+    ],
+    [
+     "Whitty",
+     "Joshua"
+    ],
+    [
+     "Massow",
+     "Todd"
+    ],
+    [
+     "Reid",
+     "James"
+    ],
+    [
+     "Dunbar",
+     "Cyrus"
+    ],
+    [
+     "Graves",
+     "Wallace"
+    ],
+    [
+     "Gonzales",
+     "Andrea"
+    ],
+    [
+     "Needham",
+     "Charles E."
+    ],
+    [
+     "Leonessa",
+     "Fabio"
+    ],
+    [
+     "Duckworth",
+     "Josh L."
+    ]
+   ],
+   "journal": "Military Medicine",
+   "volume": "189",
+   "issue": "5–6",
+   "pages": "e1154–e1160",
+   "doi": "10.1093/milmed/usad429",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Mitigation",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Field exposure measurement",
+   "population": "Service members in training with breaching charges, a shoulder-fired weapon, and a 120 mm mortar",
+   "finding": "Adjusting body position and standoff reduced measured peak overpressure, by 79% for a det linear breaching charge and 35% for a 120 mm mortar.",
+   "cond": [],
+   "status": "appraised"
+  },
+  {
+   "no": 8,
+   "year": 2023,
+   "title": "Validation of military occupational specialty as a proxy for blast exposure using the Salisbury Blast Interview",
+   "authors": [
+    [
+     "Martindale",
+     "Sarah L."
+    ],
+    [
+     "Belding",
+     "Jennifer N."
+    ],
+    [
+     "Crawford",
+     "Cameron D."
+    ],
+    [
+     "Rowland",
+     "Jared A."
+    ]
+   ],
+   "journal": "Journal of Neurotrauma",
+   "volume": "40",
+   "issue": "21–22",
+   "pages": "2321–2329",
+   "doi": "10.1089/neu.2023.0067",
+   "setting": "Military",
+   "exposure": "Occupational proxy",
+   "stream": "Diagnostic accuracy",
+   "category": "Exposure assessment and monitoring",
+   "type": "Validation study",
+   "population": "256 combat veterans",
+   "finding": "High-risk MOS was associated with blast exposure and deployment TBI, but the accuracy of MOS categorization was not acceptable for diagnostic-level use (specificity 81 to 88%, sensitivity 36 to 51%).",
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "status": "appraised"
+  },
+  {
+   "no": 9,
+   "year": 2024,
+   "title": "Considerations for the assessment of blast exposure in service members and veterans",
+   "authors": [
+    [
+     "Rowland",
+     "Jared A."
+    ],
+    [
+     "Martindale",
+     "Sarah L."
+    ]
+   ],
+   "journal": "Frontiers in Neurology",
+   "volume": "15",
+   "issue": "",
+   "pages": "1383710",
+   "doi": "10.3389/fneur.2024.1383710",
+   "setting": "Military",
+   "exposure": "Blast exposure, multiple definitions",
+   "stream": "Exposure and outcome",
+   "category": "Exposure assessment and monitoring",
+   "type": "Secondary analysis",
+   "population": "Re-analysis of Chronic Effects of Neurotrauma Study 34 data; sample not stated in abstract",
+   "finding": "Symptom and cognitive outcomes differed significantly depending on how blast exposure was defined.",
+   "cond": [
+    "Cognitive problems and memory loss"
+   ],
+   "status": "appraised"
+  },
+  {
+   "no": 10,
+   "year": 2021,
+   "title": "Potential health and performance effects of high-level and low-level blast: A scoping review of two decades of research",
+   "authors": [
+    [
+     "Belding",
+     "Jennifer N."
+    ],
+    [
+     "Englert",
+     "Robyn M."
+    ],
+    [
+     "Fitzmaurice",
+     "Shannon"
+    ],
+    [
+     "Jackson",
+     "Jourdan R."
+    ],
+    [
+     "Koenig",
+     "Hannah G."
+    ],
+    [
+     "Hunter",
+     "Michael A."
+    ],
+    [
+     "Thomsen",
+     "Cynthia J."
+    ],
+    [
+     "da Silva",
+     "Uade Olaghere"
+    ]
+   ],
+   "journal": "Frontiers in Neurology",
+   "volume": "12",
+   "issue": "",
+   "pages": "628782",
+   "doi": "10.3389/fneur.2021.628782",
+   "setting": "Military and law enforcement",
+   "exposure": "High-level and low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Scoping review",
+   "population": "3,215 blast-relevant articles, 2000 to 2019; 51 on low-level blast",
+   "finding": "Findings on low-level blast are mixed, and more research is needed. Human low-level blast studies were mostly in military and law-enforcement training.",
+   "cond": [],
+   "status": "appraised"
+  },
+  {
+   "no": 11,
+   "year": 2024,
+   "title": "Effects of low-level blast on neurovascular health and cerebral blood flow: Current findings and future opportunities in neuroimaging",
+   "authors": [
+    [
+     "Kilgore",
+     "Madison O."
+    ],
+    [
+     "Hubbard",
+     "W. Brad"
+    ]
+   ],
+   "journal": "International Journal of Molecular Sciences",
+   "volume": "25",
+   "issue": "1",
+   "pages": "642",
+   "doi": "10.3390/ijms25010642",
+   "setting": "Not setting-specific",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Narrative review",
+   "population": "Review; no sample",
+   "finding": "Reviews neuroimaging of cerebral blood flow after low-level blast and proposes cerebrovascular imaging to improve diagnosis and treatment.",
+   "cond": [],
+   "status": "appraised"
+  },
+  {
+   "no": 12,
+   "year": 2026,
+   "title": "The neurological impact of repetitive low-level blast overpressure exposure",
+   "authors": [
+    [
+     "Sutherland",
+     "Antony"
+    ],
+    [
+     "McDonald",
+     "Stuart J."
+    ],
+    [
+     "Spitz",
+     "Gershon"
+    ],
+    [
+     "Kelaher",
+     "Catherine"
+    ],
+    [
+     "O'Brien",
+     "Terence J."
+    ],
+    [
+     "Shultz",
+     "Sandy R."
+    ]
+   ],
+   "journal": "Journal of Neurotrauma",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1177/08977151261442215",
+   "setting": "Military and law enforcement",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Narrative review",
+   "population": "Review of human evidence, 2010 to 2025; military, law-enforcement, and breaching personnel",
+   "finding": "Current evidence does not show that repetitive low-level blast exposure alone is sufficient to cause neurodegenerative disease.",
+   "cond": [
+    "Cognitive problems and memory loss",
+    "Dizziness, vertigo, and balance",
+    "Hearing loss",
+    "Headache"
+   ],
+   "status": "appraised"
+  },
+  {
+   "no": 13,
+   "status": "indexed",
+   "year": 2015,
+   "title": "Relation of repeated low-level blast exposure with symptomology similar to concussion",
+   "authors": [
+    [
+     "Carr",
+     "Walter"
+    ],
+    [
+     "Polejaeva",
+     "Elena"
+    ],
+    [
+     "Grome",
+     "Anna"
+    ],
+    [
+     "Crandall",
+     "Beth"
+    ],
+    [
+     "LaValle",
+     "Christina"
+    ],
+    [
+     "Eonta",
+     "Stephanie E."
+    ],
+    [
+     "Young",
+     "Lee Ann"
+    ]
+   ],
+   "journal": "Journal of Head Trauma Rehabilitation",
+   "volume": "30",
+   "issue": "1",
+   "pages": "47–55",
+   "doi": "10.1097/HTR.0000000000000064",
+   "indexedFrom": "Crossref",
+   "setting": "",
+   "exposure": "",
+   "stream": "",
+   "category": "",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "cond": []
+  },
+  {
+   "no": 14,
+   "status": "indexed",
+   "year": 2018,
+   "title": "Longitudinal investigation of neurotrauma serum biomarkers, behavioral characterization, and brain imaging in soldiers following repeated low-level blast exposure (New Zealand Breacher Study)",
+   "authors": [
+    [
+     "Kamimori",
+     "Gary H."
+    ],
+    [
+     "LaValle",
+     "Christina R."
+    ],
+    [
+     "Eonta",
+     "Stephanie E."
+    ],
+    [
+     "Carr",
+     "Walter"
+    ],
+    [
+     "Tate",
+     "Charmaine"
+    ],
+    [
+     "Wang",
+     "Kevin K. W."
+    ]
+   ],
+   "journal": "Military Medicine",
+   "volume": "183",
+   "issue": "Suppl. 1",
+   "pages": "28–33",
+   "doi": "10.1093/milmed/usx186",
+   "indexedFrom": "Crossref",
+   "setting": "",
+   "exposure": "",
+   "stream": "",
+   "category": "",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "cond": []
+  },
+  {
+   "no": 15,
+   "status": "indexed",
+   "year": 2016,
+   "title": "The vestibular effects of repeated low-level blasts",
+   "authors": [
+    [
+     "Littlefield",
+     "Philip D."
+    ],
+    [
+     "Pinto",
+     "Robin L."
+    ],
+    [
+     "Burrows",
+     "Holly L."
+    ],
+    [
+     "Brungart",
+     "Douglas S."
+    ]
+   ],
+   "journal": "Journal of Neurotrauma",
+   "volume": "33",
+   "issue": "1",
+   "pages": "71–81",
+   "doi": "10.1089/neu.2014.3824",
+   "indexedFrom": "Crossref",
+   "setting": "",
+   "exposure": "",
+   "stream": "",
+   "category": "",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "cond": []
+  },
+  {
+   "no": 16,
+   "status": "indexed",
+   "year": 2026,
+   "title": "Linking military blast exposure to Veterans Health Administration diagnoses: Chronic health outcomes in the Millennium Cohort Study",
+   "authors": [
+    [
+     "Martindale",
+     "Sarah L."
+    ],
+    [
+     "Kolaja",
+     "Claire A."
+    ],
+    [
+     "Belding",
+     "Jennifer N."
+    ],
+    [
+     "Trone",
+     "Daniel W."
+    ],
+    [
+     "Liu",
+     "Lynne"
+    ],
+    [
+     "Rull",
+     "Rudolph P."
+    ],
+    [
+     "Rowland",
+     "Jared A."
+    ]
+   ],
+   "group": "the Millennium Cohort Study Team",
+   "journal": "Neurology",
+   "volume": "107",
+   "issue": "8",
+   "pages": "e218595",
+   "doi": "10.1212/WNL.0000000000218595",
+   "indexedFrom": "Crossref",
+   "setting": "",
+   "exposure": "",
+   "stream": "",
+   "category": "",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "cond": []
+  },
+  {
+   "no": 17,
+   "status": "indexed",
+   "year": 2021,
+   "title": "Effects of blast exposure on psychiatric and health symptoms in combat veterans",
+   "authors": [
+    [
+     "Martindale",
+     "Sarah L."
+    ],
+    [
+     "Ord",
+     "Anna S."
+    ],
+    [
+     "Rule",
+     "Lakeysha G."
+    ],
+    [
+     "Rowland",
+     "Jared A."
+    ]
+   ],
+   "journal": "Journal of Psychiatric Research",
+   "volume": "143",
+   "issue": "",
+   "pages": "189–195",
+   "doi": "10.1016/j.jpsychires.2021.09.021",
+   "indexedFrom": "OpenAlex",
+   "setting": "",
+   "exposure": "",
+   "stream": "",
+   "category": "",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "cond": []
+  }
+ ]
+}
