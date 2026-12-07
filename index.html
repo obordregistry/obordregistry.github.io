@@ -221,7 +221,7 @@
 
         <div class="grp">
           <p class="glabel">Refine</p>
-          <div class="field"><label for="f-status">Record status</label><select id="f-status"><option value="">All records</option><option value="appraised">Appraised</option><option value="indexed">Indexed, not yet appraised</option></select></div>
+          <div class="field"><label for="f-status">Record status</label><select id="f-status"><option value="">All records</option><option value="appraised">Appraised</option><option value="screened">Machine-screened, not yet appraised</option><option value="indexed">Indexed, not yet appraised</option></select></div>
           <div class="field"><label for="f-setting">Setting</label><select id="f-setting"><option value="">All settings</option></select></div>
           <div class="field"><label for="f-exp">Exposure type</label><select id="f-exp"><option value="">All exposure types</option></select></div>
           <div class="field"><label for="f-stream">Evidence stream</label><select id="f-stream"><option value="">All streams</option></select></div>
@@ -233,6 +233,7 @@
           <p class="glabel">Include</p>
           <div class="opt"><input type="checkbox" id="inc-pre" checked><label for="inc-pre">Preprints</label></div>
           <div class="opt"><input type="checkbox" id="inc-rep" checked><label for="inc-rep">Reports and policy</label></div>
+          <div class="opt"><input type="checkbox" id="inc-pcl"><label for="inc-pcl">Preclinical studies</label></div>
         </div>
 
         <div class="grp">
@@ -294,11 +295,11 @@ function obordStart(){
   });
 
   var byNo={}; DATA.forEach(function(d){ byNo[d.no]=d; });
-  var condState="";
+  var condState="", pclOnly=false;
   var $=function(id){ return document.getElementById(id); };
   var elResults=$("results"), elEmpty=$("empty"), elCount=$("count-n"), q=$("q");
   var fSetting=$("f-setting"), fExp=$("f-exp"), fStream=$("f-stream"), fTopic=$("f-topic"), fType=$("f-type");
-  var incPre=$("inc-pre"), incRep=$("inc-rep"), yrFrom=$("yr-from"), yrTo=$("yr-to");
+  var incPre=$("inc-pre"), incRep=$("inc-rep"), incPcl=$("inc-pcl"), yrFrom=$("yr-from"), yrTo=$("yr-to");
 
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
   function uniq(key){ var s={},o=[]; DATA.forEach(function(d){ if(d[key] && !s[d[key]]){s[d[key]]=1;o.push(d[key]);} }); return o.sort(); }
@@ -307,7 +308,7 @@ function obordStart(){
 
   // Linked-condition chips by tier
   var condCount={};
-  DATA.forEach(function(d){ (d.cond||[]).forEach(function(c){ condCount[c]=(condCount[c]||0)+1; }); });
+  DATA.forEach(function(d){ if(d.preclinical) return; (d.cond||[]).forEach(function(c){ condCount[c]=(condCount[c]||0)+1; }); });
   function allChips(){ return Array.prototype.slice.call(document.querySelectorAll(".chip")); }
   function buildChips(list,host){
     list.forEach(function(c){
@@ -353,6 +354,8 @@ function obordStart(){
     if(fType.value && d.type!==fType.value) return false;
     if(!incPre.checked && d.preprint) return false;
     if(!incRep.checked && d.report) return false;
+    if(!incPcl.checked && d.preclinical) return false;
+    if(pclOnly && !d.preclinical) return false;
     return true;
   }
   function score(d,term){
@@ -442,7 +445,8 @@ function obordStart(){
       var conds=(d.cond||[]).map(function(c){return '<span class="pill cond">'+esc(c)+'</span>';}).join('');
       var by=d.authors.map(function(a){return a[0]+" "+initials(a[1],false);}).join(", ")+(d.group?", "+d.group.replace(/^the /,""):"");
       var loc=[d.volume?("vol. "+d.volume):"",d.issue?("no. "+d.issue):"",d.pages?d.pages:""].filter(Boolean).join(", ");
-      var appraised=d.status==="appraised";
+      var appraised=d.status==="appraised", machine=d.status==="screened";
+      var mtags=[d.setting,d.exposure,d.stream,d.type].filter(function(v){return v&&v!=="Not stated in abstract";});
       li.innerHTML=
         '<div class="recno">No. '+pad(d.no)+'</div>'+
         '<div>'+
@@ -452,6 +456,12 @@ function obordStart(){
               '<span class="pill exp">'+esc(d.exposure)+'</span>'+
               '<span class="pill stream">'+esc(d.stream)+'</span>'+
               '<span class="pill type">'+esc(d.type)+'</span>'
+            : machine?
+              '<span class="pill cond">Machine-screened, not yet appraised</span>'+(d.preclinical?'<span class="pill type">Preclinical</span>':'')+
+              (d.setting&&d.setting!=="Not stated in abstract"?'<span class="pill set">'+esc(d.setting)+'</span>':'')+
+              (d.exposure&&d.exposure!=="Not stated in abstract"?'<span class="pill exp">'+esc(d.exposure)+'</span>':'')+
+              (d.stream?'<span class="pill stream">'+esc(d.stream)+'</span>':'')+
+              (d.type?'<span class="pill type">'+esc(d.type)+'</span>':'')
             : '<span class="pill cond">Indexed, not yet appraised</span>')+
           '</div>'+
           '<h3><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(d.title)+'</a></h3>'+
@@ -462,7 +472,7 @@ function obordStart(){
           '<div class="actions">'+
             '<a class="srclink" href="'+esc(url)+'" target="_blank" rel="noopener">'+(d.doi?'DOI '+esc(d.doi):'View source')+'</a>'+
             '<button type="button" class="btn cite-btn" aria-expanded="false">Cite</button>'+
-            '<span class="status">'+(appraised?'Appraised from abstract; risk of bias pending':'Indexed from '+esc(d.indexedFrom||'registry metadata')+'; appraisal pending')+'</span>'+
+            '<span class="status">'+(appraised?'Appraised from abstract; risk of bias pending':machine?'Tags assigned automatically from the abstract and not yet verified; appraisal pending':'Indexed from '+esc(d.indexedFrom||'registry metadata')+'; appraisal pending')+'</span>'+
           '</div>'+
           '<div class="cite-panel" hidden>'+
             '<div class="cite-row"><label for="cs-'+d.no+'">Citation style</label>'+
@@ -506,12 +516,13 @@ function obordStart(){
 
   q.addEventListener("input",render);
   [$("f-status"),fSetting,fExp,fStream,fTopic,fType,incPre,incRep].forEach(function(el){ el.addEventListener("change",render); });
+  incPcl.addEventListener("change",function(){ if(!incPcl.checked) pclOnly=false; render(); });
   document.querySelectorAll('input[name="time"],input[name="sort"]').forEach(function(el){ el.addEventListener("change",render); });
   $("yr-apply").addEventListener("click",function(){ $("t-custom").checked=true; render(); });
   [yrFrom,yrTo].forEach(function(el){ el.addEventListener("input",function(){ if(timeVal()==="custom") render(); }); });
   $("clear").addEventListener("click",function(){
     q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType].forEach(function(s){ s.value=""; });
-    incPre.checked=true; incRep.checked=true; yrFrom.value=""; yrTo.value="";
+    incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; yrFrom.value=""; yrTo.value="";
     $("t-any").checked=true; $("s-rel").checked=true; $("alert-note").textContent="";
     condState=""; allChips().forEach(function(ch){ ch.setAttribute("aria-pressed","false"); });
     render(); q.focus();
@@ -595,15 +606,18 @@ function obordStart(){
   function fmtDate(iso){ if(!iso) return ""; var p=String(iso).slice(0,10).split("-"); var m=["January","February","March","April","May","June","July","August","September","October","November","December"]; return m[(+p[1])-1]+" "+(+p[2])+", "+p[0]; }
   var CATALOG_AS_OF=fmtDate(window.OBORD_RECORDS&&window.OBORD_RECORDS.updated);
   function showStatus(v){
-    $("clear").click(); $("f-status").value=v; render();
+    $("clear").click(); if(v==="preclinical"){ incPcl.checked=true; pclOnly=true; } else { $("f-status").value=v; } render();
     $("results").scrollIntoView({behavior:"smooth",block:"start"});
   }
   (function(){
-    var total=DATA.length, appr=DATA.filter(function(d){return d.status==="appraised";}).length, idx=total-appr;
+    var HUM=DATA.filter(function(d){return !d.preclinical;}), pcl=DATA.length-HUM.length;
+    var total=HUM.length, appr=HUM.filter(function(d){return d.status==="appraised";}).length, scr=HUM.filter(function(d){return d.status==="screened";}).length, idx=total-appr-scr;
     var host=$("stats");
     host.innerHTML='<button type="button" class="stat" data-v=""><b>'+total+'</b>studies indexed</button>'+
       '<button type="button" class="stat" data-v="appraised"><b>'+appr+'</b>appraised</button>'+
-      '<button type="button" class="stat" data-v="indexed"><b>'+idx+'</b>awaiting appraisal</button>'+
+      (scr?'<button type="button" class="stat" data-v="screened"><b>'+scr+'</b>machine-screened</button>':'')+
+      (idx?'<button type="button" class="stat" data-v="indexed"><b>'+idx+'</b>indexed, not yet appraised</button>':'')+
+      (pcl?'<button type="button" class="stat" data-v="preclinical"><b>'+pcl+'</b>preclinical</button>':'')+
       '<span class="asof">Catalog as of '+CATALOG_AS_OF+(STATUS.lastRun?'. Last checked for new studies '+fmtDate(STATUS.lastRun)+(STATUS.pending!=null?', '+STATUS.pending+' in the screening queue':''):'')+'.</span>';
     Array.prototype.forEach.call(host.querySelectorAll(".stat"),function(b){ b.addEventListener("click",function(){ showStatus(b.dataset.v); }); });
   })();
@@ -615,7 +629,8 @@ function obordStart(){
 <script>
 (function(){
   function get(u){ return fetch(u,{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(u+" "+r.status); return r.json(); }); }
-  Promise.all([get("data/records.json"), get("data/status.json").catch(function(){ return {}; })]).then(function(v){
+  Promise.all([get("data/records.json"), get("data/status.json").catch(function(){ return {}; }), get("data/screened.json").catch(function(){ return {records:[]}; })]).then(function(v){
+    v[0].records=v[0].records.concat(v[2].records||[]); if(v[2].updated&&v[2].updated>v[0].updated) v[0].updated=v[2].updated;
     window.OBORD_RECORDS=v[0]; window.OBORD_STATUS=v[1]; obordStart();
   }).catch(function(){
     var c=document.getElementById("count"); if(c) c.textContent="The registry data could not be loaded. Refresh the page to try again.";
