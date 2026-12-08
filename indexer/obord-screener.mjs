@@ -9,8 +9,8 @@
 //   4. asks Claude to apply the PECO rules and assign tags from the fixed
 //      vocabulary.
 // Included works go to data/screened.json with status "screened", which the site
-// shows as machine-screened and not yet appraised. Risk of bias is never set
-// here. Every decision, with its reason, is logged on the queue item, and
+// shows as machine-screened. Every decision, with its reason, is logged on the
+// queue item, and
 // data/screening-report.md carries a random sample for human audit.
 //
 // Usage:
@@ -216,12 +216,22 @@ const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P
 
 let nextNo = Math.max(0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
 const have = new Set([...records.records, ...screened.records].map(r => (r.doi || "").toLowerCase()).filter(Boolean));
+// Curator overrides (data/overrides.json) always win and are never re-screened.
+const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")) : { exclude: {} };
+let curatorRemoved = 0;
+for (const i of queue.items) {
+  const why = i.doi && overrides.exclude?.[i.doi.toLowerCase()];
+  if (!why) continue;
+  if (i.recordNo) { const k = screened.records.findIndex(r => r.no === i.recordNo); if (k >= 0) { screened.records.splice(k, 1); curatorRemoved++; } i.recordNo = undefined; }
+  i.screening = "excluded"; i.screenedBy = "curator"; i.screenReason = why; i.screenedOn = i.screenedOn || today();
+}
+
 // --rescreen returns earlier model decisions to the queue: "organ" for exclusions
 // that cited organ scope, "included" for model-included works (to refresh tags).
 const RS = process.argv.includes("--rescreen") ? process.argv[process.argv.indexOf("--rescreen") + 1] : "";
 const ORGAN_REASON = /organ|lung|pulmon|thora|abdom|gastro|bowel|extremit|amput|limb|burn|skin|ocular|eye|retin|vision|cardi|heart|vascular|musculo|orthop/i;
 if (RS) for (const i of queue.items) {
-  const byModel = i.screenedBy && !["rules", "mock"].includes(i.screenedBy);
+  const byModel = i.screenedBy && !["rules", "mock", "curator"].includes(i.screenedBy);
   if (!byModel) continue;
   if ((RS === "organ" || RS === "all") && i.screening === "excluded" && ORGAN_REASON.test(i.screenReason || "")) i.screening = "pending";
   if ((RS === "included" || RS === "all") && i.screening === "included" && i.recordNo) i.screening = "pending";
@@ -271,7 +281,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
 }));
 
 screened.updated = now;
-screened.note = "Machine-screened records. Bibliographic fields from Crossref. Tags assigned automatically from the title and abstract and not yet verified against the full text. Risk of bias not assessed. Records move to records.json when a curator appraises them.";
+screened.note = "Machine-screened records. Bibliographic fields from Crossref. Tags assigned automatically from the title and abstract.";
 screened.records.sort((a, b) => a.no - b.no);
 writeFileSync(P("data/screened.json"), JSON.stringify(screened, null, 1) + "\n");
 queue.updated = now;
@@ -298,6 +308,7 @@ const md = [
   `- Screened by model this run: ${tally.screened}`,
   `- Included: ${tally.included} (preclinical ${tally.includedPreclinical})`,
   `- Withdrawn on re-screening: ${tally.withdrawn}`,
+  `- Removed by curator override: ${curatorRemoved}`,
   `- Excluded: ${tally.excluded}`,
   `- Held for a person: ${tally.held + tally.noDoi + tally.doiUnresolved} (model hold ${tally.held}, no DOI ${tally.noDoi}, DOI did not resolve ${tally.doiUnresolved})`,
   `- Errors: ${tally.errors}${fatal ? " (run stopped: " + fatal + ")" : ""}`,

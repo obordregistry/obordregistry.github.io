@@ -1,0 +1,4 @@
+{
+ "note": "Curator overrides. A DOI listed under exclude is kept out of the registry and is never re-screened. Give the reason in one sentence.",
+ "exclude": {}
+}

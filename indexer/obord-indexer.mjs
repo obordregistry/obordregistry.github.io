@@ -24,18 +24,27 @@ const strip = t => String(t || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").
 const today = () => new Date().toISOString().slice(0, 10);
 
 // ---- Search strategy (Section 3 of the research and architecture memo) ----
-const EUROPE_PMC_QUERY =
-  '("blast overpressure" OR "low-level blast" OR "low level blast" OR "blast exposure" OR "overpressure exposure" ' +
-  'OR breacher OR breachers OR "explosive breaching" OR "flash bang" OR flashbang) ' +
-  'AND (brain OR neuro* OR TBI OR concussion OR cognit* OR hearing OR tinnitus OR vestibular OR biomarker* OR ' +
-  'symptom* OR exposure OR dosimet* OR helmet OR mitigat*)';
-const CROSSREF_TERMS = ["blast overpressure exposure", "low-level blast", "repeated blast exposure brain", "breacher blast", "blast overpressure hearing", "blast overpressure helmet"];
-const OPENALEX_TERMS = ["blast overpressure", "low-level blast", "breachers", "blast exposure traumatic brain injury"];
+// The phrase lists follow the PubMed strategy used on cowac.org, so that "blast"
+// counts only in phrases such as "blast overpressure" or "blast-induced", never
+// alone. Preclinical work and preprints are kept here (OBORD labels them) rather
+// than excluded as in the cowac.org PubMed search.
+const BLAST_PHRASES = ["blast overpressure", "blast over-pressure", "blast exposure", "blast exposures", "blast-exposed", "blast exposed",
+  "blast-induced", "blast induced", "blast injury", "blast injuries", "primary blast", "blast-related", "blast related", "blast wave",
+  "blast waves", "low-level blast", "low level blast", "repetitive blast", "repeated blast", "subconcussive blast",
+  "overpressure exposure", "explosive breaching", "breacher", "breachers", "flash bang", "flashbang"];
+const OUTCOME_TERMS = ["brain", "neuro*", "traumatic brain", "TBI", "concussion*", "cognit*", "auditory", "hearing", "tinnitus", "vestibular",
+  "ocular", "psychiatric", "PTSD", "military", "veteran*", "soldier*", "service member", "service members", "warfighter*", "combat",
+  "police", "law enforcement", "occupational", "helmet*", "dosimet*", "biomarker*", "pulmonary", "lung*"];
+const NOT_TERMS = ["supernova*", "astrophys*", "leukemi*", "leukaemi*"];
+const ta = t => (/\s/.test(t) ? `TITLE_ABS:"${t}"` : `TITLE_ABS:${t}`);
+const EUROPE_PMC_QUERY = `((${BLAST_PHRASES.map(ta).join(" OR ")}) AND (${OUTCOME_TERMS.map(ta).join(" OR ")}) NOT (${NOT_TERMS.map(ta).join(" OR ")}))`;
+const CROSSREF_TERMS = ["blast overpressure exposure", "low-level blast", "repeated blast exposure brain", "breacher blast", "blast overpressure hearing", "blast overpressure helmet", "blast-induced traumatic brain injury", "primary blast injury"];
+const OPENALEX_TERMS = ["blast overpressure", "low-level blast", "breachers", "blast exposure traumatic brain injury", "blast-induced traumatic brain injury", "primary blast injury"];
 
 // ---- Screening rules ----
-const EXPOSURE = /\b(blast|blasts|overpressure|breachers?|flash[- ]?bangs?|explosive breaching)\b/i;
-const OUTCOME = /\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|hearing|tinnitus|auditory|vestibul\w*|balance|oculomotor|biomarker\w*|psychiatr\w*|ptsd|sleep|headache|mental health|symptom\w*|dosimet\w*|blast gauges?|helmet\w*|mitigat\w*|protective equipment|occupational|military|service members?|soldiers?|veterans?|police|law enforcement|warfighters?|mortar\w*|artillery|howitzer|weapons?|training)\b/i;
-const OFF_TOPIC = /\b(concrete|reinforced|steel plates?|sandwich|composite panels?|structur(e|es|al)|buildings?|bridges?|tunnels?|rock fragmentation|blast furnaces?|furnaces?|slag|gas explosions?|dust explosions?|underwater|ships?|hull|glazing|windows?|masonry|abrasive blast\w*|sand ?blast\w*|shot ?blast\w*|grit blast\w*|blastocysts?|blast crisis|myeloblast\w*|lymphoblast\w*|osteoblast\w*|fibroblast\w*|neuroblast\w*|blastoma\w*|leukemi\w*|sequence alignment|dunes?|sediment\w*|basins?|reservoirs?|pore pressure|permian|drilling|wellbore|aquifers?|geolog\w*|tectonic\w*|hydrocarbon|data breach\w*|cyber\w*|passwords?|privacy|semiotic\w*|literary|novel)\b/i;
+const EXPOSURE = /\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching)\b/i;
+const OUTCOME = /\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|hearing|tinnitus|auditory|vestibul\w*|balance|oculomotor|biomarker\w*|psychiatr\w*|ptsd|sleep|headache|mental health|symptom\w*|dosimet\w*|blast gauges?|helmet\w*|mitigat\w*|protective equipment|occupational|military|service members?|soldiers?|veterans?|police|law enforcement|warfighters?|mortar\w*|artillery|howitzer|weapons?|training|ocular|eyes?|combat|pulmonary|lungs?)\b/i;
+const OFF_TOPIC = /\b(concrete|reinforced|steel plates?|sandwich|composite panels?|structur(e|es|al)|buildings?|bridges?|tunnels?|rock fragmentation|blast furnaces?|furnaces?|slag|gas explosions?|dust explosions?|underwater|ships?|hull|glazing|windows?|masonry|abrasive blast\w*|sand ?blast\w*|shot ?blast\w*|grit blast\w*|blastocysts?|blast crisis|myeloblast\w*|lymphoblast\w*|osteoblast\w*|fibroblast\w*|neuroblast\w*|blastoma\w*|leukemi\w*|sequence alignment|dunes?|sediment\w*|basins?|reservoirs?|pore pressure|permian|drilling|wellbore|aquifers?|geolog\w*|tectonic\w*|hydrocarbon|data breach\w*|cyber\w*|passwords?|privacy|semiotic\w*|literary|novel|supernova\w*|astrophys\w*|leuka?emi\w*|ironmaking|steelmaking|smelt\w*)\b/i;
 const NEEDS_HUMAN_ANCHOR = /^(?!.*\b(blast|breachers?|flash[- ]?bangs?)\b).*\boverpressure\b/is; // "overpressure" alone is ambiguous
 const HUMAN_ANCHOR = /\b(human|participants?|patients?|personnel|service members?|soldiers?|veterans?|military|police|officers?|workers?|operators?|instructors?|trainees?|cohort|occupational)\b/i;
 const PRECLINICAL = /\b(rats?|mice|mouse|murine|rodents?|swine|porcine|pigs?|ferrets?|sheep|primates?|animal models?|in vitro|cell cultures?|organotypic|organoids?|zebrafish|cadavers?|post mortem human surrogates?|PMHS|finite element|in silico|computational model\w*|headforms?)\b/i;
@@ -160,6 +169,7 @@ for (const w of all) {
 
 const inRegistry = new Set();
 for (const r of records.records) { if (r.doi) inRegistry.add("doi:" + r.doi.toLowerCase()); inRegistry.add("t:" + norm(r.title)); }
+const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")) : { exclude: {} };
 const inQueue = new Map(queue.items.map(i => [i.key, i]));
 const titleInQueue = new Set(queue.items.map(i => "t:" + norm(i.title)));
 
@@ -170,7 +180,7 @@ for (const w of merged.values()) {
   if (inRegistry.has(k) || inRegistry.has("t:" + norm(w.title))) { counts.alreadyInRegistry++; continue; }
   if (inQueue.has(k) || titleInQueue.has("t:" + norm(w.title))) { counts.alreadyQueued++; const q = inQueue.get(k); if (q) q.lastSeen = now; continue; }
   const text = w.title + " " + w.abstract;
-  if (OFF_TOPIC.test(w.title) || !EXPOSURE.test(text) || !OUTCOME.test(text) || (NEEDS_HUMAN_ANCHOR.test(text) && !HUMAN_ANCHOR.test(text))) { counts.offTopic++; continue; }
+  if ((w.doi && overrides.exclude?.[w.doi]) || OFF_TOPIC.test(w.title) || !EXPOSURE.test(text) || !OUTCOME.test(text) || (NEEDS_HUMAN_ANCHOR.test(text) && !HUMAN_ANCHOR.test(text))) { counts.offTopic++; continue; }
   const lane = PRECLINICAL.test(text) ? "preclinical" : (w.abstract ? "human" : "unclassified");
   counts.added++; counts[lane === "human" ? "addedHuman" : lane === "preclinical" ? "addedPreclinical" : "addedUnclear"]++;
   queue.items.push({
