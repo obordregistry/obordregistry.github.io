@@ -106,6 +106,10 @@
   .alert-btn{display:inline-flex;align-items:center;gap:8px}
   .alert-note{font-size:.8rem;color:var(--muted);margin:9px 0 0}
 
+  .pagesize{display:flex;align-items:center;gap:6px;font-size:.88rem;color:var(--muted)}
+  .pagesize select{width:auto}
+  .pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;margin:18px 0 6px;font-size:.9rem;color:var(--muted)}
+  .pager .btn[disabled]{opacity:.45;cursor:default}
   .results-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:0 0 14px}
   .searchbox{flex:1 1 320px;min-width:220px}
   .searchbox label{position:absolute;left:-9999px}
@@ -256,11 +260,17 @@
             <input type="search" id="q" autocomplete="off" placeholder="Author, title, exposure, outcome, or finding">
           </div>
           <p class="count" id="count" aria-live="polite"><span id="count-n">0</span> records</p>
+          <div class="field pagesize"><label for="per-page">Show</label><select id="per-page"><option value="25" selected>25</option><option value="50">50</option><option value="100">100</option></select><span aria-hidden="true">per page</span></div>
           <button type="button" class="btn" id="clear">Clear all</button>
         </div>
 
         <ol class="results" id="results" aria-label="Registry records"></ol>
         <div class="empty" id="empty" hidden>No records match. Clear the search or widen the filters.</div>
+        <nav class="pager" id="pager" aria-label="Result pages" hidden>
+          <button type="button" class="btn" id="pg-prev">Previous</button>
+          <span id="pg-info" aria-live="polite"></span>
+          <button type="button" class="btn" id="pg-next">Next</button>
+        </nav>
 
         <section class="live" aria-labelledby="live-h">
           <h2 id="live-h">Latest research</h2>
@@ -301,13 +311,21 @@ function obordStart(){
   });
 
   var byNo={}; DATA.forEach(function(d){ byNo[d.no]=d; });
-  var condState="", pclOnly=false, setState="";
-  var SETS=[["","All settings"],["mil","Military"],["mle","Military and law enforcement"],["civ","Civilian"]];
+  var condState="", pclOnly=false, setState="", expState="";
+  // Exposure groups for the catalog headings. An occupational proxy stands for low-level exposure.
+  var EXPG={
+    hlb:["High-level blast"],
+    llb:["Repetitive low-level blast","Occupational proxy"],
+    mix:["High-level and low-level blast","High-level blast and occupational proxy","Blast exposure, multiple definitions"]
+  };
+  function inExp(d,k){ return !k || EXPG[k].indexOf(d.exposure)!==-1; }
+  var SETS=[["","All settings"],["mil","Military"],["mle","Military and law enforcement"],["le","Law enforcement"],["civ","Civilian"]];
   function inSet(d,k){
     if(!k) return true;
     if(k==="mil") return d.setting==="Military";
-    if(k==="mle") return d.setting==="Military and law enforcement"||d.setting==="Law enforcement";
-    if(k==="civ") return d.setting==="Civilian occupational";
+    if(k==="mle") return d.setting==="Military and law enforcement";
+    if(k==="le") return d.setting==="Law enforcement";
+    if(k==="civ") return d.setting==="Civilian occupational"||d.setting==="Civilian, non-occupational";
     return true;
   }
   var $=function(id){ return document.getElementById(id); };
@@ -388,6 +406,7 @@ function obordStart(){
     if(!incPcl.checked && d.preclinical) return false;
     if(pclOnly && !d.preclinical) return false;
     if(!inSet(d,setState)) return false;
+    if(!inExp(d,expState)) return false;
     return true;
   }
   function score(d,term){
@@ -466,11 +485,18 @@ function obordStart(){
     return au+" ("+Y+"). "+T+". "+J+(V?", "+V:"")+(I?"("+I+")":"")+(P?", "+P:"")+"."+(loc?" "+loc:"");
   }
 
+  var page=1, keepPage=false;
   function render(){
-    var rows=sortRows(DATA.filter(matches));
-    elCount.textContent=rows.length;
+    var all=sortRows(DATA.filter(matches));
+    var size=parseInt($("per-page").value,10)||25, pages=Math.max(1,Math.ceil(all.length/size));
+    if(!keepPage) page=1; keepPage=false; if(page>pages) page=pages;
+    var first=(page-1)*size, rows=all.slice(first,first+size);
+    elCount.textContent=all.length;
     elResults.innerHTML="";
-    elEmpty.hidden=rows.length!==0;
+    elEmpty.hidden=all.length!==0;
+    var pg=$("pager"); pg.hidden=all.length<=size;
+    $("pg-info").textContent=all.length?("Showing "+(first+1)+" to "+(first+rows.length)+" of "+all.length+" (page "+page+" of "+pages+")"):"";
+    $("pg-prev").disabled=page<=1; $("pg-next").disabled=page>=pages;
     rows.forEach(function(d){
       var li=document.createElement("li"); li.className="entry";
       var url=link(d);
@@ -549,6 +575,10 @@ function obordStart(){
   }
 
   q.addEventListener("input",render);
+  $("per-page").addEventListener("change",render);
+  function turn(step){ page+=step; keepPage=true; render(); $("results").scrollIntoView({block:"start"}); }
+  $("pg-prev").addEventListener("click",function(){ turn(-1); });
+  $("pg-next").addEventListener("click",function(){ turn(1); });
   [$("f-status"),fSetting,fExp,fStream,fTopic,fType,fOrgan,incPre,incRep].forEach(function(el){ el.addEventListener("change",render); });
   incPcl.addEventListener("change",function(){ if(!incPcl.checked) pclOnly=false; render(); });
   document.querySelectorAll('input[name="time"],input[name="sort"]').forEach(function(el){ el.addEventListener("change",render); });
@@ -556,7 +586,7 @@ function obordStart(){
   [yrFrom,yrTo].forEach(function(el){ el.addEventListener("input",function(){ if(timeVal()==="custom") render(); }); });
   $("clear").addEventListener("click",function(){
     q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType,fOrgan].forEach(function(s){ s.value=""; });
-    incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; setState=""; setButtons(); yrFrom.value=""; yrTo.value="";
+    incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; setState=""; expState=""; setButtons(); yrFrom.value=""; yrTo.value="";
     $("t-any").checked=true; $("s-rel").checked=true; $("alert-note").textContent="";
     condState=""; allChips().forEach(function(ch){ ch.setAttribute("aria-pressed","false"); });
     render(); q.focus();
@@ -573,14 +603,14 @@ function obordStart(){
   }
   function normTitle(t){ return String(t||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim(); }
   // Same phrase rules as the indexer: "blast" counts only inside these phrases.
-  var EXPOSURE_RE=/\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching)\b/i;
-  var OFFTOPIC_RE=/\b(furnaces?|ironmaking|steelmaking|smelt\w*|slag|supernova\w*|astrophys\w*|leuka?emi\w*|blast crisis|myeloblast\w*|blastoma\w*|sand ?blast\w*|abrasive blast\w*|rock fragmentation|quarr(y|ies)|tunnel\w*|concrete|masonry|glazing)\b/i;
+  var EXPOSURE_RE=/\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching|improvised explosive devices?|VBIEDs?|explosively formed (penetrators?|projectiles?)|bombings?|explosion[- ](injur(y|ies)|related)|explosive injur(y|ies))\b/i;
+  var OFFTOPIC_RE=/\b(furnaces?|ironmaking|steelmaking|smelt\w*|slag|supernova\w*|astrophys\w*|blast crisis|myeloblast\w*|blastoma\w*|sand ?blast\w*|abrasive blast\w*|rock fragmentation|quarr(y|ies)|tunnel\w*|concrete|masonry|glazing)\b/i;
   function topical(s){ s=s||""; return EXPOSURE_RE.test(s) && !OFFTOPIC_RE.test(s); }
   function pad2(n){ n=parseInt(n,10)||1; return (n<10?"0":"")+n; }
   function fromEuropePMC(){
-    var B=["blast overpressure","blast over-pressure","blast exposure","blast exposures","blast-exposed","blast exposed","blast-induced","blast induced","blast injury","blast injuries","primary blast","blast-related","blast related","blast wave","blast waves","low-level blast","low level blast","repetitive blast","repeated blast","subconcussive blast","overpressure exposure","explosive breaching","breacher","breachers","flash bang","flashbang"];
-    var O=["brain","neuro*","traumatic brain","TBI","concussion*","cognit*","auditory","hearing","tinnitus","vestibular","ocular","psychiatric","PTSD","military","veteran*","soldier*","service member","service members","warfighter*","combat","police","law enforcement","occupational","helmet*","dosimet*","biomarker*","pulmonary","lung*"];
-    var N=["supernova*","astrophys*","leukemi*","leukaemi*"];
+    var B=["blast overpressure","blast over-pressure","blast exposure","blast exposures","blast-exposed","blast exposed","blast-induced","blast induced","blast injury","blast injuries","primary blast","blast-related","blast related","blast wave","blast waves","low-level blast","low level blast","repetitive blast","repeated blast","subconcussive blast","overpressure exposure","explosive breaching","breacher","breachers","flash bang","flashbang","improvised explosive device","improvised explosive devices","VBIED","explosively formed penetrator","explosively formed projectile","bombing","bombings","explosion injury","explosion injuries","explosion-related","explosive injury","explosive injuries"];
+    var O=["brain","neuro*","traumatic brain","TBI","concussion*","cognit*","auditory","hearing","tinnitus","vestibular","ocular","psychiatric","PTSD","military","veteran*","soldier*","service member","service members","warfighter*","combat","police","law enforcement","occupational","helmet*","dosimet*","biomarker*","pulmonary","lung*","injur*","trauma*","casualt*","survivor*","worker*","miner*"];
+    var N=["supernova*","astrophys*"];
     function ta(t){ return /\s/.test(t)?'TITLE_ABS:"'+t+'"':'TITLE_ABS:'+t; }
     var query='(('+B.map(ta).join(" OR ")+') AND ('+O.map(ta).join(" OR ")+') NOT ('+N.map(ta).join(" OR ")+'))';
     var url="https://www.ebi.ac.uk/europepmc/webservices/rest/search?query="+encodeURIComponent(query)+"&format=json&resultType=lite&pageSize=25&sort="+encodeURIComponent("P_PDATE_D desc");
@@ -647,18 +677,26 @@ function obordStart(){
   function fmtDate(iso){ if(!iso) return ""; var p=String(iso).slice(0,10).split("-"); var m=["January","February","March","April","May","June","July","August","September","October","November","December"]; return m[(+p[1])-1]+" "+(+p[2])+", "+p[0]; }
   var CATALOG_AS_OF=fmtDate(window.OBORD_RECORDS&&window.OBORD_RECORDS.updated);
   function showStatus(v){
-    $("clear").click(); if(v==="preclinical"){ incPcl.checked=true; pclOnly=true; } else { $("f-status").value=v; } render();
+    $("clear").click();
+    if(v==="preclinical"){ incPcl.checked=true; pclOnly=true; }
+    else if(v==="civ"){ setState="civ"; setButtons(); }
+    else if(EXPG[v]){ expState=v; }
+    else if(v){ $("f-status").value=v; }
+    render();
     var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches; $("results").scrollIntoView({behavior:rm?"auto":"smooth",block:"start"});
   }
   (function(){
     var HUM=DATA.filter(function(d){return !d.preclinical;}), pcl=DATA.length-HUM.length;
-    var total=HUM.length, appr=HUM.filter(function(d){return d.status==="appraised";}).length, scr=HUM.filter(function(d){return d.status==="screened";}).length, idx=total-appr-scr;
+    var total=HUM.length;
+    function nExp(k){ return HUM.filter(function(d){ return inExp(d,k); }).length; }
+    var civ=HUM.filter(function(d){ return inSet(d,"civ"); }).length;
     var host=$("stats");
     host.innerHTML='<button type="button" class="stat" data-v=""><b>'+total+'</b>studies indexed</button>'+
-      '<button type="button" class="stat" data-v="appraised"><b>'+appr+'</b>appraised</button>'+
-      (scr?'<button type="button" class="stat" data-v="screened"><b>'+scr+'</b>machine-screened</button>':'')+
-      (idx?'<button type="button" class="stat" data-v="indexed"><b>'+idx+'</b>indexed, not yet appraised</button>':'')+
-      (pcl?'<button type="button" class="stat" data-v="preclinical"><b>'+pcl+'</b>preclinical</button>':'')+
+      '<button type="button" class="stat" data-v="hlb"><b>'+nExp("hlb")+'</b>high-level blast</button>'+
+      '<button type="button" class="stat" data-v="llb"><b>'+nExp("llb")+'</b>low-level blast</button>'+
+      '<button type="button" class="stat" data-v="mix"><b>'+nExp("mix")+'</b>mixed exposure</button>'+
+      '<button type="button" class="stat" data-v="civ"><b>'+civ+'</b>civilian</button>'+
+      '<button type="button" class="stat" data-v="preclinical"><b>'+pcl+'</b>preclinical</button>'+
       '<span class="asof">Catalog as of '+CATALOG_AS_OF+(STATUS.lastRun?'. Last checked for new studies '+fmtDate(STATUS.lastRun)+(STATUS.pending!=null?', '+STATUS.pending+' in the screening queue':''):'')+'.</span>';
     Array.prototype.forEach.call(host.querySelectorAll(".stat"),function(b){ b.addEventListener("click",function(){ showStatus(b.dataset.v); }); });
   })();

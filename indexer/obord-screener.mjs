@@ -16,7 +16,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
-//   node indexer/obord-screener.mjs --rescreen organ|included|all|every   return earlier model decisions to the queue first ("every" = all model decisions)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|every   return earlier model decisions to the queue first ("excluded" = model exclusions and holds; "every" = all model decisions)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -36,7 +36,7 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 // ---- Controlled vocabulary (memo Sections 1 and 2) ----
 const V = {
-  setting: ["Military", "Law enforcement", "Military and law enforcement", "Civilian occupational", "Not setting-specific", "Not stated in abstract"],
+  setting: ["Military", "Law enforcement", "Military and law enforcement", "Civilian occupational", "Civilian, non-occupational", "Not setting-specific", "Not stated in abstract"],
   exposure: ["High-level blast", "Repetitive low-level blast", "High-level and low-level blast", "Occupational proxy", "High-level blast and occupational proxy", "Blast exposure, multiple definitions", "Not stated in abstract"],
   stream: ["Exposure and outcome", "Diagnostic accuracy", "Mitigation", "Epidemiology"],
   category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
@@ -49,8 +49,8 @@ const V = {
 const SYSTEM = `You screen studies for OBORD, the Occupational Blast Overpressure Research Database, a public registry used by clinicians and researchers. You read one study's title and abstract and apply the registry's inclusion rules exactly. Accuracy matters more than coverage: when the abstract does not establish a point, say so rather than guess.
 
 INCLUSION RULES (PECO)
-Population: people exposed in the course of work in military occupational, civilian occupational, or law-enforcement settings. Preclinical work (animal, cadaver or post-mortem human surrogate, cell or tissue, computational or physical head and body models) is also included but must be flagged preclinical=true.
-Exposure: blast overpressure, whether a discrete high-level event or repetitive low-level exposure from weapons fire, explosive breaching, demolition, or training. Studies that use occupational assignment as a proxy for exposure are included and labeled as proxy studies.
+Population: people exposed in the course of work in military, law-enforcement, or civilian occupational settings, including repeated occupational exposure; and civilians exposed to explosions, including victims of bombings and terrorist attacks, of explosive weapons in war, and of industrial or accidental explosions. Preclinical work (animal, cadaver or post-mortem human surrogate, cell or tissue, computational or physical head and body models) is also included but must be flagged preclinical=true.
+Exposure: blast overpressure and blast injury, whether a discrete high-level event (improvised explosive devices (IEDs), vehicle-borne IEDs (VBIEDs), explosively formed penetrators (EFPs), mines, bombs, rockets, artillery, or industrial and accidental explosions) or repetitive low-level exposure from weapons fire, explosive breaching, demolition, or training. High-level blast events are never excluded for being combat, attack, or accident events. Studies that use occupational assignment as a proxy for exposure are included and labeled as proxy studies.
 Comparator: an unexposed or lower-exposed group, or the same people before and after exposure; mitigation studies may compare protected and unprotected conditions. Reviews and exposure-measurement studies need no comparator.
 Outcome: traumatic brain injury, cognitive, auditory, vestibular, psychiatric, sleep, headache, or other conditions in the vocabulary; biomarker, imaging, neurocognitive, auditory, or vestibular measures; and blast injury to any other organ system, such as the eye, lungs, heart, abdomen, extremities, or skin. Studies that measure exposure itself (sensor dosimetry, blast gauges, overpressure measurement around weapons or breaching) are included under the exposure-assessment topic without an outcome. Engineering and test studies of protective equipment against blast overpressure are included under mitigation.
 
@@ -58,17 +58,17 @@ ADMIT: peer-reviewed primary studies of any design; systematic, scoping, and nar
 
 EXCLUDE (decision "exclude"):
 - Not about blast overpressure (for example "blast" in another sense, gas or dust explosions in industry without a health or exposure focus on people, structural or materials engineering with no link to human protection, oncology, cell biology terms).
-- Non-occupational populations only: civilian victims of terrorist attacks, war, or accidents, or children, unless the population is studied as workers.
 - Editorials, commentary, letters without data, news, errata, and conference announcements.
 
 HOW TO APPLY THE RULES:
 - Preclinical studies never fail the population criterion. An animal, cadaver, cell, tissue, or computational study of blast overpressure with a biological, injury, or protective outcome is included with preclinical=true.
 - Reviews (narrative, scoping, systematic, meta-analyses) and clinical guidance on the effects of blast overpressure in military or other occupational groups are included. They need no comparator and need not report new data.
+- Civilian victims of bombings, terrorist attacks, explosive weapons, or industrial or accidental explosions are included, adults and children alike; set setting to "Civilian, non-occupational". Civilians injured by explosions at work are "Civilian occupational".
 - Studies of people defined by their occupational blast exposure or blast-related injury (for example service members, veterans, breachers, or operators with blast-related TBI) meet the population and exposure criteria even when exposure was not measured directly; this includes treatment and rehabilitation studies in those groups.
 - Engineering, materials, vehicle, and test studies are included only when they concern protecting people from blast overpressure (helmets, eyewear, body armor, hearing protection, occupant overpressure in vehicles or shelters). Structural, vessel, or materials work with no stated link to protecting people is excluded.
 - Your decision must agree with your reason. If your reason says a required criterion is not met, the decision is "exclude"; if it says the criteria are met, the decision is "include".
 
-HOLD (decision "hold"): use only when the title and abstract together cannot establish eligibility. When no abstract is available but the title by itself establishes blast overpressure exposure in an occupational or preclinical setting and an in-scope outcome or protective purpose, include it and mark unstated tags "Not stated in abstract".
+HOLD (decision "hold"): use only when the title and abstract together cannot establish eligibility. When no abstract is available but the title by itself establishes blast exposure in an occupational, civilian, or preclinical setting and an in-scope outcome or protective purpose, include it and mark unstated tags "Not stated in abstract".
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
@@ -236,6 +236,7 @@ if (RS) for (const i of queue.items) {
   if ((RS === "organ" || RS === "all") && i.screening === "excluded" && ORGAN_REASON.test(i.screenReason || "")) i.screening = "pending";
   if ((RS === "included" || RS === "all") && i.screening === "included" && i.recordNo) i.screening = "pending";
   if (RS === "every" && ["included", "excluded", "held"].includes(i.screening)) i.screening = "pending";
+  if (RS === "excluded" && ["excluded", "held"].includes(i.screening)) i.screening = "pending";
 }
 const todo = queue.items.filter(i => i.screening === "pending").slice(0, MAX);
 const now = today();
