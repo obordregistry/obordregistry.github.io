@@ -1,41 +1,22 @@
 {
- "lastRun": "2026-12-08T01:02:54.832Z",
- "since": "2000-01-01",
+ "lastRun": "2026-12-08T04:05:55.256Z",
+ "since": "2026-11-24",
  "fetched": {
-  "Europe PMC": 6042,
-  "Crossref": 11000,
-  "OpenAlex": 8000
+  "Europe PMC": 8,
+  "Crossref": 8354,
+  "OpenAlex": 665
  },
  "errors": {},
  "counts": {
-  "unique": 19186,
-  "alreadyInRegistry": 17,
-  "alreadyQueued": 3664,
-  "offTopic": 12975,
-  "added": 2530,
-  "addedHuman": 2190,
-  "addedPreclinical": 178,
-  "addedUnclear": 162
+  "unique": 7090,
+  "alreadyInRegistry": 0,
+  "alreadyQueued": 51,
+  "offTopic": 7033,
+  "added": 6,
+  "addedHuman": 6,
+  "addedPreclinical": 0,
+  "addedUnclear": 0
  },
- "pending": 738,
- "records": 17,
- "held": 652,
- "screened": 3762,
- "lastScreen": {
-  "at": "2026-12-08T03:32:24.982Z",
-  "model": "claude-haiku-5-5",
-  "screened": 2214,
-  "included": 1165,
-  "includedPreclinical": 152,
-  "excluded": 1031,
-  "held": 18,
-  "withdrawn": 0,
-  "noDoi": 259,
-  "doiUnresolved": 2,
-  "errors": 25,
-  "tokens": {
-   "input": 8472222,
-   "output": 775231
-  }
- }
+ "pending": 744,
+ "records": 17
 }
