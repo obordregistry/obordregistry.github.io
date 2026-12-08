@@ -1,173 +1,223 @@
 # OBORD screening report
 
-Run 2026-12-08T00:41:47.528Z. Model: claude-haiku-5-5.
+Run 2026-12-08T03:32:24.982Z. Model: claude-haiku-5-5.
 
 ## Totals
 
-- Screened by model this run: 1478
-- Included: 999 (preclinical 455)
+- Screened by model this run: 2214
+- Included: 1165 (preclinical 152)
 - Withdrawn on re-screening: 0
 - Removed by curator override: 0
-- Excluded: 470
-- Held for a person: 229 (model hold 9, no DOI 216, DOI did not resolve 4)
-- Errors: 4
-- Still pending: 4
-- Tokens: 5289436 in, 539413 out
+- Excluded: 1031
+- Held for a person: 279 (model hold 18, no DOI 259, DOI did not resolve 2)
+- Errors: 25
+- Still pending: 738
+- Tokens: 8472222 in, 775231 out
 
 ## Audit sample, included
 
 Check each against its abstract. Correct a record by editing data/screened.json or moving it to data/records.json.
 
-- 2020 | Mechanics of blast-induced traumatic brain injury in porcine brain tissue | https://doi.org/10.31274/etd-20200624-158 | record No. 1988
-  Reason: Preclinical study exposing whole porcine brains to shock waves from an air pistol to quantify blast-induced changes in brain tissue mechanical properties, which is a biological/injury outcome of blast overpressure.
-- 2016 | Bayesian Scoring Systems for Military Pelvic and Perineal Blast Injuries: Is it Time to Take a New Approach? | https://doi.org/10.7205/milmed-d-15-00171 | record No. 2159
-  Reason: The study uses 118 military cases of blast pelvic and perineal injury to build and validate a Naïve Bayesian survival-prediction scoring system, meeting the military-occupational population and blast-injury outcome criteria, though the abstract does not establish a blast overpressure exposure specifically.
-- 2017 | Multiscale Modelling of Blast-Induced TBI Mechanobiology - From Body to Neuron to Molecule | https://doi.org/10.14429/dlsj.2.10369 | record No. 2112
-  Reason: The study is a computational multiscale model of blast-induced TBI mechanobiology, which is a preclinical computational study of blast overpressure with injury outcomes, so it is included with preclinical=true.
-- 2026 | Advances in Pharmacological Treatment of Mental Disorders Associated with Blast-Induced Traumatic Brain Injury | https://doi.org/10.12677/acm.2026.163812 | record No. 1695
-  Reason: Title indicates a review of pharmacological treatment of mental disorders associated with blast-induced TBI, a clinical guidance/review topic in a blast-exposed population, with no abstract available to contradict eligibility. (no abstract found)
-- 2026 | Forward-deployed Damage Control Neurosurgery and Neurocritical Care in Blast-induced Traumatic Brain Injury: Clinical Outcomes from Operation Yutthabodin, 2025 | https://doi.org/10.1055/s-0046-1824356 | record No. 1664
-  Reason: Retrospective review of military combat casualties in a forward Role 2+ hospital where 62% of injuries were blast-related with TBI-focused neurosurgical care and outcomes (ISS, OR timing, ICU LOS, mortality), meeting military population and blast exposure criteria.
-- 2006 | Blast lung injury. | https://doi.org/10.1080/10903120500540912 | record No. 2605
-  Reason: This is a clinical review of blast lung injury from explosions, covering diagnosis and management relevant to exposed patients, though it does not specify an occupational population (it frames the topic around terrorism and emergency care).
-- 2018 | Combat-related foot injuries: impact on gait and functional outcome. | https://doi.org/10.1136/jramc-2017-000870 | record No. 2072
-  Reason: Cohort of service members with combat-related blast injuries (talus, calcaneus, navicular fractures) compared with controls on gait and functional outcomes, meeting the occupational blast-injury population criterion, though the abstract does not directly measure blast overpressure.
-- 2026 | Functional Limb Salvage After Landmine-Induced Hindfoot Injury Using a Composite Calcaneus-Achilles Allograft: A Case Report. | https://doi.org/10.2106/jbjs.cc.26.00048 | record No. 1680
-  Reason: A soldier with a landmine blast hindfoot injury treated with limb salvage and reconstruction is a case report of a military blast-injury population, but the abstract does not establish blast overpressure as a measured exposure, so this is a borderline inclusion under the blast-injury-defined population rule.
-- 2024 | Periarticular blast wounds without fracture a prospective case series. | https://doi.org/10.1186/s13018-024-04598-y | record No. 1797
-  Reason: Prospective case series of service members with peri-articular blast wounds from IEDs and other blast mechanisms (occupational military population, blast exposure), with outcomes of joint penetration diagnosis and surgical treatment in extremity/musculoskeletal injury.
-- 2000 | Effects of blast exposure on exercise performance in sheep. | https://doi.org/10.1097/00005373-200006000-00019 | record No. 2626
-  Reason: Preclinical sheep study of shock-tube blast overpressure with cardiopulmonary injury and exercise performance (VO2max) outcomes, with exposure levels compared against each other, meets the preclinical inclusion rule.
-- 2013 | Manifestations of Primary Blast-Induced Ocular Trauma | https://doi.org/10.1115/sbc2013-14546 | record No. 2314
-  Reason: Porcine eyes exposed to simulated primary blast in a shock tube to correlate blast overpressure with ocular trauma manifestations, a preclinical study of blast overpressure with an injury outcome, motivated by battlefield (military) ocular injury from IEDs.
-- 2001 | Transient vestibular balance dysfunction after primary blast injury. | https://doi.org/10.1093/milmed/166.10.918 | record No. 2625
-  Reason: A Marine case report describes vestibular balance dysfunction after close-range back-blast from a shoulder-launched weapon, meeting the military occupational blast exposure and vestibular outcome criteria.
-- 2011 | Combat versus civilian open tibia fractures: the effect of blast mechanism on limb salvage. | https://doi.org/10.1097/ta.0b013e3182095b52 | record No. 2447
-  Reason: The study compares open tibia fractures from blast mechanisms in US Navy and Marine Corps combat casualties with a civilian trauma cohort, with limb-salvage and amputation outcomes, meeting the military occupational blast population and exposure criteria.
-- 2016 | Diagnosis and treatment of mild brain injury induced by explosive blast wave | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.008 | record No. 2164
-  Reason: Narrative review of diagnosis of mild TBI induced by explosive blast wave on the battlefield, a military blast-exposed population, with no comparator required for reviews.
-- 2017 | [Characteristics and Treatment Strategies for Penetrating Injuries on the Example of Gunshot and Blast Victims without Ballistic Body Armour in Afghanistan (2009 - 2013)]. | https://doi.org/10.1055/s-0043-113821 | record No. 2100
-  Reason: Retrospective analysis of soldiers/personnel treated at a German military hospital in Afghanistan for blast and gunshot penetrating thoracic/abdominal injuries, with injury patterns, ISS, damage control surgery and mortality as outcomes, meeting the military occupational population and blast exposure criteria.
-- 2014 | The science from ocular war injuries | https://doi.org/10.1111/j.1755-3768.2014.3231.x | record No. 2255
-  Reason: Review of ocular war injuries from explosive blast (primary to quinary blast mechanisms) with outcomes of eye injury and evaluation of combat eye protection in military personnel, so population, exposure, and outcome criteria are met.
-- 2013 | Combat blast injuries: injury severity and posttraumatic stress disorder interaction on career outcomes in male servicemembers. | https://doi.org/10.1682/jrrd.2012.01.0004 | record No. 2351
-  Reason: Retrospective cohort of 4,255 male servicemembers injured in combat blast during Operation Iraqi Freedom, with career outcomes (discharge type) and PTSD measured as outcomes.
-- 2010 | Influence of skull microstructure on blast-induced pressures in the brain. | https://doi.org/10.1121/1.3383973 | record No. 2500
-  Reason: The study is a preclinical computational finite element model of blast-wave pressure transmission through the human skull into the brain, which is a computational head model with a biological/injury outcome (blast-induced TBI relevance), so it meets the preclinical inclusion rule.
-- 2023 | Differences in quality-of-life scores across injury categories by mental health status among injured U.S. military service members and veterans. | https://doi.org/10.1007/s11136-022-03263-3 | record No. 1852
-  Reason: Deployment-injured U.S. military service members and veterans (population defined by blast-related injury, 77% blast mechanism) are studied with SF-36 HRQOL and PTSD/depression screening outcomes, stratified by mental health status, meeting the population and outcome criteria; no direct blast measurement is described, but occupational blast-injury population qualifies.
-- 2022 | Mild traumatic brain injury elicits time- and region-specific reductions in serotonin transporter protein expression and uptake capacity. | https://doi.org/10.1097/wnr.0000000000001822 | record No. 1855
-  Reason: Murine blast-induced mTBI model measuring SERT protein expression and uptake (biomarker/brain outcome) after blast overpressure, which is a preclinical study with a biological outcome.
-- 2016 | Management and reconstruction of blast wounds of the head and neck. | https://doi.org/10.1097/moo.0000000000000285 | record No. 2134
-  Reason: This is a narrative review of management and reconstruction of blast injuries to the head and neck in combat service members (Iraq and Afghanistan), which meets the military population, blast exposure, and injury-outcome criteria.
-- 2013 | SOME CONSIDERATIONS ON THE THRESHOLD AND INTER-SPECIES SCALING LAW FOR PRIMARY BLAST-INDUCED TRAUMATIC BRAIN INJURY: A SEMI-ANALYTICAL APPROACH | https://doi.org/10.1142/s0219519413500656 | record No. 2310
-  Reason: The abstract derives primary blast TBI injury risk curves from published rat blast-injury data, scales them to pig and human, and states use for protective equipment design, so it is a preclinical blast overpressure study with a brain injury outcome; the abstract does not explicitly describe occupational exposure, but the purpose is military-relevant protection.
-- 2020 | Efficacy of Body Armor in Protection against Blast Injuries using a Swine Model in a Confined Space with a Blast Tube | https://doi.org/10.21203/rs.3.rs-22604/v1 | record No. 1968
-  Reason: Animal (pig) blast tube study comparing body armor versus no body armor for blast-wave injury outcomes including mortality, blood gas, lung and abdominal hemorrhage, which is a protective-equipment test under mitigation.
-- 2009 | Computation of Blast-Induced Traumatic Brain Injury | https://doi.org/10.1115/sbc2009-204882 | record No. 2527
-  Reason: A computational finite element head model exposed to TNT blast overpressure at standoff distance, with brain response and protection-of-humans purpose, meets the preclinical modeling criterion for blast overpressure with a biological/injury outcome, though the abstract does not specify an occupational population.
-- 2015 | Identification of pseudobulbar affect symptoms in Veterans with possible traumatic brain injury. | https://doi.org/10.1682/jrrd.2014.08.0191 | record No. 2227
-  Reason: Cross-sectional study of Afghanistan/Iraq Veterans screening positive for TBI, where the abstract describes blast-related munitions as the primary TBI source, and it measures PBA symptoms, PTSD, depression, and anxiety as outcomes.
-- 2026 | Transparent head surrogate for full-field in situ visualization of mechanical pathways of blast-induced brain injury. | https://doi.org/10.1016/j.jmbbm.2026.107443 | record No. 1674
-  Reason: A physical head surrogate (preclinical model) is subjected to controlled blast overpressure of 100-200 kPa with 3D-DIC measuring brain strain, strain rate, and CSF pressure as injury-mechanism outcomes, so it meets the preclinical blast TBI criteria.
-- 2025 | Audiological and Middle Ear Outcomes in Ukrainian Soldiers with Traumatic Tympanic Membrane Perforation. | https://doi.org/10.12659/msm.948326 | record No. 1733
-  Reason: The study examines 70 Ukrainian soldiers with persistent traumatic tympanic membrane perforation from explosive blast force and measures audiological outcomes (pure-tone audiometry, air-bone gap) and middle ear findings.
-- 2013 | Changes in personality after mild traumatic brain injury from primary blast vs. blunt forces. | https://doi.org/10.3109/02699052.2012.722252 | record No. 2344
-  Reason: US veterans with pure blast-force mTBI (versus pure blunt-force mTBI comparator) were assessed for personality changes, meeting the military population, blast exposure, and comparator criteria with psychiatric/behavioral outcomes measured.
-- 2013 | Blast effect on the lower extremities and its mitigation: a computational study. | https://doi.org/10.1016/j.jmbbm.2013.07.010 | record No. 2312
-  Reason: A computational study of mounted soldiers' lower extremities under landmine detonation, using a validated human body model with tibia fracture outcomes and comparison of floor matting materials for blast injury prevention, meets the population, exposure, and mitigation criteria.
-- 2022 | Combat-Related Invasive Fungal Wound Infections. | https://doi.org/10.1093/milmed/usab074 | record No. 1866
-  Reason: Military combat casualties with dismounted blast trauma are studied for invasive fungal wound infection outcomes, with blast injury as a documented risk factor and wound-infection outcomes measured.
-- 2022 | [Forensic assessment of eye blasts in active military personal]. | https://doi.org/10.1016/j.jfo.2022.04.011 | record No. 1861
-  Reason: Retrospective study of 15 military personnel with ocular injuries from explosions (mine blasts) examining clinical presentation, disability rates and aptitude, which meets the military occupational population and blast exposure criteria with visual/ocular outcomes.
-- 2025 | Oral Supplementation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Can Prevent TBI-Induced Visual, Motor, and Emotional Deficits in Mice. | https://doi.org/10.1007/s12035-025-05019-9 | record No. 1735
-  Reason: Preclinical mouse study of focal air-blast (50 psi) TBI with PUFA-fed versus saline and sham-blast controls, measuring motor, visual, depression, and microglial/ceramide outcomes, so it meets the preclinical inclusion rule.
-- 2002 | A simple conceptual model of primary pulmonary blast injury. | https://doi.org/10.1016/s0306-9877(02)00153-6 | record No. 2621
-  Reason: The abstract is a conceptual model of primary pulmonary blast injury from direct blast overpressure exposure, which is a non-empirical theoretical work addressing lung injury and air embolism outcomes, and no occupational population is specified.
-- 2024 | LOCOMOTOR ACTIVITY OF RATS WITH BLAST-INDUCED TRAUMATIC BRAIN INJURY IN A COMPLEX MAZE | https://doi.org/10.24061/2413-0737.28.1.109.2024.6 | record No. 1784
-  Reason: Preclinical rat study in which animals were exposed to an air shock wave at 26-36 kPa overpressure and assessed for blast-induced TBI outcomes (spatial memory, anxiety, locomotor behavior in a maze), with sham and intact comparators.
-- 2025 | Sleep and adaptation disorders in military personnel with blast injury. | https://doi.org/10.1136/military-2024-002793 | record No. 1702
-  Reason: The title establishes a military population with blast injury and outcomes of sleep disturbance and adjustment disorder, so population, exposure, and outcome criteria are met even though no abstract is available. (no abstract found)
-- 2019 | Abstract # 2065 Markers of peripheral immune cells are increased in regions of blood-brain barrier disruption after repetitive blast injury | https://doi.org/10.1016/j.bbi.2018.11.193 | record No. 2026
-  Reason: Title establishes repetitive blast injury in an animal model (preclinical) with outcomes of peripheral immune cell markers and blood-brain barrier disruption, and no abstract is available, so unstated tags are marked as not stated. (no abstract found)
-- 2024 | Reconstruction of a Short Tibial Stump with a Long Fibula Using the Ilizarov Technique: A Case Study. | https://doi.org/10.2147/orr.s485430 | record No. 1767
-  Reason: A case report of a patient with a mine-blast injury and high amputation undergoing Ilizarov tibial reconstruction, a treatment study in a blast-injured group, though the abstract does not establish that the patient was a service member or worker.
-- 2025 | Single-Nucleus RNA Sequencing Reveals That Gabra6+ Neurons in Prefrontal Cortex Promote the Progression of PTSD After Shockwave-Induced TBI. | https://doi.org/10.1002/advs.202407000 | record No. 1760
-  Reason: Mouse study of shockwave-induced TBI from a biological shock tube blast injury with PTSD outcomes, meeting the preclinical animal-study criterion for blast overpressure with a biological outcome.
-- 2017 | Clinical and Magnetic Resonance Spectroscopic Imaging Findings in Veterans With Blast Mild Traumatic Brain Injury and Post-Traumatic Stress Disorder. | https://doi.org/10.7205/milmed-d-16-00177 | record No. 2119
-  Reason: Veterans with blast-related mild TBI and PTSD (defined by occupational blast exposure) were compared with PTSD-only veterans on hippocampal MRSI, cognitive, and neuromotor/vestibular outcomes.
-- 2011 | Ear injuries sustained by British service personnel subjected to blast trauma. | https://doi.org/10.1017/s0022215110002215 | record No. 2465
-  Reason: Retrospective analysis of British military personnel with blast injuries in Iraq and Afghanistan reporting tympanic membrane rupture, audiography, and abnormal audiograms, meeting the military population, blast exposure, and auditory outcome criteria.
+- 2015 | Noradrenalin effectively rescues mice from blast lung injury caused by laser-induced shock waves. | https://doi.org/10.1186/s40635-015-0069-7 | record No. 2174
+  Reason: This is a preclinical mouse study of blast lung injury from laser-induced shock waves with survival, hemodynamic, and histopathological outcomes and a noradrenalin treatment comparator, though the abstract does not state an occupational population or occupational exposure.
+- 2014 | Application of high-intensity focused ultrasound to the study of mild traumatic brain injury. | https://doi.org/10.1016/j.ultrasmedbio.2013.11.023 | record No. 2288
+  Reason: This preclinical mouse study uses HIFU pulse trains modeled on open-field blast overpressure to induce blood-brain barrier disruption and glial/microglial responses, with brain outcomes measured, so it meets the preclinical blast-overpressure criteria.
+- 2022 | Beirut port blast: a multi-center study to assess injury characteristics and outcomes | https://doi.org/10.1136/injuryprev-2022-safety2022.149 | record No. 2937
+  Reason: Civilian victims of the 2020 Beirut port explosion (an industrial/accidental explosion) are studied for blast injury characteristics and outcomes, including concussion, eye injury, blast lung, and neurologic disability.
+- 2026 | Pre-Clinical Models of Traumatic Brain Injury-A Narrative Review Towards "Animal Neuro-ICUs". | https://doi.org/10.3390/biomedicines14030688 | record No. 2698
+  Reason: Narrative review of preclinical TBI models that explicitly discusses blast injury paradigms among injury induction methods, with TBI as the outcome, so it meets the preclinical and review criteria.
+- 2021 | Efficacy of Body Armor in Protection Against Blast Injuries Using a Swine Model in a Confined Space with a Blast Tube. | https://doi.org/10.1007/s10439-021-02750-x | record No. 1926
+  Reason: Preclinical swine study exposing pigs to blast wave from a blast tube with versus without body armor, measuring survival, blood gases, and lung hemorrhage as protective and injury outcomes.
+- 2021 | Bomb blast: imaging findings, treatment and clinical course of extremity traumas. | https://doi.org/10.1186/s12873-021-00421-7 | record No. 3057
+  Reason: Study of 101 patients with extremity injuries from bomb explosions (civilian or war-related bombing victims) measuring fractures, vascular injury, amputation, and hospital stay outcomes, meeting the explosive-injury population and outcome criteria.
+- 2024 | Forensic-medical characteristics of penetrating wounds as manifestations of explosive trauma in the case of decomposed bodies examination. | https://doi.org/10.1016/j.legalmed.2023.102373 | record No. 2860
+  Reason: The study examines forensic findings on penetrating wounds from explosive trauma in bodies of servicemen and civilians killed in the Ukraine war, a post-mortem human surrogate (cadaver) study of blast injury.
+- 2021 | Smartphone Application for Measuring Community Participation in Veterans With Traumatic Brain Injury. | https://doi.org/10.1177/15394492211004159 | record No. 1919
+  Reason: The study enrolls veterans with blast-related mTBI (occupational blast exposure defined population) and compares them with civilians without TBI on a smartphone measure of community participation, meeting population, exposure and comparator criteria.
+- 2025 | Delayed Discovery and Repair of a Traumatic Arteriovenous Fistula (AVF) 58 Years After a Combat Explosion. | https://doi.org/10.7759/cureus.97265 | record No. 1707
+  Reason: Case report of a veteran with a traumatic arteriovenous fistula discovered 58 years after a combat blast injury, meeting the military occupational population and blast exposure criteria with a vascular injury outcome.
+- 2010 | The use of silver-impregnated dressings in blast injuries. | https://doi.org/10.12968/bjon.2010.19.13.48860 | record No. 2481
+  Reason: The article reviews management of military patients with thermal and infected wounds from blasts and explosions, meeting the military population and blast exposure criteria with an injury outcome in skin/wound care.
+- 2013 | FMRI assessment of load based working memory in blast TBI and associated effects in FDG-PET signal | https://doi.org/10.1109/ner.2013.6696048 | record No. 3521
+  Reason: Veterans with mild and moderate blast TBI (military blast-injured population) are compared with healthy controls on fMRI working memory activation and FDG-PET metabolism, meeting population, exposure, comparator, and outcome criteria.
+- 2020 | Analysis of Injury Pattern & Forensic Medicine Management in a Case of Bomb Blast Injury | https://doi.org/10.37506/mlu.v20i4.2022 | record No. 3089
+  Reason: Post-mortem study of 15 dead bodies from a high-level ammunition depot explosion (occupational setting with army personnel and fire brigade among the dead) reporting blast injury patterns to abdominal, chest, skeletal, and limb systems.
+- 2019 | After the Battlefield: Infectious Complications among Wounded Warriors in the Trauma Infectious Disease Outcomes Study. | https://doi.org/10.1093/milmed/usz027 | record No. 3144
+  Reason: Review of TIDOS findings in wounded military personnel from Iraq/Afghanistan deployment trauma, with infectious complications of combat wounds; the abstract does not explicitly establish blast overpressure exposure as the focus, though it references blast-related wound infection epidemiology as one initiative.
+- 2025 | Development and Evaluation of Electromagnetic Suspension Seats for Blast Mitigation in Vehicles | https://doi.org/10.1109/itsc60802.2025.11423493 | record No. 2725
+  Reason: The study tests an electromagnetic suspension seat designed to protect vehicle occupants from IED blast shock, measuring transmitted acceleration to a human model against injury thresholds, which is an engineering test of protection against blast overpressure effects on people.
+- 2018 | Analysis of the Frequency and Mechanism of Injury to Warfighters in the Under-body Blast Environment. | https://doi.org/10.4271/2018-22-0014 | record No. 3203
+  Reason: The abstract reviews Warfighter injuries from mounted under-body blast (IED) attacks in military personnel, with fracture and injury-mechanism outcomes, supporting WIAMan design for blast protection.
+- 2022 | Single and Multiplex Immunohistochemistry to Detect Platelets and Neutrophils in Rat and Porcine Tissues. | https://doi.org/10.3390/mps5050071 | record No. 1857
+  Reason: This is a preclinical rat and porcine immunohistochemistry methods study using lung and liver tissue from models including blast lung injury, with platelet-neutrophil complexes as the measured biological outcome.
+- 2024 | [Gunshot and Blast Injuries from a Trauma Surgery Perspective]. | https://doi.org/10.1055/a-2176-3888 | record No. 2805
+  Reason: Narrative clinical review of gunshot and blast injuries (barotrauma, blunt and penetrating trauma) covering emergency diagnostics and initial surgical management of polytraumatized patients, which meets the review admission rule for blast injury outcomes.
+- 2022 | Experimental Model Development Using an Animal Brain Phantom to Study Neural Damage From Traumatic Brain Injury | https://doi.org/10.1115/imece2022-95989 | record No. 1851
+  Reason: The study uses shock-tube blast overpressure (10–20 psi) on an in vitro rabbit brain phantom to assess neural damage, cavitation, and countercoup pressure, which is a preclinical model with a biological/injury outcome.
+- 2011 | Doctor on board? What is the optimal skill-mix in military pre-hospital care? | https://doi.org/10.1136/emj.2010.097642 | record No. 2473
+  Reason: Prospective log of military helicopter casevac missions in which 48% of patients had blast injuries, meeting the military occupational population and blast-injury exposure criteria, though the abstract focuses on skill-mix rather than measuring overpressure outcomes directly.
+- 2015 | SIMULATION STUDY TO COMPARE THE RELATIONSHIP BETWEEN THE BLAST-INDUCED OBJECTIVE INDICES AND THE SURVIVAL RATE OF SUBJECTS WITH PRIMARY BLAST LUNG INJURY | https://doi.org/10.1142/s0219519415500438 | record No. 2192
+  Reason: This is a computational thorax model study of blast overpressure-induced lung damage with survival rate and blast-induced stress/strain indices as outcomes, so it is a preclinical study with a biological injury outcome.
+- 2021 | Blast injury of the hand related to warfare explosive devices: experience from the French Military Health Service. | https://doi.org/10.1136/jramc-2019-001326 | record No. 1978
+  Reason: Retrospective study of French soldiers with combat-related blast injuries of the hand from warfare explosive devices, with functional outcomes (DASH, OPUS) and amputation outcomes, meeting the military population and blast exposure criteria.
+- 2019 | Prehospital and First Hospital System Response to a Terrorist Attack in Bogotá, Colombia. | https://doi.org/10.5005/jp-journals-10030-1254 | record No. 3152
+  Reason: Retrospective chart review of civilian victims of a 2003 terrorist car bomb explosion in Bogotá, reporting injury patterns, ISS, surgical needs, and mortality from the blast.
+- 2015 | Use of a Minimally Invasive Retractor System for Retrieval of Intracranial Fragments in Wartime Trauma. | https://doi.org/10.1016/j.wneu.2015.05.067 | record No. 3399
+  Reason: Retrospective review of service members with penetrating TBI from IED shrapnel, bullets, and bone fragments treated surgically, which meets the occupational blast-related injury population criterion, though the abstract does not measure blast overpressure directly or report a comparator.
+- 2014 | Delayed Vision Loss and Therapeutic Intervention After Blast Injury | https://doi.org/10.1167/iovs.14-16135 | record No. 2237
+  Reason: This commentary on a mouse study concerns blast wave exposure causing mild TBI and delayed vision loss measured by pattern ERG and retinal ganglion cell death, with preclinical animal data and a therapeutic compound test, so it meets the preclinical blast-overpressure criteria.
+- 2021 | Functional Outcome of Staged Reconstruction of Blast Injury of the Hand. | https://doi.org/10.4103/njcp.njcp_329_20 | record No. 3021
+  Reason: Case report of an adult scavenger at a recycling plant injured by an IED blast to the hand, with reconstruction and functional outcome (prehension, return to work) reported, meeting the occupational-blast population, exposure, and musculoskeletal outcome criteria.
+- 2012 | Development of a finite element model for blast injuries to the pig mandible and a preliminary biomechanical analysis. | https://doi.org/10.1097/ta.0b013e3182515cb1 | record No. 3606
+  Reason: Preclinical finite element and experimental study of blast overpressure injury to pig mandibles, with biomechanical outcomes (strains, accelerations, wound patterns) measured under explosive loading.
+- 2022 | July 2022 Sleep Case of the Month: A Sleepy Scout | https://doi.org/10.13175/swjpccs027-22 | record No. 2964
+  Reason: A US Army Ranger scout case report describes TBI from an IED attack in Afghanistan (high-level blast) with excessive daytime somnolence as the presenting concern and a sleep evaluation, meeting the military population, exposure, and outcome criteria despite the truncated abstract.
+- 2026 | FORENSIC-MEDICAL ASPECTS OF THE MODERN BLAST TRAUMA | https://doi.org/10.24061/2707-8728.1.2026.4 | record No. 1662
+  Reason: This is a literature review of forensic aspects, clinical manifestations, and morphological features of primary through quinary blast injuries from explosive weapons in conflict settings, which qualifies as a review that needs no comparator.
+- 2013 | Transitioning home: comprehensive case management for America's heroes. | https://doi.org/10.1002/rnj.102 | record No. 2333
+  Reason: The abstract describes case management for military service members and veterans from Afghanistan and Iraq deployments, noting blast injury exposure in up to 20% and TBI as a signature injury, which fits a clinical guidance article on blast effects in a military group.
+- 2023 | Chronic pain and satisfaction with treatment outcomes in patients with mine-blast injuries | https://doi.org/10.24061/2413-0737.27.3.107.2023.11 | record No. 2874
+  Reason: Clinical study of 280 patients with mine-explosive wounds (mine blast injuries, a military/combat explosive exposure) measuring chronic pain and satisfaction with treatment over 12 months after injury.
+- 2016 | Cervical spine injuries in civilian victims of explosions: Should cervical collars be used? | https://doi.org/10.1097/ta.0000000000001040 | record No. 3342
+  Reason: Retrospective cohort of 2,267 civilian victims of terrorist bombings in Israel measuring cervical spine fractures, instability, and penetrating neck injuries, which are blast injury outcomes to the musculoskeletal and neurologic systems.
+- 2021 | Lower Leg Injury Mechanism Investigation During an IED Blast Under a Vehicle Using an Anatomic Leg Model. | https://doi.org/10.3389/fbioe.2021.725006 | record No. 3009
+  Reason: Computational anatomic lower-leg model study of IED blast under an armored vehicle, examining bone stress as an injury outcome for soldiers, which meets the preclinical and mitigation-relevant criteria.
+- 2025 | Injury Spectrum and Radiology Department Response Assessment Following the Beirut Blast. | https://doi.org/10.1017/dmp.2024.338 | record No. 2786
+  Reason: Civilian victims of the Beirut port explosion (an accidental industrial explosion) were injured and imaged, with injuries categorized by blast injury type (primary, secondary, tertiary) and intracranial hemorrhage and maxillofacial fractures reported.
+- 2021 | Military Medicine in Contemporary Armed Conflict: Iraq and Afghanistan Revisited | https://doi.org/10.1093/med/9780190694944.003.0005 | record No. 3044
+  Reason: The abstract is a review-style discussion of military medical care in Iraq and Afghanistan, describing IED-caused injuries including traumatic brain injuries and PTSD among deployed warfighters, which meets the review admission rule for military blast-injury clinical guidance.
+- 2022 | Altered Serotonin 2A (5-HT&lt;sub&gt;2A&lt;/sub&gt;) Receptor Signaling Underlies Mild TBI-Elicited Deficits in Social Dominance. | https://doi.org/10.3389/fphar.2022.930346 | record No. 1862
+  Reason: Preclinical study of closed-head blast-induced mild TBI in animals with behavioral (social dominance), receptor binding, and pharmacologic outcomes, so it meets the preclinical inclusion rule.
+- 2016 | Primary Blast Lung Injury | https://doi.org/10.1007/978-3-319-21867-0_26 | record No. 2162
+  Reason: No abstract is available, but the title establishes primary blast lung injury from blast overpressure, which is an in-scope pulmonary outcome, so it is included with unstated tags marked as not stated in the abstract. (no abstract found)
+- 2020 | The predisposing factors of AKI for prophylactic strategies in burn care. | https://doi.org/10.7717/peerj.9984 | record No. 3091
+  Reason: Retrospective cohort of 49 patients injured in a flammable cornstarch-dust explosion (industrial/accidental explosion victims, civilian occupational setting) with AKI incidence and risk factors as outcomes, though the abstract does not establish a blast overpressure measurement and the exposure is a dust explosion-related burn.
+- 2013 | Numerical simulations of the occupant head response in an infantry vehicle under blunt impact and blast loading conditions. | https://doi.org/10.1177/0954411913483430 | record No. 3567
+  Reason: Finite element study (computational head and body model) of occupant head response to blast wave loading inside an infantry vehicle, with head acceleration and intracranial pressure outcomes and seat/vehicle design aimed at reducing head injury risk.
+- 2011 | Concussions and the military: issues specific to service members. | https://doi.org/10.1016/j.pmrj.2011.08.005 | record No. 2424
+  Reason: This is a narrative review of concussion in military service members deployed to Iraq and Afghanistan, where up to 80% of concussions are said to be secondary to blast exposure, and it covers outcomes and treatment of post-concussive symptoms.
+- 2023 | Surface wave analysis of the skin for penetrating and non-penetrating projectile impact in porcine legs. | https://doi.org/10.1007/s12024-022-00521-1 | record No. 2944
+  Reason: Preclinical ballistic impact study on whole porcine legs (cadaver tissue surrogate) with projectile-induced skin surface wave outcomes, but the abstract concerns projectile impact and fragment penetration rather than blast overpressure, so eligibility is doubtful.
 
 ## Audit sample, excluded
 
-- 2001 | Lightning injury as a blast injury of skull, brain, and visceral lesions: clinical and experimental evidences. | https://doi.org/10.2302/kjm.50.257
-  Reason: The study concerns lightning strike injuries in civilians (accident victims) and a rat lightning model, not blast overpressure from occupational exposure in military, civilian occupational, or law-enforcement work.
-- 2024 | Delivering Traumatic Brain Injury to Larval Zebrafish. | https://doi.org/10.1007/978-1-0716-3401-1_1
-  Reason: The study models TBI in zebrafish larvae by dropping a weight onto a fluid-filled syringe, a generic impact injury rather than blast overpressure exposure, and the abstract does not frame it as occupational blast exposure or a blast overpressure protective purpose (blast is mentioned only as an analogy for the diffuse lesion pattern).
-- 2022 | Cavitation Induced Fracture of Intact Brain Tissue | https://doi.org/10.1101/2022.03.15.484522
-  Reason: The study uses needle-induced cavitation in intact brain tissue to measure fracture energy, with no occupational population, no blast overpressure exposure, and no occupational proxy; blast and impact waves are mentioned only as motivation.
-- 2015 | Heterotopic ossification in victims of the London 7/7 bombings. | https://doi.org/10.1136/jramc-2014-000370
-  Reason: The population is civilian victims of a terrorist bombing (London 7/7), not people exposed in the course of work, so the non-occupational population criterion fails.
-- 2008 | The Approach to Suicide Bombing Attacks: Changing Concepts. | https://doi.org/10.1007/s00068-008-8901-3
-  Reason: The study concerns civilian victims of terrorist suicide bombings managed by emergency medical systems, not people exposed to blast overpressure in the course of their work, so the occupational population criterion is not met.
-- 2003 | Pathologic features of suicidal deaths caused by explosives. | https://doi.org/10.1097/01.paf.0000052752.18930.44
-  Reason: The study examines suicidal explosion deaths without a terrorist background, a civilian non-occupational population, with no workers or occupational blast exposure studied.
-- 2007 | Civilian hospital response to a mass casualty event: the role of the intensive care unit. | https://doi.org/10.1097/01.ta.0000210483.04535.e0
-  Reason: The study concerns civilian hospital response to terrorist mass-casualty events, where patients are civilian victims rather than people exposed to blast overpressure in the course of work, so the non-occupational population criterion is not met.
-- 2012 | Axial Spine Injuries in the Current Conflicts in Iraq and Afghanistan | https://doi.org/10.5435/00124635-201208001-00006
-  Reason: The abstract concerns axial spine (spinal column and cord) injuries in service members from combat and non-combat causes, with explosion as one mechanism among MVCs, gunshot wounds, and falls, and does not establish blast overpressure as the exposure under study.
-- 2024 | A trauma expert consensus: Capabilities are required early to improve survivability from traumatic injury. | https://doi.org/10.1097/ta.0000000000004414
-  Reason: The study reviews potentially survivable battle injuries (mostly gunshot wounds, with blast injury in 37%) among US Special Operations fatalities and focuses on trauma care interventions, not blast overpressure exposure or outcomes.
-- 2022 | Anxiety, depression and PTSD in children and adolescents following the Beirut port explosion. | https://doi.org/10.1016/j.jad.2022.01.086
-  Reason: The study concerns children (aged 8-17) affected by the Beirut port explosion, a civilian non-occupational population, and the explosion is not studied as occupational blast overpressure exposure in workers.
-- 2024 | Understanding the burden of injury in children from conflict: an analysis of radiological imaging from a Role 3 hospital in Afghanistan in 2011. | https://doi.org/10.1136/military-2022-002336
-  Reason: The population is children injured in conflict (civilian victims of war, including children presenting to a military hospital) and the study does not frame them as workers, so the non-occupational population criterion fails; blast injury is also mixed with gunshot wounds and disease/non-battle injuries without an occupational exposure focus.
-- 2001 | Homicide by improvised explosive device made out of firecrackers. | https://doi.org/10.1177/002580240104100414
-  Reason: This case report concerns a homicide using a firecracker-based improvised device in a civilian non-occupational setting, not occupational blast overpressure exposure in military, civilian occupational, or law-enforcement workers.
-- 2026 | Tau-Mediated Cytoskeletal Stabilization Modulates Cell Mechanics and Vulnerability to Mechanical Strain | https://doi.org/10.64898/2026.04.10.717705
-  Reason: The study is a cell-mechanics investigation of Tau and cytoskeleton under high strain-rate uniaxial stretch with no occupational population and no blast overpressure exposure; blast and TBI are mentioned only as background motivation.
-- 2014 | Mechanical ventilation after injury. | https://doi.org/10.1177/0885066612457339
-  Reason: The review concerns mechanical ventilation after injury generally, and blast injury is only one of several listed special considerations rather than a focus on occupational blast overpressure exposure in military, occupational, or law-enforcement populations.
-- 2014 | [Blast injuries of the hands in precarious health situation]. | https://doi.org/10.1016/j.anplas.2013.05.006
-  Reason: The study describes hand injuries from unstable explosives (grenades, mines) in mixed civilian and military casualties during war and peacetime, which is a war-injury and civilian-accident population rather than blast overpressure exposure in an occupational setting, so the population and exposure criteria are not met.
-- 2026 | Medical response framework for catastrophic burn and radiation mass casualties after a potential Ukraine nuclear event. | https://doi.org/10.1016/j.burns.2026.107926
-  Reason: The study concerns nuclear detonation burn and radiation casualties among civilians from Hiroshima/Nagasaki-scale events and hypothetical survivor cohorts, not occupational blast overpressure exposure, so the population and exposure criteria are not met.
-- 2026 | LONG-TERM FOLLOW-UP OF A COMPLEX CASE OF FOLDABLE CAPSULAR VITREOUS BAG IMPLANTATION. | https://doi.org/10.1097/icb.0000000000001686
-  Reason: The study is a single-patient ocular case of a foldable capsular vitreous bag after a close-range blast-related penetrating eye injury, but it is a clinical surgical case with no blast overpressure exposure measurement or comparator, and the injury is a penetrating globe injury from a metal foreign body rather than a defined occupational blast overpressure exposure; the abstract does not establish
-- 2026 | Infection prevention and control in a wartime ICU: a retrospective analysis of 305 combatant cases from a Ukrainian civilian rear hospital. | https://doi.org/10.1186/s12879-026-13985-1
-  Reason: The study concerns ESKAPE pathogen colonization of combat wounds and mortality in combatants, with blast injury only as a injury-type descriptor; it does not measure blast overpressure exposure or an overpressure-related outcome, so the exposure criterion is not met.
-- 2022 | Knowledge survey regarding blast wound education of student doctors at a local academic medical university in Japan | https://doi.org/10.47717/turkjsurg.2022.5537
-  Reason: The study is a knowledge survey of medical students about blast wound education, with no blast overpressure exposure in an occupational setting and no measured health outcome of exposure; the blast topic is trauma education for a non-exposed student population.
-- 2012 | Nanoprodrug Accumulates in Experimental Traumatic Brain Injury | https://doi.org/10.1227/01.neu.0000417739.47418.84
-  Reason: The study uses a controlled cortical impact model in mice with no blast overpressure exposure; blast is mentioned only as background motivation, so the exposure criterion is not met.
-- 2011 | A fixation of the right humerus to the iliac crest. | https://doi.org/10.1136/bcr.10.2011.5043
-  Reason: The case describes a civilian patient injured by a blast in Sri Lanka with no stated occupational context, and the abstract is about surgical limb salvage rather than blast overpressure exposure or its health effects in workers.
-- 2018 | Outcome of open abdominal management following military trauma. | https://doi.org/10.1002/bjs.10813
-  Reason: The study is about abdominal trauma management and incisional hernia after laparotomy in military casualties; the abstract does not establish blast overpressure exposure (blast injury is mentioned only as a cause of abdominal wall loss in two excluded patients), so it does not meet the blast overpressure exposure criterion.
-- 2005 | Tissue injury and healing. | https://doi.org/10.1016/j.coms.2005.05.005
-  Reason: The abstract is a primer on soft-tissue wound healing biochemistry, with blast injury mentioned only as one of several injury patterns and no blast overpressure exposure or occupational outcome data specifically established.
-- 2026 | Reconstruction of the hip stump. | https://doi.org/10.36740/wlek/214418
-  Reason: The study is a single case of femoral stump reconstruction after a mine-blast limb injury, which concerns mechanical trauma and prosthetic loading rather than blast overpressure exposure or an overpressure-related outcome.
+- 2022 | Long-Term Posttraumatic Growth in Victims of Terrorism in Spain. | https://doi.org/10.3389/fpsyg.2022.847099
+  Reason: The study is about long-term posttraumatic growth in victims of terrorist attacks in Spain, which are not explicitly described as explosive or blast events, so it does not address blast overpressure exposure as required.
+- 2015 | Posttraumatic growth and centrality of event: A longitudinal study in the aftermath of the 2011 Oslo bombing. | https://doi.org/10.1037/tra0000006
+  Reason: The study concerns posttraumatic growth and event centrality in ministerial employees after the 2011 Oslo bombing, but the abstract measures psychological growth and centrality rather than any blast-overpressure exposure measure or in-scope health outcome from blast (no TBI, cognitive, auditory, vestibular, psychiatric-symptom, sleep, or other organ outcome in the vocabulary is measured).
+- 2015 | Experimental and numerical investigations of glass curtain walls subjected to low- level blast loads | https://doi.org/10.2495/cmem-v3-n2-121-138
+  Reason: The study concerns structural blast resistance of glass curtain wall systems with FE and SDOF modeling, and the abstract does not link the work to protecting people from blast overpressure (no occupant or human health outcome or protective purpose for people).
+- 2021 | Mechanisms of Soft Tissue Injury and Repair from Ballistics. | https://doi.org/10.1055/s-0041-1725130
+  Reason: The abstract concerns ballistic projectile wounds to the face and their surgical repair, not blast overpressure exposure or blast-related outcomes; IED and mortar are mentioned only as weapons causing high-velocity projectile injury.
+- 2012 | Interfacing a Microelectromechanical System (MEMS) Sensor Array for Traumatic Brain Injury Detection with a Microcontroller | https://doi.org/10.21236/ada569540
+  Reason: The abstract describes a MEMS acceleration sensor for detecting TBI from high accelerations, with no stated blast overpressure exposure or protective purpose, so it fails the blast-overpressure exposure criterion.
+- 2020 | Developing a blueprint for a civilian-military collaborative program in trauma training for Northern European countries: A South African experience. | https://doi.org/10.1016/j.injury.2019.07.034
+  Reason: The study is a descriptive account of a civilian-military trauma training collaboration that reports surgical case volumes for penetrating and blast-related injuries, with no blast overpressure exposure measurement and no health outcome or protective comparison relevant to the registry.
+- 2014 | Design and testing of a steel stud wall system for blast mitigation | https://doi.org/10.2495/susi140041
+  Reason: The study tests a building wall system against simulated blast loads for structural protection, with no link to protecting people from blast overpressure (no occupant protection, injury, or health outcome stated), so it fails the population and outcome criteria.
+- 2017 | A Proposed Mechanism for Development of CTE Following Concussive Events: Head Impact, Water Hammer Injury, Neurofilament Release, and Autoimmune Processes. | https://doi.org/10.3390/brainsci7120164
+  Reason: The study concerns university women's soccer athletes exposed to repetitive head impacts from contact sport, not blast overpressure from explosions, so it fails the exposure criterion.
+- 2026 | Effects of Heavy Personal Protection Equipment on Muscle Activation and Motor Behavior During Explosive Ordnance Disposal Operations. | https://doi.org/10.1177/00187208261453351
+  Reason: The study examines muscle activation and movement of EOD technicians wearing heavy PPE during tasks, but the abstract does not address blast overpressure exposure or a blast-related protective outcome; the focus is musculoskeletal strain from equipment weight.
+- 2021 | Military thoracic gunshot wounds: A systematic review | https://doi.org/10.2478/jms-2021-0009
+  Reason: The review concerns gunshot wounds to the thorax, not blast overpressure; IEDs are mentioned only as a trend factor and no blast overpressure exposure or outcome is examined.
+- 2013 | Coping support factors among Australians affected by terrorism: 2002 Bali bombing survivors speak. | https://doi.org/10.5694/mja13.10540
+  Reason: The study concerns coping support preferences of Bali bombing survivors, not blast overpressure exposure or a blast-related health outcome; the bombing is an explosion but the abstract measures perceived coping supports rather than overpressure or blast-injury effects.
+- 2012 | Therapeutic horse back riding of a spinal cord injured veteran: a case study. | https://doi.org/10.1002/rnj.027
+  Reason: The abstract describes a case study of therapeutic horseback riding for an incomplete spinal cord injured veteran but never establishes blast overpressure exposure; blast injury appears only in the conclusion as a general veteran population characteristic.
+- 2012 | Auditory Dysfunction Among Long-Term Consequences of Mild Traumatic Brain Injury (mTBI) | https://doi.org/10.1044/hhd16.1.3
+  Reason: The abstract is a review of auditory dysfunction after mild TBI in general, and it does not establish blast overpressure exposure in any occupational or civilian blast population, so the exposure criterion is not met.
+- 2018 | Laryngeal mask airway as a rescue device for failed endotracheal intubation during scene-to-hospital air transport of combat casualties. | https://doi.org/10.1097/mej.0000000000000480
+  Reason: The study is about laryngeal mask airway rescue for failed intubation in combat casualties during air transport; blast overpressure is not the exposure or outcome focus (blast injuries are only two of 65 casualties, with no overpressure exposure assessment or blast-specific outcome).
+- 2020 | Shock Index as a Predictor of Massive Transfusion and Emergency Surgery on the Modern Battlefield. | https://doi.org/10.1016/j.jss.2020.06.024
+  Reason: The study is a combat trauma triage study using shock index to predict massive transfusion and emergency surgery; blast is only one mechanism among blunt and penetrating injuries, and no blast overpressure exposure or blast-specific outcome is established as the focus.
+- 2020 | Impact of Local High Doses of Radiation by Neutron Activated Mn Dioxide Powder in Rat Lungs: Protracted Pathologic Damage Initiated by Internal Exposure. | https://doi.org/10.3390/biomedicines8060171
+  Reason: The study concerns internal beta-irradiation from neutron-activated MnO2 hot particles in rat lungs after nuclear-weapon or accident exposure, not blast overpressure from an explosion, so it fails the exposure criterion.
+- 2020 | Emergency Healthcare Providers' Perceptions of Preparedness and Willingness to Work during Disasters and Public Health Emergencies. | https://doi.org/10.3390/healthcare8040442
+  Reason: The study surveys healthcare workers' willingness to work during disasters and public health emergencies, and does not examine blast overpressure exposure or any blast-related health outcome (bombing threats are only a scenario item in a willingness survey).
+- 2012 | Best Practices in Veteran Traumatic Brain Injury Care | https://doi.org/10.1097/htr.0b013e31825ee26a
+  Reason: This journal preface introduces a topical section on veteran TBI care but does not establish blast overpressure exposure as the studied exposure; it is an editorial-style preface with no primary data, and blast is mentioned only in passing as a cause of injury.
+- 2026 | Mihe (MIOK) KPro with auricular cartilage reinforcement in end-stage corneal blindness: An open-label, nonrandomized trial. | https://doi.org/10.1016/j.aopr.2025.11.001
+  Reason: The study evaluates a keratoprosthesis for corneal blindness from mixed causes (alkali burns, dry eye, metal burns, one explosion injury among 36 patients), and it does not measure blast overpressure exposure or occupational blast outcomes as its focus.
+- 2014 | Coverage of common cancer types in UK national newspapers: a content analysis. | https://doi.org/10.1136/bmjopen-2013-004677
+  Reason: The study is a content analysis of newspaper coverage of cancer types and does not concern blast overpressure or any blast exposure, so it fails the exposure criterion.
+- 2013 | Briefing: Modelling for cost-effective resilience against blast | https://doi.org/10.1680/eacm.13.00012
+  Reason: The briefing concerns structural finite-element modelling of building resilience to blast for hotel designers, with no human exposure or health outcome and no link to protecting people from blast overpressure in the sense of personal protection.
+- 2015 | Characteristic miR-24 Expression in Gastric Cancers among Atomic Bomb Survivors. | https://doi.org/10.1159/000398809
+  Reason: The study concerns ionizing radiation from the atomic bombings and gastric cancer microRNA expression, not blast overpressure from explosions, so it fails the exposure criterion.
+- 2026 | Management and Outcomes of Firework-Related Hand Blast Injuries: A Case Series on Surgical Decision-Making, Functional Preservation, and Psychosocial Recovery. | https://doi.org/10.7759/cureus.108588
+  Reason: The study concerns firework-related hand injuries treated surgically in a case series; it does not establish blast overpressure exposure of people in an occupational or civilian explosion context with an in-scope blast overpressure outcome, and firework trauma is a blast-injury mechanism of limited relevance to the registry's overpressure focus.
+- 2021 | Lateral supramalleolar flap: Is it based on perforator of peroneal / anterior tibial artery; A cross-sectional study at tertiary care centre. | https://doi.org/10.1016/j.amsu.2021.102916
+  Reason: The study is a reconstructive surgery series on lateral supramalleolar flaps for soft tissue defects, with blast injury only as one minor cause among trauma and infection, and it does not study blast overpressure exposure or its health effects in people.
+- 2022 | Eyelid Reanimation with Free Platysma Graft: Final Stage of Reconstruction after Gunshot Wound to Face. | https://doi.org/10.1097/gox.0000000000004372
+  Reason: The study is a single-patient surgical technique report on eyelid reanimation after a gunshot wound to the face, with no blast overpressure exposure stated in the abstract (the injury is described as a gunshot wound, not an explosive blast event), so the exposure criterion is not established.
+- 2024 | War-related Kidney Injuries | https://doi.org/10.30841/2786-7323.3.2024.316671
+  Reason: The abstract is a review of war-related kidney trauma caused mainly by firearms, shrapnel, and stabbing, and it does not establish blast overpressure as the exposure of interest; blast waves are mentioned only in passing among causes.
+- 2017 | Postdischarge Cause-of-Death Analysis of Combat-Related Burn Patients. | https://doi.org/10.1097/bcr.0000000000000319
+  Reason: The study concerns combat-related burn patients and cause of death after discharge, not blast overpressure exposure; the abstract does not establish blast overpressure as the exposure of interest (burns are the exposure and outcome focus).
+- 2011 | Engineering an Undergarment for Flash/Flame Protection | https://doi.org/10.1115/imece2011-63888
+  Reason: The study concerns flash fire and thermal (flame) protection of undergarments via TPP and air permeability tests, not blast overpressure, so it fails the exposure criterion despite mentioning IED blasts as background for a prior year's work.
+- 2012 | A Magnetic Resonance Imaging Study to Define Optimal Needle Length for Humeral Head IO Devices. | https://doi.org/10.55460/g6cy-1p5n
+  Reason: The study measures soft-tissue depth to humeral cortex for intraosseous needle length in civilian shoulder MRIs; it involves no blast overpressure exposure or blast-injury outcome, so the exposure criterion is not met despite the battlefield-care framing.
+- 2026 | Methodological considerations on the estimation of non-initial radiation effects among Hiroshima atomic bomb survivors: a commentary on Ohtaki et al. (2025). | https://doi.org/10.1093/jrr/rrag052
+  Reason: The commentary concerns residual (non-initial) radiation from the Hiroshima atomic bomb and solid cancer mortality, which is nuclear radiation rather than blast overpressure, and it involves no occupational exposure or blast overpressure outcome in the registry's sense.
+- 2013 | Nuclear war between Israel and Iran: lethality beyond the pale. | https://doi.org/10.1186/1752-1505-7-10
+  Reason: The study models nuclear war casualties from hypothetical nuclear detonations in Israeli and Iranian cities, which is not occupational blast overpressure exposure or blast injury in people exposed through work, and no in-scope occupational or civilian-bombing population or outcome is measured.
+- 2025 | Neuroimaging in traumatic brain injury: a bibliometric analysis. | https://doi.org/10.1186/s12245-025-00991-4
+  Reason: This is a bibliometric analysis of neuroimaging and TBI publications using co-authorship and keyword mapping; it does not study people exposed to blast overpressure, and blast injury appears only as one research theme in passing.
+- 2022 | Microbial diversity in a military impacted lagoon (Vieques, Puerto Rico) and description of "Candidatus Biekeibacterium resiliens" gen. nov., sp. nov. comprising a new bacterial family. | https://doi.org/10.1016/j.syapm.2021.126288
+  Reason: The study examines microbial communities in lagoon sediment polluted by military explosives and heavy metals, with no human exposure, occupational population, or blast-overpressure health outcome, so it fails the population and outcome criteria.
+- 2018 | Patterns of civilian and child deaths due to war-related violence in Syria: a comparative analysis from the Violation Documentation Center dataset, 2011-16. | https://doi.org/10.1016/s2214-109x(17)30469-2
+  Reason: The study is a conflict death-count analysis of violent deaths in Syria by weapon type and demographics, not a study of blast overpressure exposure or blast-related health outcomes in occupational or civilian explosion victims with measured injury or biomarker outcomes.
+- 2012 | Rearranged anaplastic lymphoma kinase (ALK) gene in adult-onset papillary thyroid cancer amongst atomic bomb survivors. | https://doi.org/10.1089/thy.2011.0511
+  Reason: The study examines atomic bomb survivors with papillary thyroid cancer and ALK gene rearrangements in relation to radiation dose, which is ionizing radiation from a nuclear detonation rather than blast overpressure, and it measures no blast overpressure exposure or blast-related outcome.
+- 2020 | An Open-Globe Porcine Injury Platform for Assessing Therapeutics and Characterizing Biological Effects. | https://doi.org/10.1002/cptx.98
+  Reason: The study is an open-globe injury model in enucleated porcine eyes induced by a high-speed solenoid device, which mimics explosive injury mechanically but does not involve blast overpressure exposure of people or a blast overpressure measurement, so it fails the exposure criterion.
+- 2023 | Targeted muscle reinnervation in upper extremity amputation in military hand surgery: A systematic review. | https://doi.org/10.1016/j.hansur.2023.07.006
+  Reason: The review concerns surgical targeted muscle reinnervation for upper-extremity amputation and prosthetic control, not blast overpressure exposure or blast-related health outcomes; blast injury is mentioned only as background motivation.
+- 2010 | Evidence of children's vulnerability to radiation in the context of radiological/nuclear events and considerations for emergency response. | https://doi.org/10.1093/rpd/ncq272
+  Reason: The study concerns ionizing radiation (radiological/nuclear events, Chernobyl, atomic bombings) rather than blast overpressure from explosions, so it fails the exposure criterion.
+- 2017 | Introduction: Hibakusha’s hope to ban the bomb | https://doi.org/10.18356/ed540438-en
+  Reason: The abstract is a historical introduction on WWII death tolls and nuclear bombing survivors (hibakusha) and does not study blast overpressure exposure or any health outcome measured as a study result; it is commentary rather than a primary study or review of blast effects.
+- 2016 | Polyvinyl alcohol nanofiber formulation of the designer antimicrobial peptide APO sterilizes Acinetobacter baumannii-infected skin wounds in mice. | https://doi.org/10.1007/s00726-015-2080-4
+  Reason: The study is a mouse skin-wound antimicrobial dressing study of an antimicrobial peptide against Acinetobacter baumannii; it does not concern blast overpressure exposure or protection from it, and blast is mentioned only as a potential future application.
 
 ## Held this run (all)
 
+- 2025 | Management of penetrating abdominal trauma | https://doi.org/10.21203/rs.3.rs-6719526/v1
+  Reason: The abstract covers penetrating abdominal trauma with 26% blast injuries among mixed causes, but it does not establish whether blast injuries were overpressure from explosions in an occupational or civilian explosion setting, nor report blast-specific outcomes separately.
 - 2025 | Injury modelling of bioengineered human skeletal neuromuscular tissue: toxins, chemical agents, and primary blast exposure | https://doi.org/10.26174/thesis.lboro.30752765
-  Reason: The title indicates a bioengineered human skeletal neuromuscular tissue model with primary blast exposure, which would be preclinical, but the abstract is only a placeholder ("Article description") so it cannot be confirmed that the study tests blast overpressure with an in-scope biological or injury outcome.
-- 2024 | Symptomatic Recovery from Concussion in Military Service Members with and Without Associated Bodily Injuries. | https://doi.org/10.1089/neur.2024.0041
-  Reason: The abstract describes military service members with mTBI and co-occurring bodily injuries, but it does not state whether the mTBI or injuries were caused by blast overpressure, so blast exposure cannot be established from the title and abstract.
-- 2021 | Blast Injury to the Hand: Assessing the Injury Pattern and Functional Outcome of the Thumb. | https://doi.org/10.1097/gox.0000000000003767
-  Reason: The abstract describes a retrospective chart review of hand blast injuries (likely including military or occupational patients, but the setting and whether these were blast overpressure versus explosive fragment injuries are not established), so eligibility cannot be confirmed from the title and abstract.
-- 2019 | Brain mechanics at loading rates relevant to blast | https://doi.org/10.25560/75554
-  Reason: The abstract (truncated) discusses computational models of brain mechanics at blast-relevant strain rates, which would be preclinical, but it does not state whether the study concerns blast overpressure exposure in an occupational population or what the protective or injury outcome is, so eligibility cannot be established from the title and abstract.
-- 2019 | The generation and function of microvesicles in blast injury | https://doi.org/10.25560/89549
-  Reason: The abstract concerns combat casualties with blast injury and lower limb arterial injury outcomes, but it is truncated and does not state whether the study measures blast overpressure exposure itself or uses blast mechanism of injury as a proxy, and the outcomes (thrombosis, microvesicles) are not clearly tied to overpressure within the visible text.
-- 2016 | Impact of primary blast lung injury during combat operations in Afghanistan. | https://doi.org/10.1136/jramc-2015-000481
-  Reason: The abstract is a truncated letter to the editor referring to a prior QIP on primary blast lung injury in Afghanistan combat, but it does not itself state the data, design, or outcomes, so eligibility cannot be fully established from the title and abstract.
+  Reason: The title indicates an in-vitro bioengineered tissue model exposed to primary blast among other agents, but the abstract is only a placeholder ("Article description") so the blast overpressure exposure, setting, and outcomes cannot be confirmed from the title and abstract.
+- 2024 | Experimental and numerical study on the effectiveness of the barrier protecting explosive against electric initiation systems | https://doi.org/10.12913/22998624/194205
+  Reason: 
+- 2023 | Gaza: "Unprecedented" bombing of hospital leaves hundreds dead and injured. | https://doi.org/10.1136/bmj.p2423
+  Reason: The title describes a bombing of a hospital in Gaza with casualties, which suggests a civilian explosive-weapon event, but there is no abstract and the title alone does not establish blast overpressure exposure or an in-scope health outcome, and it reads like a news item that may not qualify. (no abstract found)
+- 2023 | Research focus: the Centre for Paediatric Blast Injury Studies. | https://doi.org/10.1016/s0140-6736(23)01114-5
+  Reason: The title names a centre for paediatric blast injury studies, but with no abstract the title alone does not establish blast overpressure exposure in an occupational, civilian, or preclinical setting or an in-scope outcome, so eligibility cannot be determined. (no abstract found)
+- 2021 | Lessons learnt in ethical publishing from mass casualty events: the Manchester bombing experience. | https://doi.org/10.1136/emermed-2021-211661
+  Reason: Title concerns ethical publishing lessons from the Manchester bombing, which is a civilian terrorist explosion, but it is unclear whether the piece reports blast overpressure exposure or health outcomes or is only commentary on publication ethics, and no abstract is available to decide. (no abstract found)
+- 2019 | Dispatches from the editor: blast injury is everyone's problem. | https://doi.org/10.1136/jramc-2018-001081
+  Reason: The title and truncated abstract are an editorial-style dispatch on blast injury with no visible data, so eligibility as a review or primary study cannot be established from the title and abstract alone.
+- 2018 | Accurately identifying blast injuries in civilian burn practice. | https://doi.org/10.1016/j.burns.2018.01.005
+  Reason: The title concerns identifying blast injuries in civilian burn practice, which suggests civilian blast-injury patients, but with no abstract the exposure (blast overpressure versus other burn mechanisms) and outcome cannot be confirmed from the title and abstract. (no abstract found)
+- 2019 | Environmental toxicology of blast exposures: injury metrics, modelling, methods and standards. | https://doi.org/10.1136/jramc-2018-000963
+  Reason: The title and truncated abstract describe a review of blast exposure injury metrics and modelling in NATO operations, but the abstract is cut off before stating the scope, so eligibility and outcomes cannot be fully confirmed.
+- 2018 | Experimental Study of Blast Wave Mitigation in Open Cell Foams | https://doi.org/10.1016/j.matpr.2018.10.060
+  Reason: Title concerns blast wave mitigation in open cell foams, but without an abstract it is unclear whether the work concerns protecting people from blast overpressure (for example helmet or body armor material) or only structural or materials engineering with no stated human link, so eligibility cannot be established. (no abstract found)
+- 2015 | Injury profile caused by anti-personnel improvised explosive devices | https://doi.org/10.1016/j.jamcollsurg.2015.08.281
+  Reason: The title describes anti-personnel IED injuries, which establishes an explosive blast exposure and injury outcome, but the abstract text provided is only the author line, so the study design, setting, and tagged outcomes cannot be confirmed from the abstract.
+- 2015 | Parotid injury due to penetrating and blast injury. | https://doi.org/10.1007/s00405-015-3497-9
+  Reason: No abstract is available, and the title mentions blast injury to the parotid gland but does not establish whether the blast was occupational, civilian, or preclinical, so eligibility cannot be confirmed. (no abstract found)
 - 2014 | IMPACT OF PRIMARY BLAST LUNG INJURY DURING COMBAT OPERATIONS IN AFGHANISTAN | https://doi.org/10.1097/01.ccm.0000458552.78740.2d
-  Reason: The title is only a number ("1055") and the abstract text is just an author list with no study content, so the title and abstract cannot establish blast overpressure exposure, population, or outcome.
-- 2009 | Mechanism of Primary Blast Injury: Insight from Microexplosive Generated Shock Wave-Induced Brain Injury Animal Model and Engineering Experiments 939 | https://doi.org/10.1227/01.neu.0000358710.57067.81
-  Reason: The title suggests primary blast injury mechanisms, but no abstract text is provided, so the blast overpressure exposure, the occupational or preclinical setting, and the outcome cannot be verified from the title and abstract.
-- 2008 | Otologic and audiologic lesions due to blast injury. | https://doi.org/10.1515/jbcpp.2008.19.3-4.185
-  Reason: The abstract describes 73 patients injured by an explosion with ear and hearing outcomes, but it does not state whether they were occupationally exposed (military, civilian occupational, or law enforcement) or whether the explosion was a blast overpressure event, so occupational eligibility cannot be established.
+  Reason: The title is only an abstract number ("1055") and the abstract contains only author names with no study content, so blast exposure, population, and outcome cannot be established.
+- 2012 | Application of negative-pressure wound therapy in improvised explosive device-related pelviperineal injuries. | https://doi.org/10.1097/ta.0b013e3182751bad
+  Reason: The title describes IED-related pelviperineal injuries treated with negative-pressure wound therapy, which suggests blast injury in military patients, but the abstract text is only author affiliations and does not state the exposure, design, or outcomes, so eligibility cannot be confirmed from the title and abstract.
+- 2012 | Secondary amputations of blast-induced limb injuries: what's happened in the first hours? | https://doi.org/10.1097/bot.0b013e31823e25f0
+  Reason: The title indicates blast-induced limb injuries with secondary amputations in a likely military setting, but the abstract provided contains only affiliation text, so the exposure definition and study design cannot be confirmed from the title and abstract.
+- 2012 | Virtual reality paced serial assessment test for neuropsychological assessment of a military cohort. | https://doi.org/10.3233/978-1-61499-022-2-331
+  Reason: The abstract describes a military cohort and blast-related brain injury as motivation for a VR neuropsychological test validation, but it does not state that participants had blast overpressure exposure or that blast-related TBI was measured in the study sample.
+- 2010 | Lethal detonation: responding to scenes involving blast injuries. | https://doi.org/10.1016/s0197-2510(10)70209-6
+  Reason: The record is a DOI string from a CrossRef deleted-DOI listing with no abstract, so the title does not establish blast overpressure exposure, an occupational or civilian setting, or any in-scope outcome. (no abstract found)
+- 2010 | Blast injuries from bombings: what craniofacial and maxillofacial surgeons need to know. | https://doi.org/10.1097/scs.0b013e3181e17b79
+  Reason: The title indicates blast injuries from bombings, but the abstract provided contains only author names and no substantive content, so the exposure and outcome cannot be confirmed from the title and abstract.
 

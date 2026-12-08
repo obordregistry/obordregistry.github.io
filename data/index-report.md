@@ -1,1725 +1,2559 @@
 # OBORD indexing report
 
-Run 2026-12-08T00:08:49.224Z. Window: works published from 2000-01-01.
+Run 2026-12-08T01:02:54.832Z. Window: works published from 2000-01-01.
 
 ## Totals
 
-- Europe PMC: 3357 returned
-- Crossref: 8000 returned
-- OpenAlex: 6000 returned
-- Unique after merging sources: 12969
+- Europe PMC: 6042 returned
+- Crossref: 11000 returned
+- OpenAlex: 8000 returned
+- Unique after merging sources: 19186
 - Already in the registry: 17
-- Already in the screening queue: 1927
-- Set aside as off topic: 9325
-- Added to the queue this run: 1700 (human 1176, preclinical 440, unclassified 84)
-- Pending screening in total: 1702
+- Already in the screening queue: 3664
+- Set aside as off topic: 12975
+- Added to the queue this run: 2530 (human 2190, preclinical 178, unclassified 162)
+- Pending screening in total: 2534
 
 ## Added this run, human studies
 
-- 2026 | Linking Research Outputs to Support Transparency and Reproducibility in Preclinical Traumatic Brain Injury Studies: A Live Implementation Experience. | Journal of neurotrauma | https://doi.org/10.1177/08977151261503140 | Europe PMC
-- 2026 | Postoperative Infections in Titanium Mesh Cranioplasty After Penetrating Brain Injury in a Conflict-Affected Setting: A Single-Institution Experience from Yemen. | World neurosurgery | https://doi.org/10.1016/j.wneu.2026.125527 | Europe PMC
-- 2026 | Injury Characteristics and Medical Resource Usage Following a Mass Casualty Incident Resulting from a Ballistic Missile Strike on a Civilian Urban Center. | Medicina (Kaunas, Lithuania) | https://doi.org/10.3390/medicina62112238 | Europe PMC
-- 2026 | Analysis of the composition of the lymphoid infiltrate in mine-blast wounds treated using various surgical methods | Morphologia | https://doi.org/10.26641/1997-9665.2026.3.209-218 | OpenAlex
-- 2026 | Chronic Traumatic Encephalopathy Neuropathologic Change in Military Veterans. | Military medicine | https://doi.org/10.1093/milmed/usaf553 | Europe PMC
-- 2026 | Blast brain injuries | Oxford University Press eBooks | https://doi.org/10.1093/med/9780192899507.003.0043 | OpenAlex
-- 2026 | NUMERICAL AND EXPERIMENTAL ANALYSIS OF BLAST PRESSURE RESPONSE USING A BLAST TEST DEVICE | International Symposium on Ballistics (ISB) | https://doi.org/10.12783/ballistics26/37654 | OpenAlex
-- 2026 | Conflict-related globe rupture requiring eye removal: a six-year experience from Somalia. | International ophthalmology | https://doi.org/10.1007/s10792-026-04316-z | Europe PMC
-- 2026 | Discovering the role of carbenoxolone in preventing the second stage of traumatic brain injury using laser-induced shockwave | Optical Trapping and Optical Micromanipulation | https://doi.org/10.1117/12.3119126 | OpenAlex
-- 2026 | Emerging Patterns of Mental Health Comorbidities Among Those With Blast or Blunt Mechanism TBI: Leveraging Total Brain Diagnostics Data. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000001214 | Europe PMC
-- 2026 | Anorectal and Perineal Trauma | StatPearls Publishing, Treasure Island (FL) | Europe PMC
-- 2026 | CLINICO-PATHOPHYSIOLOGICAL FEATURES OF CONTEMPORARY COMBAT-RELATED TRAUMATIC BRAIN INJURY IN THE LONG-TERM PERIOD | Ulyanovsk Medico-biological Journal | https://doi.org/10.34014/2227-1848-2026-3-6-20 | OpenAlex
-- 2026 | Plastic and reconstructive surgery management of civilians and military injuries during the 2023-2024 Middle East conflict. | Injury | https://doi.org/10.1016/j.injury.2026.113720 | Europe PMC
-- 2026 | THE ROLE AND PLACE OF NPWT IN THE MULTIDISCIPLINARY SURGICAL MANAGEMENT OF GUNSHOT AND BLAST LIMB INJURIES | Ukrainian Scientific Medical Youth Journal | https://doi.org/10.32345/usmyj.3(164).2026.154-162 | OpenAlex
-- 2026 | PATHOPHYSIOLOGICAL MECHANISMS OF COMBAT INJURIES OF THE LOWER EXTREMITIES AND THEIR IMPACT ON THE CHOICE OF SURGICAL TACTICS | Ukrainian Scientific Medical Youth Journal | https://doi.org/10.32345/usmyj.3(164).2026.119-127 | OpenAlex
-- 2026 | Anatomical Site-Specific Microbiological Divergence in Combat-Related Injuries During the Ukraine Conflict: A Comparative Analysis of Head, Torso, and Extremity Wounds. | Military medicine | https://doi.org/10.1093/milmed/usag420 | Europe PMC
-- 2026 | Resuscitative endovascular balloon occlusion of the aorta in combat and austere environments. | World journal of critical care medicine | https://doi.org/10.5492/wjccm.123705 | Europe PMC
-- 2026 | Traumatic Cataract | StatPearls Publishing, Treasure Island (FL) | Europe PMC
-- 2026 | Mine-Blast Injury with Partial Avulsion of the Upper Extremity. Surgical Treatment at a Military Field Hospital in the Special Military Operation Zone | Innovative medicine of Kuban | https://doi.org/10.35401/2541-9897-2026-11-3-120-126 | OpenAlex
-- 2026 | Proteoform-resolved neoGFAP ™ as a diagnostic and prognostic biomarker across the TBI–MCI–AD continuum in Veterans | medRxiv | https://doi.org/10.64898/2026.09.01.26361845 | Europe PMC | preprint
-- 2026 | Explosive Weapons Trauma Care Collective (EXTRACCT) Blast Injury Clinical Practice Guideline: Traumatic Brain Injury From Blast and Penetrating Mechanisms in Settings With Variable Resource Availability. | World journal of surgery | https://doi.org/10.1002/wjs.70522 | Europe PMC, OpenAlex
-- 2026 | Pattern of blast injuries. A Systematic Review: Part 1-Improvised, multiple and unspecified explosive devices. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03261-x | Europe PMC
-- 2026 | Firecracker-related ocular injuries during the Diwali festival: A multicentric prospective study from Central and Western India. | Indian journal of ophthalmology | https://doi.org/10.4103/ijo.ijo_2784_25 | Europe PMC
-- 2026 | Limb Salvage After Grenade-Related Brachial Artery Injury: A Case Report. | Military medicine | https://doi.org/10.1093/milmed/usag380 | Europe PMC
-- 2026 | CT diagnostics and features of pulmonary embolism development in chest mine-blast wounds | Journal of radiology and nuclear medicine | https://doi.org/10.20862/0042-4676-2026-107-2-98-107 | OpenAlex
-- 2026 | Blast Injuries in Civilian and Military Settings: A Comprehensive Review of Mechanisms, Pathophysiology, Clinical Evaluation, and Management Strategies | Zenodo (CERN European Organization for Nuclear Research) | https://doi.org/10.5281/zenodo.21832908 | OpenAlex
-- 2026 | Immediate Rehabilitation of Critical-Size Gunshot- and Mine Blast-Related Maxillary Defects Using Cortically Anchored Single-Piece Implants: Two Case Reports. | Reports (MDPI) | https://doi.org/10.3390/reports9030257 | Europe PMC
-- 2026 | A shock-induced damage progression analysis on myelin sheath using molecular simulations. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2026.107578 | Europe PMC
-- 2026 | Treatment and Rehabilitation Services for Traumatic Brain Injury in the Military | Springer Publishing Company eBooks | https://doi.org/10.1891/9780826177612.0066 | OpenAlex
-- 2026 | The auditory-vestibular consequences of traumatic brain injury | Nottingham ePrints (University of Nottingham) | OpenAlex
-- 2026 | On the use of intermediate bulk containers as a rapidly deployable blast wall | International Journal of Protective Structures | https://doi.org/10.1177/20414196261471181 | OpenAlex
-- 2026 | Long-term impact of combat-related traumatic injury on heart rate variability: findings from the ADVANCE study. | BMJ military health | https://doi.org/10.1136/military-2024-002895 | Europe PMC
-- 2026 | Persistent neuropathic pain symptoms after FPV drone-related thoracic blast injury without rib fractures: a pilot observational study from the Ukraine War. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03265-7 | Europe PMC
-- 2026 | EVIDENCE-BASED APPROACHES IN PHYSICAL THERAPY FOR MILITARY PERSONNEL WITH MILD BLAST-INDUCED TRAUMATIC BRAIN INJURY | Clinical and Preventive Medicine | https://doi.org/10.31612/2616-4868.4.2026.19 | OpenAlex
-- 2026 | Infection prevention and control in a wartime ICU: a retrospective analysis of 305 combatant cases from a Ukrainian civilian rear hospital. | BMC infectious diseases | https://doi.org/10.1186/s12879-026-13985-1 | Europe PMC
-- 2026 | Troponin release and mechanism-dependent myocardial injury in a lightning-induced mass casualty incident. | Communications medicine | https://doi.org/10.1038/s43856-026-01739-8 | Europe PMC
-- 2026 | Numerical Study of Human Torso Mechanical Response and Injury Assessment Under Blast Loading with Bulletproof Protection. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-026-04253-z | Europe PMC
-- 2026 | Surgical treatment and rehabilitation of a patient with severe mine-blast facial injury | Medicine Today and Tomorrow | https://doi.org/10.35339/msz.2026.95.2.ggs | OpenAlex
-- 2026 | Post-traumatic cervical dystonia treated with botulinum toxin type A injections to the cranial and cervical muscles. | BMJ case reports | https://doi.org/10.1136/bcr-2025-271586 | Europe PMC
-- 2026 | Ocular Injuries among the Civilian Palestinian Population during the war on Gaza, March–September 2025: A Hospital-Based Observational Study | Research Square | https://doi.org/10.21203/rs.3.rs-10021771/v1 | Europe PMC | preprint
-- 2026 | NUANCES OF ARTERIAL RECONSTRUCTION IN BLAST INJURIES: IMPLEMENTING THE LIMB SALVAGE TRIAD IN A FIELD HOSPITAL OF A SPECIAL MILITARY OPERATION ZONE | Bulletin of the Medical Institute of Continuing Education | https://doi.org/10.36107/2782-1714_2026-6-2-25-32 | OpenAlex
-- 2026 | Pattern of blast injuries. A systematic review: Part 2 - Landmines, unexploded ordnance and terrorism. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03241-1 | Europe PMC
-- 2026 | Forward-deployed Damage Control Neurosurgery and Neurocritical Care in Blast-induced Traumatic Brain Injury: Clinical Outcomes from Operation Yutthabodin, 2025 | Asian Journal of Neurosurgery | https://doi.org/10.1055/s-0046-1824356 | OpenAlex
-- 2026 | Suspected venous oxygen embolism following hydrogen peroxide wound irrigation causing intraoperative asystole. | BMJ case reports | https://doi.org/10.1136/bcr-2025-271477 | Europe PMC
-- 2026 | Blast-induced traumatic brain injury: clinical characteristics and therapeutic potential of Neuromidin® | Ukrainian Neurological Journal | https://doi.org/10.30978/unj2026-2-30 | OpenAlex
-- 2026 | Prehospital management of impending airway obstruction in combat trauma: a registry study. | BMJ military health | https://doi.org/10.1136/military-2025-003231 | Europe PMC
-- 2026 | FORENSIC-MEDICAL ASPECTS OF THE MODERN BLAST TRAUMA | Sudovo-medična ekspertiza | https://doi.org/10.24061/2707-8728.1.2026.4 | OpenAlex
-- 2026 | Soft tissue reconstruction of the foot after mine-explosion injury: a case report. | Case reports in plastic surgery & hand surgery | https://doi.org/10.1080/23320885.2026.2665055 | Europe PMC
-- 2026 | Cognitive scars of war: a natural experiment on student learning during the 2025 Iran–Israel conflict | Research Square | https://doi.org/10.21203/rs.3.rs-9431139/v1 | Europe PMC | preprint
-- 2026 | Management and Outcomes of Firework-Related Hand Blast Injuries: A Case Series on Surgical Decision-Making, Functional Preservation, and Psychosocial Recovery. | Cureus | https://doi.org/10.7759/cureus.108588 | Europe PMC
-- 2026 | Vertical Heterophoria and Vestibular Symptoms in Military Personnel with Chronic mTBI. | Military medicine | https://doi.org/10.1093/milmed/usaf534 | Europe PMC
-- 2026 | Neuroglial Response to High-Amplitude, Short-Duration Pressure Transients in Monoculture. | Cell biochemistry and function | https://doi.org/10.1002/cbf.70231 | Europe PMC
-- 2026 | Epidemiology of Deaths and Injuries in Special Operations Forces: A Systematic Review. | Military medicine | https://doi.org/10.1093/milmed/usaf495 | Europe PMC, OpenAlex
-- 2026 | Trauma care in conflict areas: A retrospective descriptive analysis of orthopedic injuries and management during recent conflict events. | Medicine | https://doi.org/10.1097/md.0000000000048942 | Europe PMC
-- 2026 | Clinical epidemiology, microbiology, and care of war-related wounds in Ukraine. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000005047 | Europe PMC
-- 2026 | Blast injury of the hand in a pediatric patient with open fracture: A case report | Jurnal kedokteran dan kesehatan Indonesia | https://doi.org/10.20885/jkki.vol17.iss1.art15 | OpenAlex
-- 2026 | Beyond Blast Injury: Occupational Hygiene, Safety, and Toxicology Considerations for Mixed-Metal and Energetic-Chemical Exposures to Explosive Ordnance Disposal Personnel. | Toxics | https://doi.org/10.3390/toxics14050379 | Europe PMC
-- 2026 | Safety and Feasibility of Early Aquatic Physical Therapy for Military Survivors of Gunshot Wounds and Blast Injuries: A Case Series. | Archives of rehabilitation research and clinical translation | https://doi.org/10.1016/j.arrct.2026.100626 | Europe PMC
-- 2026 | Military Patient Blood Management as a Critical Factor in Combat-Related Septic Reconstructive Surgery: A Case Report. | Military medicine | https://doi.org/10.1093/milmed/usag153 | Europe PMC
-- 2026 | Delayed Compartment Syndrome Following Pediatric Firework Blast Injury of the Hand: A Case Report | Lithuanian University of Health Sciences | OpenAlex
-- 2026 | Making Decisions in Context in Post-9/11 Veterans with Comorbid Chronic Blast Mild Traumatic Brain Injury and Posttraumatic Stress Disorder. | Military medicine | https://doi.org/10.1093/milmed/usag120 | Europe PMC
-- 2026 | Tau-Mediated Cytoskeletal Stabilization Modulates Cell Mechanics and Vulnerability to Mechanical Strain | bioRxiv | https://doi.org/10.64898/2026.04.10.717705 | Europe PMC | preprint
-- 2026 | Functional Limb Salvage After Landmine-Induced Hindfoot Injury Using a Composite Calcaneus-Achilles Allograft: A Case Report. | JBJS case connector | https://doi.org/10.2106/jbjs.cc.26.00048 | Europe PMC
-- 2026 | Characteristics and surgical outcomes of combat blast-related full-thickness traumatic macular holes: insights from war eye trauma in Ukraine. | International journal of retina and vitreous | https://doi.org/10.1186/s40942-026-00816-3 | Europe PMC, OpenAlex
-- 2026 | Traumatic optic neuropathy in blast-mine injury: features of shear deformation pathogenesis and a clinical case of visual function recovery in a child | Archive of Ophthalmology and Maxillofacial Surgery of Ukraine | https://doi.org/10.22141/aomfs.3.1.2026.49 | OpenAlex
+- 2026 | Assessment of Blast Overpressure and Human-Injury Hazard Distances Considering Ground Reflection at Vertiports for Aerial Explosions of Hydrogen-Fueled UAM Aircraft | Journal of Aerospace System Engineering | https://doi.org/10.20910/jase.2026.20.10.63 | OpenAlex
+- 2026 | Craniofacial War-Related Injuries in Ukraine-Treatment Strategies and Preliminary Results: A Retrospective Cohort Study. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000013590 | Europe PMC
+- 2026 | Bone-preserving Granulation on Exposed Calvaria Using Combined Low-temperature Plasma and Negative-pressure Wound Therapy. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000008299 | Europe PMC
+- 2026 | What Is a Blast? How to Design a Representative Pre-Clinical Model. | Journal of neurotrauma | https://doi.org/10.1177/08977151261509934 | Europe PMC, OpenAlex
+- 2026 | Explosive Weapons Trauma Care Collective (EXTRACCT) Blast Injury Clinical Practice Guideline: Abdominal Blast Injuries. | World journal of surgery | https://doi.org/10.1002/wjs.70669 | Europe PMC, OpenAlex
+- 2026 | Numerical Investigation of Pressure Wave Propagation in Indoor-Launch Systems with Recoil Compensation and Its Impact on Shooter Safety | Research Square | https://doi.org/10.21203/rs.3.rs-11475458/v1 | Europe PMC | preprint
+- 2026 | bTBI — Blast Traumatic Brain Injury in Blast-Exposed Service Members | OSF Preprints (OSF Preprints) | https://doi.org/10.17605/osf.io/hjcse | OpenAlex | preprint
+- 2026 | A Methodology for Calculating Casualties from Nuclear Explosions. | Health physics | https://doi.org/10.1097/hp.0000000000002184 | Europe PMC
+- 2026 | Treatment of Burns, as Well as Blast Injuries, in Their 'Own Liquid Medium'-33 Years of Experience of Surgeon V.A. Menzul: Proposed Mechanisms and Current Data. | Biomedicines | https://doi.org/10.3390/biomedicines14112527 | Europe PMC
+- 2026 | Safety in Ringhole Blasting Operations | CRC Press eBooks | https://doi.org/10.1201/9781003785132-8 | OpenAlex
+- 2026 | Neglected Open-Globe Injury and Limb Amputation Following a Blast Explosion in a Pediatric Polytrauma Patient: An Observational Analytic Case Study on Delayed Ophthalmic Intervention, Ocular Trauma Score Dynamics, and Health System Barriers in Remote Eastern Indonesia | Bioscientia Medicina Journal of Biomedicine and Translational Research | https://doi.org/10.37275/bsm.v10i11.1676 | OpenAlex
+- 2026 | From Shrapnel to Stability: A Reverse Perforator Flap for Definitive Elbow Coverage Seven Decades Post-Trauma. A Case Report. | Military medicine | https://doi.org/10.1093/milmed/usag013 | Europe PMC
+- 2027 | Vascular and Extremity Injuries in Disasters. | The Surgical clinics of North America | https://doi.org/10.1016/j.suc.2026.09.003 | Europe PMC
+- 2026 | Cross-Leg Sural Flap for Limb Salvage After Ballistic Femoral Trauma: Case Report | PLASTIC RECONSTRUCTIVE & REGENERATIVE SURGERY | OpenAlex
+- 2026 | A transtibial amputation following femoral artery injury: application of military trauma protocols in civilian care – a case report | International Surgery Journal | https://doi.org/10.18203/2349-2902.isj20263861 | OpenAlex
+- 2026 | bTBI — Blast Traumatic Brain Injury in Blast-Exposed Service Members | Zenodo (CERN European Organization for Nuclear Research) | https://doi.org/10.5281/zenodo.23659676 | OpenAlex
+- 2026 | Surgery under fire: war injuries and the consequences of delayed care in Ethiopia's Tigray region. | Conflict and health | https://doi.org/10.1186/s13031-026-00853-7 | Europe PMC, OpenAlex
+- 2026 | Long-Term Survival of a Maxillary Subperiosteal Implant After Blast Injury: A 17-Year Follow-Up Case Report | Journal of Maxillofacial and Oral Surgery | https://doi.org/10.1007/s12663-026-03308-x | OpenAlex
+- 2026 | Outright Rejection 1(p38) toward the First Genetic Code UUU 2(p3492), 3(ep1116), 4(p295), 5(p667), 6(p212), 7(p213), 8(p610) Discovered* by the Matthaei-Nirenberg Polyuridylic Acid Experiment 9 (p187), 10(p1598) in 1961 An effort to dismantle a biological nucleic bomb presented during the “Cold War” | American Journal of Biomedical Science & Research | https://doi.org/10.34297/ajbsr.2026.32.004175 | OpenAlex
+- 2026 | Incorporating Realism: Damage Zone-Based Population Sorting for Nuclear Detonation Modeling. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2026.10462 | Europe PMC
+- 2026 | Effects of Media Coverage After 9/11 on Direct OKC Bombing Survivors’ Long-term Biological Stress Markers and Mental Health Measures | Preprints.org | https://doi.org/10.20944/preprints202610.1089.v1 | Europe PMC | preprint
+- 2026 | Curating Military Victimhood: Humanitarian Counterinsurgency, Lawfare, and Accountability in Colombia | The Journal of Latin American and Caribbean Anthropology | https://doi.org/10.1111/jlca.70066 | OpenAlex
+- 2026 | Direct and Indirect Associations Between War-Related Nightmares, Anxiety-Depression Symptoms, and Somatization in a Sample of Displaced Lebanese Adults During the 2024-2025 Lebanese War: A Cross-Sectional Study. | Health science reports | https://doi.org/10.1002/hsr2.73350 | Europe PMC
+- 2026 | Methodological considerations on the estimation of non-initial radiation effects among Hiroshima atomic bomb survivors: a commentary on Ohtaki et al. (2025). | Journal of radiation research | https://doi.org/10.1093/jrr/rrag052 | Europe PMC
+- 2026 | National identity as both cure and curse: The effects of three facets of national identification on post-traumatic stress (PTS) symptoms in wartime Ukraine. | The British journal of social psychology | https://doi.org/10.1111/bjso.70119 | Europe PMC
+- 2026 | Depressive and PTSD Symptoms, Blast Exposure, Age, and Effort as Predictors of Cognitive Function in Active-Duty Military Personnel | Archives of Clinical Neuropsychology | https://doi.org/10.1093/arclin/acag065.363 | OpenAlex
+- 2026 | The burden of blast injuries on a level i trauma center: a comparative analysis of blast versus blunt trauma. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03356-5 | Europe PMC, OpenAlex
+- 2026 | Epidemiological and Laryngoscopic Characteristics of Head and Neck Burns Requiring Airway Evaluation: A Single-Center Retrospective Cohort. | Medicina (Kaunas, Lithuania) | https://doi.org/10.3390/medicina62101837 | Europe PMC
+- 2026 | Medical evaluation of pelvic anatomy coverage provided by the UK armed forces pelvic protection system. | BMJ military health | https://doi.org/10.1136/military-2025-003002 | Europe PMC, OpenAlex
+- 2026 | Laughing at the front line: satire and absurdism as trauma-coping strategy in Aleksandar Zograf's Bulletins from Serbia | Research Square | https://doi.org/10.21203/rs.3.rs-10613385/v1 | Europe PMC | preprint
+- 2026 | Consequences, challenges and future solutions in combat lower limb trauma | Warwick Research Archive Portal (University of Warwick) | https://doi.org/10.82444/warw.33831991 | OpenAlex
+- 2026 | Health hazards associated with LNG tank truck transportation accidents in China: a text-mining analysis of accident reports and risk-management implications. | Frontiers in public health | https://doi.org/10.3389/fpubh.2026.1952556 | Europe PMC
+- 2026 | Clinical Characteristics and Psychosocial Factors Associated with Explosion-Related Burns and Inhalation Injuries Due to Butane Abuse Among Adolescents: A Retrospective Study of 62 Cases | Research Square | https://doi.org/10.21203/rs.3.rs-10752651/v1 | Europe PMC | preprint
+- 2026 | The Bari Bombing and the Birth of Chemotherapy. | Military medicine | https://doi.org/10.1093/milmed/usaf568 | Europe PMC
+- 2026 | "I don't sleep until dawn": Nighttime trauma, sensory haunting, and the fragmented psyche after bombing. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0002281 | Europe PMC
+- 2026 | Airway management using submental intubation in a patient with multiregional facial fractures from a blast injury: a case report. | Journal of dental anesthesia and pain medicine | https://doi.org/10.17245/jdapm.2026.26.082 | Europe PMC, OpenAlex
+- 2026 | What are the primary mechanisms of injury in blast injuries, and how do they affect patient management? | Zenodo (CERN European Organization for Nuclear Research) | https://doi.org/10.5281/zenodo.21924248 | OpenAlex
+- 2026 | Predicting Interoperability: A Retrospective Comparison of Combat Casualty Care Delivered to French and U.S. Casualties During Recent Conflicts. | Military medicine | https://doi.org/10.1093/milmed/usag062 | Europe PMC, OpenAlex
+- 2026 | Emergency Care Needs in an Asymmetric Conflict: A Facility-Based Cohort Study From Israel on October 7, 2023. | World journal of surgery | https://doi.org/10.1002/wjs.70516 | Europe PMC
+- 2026 | Blast injuries in Sweden | British journal of surgery | https://doi.org/10.1093/bjs/znag093.070 | OpenAlex
+- 2026 | The enhanced rehabilitation programme for significant musculoskeletal injuries from the manchester arena bombing - A process evaluation study investigating patients' and physiotherapists' experiences. | Physiotherapy | https://doi.org/10.1016/j.physio.2026.102371 | Europe PMC, OpenAlex
+- 2026 | Touch DNA recovery from side curtain airbags. | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.70417 | Europe PMC
+- 2026 | Salvage of a Severe Blast-Induced Open Hand Injury with Multiple Digital Amputations and First Carpometacarpal Dislocation: A Case Report | International Journal of Science and Research (IJSR) | https://doi.org/10.21275/sr26716223345 | OpenAlex
+- 2026 | A Descriptive Study on Blast Injuries Related to Elephant-Crackers and Improvised Explosive Devices Used in Human-Elephant Conflict at a Tertiary Care Hospital in Eastern Sri Lanka | Batticaloa Medical Journal. | https://doi.org/10.4038/bmj.v20i1.113 | OpenAlex
+- 2026 | Early Enteral Nutrition and Surgical Outcomes After Repair of Penetrating Bowel Injuries: A Retrospective Cohort Study From the Yemeni Civil War. | Cureus | https://doi.org/10.7759/cureus.112467 | Europe PMC
+- 2026 | Epidemiology of civilian patients with acute conflict-related extremity injuries sustained in Syria and Iraq. | PLOS global public health | https://doi.org/10.1371/journal.pgph.0006627 | Europe PMC
+- 2026 | Reconstruction and Digital Implant‑Based Rehabilitation of Severe Maxillary and Mandibular Alveolar Defects Caused by Blast Injury: A Case Report | Research Square | https://doi.org/10.21203/rs.3.rs-10171118/v1 | Europe PMC | preprint
+- 2026 | Limb Salvage in a War Zone: Reconstruction of Extensive Radial Bone Loss Using a Nonvascularized Fibular Graft and Groin Flap. | Cureus | https://doi.org/10.7759/cureus.112208 | Europe PMC
+- 2026 | Ultrasound predictors of peripheral nerve block failure after blast injury: a prospective cohort study. | Frontiers in medicine | https://doi.org/10.3389/fmed.2026.1826698 | Europe PMC, OpenAlex
+- 2026 | Descriptive analysis of the causes and outcomes of patients admitted to intensive care unit in Gaza during June 2024: A prospective cohort study. | Medicine | https://doi.org/10.1097/md.0000000000049974 | Europe PMC
+- 2026 | Development and Implementation of a New Set of Anthropomorphic Phantoms for Dosimetry of the Japanese Atomic Bomb Survivors. | Medical research archives | https://doi.org/10.18103/mra.2026.0407 | Europe PMC
+- 2026 | Infectious complications of war-related injuries in children: Experience from the Gaza Conflict. | International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases | https://doi.org/10.1016/j.ijid.2026.108882 | Europe PMC
+- 2026 | Drone-Induced Midfacial Blast Injuries: Early Definitive Reconstruction and 5-Year Outcomes from a Single-Center Cohort. | Journal of clinical medicine | https://doi.org/10.3390/jcm15124588 | Europe PMC
+- 2026 | EMS Junctional Hemorrhage Control (Archived) | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2026 | Rising Fertilizer Prices, Soil Degradation, and Global Food Security: Extended Projections (2014–2028), Geopolitical Disruptions, And Pathways to Sustainable Agriculture | Research Square | https://doi.org/10.21203/rs.3.rs-9883233/v1 | Europe PMC | preprint
+- 2026 | Temporal trends and outcomes of mass casualty attacks targeting United States embassies. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.0543 | Europe PMC
+- 2026 | Soft Tissue Reconstruction of the Upper Limb Following Blast Injuries: A Seven-Year Institutional Experience with Local Flaps at Ghazi AlHariri Hospital for Surgical Specialties, Baghdad Medical City, Iraq | Sawa Medical Journal | https://doi.org/10.83972/smj.v2i1.44 | OpenAlex
+- 2026 | Epidemiology, Injury Patterns, and Outcomes of Blast Injuries in Sweden: A Nationwide Registry Study | Research Square | https://doi.org/10.21203/rs.3.rs-9713731/v1 | Europe PMC, OpenAlex | preprint
+- 2026 | Effects of Heavy Personal Protection Equipment on Muscle Activation and Motor Behavior During Explosive Ordnance Disposal Operations. | Human factors | https://doi.org/10.1177/00187208261453351 | Europe PMC
+- 2026 | Pattern, Etiology, and Outcomes of Isolated Blast Injuries to the Hand: a Malaysian Tertiary Center Experience | International Journal For Multidisciplinary Research | https://doi.org/10.36948/ijfmr.2026.v08i03.78971 | OpenAlex
+- 2026 | The Incidence and Risk Factors for the Development of Fractures in Military Populations: A Systematic Review. | Healthcare (Basel, Switzerland) | https://doi.org/10.3390/healthcare14101322 | Europe PMC
+- 2026 | Drone‐Induced Midfacial Blast Injuries: Early Reconstruction and 5‐Year Outcomes from a Single‐Center Cohort | Preprints.org | https://doi.org/10.20944/preprints202605.0612.v1 | Europe PMC | preprint
+- 2026 | Nurses' perspectives on compassion fatigue, burnout and moral injury in war zone hospitals. | Nursing ethics | https://doi.org/10.1177/09697330261437306 | Europe PMC, OpenAlex
+- 2026 | From Combat to Search and Rescue: The Modern Air Force Pararescue Medical Experience. | Military medicine | https://doi.org/10.1093/milmed/usaf492 | Europe PMC, OpenAlex
+- 2026 | A Rare Presentation of a Giant Pararectal Implantation Dermoid Cyst Following a Blast Injury: A Case Report. | Military medicine | https://doi.org/10.1093/milmed/usaf345 | Europe PMC
+- 2026 | When air-raid sirens howl the rate of visits of pregnant women to the obstetrical emergency room decreases: results of a 4-months wartime follow up in a tertiary medical center. | BMC pregnancy and childbirth | https://doi.org/10.1186/s12884-026-08698-x | Europe PMC
+- 2026 | Uncommon Mechanism of Mangled Lower Limb Trauma: Case Report of Salvaged Leg Post Gear Box Explosion Injury. | Clinical case reports | https://doi.org/10.1002/ccr3.72567 | Europe PMC
+- 2026 | Large Glass Intraocular Foreign Body Removal with A Simple Slipknot:A Case Report | Research Square | https://doi.org/10.21203/rs.3.rs-9352609/v1 | Europe PMC | preprint
+- 2026 | Power, Politics, and Surgical Ethics: Reconstructing Legacies of American Plastic Surgery for Atomic Bomb Survivors. | Journal of the American College of Surgeons | https://doi.org/10.1097/xcs.0000000000001979 | Europe PMC, OpenAlex
+- 2026 | War against superbugs, stopping them before they stop us: a biological warfare approach to safeguard European biosecurity. | Trauma surgery & acute care open | https://doi.org/10.1136/tsaco-2025-002169 | Europe PMC
+- 2026 | Trends in Blood Product Utilization at a Military Hospital in the Sahel (2021-2024). | Military medicine | https://doi.org/10.1093/milmed/usag146 | Europe PMC
+- 2026 | Anxiety and lifestyle behaviors among Lebanese university students during armed conflict: a cross-sectional study. | BMC public health | https://doi.org/10.1186/s12889-026-27172-z | Europe PMC
+- 2026 | Human Umbilical Cord–Derived Mesenchymal Stromal Cell Therapy Modulates Inflammation in Mine-Explosive Wounds in Humans: A Transcriptomic Study | Research Square | https://doi.org/10.21203/rs.3.rs-8701993/v1 | Europe PMC | preprint
+- 2026 | Association of total body surface area on effective surgical treatment and mortality in adult burn patients: A 5-year retrospective analysis in an Indonesian National Referral Hospital. | Turkish journal of emergency medicine | https://doi.org/10.4103/tjem.tjem_246_25 | Europe PMC
+- 2026 | Inner table skull fracture with intact outer cortex: a rare case report and literature review. | International journal of surgery case reports | https://doi.org/10.1097/rc9.0000000000000407 | Europe PMC
+- 2026 | ELECTRONIC TRAINING PROGRAM «DRAINAGE IN MINE-BLAST INJURIES» FOR STUDYING THE MODULES OF GENERAL SURGERY. | Georgian medical news | Europe PMC
+- 2026 | Traumatic paediatric chylothorax and chylopericardium following a low-energy firecracker blast successfully treated with thoracic duct embolisation. | Cardiology in the young | https://doi.org/10.1017/s1047951126112074 | Europe PMC
+- 2026 | Protest-related injuries during the Capitol Hill Autonomous Zone protest in Seattle, Washington, USA in 2020. | Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention | https://doi.org/10.1136/ip-2024-045396 | Europe PMC
+- 2026 | Electronic nicotine delivery system (ENDS) battery-related explosions and burns presenting to United States Emergency Departments, 2020-2024. | Preventive medicine | https://doi.org/10.1016/j.ypmed.2026.108563 | Europe PMC
 - 2026 | Monitoring blast wave evolution and propagation using coupled visual recording and pressure measurements. | Scientific reports | https://doi.org/10.1038/s41598-026-41174-2 | Europe PMC
-- 2026 | Functional and quality-of-life outcomes following flap surgery for anal canal stenosis caused by traumatic and non-traumatic factors: A comparative analysis. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2025.76622 | Europe PMC
-- 2026 | The Medical Impacts of Thermobaric Weapons: A Scoping Review. | Military medicine | https://doi.org/10.1093/milmed/usaf400 | Europe PMC
-- 2026 | Towards rapid prediction of TNT blast-Induced primary and secondary human injuries in urban environments | Results in Engineering | https://doi.org/10.1016/j.rineng.2026.109936 | OpenAlex
-- 2026 | Medical response framework for catastrophic burn and radiation mass casualties after a potential Ukraine nuclear event. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2026.107926 | Europe PMC
-- 2026 | ''Comparing the effectiveness of the combination of hyperbaric oxygen therapy and systemic glucocorticoids in the treatment of sensorineural hearing loss resulting from shooting noise versus blast injury''. | Hearing research | https://doi.org/10.1016/j.heares.2026.109577 | Europe PMC, OpenAlex
-- 2026 | Otologic Treatment of Hitler's Blast Injury-Following an Attempt on His Life. | The Laryngoscope | https://doi.org/10.1002/lary.70454 | Europe PMC, OpenAlex
-- 2026 | Surgical revision for transtibial stump problems following war traumatic amputations: a 2016-2020 cohort from Aleppo, Syria. | BMC surgery | https://doi.org/10.1186/s12893-026-03603-x | Europe PMC
-- 2026 | Extradural Hematoma Following Low-Order Domestic Blast Injury From a Pressure Cooker: A Case Report and Literature Review. | Cureus | https://doi.org/10.7759/cureus.103641 | Europe PMC, OpenAlex
-- 2026 | Integrated application of Raman spectroscopy in traumatic brain injury: A systematic review and clinical perspective. | Experimental neurology | https://doi.org/10.1016/j.expneurol.2026.115677 | Europe PMC, OpenAlex
-- 2026 | Making Decisions in Context in Post-9/11 Veterans with Comorbid Chronic Blast Mild Traumatic Brain Injury and Posttraumatic Stress Disorder | PsyArXiv | https://doi.org/10.31234/osf.io/8rzfk_v2 | Europe PMC | preprint
-- 2026 | Embolization of a profunda femoris artery injury following battlefield tourniquet application: A case report. | Trauma case reports | https://doi.org/10.1016/j.tcr.2026.101300 | Europe PMC
-- 2026 | Emergency Management of Blast Trauma from Refinery Explosion | Cambridge University Press eBooks | https://doi.org/10.1017/9781009279024.042 | OpenAlex
-- 2026 | Plasma Biomarkers, Brain Volume, and Cognitive Performance in Service Members and Veterans With mTBI: A LIMBIC-CENC Study. | JAMA network open | https://doi.org/10.1001/jamanetworkopen.2025.59596 | Europe PMC
-- 2025 | The vestibular outcomes in non-blast related traumatic brain injury and the role of severity, aetiology and gender: a scoping review. | Frontiers in neurology | https://doi.org/10.3389/fneur.2025.1654850 | Europe PMC
-- 2026 | Blast Injuries. | Advances and technical standards in neurosurgery | https://doi.org/10.1007/978-3-032-22008-0_13 | Europe PMC
-- 2026 | Blastotrauma: Concept and development of the blast trauma severity scale (BTSS) for explosion-related injuries. | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek/222591 | Europe PMC
-- 2026 | [Modern principles of ophthalmic surgery for combat trauma: analysis of experience from the Special Military Operation]. | Vestnik oftalmologii | https://doi.org/10.17116/oftalma2026142051110 | Europe PMC
-- 2026 | The video head impulse test in routine otorhinolaryngology practice: A scoping review. | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek/222580 | Europe PMC
-- 2026 | Risk factors associated with mortality from explosions in civilian and military populations. | Cirugia y cirujanos | https://doi.org/10.24875/ciru.25000541 | Europe PMC
-- 2026 | Reconstruction of the hip stump. | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek/214418 | Europe PMC
-- 2026 | LONG-TERM FOLLOW-UP OF A COMPLEX CASE OF FOLDABLE CAPSULAR VITREOUS BAG IMPLANTATION. | Retinal cases & brief reports | https://doi.org/10.1097/icb.0000000000001686 | Europe PMC
-- 2026 | Theoretical and Numerical Modeling of Cavitation Damage: Application to Histotripsy, Blast-Induced Traumatic Brain Injury, and Cavitation Erosion | venue not given | https://doi.org/10.7302/dspace/29799 | OpenAlex
-- 2026 | Electroencephalographic signs of increased neuronal excitability in the chronic period of blast-induced mild traumatic brain injury | Kharkiv National Medical University Repository (Kharkiv National Medical University) | OpenAlex
-- 2026 | A review of preclinical blast models for real-world relevance in traumatic brain injury research | Neurotrauma Reports | https://doi.org/10.1177/2689288x261514761 | OpenAlex
-- 2026 | Blast-Related Otologic and Facial Nerve Injuries in Gaza. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000012395 | Europe PMC
-- 2025 | External validation of the STUMBL score in a frontline military hospital: predictive performance in conflict-injured patients with thoracic trauma. | International journal of emergency medicine | https://doi.org/10.1186/s12245-025-01072-2 | Europe PMC
-- 2026 | Explosive Weapons Trauma Care Collective (EXTRACCT) Blast Injury Clinical Practice Guideline: Ocular Trauma. | World journal of surgery | https://doi.org/10.1002/wjs.70204 | Europe PMC
-- 2025 | Outcome of Allogeneic Penetrating Limbo-Keratoplasty: A Single-Center Retrospective Cohort Study. | Journal of clinical medicine | https://doi.org/10.3390/jcm14248958 | Europe PMC
-- 2025 | Injury morbidity and mortality during conflict: evidence from the 2024 war on lebanon. | Conflict and health | https://doi.org/10.1186/s13031-025-00722-9 | Europe PMC
-- 2026 | [New security threats in Europe: how prepared is German surgery for victims of war and violence?] | Chirurgie (Heidelberg, Germany) | https://doi.org/10.1007/s00104-025-02419-4 | Europe PMC
-- 2025 | Characteristics and Surgical Outcomes of Combat Blast-Related Full-Thickness Traumatic Macular Holes: Insights from War Eye Trauma in Ukraine | Research Square | https://doi.org/10.21203/rs.3.rs-8065694/v1 | Europe PMC | preprint
-- 2025 | Tympanic Membrane Perforation | StatPearls Publishing, Treasure Island (FL) | Europe PMC
-- 2026 | Ocular trauma from pressure cooker explosions: A retrospective analysis from South India. | Injury | https://doi.org/10.1016/j.injury.2025.112900 | Europe PMC
-- 2026 | Mystical experiences during magnesium-Ibogaine are associated with improvements in PTSD symptoms in veterans. | Journal of affective disorders | https://doi.org/10.1016/j.jad.2025.120722 | Europe PMC
-- 2025 | Delayed Discovery and Repair of a Traumatic Arteriovenous Fistula (AVF) 58 Years After a Combat Explosion. | Cureus | https://doi.org/10.7759/cureus.97265 | Europe PMC
-- 2025 | Prediction of primary blast lung injury outcomes in goats using CT and injury factors. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-025-03014-2 | Europe PMC, OpenAlex
-- 2025 | Numerical simulations of the impact of reflective surfaces on blast propagation and urban safety | Journal of Umm Al-Qura University for Applied Sciences | https://doi.org/10.1007/s43994-025-00288-5 | OpenAlex
-- 2025 | Posthumous sperm retrieval in the context of armed conflict. | Human reproduction (Oxford, England) | https://doi.org/10.1093/humrep/deaf172 | Europe PMC
-- 2025 | Morphological features of mild blast-induced traumatic brain injury (literature review) | Morphologia | https://doi.org/10.26641/1997-9665.2025.3.15-21 | OpenAlex
-- 2025 | Patterns of thoracic injury in bomb blast victims: A retrospective radiological review. | The Journal of international medical research | https://doi.org/10.1177/03000605251385839 | Europe PMC, OpenAlex
-- 2025 | Prehospital extracorporeal cardiopulmonary resuscitation for refractory out-of-hospital cardiac arrest in goat with severe primary blast lung Injury-a pilot study. | Journal of cardiothoracic surgery | https://doi.org/10.1186/s13019-025-03593-6 | Europe PMC, OpenAlex
+- 2026 | Inherited Trauma Across Generations: The Lived Experiences of Korean Second-Generation Atomic Bomb Survivors. | Qualitative health research | https://doi.org/10.1177/10497323261426177 | Europe PMC
+- 2026 | Scanning Laser Cavitation Rheology for mesoscopic mapping of shear moduli of soft materials at high strain rates. | Acta biomaterialia | https://doi.org/10.1016/j.actbio.2026.03.024 | Europe PMC
+- 2026 | Treatment of high-energy lower extremity trauma is explained by the Orthopaedic Trauma Association Open Fracture Classification. | OTA international : the open access journal of orthopaedic trauma | https://doi.org/10.1097/oi9.0000000000000469 | Europe PMC
+- 2026 | [One-stage replacement of an extended urethral defect after gunshot injury with a combined flap]. | Urologiia (Moscow, Russia : 1999) | Europe PMC
+- 2026 | Terrorist attacks on American fast-food restaurants: A counterterrorism medicine analysis. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.0534 | Europe PMC
+- 2026 | Illustration of Chinese Students Injured by the Atomic Bombing of Hiroshima | Institutional Repositories DataBase (IRDB) | https://doi.org/10.15027/0002041778 | OpenAlex
+- 2026 | Analysis of traumatic injuries among civilian casualties as a result of modern hostilities | TRAUMA | https://doi.org/10.22141/1608-1706.1.27.2026.1068 | OpenAlex
+- 2026 | STAGE TREATMENT OF BLAST INJURY OF THE LOWER LIMB USING CELLULAR TECHNOLOGIES: A CLINICAL CASE | Kharkiv Surgical School | https://doi.org/10.37699/2308-7005.2.2026.18 | OpenAlex
+- 2026 | A multi-country epidemiological analysis of mortality from landmines and other explosive ordnance. | Communications medicine | https://doi.org/10.1038/s43856-026-01430-y | Europe PMC, OpenAlex
+- 2026 | Unexploded Ordnance in Civilian Settings: A Hidden Cause of Blast-Related Trauma. | Clinical case reports | https://doi.org/10.1002/ccr3.72051 | Europe PMC
+- 2026 | Autopsy insights in cases of fatality due to AC compressor blast: Case reports with review of literature. | Journal of forensic and legal medicine | https://doi.org/10.1016/j.jflm.2026.103091 | Europe PMC
+- 2026 | Settler Colonialism, Ecocide, and the Climate Crisis in Occupied Palestine: Environmental Injustice, Health Inequities, and the Imperative for Public Health Social Work. | Social work in public health | https://doi.org/10.1080/19371918.2026.2621025 | Europe PMC
+- 2026 | The phoenix flora: Plant survival, succession, and putative adaptation in the post-atomic landscapes of Hiroshima and Nagasaki. | Progress in biophysics and molecular biology | https://doi.org/10.1016/j.pbiomolbio.2026.02.004 | Europe PMC
+- 2026 | Free vascularized tibial bone and nerve transfer: A spare-part reconstruction strategy for multiple extremity injuries. | JPRAS open | https://doi.org/10.1016/j.jpra.2026.02.006 | Europe PMC
+- 2026 | The legacy of Agent Orange: Prenatal exposure to dioxin and human capital formation. | Economics and human biology | https://doi.org/10.1016/j.ehb.2026.101582 | Europe PMC
+- 2026 | Prophylactic chorioretinectomy in deadly weapon-related open globe injuries. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2026.36637 | Europe PMC, OpenAlex
+- 2026 | Medicolegal differentiation of personal lithium-ion battery explosion injuries from improvised explosive device injuries: A wound morphology and fragment analysis approach | International Journal of Forensic Medicine | https://doi.org/10.33545/27074447.2026.v8.i2a.158 | OpenAlex
+- 2026 | Study of the Spread of Scarring along the Damaged Area of the Limb Nerve after Gunshot and Explosive Injuries. | Journal of neurological surgery. Part A, Central European neurosurgery | https://doi.org/10.1055/a-2797-9932 | Europe PMC
+- 2025 | From silence into song: an art-science collaboration with survivor trees and laryngectomy singers. | Frontiers in psychology | https://doi.org/10.3389/fpsyg.2025.1747218 | Europe PMC
+- 2026 | Fania (Fanny) Kaplan and the attempted assassination of Vladimir Lenin: Ophthalmologic considerations. | Acta ophthalmologica | https://doi.org/10.1111/aos.70073 | Europe PMC
+- 2026 | Explosive Weapons Trauma Care Collective (EXTRACCT) Blast Injury Clinical Practice Guideline: Burn Management in Low-Resource Settings. | World journal of surgery | https://doi.org/10.1002/wjs.70190 | Europe PMC
+- 2026 | [Detection and emergency management of visceral injuries after abdominal trauma : Hollow organ and mesenteric injuries-keep in mind]. | Unfallchirurgie (Heidelberg, Germany) | https://doi.org/10.1007/s00113-025-01673-9 | Europe PMC
+- 2026 | Mihe (MIOK) KPro with auricular cartilage reinforcement in end-stage corneal blindness: An open-label, nonrandomized trial. | Advances in ophthalmology practice and research | https://doi.org/10.1016/j.aopr.2025.11.001 | Europe PMC
+- 2026 | Posterior fossa penetrating traumatic brain injury from military blast: illustrative case. | Journal of neurosurgery. Case lessons | https://doi.org/10.3171/case25563 | Europe PMC
+- 2026 | Primary Reconstruction of Combined Anorectal and Vaginal Blast Injury in a Pediatric Patient without Fecal Diversion: A Case Report. | European journal of pediatric surgery reports | https://doi.org/10.1055/a-2948-3623 | Europe PMC, OpenAlex
+- 2026 | Pediatric Insight to Humanitarian and Trauma Crisis Response: Operation Allies Refuge and Operation Allies Welcome at Landstuhl Regional Medical Center. | Military medicine | https://doi.org/10.1093/milmed/usaf336 | Europe PMC
+- 2026 | Suicide bombings in Indonesia and the Philippines: a comparative case study of Salafi Jihadi organisations and individuals | DR-NTU (Nanyang Technological University) | https://doi.org/10.32657/10356/221357 | OpenAlex
+- 2026 | Clinical Characteristics and Microbiology of Patients with Pneumonia after Battlefield Trauma | Open Forum Infectious Diseases | https://doi.org/10.1093/ofid/ofaf695.870 | OpenAlex
+- 2025 | A mediation model on how PTSD symptoms are related to psychotic experiences in survivors of the ongoing Gaza war 2023-2024. | Conflict and health | https://doi.org/10.1186/s13031-025-00744-3 | Europe PMC
+- 2026 | Upconversion Nanoparticle Tagging of Explosives and Post-blast Residue Analysis by Single Particle ICP-MS. | Analytical chemistry | https://doi.org/10.1021/acs.analchem.5c04884 | Europe PMC
+- 2025 | Surgery in a 7-year-old child with blast injury to the left shoulder and right gluteal region with penetrating abdominal trauma | Pediatric Traumatology Orthopaedics and Reconstructive Surgery | https://doi.org/10.17816/ptors688627 | OpenAlex
+- 2025 | Operative management of a nail wound projectile to the skull base with unusual trajectory: illustrative case. | Journal of neurosurgery. Case lessons | https://doi.org/10.3171/case25577 | Europe PMC
+- 2025 | Leukemia, Lymphoma, and Multiple Myeloma Mortality in the Russian Mayak Worker Cohort 1948-2015. | Radiation research | https://doi.org/10.1667/rade-23-00059.1 | Europe PMC
+- 2025 | Colonial Echoes in the Psyche: Collective Trauma in Puerto Rico's Postcolonial Condition. | Psychoanalytic review | https://doi.org/10.1521/prev.2025.112.4.443 | Europe PMC
+- 2026 | Beyond Today's Global Wars of Mass Destruction: Craniofacial Deformities, Traumatic Brain Injuries, and Collateral Damage. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000012225 | Europe PMC, OpenAlex
+- 2026 | Psychological implications of drone warfare on the modern warfighter. | Military psychology : the official journal of the Division of Military Psychology, American Psychological Association | https://doi.org/10.1080/08995605.2025.2594335 | Europe PMC
+- 2025 | Development and Evaluation of Electromagnetic Suspension Seats for Blast Mitigation in Vehicles | IEEE International Conference on Intelligent Transportation Systems (ITSC) | https://doi.org/10.1109/itsc60802.2025.11423493 | OpenAlex
+- 2025 | Air evacuation of patients with maxillofacial injuries | Indian Journal of Aerospace Medicine | https://doi.org/10.25259/ijasm_25_2024 | OpenAlex
+- 2025 | Explosion Characteristics and Lethality Degree Evaluation from Improvised Explosive Device (IED) Detonation in Urban Area: Case of the Cylindrical Geometry | Applied Sciences | https://doi.org/10.3390/app152211851 | OpenAlex
+- 2026 | Long-term safety and efficacy outcomes of the Acellular Tissue Engineered Vessel (ATEV) in extremity arterial trauma repair. | Journal of vascular surgery cases and innovative techniques | https://doi.org/10.1016/j.jvscit.2025.102042 | Europe PMC
+- 2025 | Amputation versus limb salvage after gunshot wounds and combat injuries: Considerations for an integrative concept of surgical care and rehabilitation therapy. | Injury | https://doi.org/10.1016/j.injury.2025.112535 | Europe PMC, OpenAlex
+- 2025 | Management and Surgical Dressing Protocol for Cutaneous Mucormycosis After a Blast Injury: A Case Report. | The American journal of case reports | https://doi.org/10.12659/ajcr.949392 | Europe PMC, OpenAlex
+- 2025 | Living through the war in Gaza: An autoethnographic account of psychological, humanitarian, and physical suffering of Gaza's inhabitants during the war in Gaza. | Torture : quarterly journal on rehabilitation of torture victims and prevention of torture | https://doi.org/10.7146/torture.v35i2.157343 | Europe PMC
+- 2025 | Spinal Injuries during Military Operations or under Limited Resources: What Must, What Can, and What Should Be Done and When? | Journal of Medical Sciences | https://doi.org/10.4103/jmedsci.jmedsci_140_25 | OpenAlex
 - 2025 | Incorporating the thermodynamic effects of temperature and pressure on modeling neuronal gating kinetics. | PloS one | https://doi.org/10.1371/journal.pone.0333592 | Europe PMC
-- 2025 | Treatment and rehabilitation of a patient with multiple fractures of the lower legs and feet after blast injury: a clinical case | Medicine Today and Tomorrow | https://doi.org/10.35339/msz.2025.94.3.slm | OpenAlex
-- 2025 | Features of cognitive impairments in different mechanisms of mild traumatic brain injury: a literature review | Ukrainian Scientific Medical Youth Journal | https://doi.org/10.32345/usmyj.3(157).2025.40-187 | OpenAlex
-- 2025 | Neuroimaging in traumatic brain injury: a bibliometric analysis. | International journal of emergency medicine | https://doi.org/10.1186/s12245-025-00991-4 | Europe PMC
-- 2025 | Clinical and anatomical features of blast injuries with leading damage to abdominal organs | Bulletin of the Russian Military Medical Academy | https://doi.org/10.17816/brmma660870 | OpenAlex
-- 2025 | Blunt traumatic aortic injury following a combat blast trauma. | Journal of vascular surgery cases and innovative techniques | https://doi.org/10.1016/j.jvscit.2025.101981 | Europe PMC, OpenAlex
-- 2025 | Utilization of a Multi-Tissue Extracellular Matrix in Complex Wound Care in Gaza: A Case Series. | Antibiotics (Basel, Switzerland) | https://doi.org/10.3390/antibiotics14090885 | Europe PMC
-- 2025 | Characteristics of the Course of Anemia as a Consequence of Combat Injuries in Military Servicemen Participating in High-Intensity Combat Actions. | Military medicine | https://doi.org/10.1093/milmed/usaf064 | Europe PMC
-- 2025 | Rehabilitation resource planning for mass casualty incidents: A retrospective analysis of blast and ballistic injuries. | Injury | https://doi.org/10.1016/j.injury.2025.112692 | Europe PMC
-- 2026 | Sciatic Nerve Injury Secondary to Blast Trauma: A Case Report. | Journal of plastic and reconstructive surgery | https://doi.org/10.53045/jprs.2024-0080 | Europe PMC
-- 2025 | Correction: The auditory outcomes in non-blast related traumatic brain injury and the role of severity, aetiology and gender: a scoping review. | Frontiers in neurology | https://doi.org/10.3389/fneur.2025.1666664 | Europe PMC, OpenAlex
-- 2025 | Meralgia paresthetica resulting from iatrogenic ligation of the lateral femoral cutaneous nerve: illustrative case. | Journal of neurosurgery. Case lessons | https://doi.org/10.3171/case25436 | Europe PMC
-- 2025 | Auditory event-related potentials show both auditory and non-auditory associations with chronic mild traumatic brain injury. | Clinical neurophysiology : official journal of the International Federation of Clinical Neurophysiology | https://doi.org/10.1016/j.clinph.2025.2110964 | Europe PMC, OpenAlex
-- 2025 | The complex dynamics of maxillofacial trauma in blast and fragmentation injuries: Current understanding and gaps in scientific evidence. | Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery | https://doi.org/10.1016/j.jcms.2025.07.017 | Europe PMC
-- 2025 | Effect of liraglutide treatment on mitigation of hearing damage induced by multiday repeated high-intensity blasts. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/10.0039047 | Europe PMC
-- 2025 | Examining shock wave flow past the brim of a helmet using schlieren imaging | Heliyon | Europe PMC
-- 2025 | Analysis of Burn Casualties in the Swords of Iron War. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1093/jbcr/irae207 | Europe PMC
-- 2025 | [Clinical disaster medicine: recommendations of the Surgical Working Group for Military and Emergency Surgery]. | Unfallchirurgie (Heidelberg, Germany) | https://doi.org/10.1007/s00113-025-01610-w | Europe PMC
-- 2026 | Approach and Management of Multiple Victims of Civilian Bombing Events With Abdominopelvic Injuries: A 20-Year Institutional Experience in Pakistan. | The American surgeon | https://doi.org/10.1177/00031348251358443 | Europe PMC
-- 2025 | Audiological and Middle Ear Outcomes in Ukrainian Soldiers with Traumatic Tympanic Membrane Perforation. | Medical science monitor : international medical journal of experimental and clinical research | https://doi.org/10.12659/msm.948326 | Europe PMC
-- 2025 | The auditory outcomes in non-blast related traumatic brain injury and the role of severity, aetiology and gender: a scoping review. | Frontiers in neurology | https://doi.org/10.3389/fneur.2025.1589117 | Europe PMC
-- 2025 | Audiological characteristics of blast-induced hearing loss and tinnitus: unique outcomes in select cases. | Neuroscience | https://doi.org/10.1016/j.neuroscience.2025.06.030 | Europe PMC
-- 2025 | Association between traumatic brain injury and risk of developing infections in the central nervous system and periphery. | Metabolic brain disease | https://doi.org/10.1007/s11011-025-01658-y | Europe PMC, OpenAlex
-- 2025 | Optimizing foam padding of the advanced combat helmet to maximize protection of blast-induced brain injury and wearing comfort. | Advances in engineering software (Barking, London, England : 1992) | https://doi.org/10.1016/j.advengsoft.2025.103980 | Europe PMC, OpenAlex
-- 2025 | Lung parenchymal trauma biomechanics, mechanisms, and classification: a narrative review of the current knowledge. | Kardiochirurgia i torakochirurgia polska = Polish journal of cardio-thoracic surgery | https://doi.org/10.5114/kitp.2025.152221 | Europe PMC
-- 2025 | Bowel Evisceration in a 19-year Old Girl Following Abdominal Blast Injury from Insecticide Can Explosion in a Refuse Fire | Asian Journal of Case Reports in Surgery | https://doi.org/10.9734/ajcrs/2025/v8i1641 | OpenAlex
-- 2025 | Tuberculous osteomyelitis of the distal tibia: a rare case report from Syria. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2025.111475 | Europe PMC
-- 2025 | Primary blast lung injury | Journal of Laboratory Physicians | https://doi.org/10.25259/jlp_304_2024 | OpenAlex
-- 2025 | CT radiomics to assess severity of explosion-induced primary blast lung injury in goats. | Scientific reports | https://doi.org/10.1038/s41598-025-03069-6 | Europe PMC, OpenAlex
-- 2025 | The October 7, 2023, Attack on Israel Indicates a Change in Trauma Patterns of Terror Victims, due to the Use of Thermobaric Weapons. | Military medicine | https://doi.org/10.1093/milmed/usae555 | Europe PMC
-- 2025 | Periorbital emphysema in mechanical air blast injury. | BMJ case reports | https://doi.org/10.1136/bcr-2024-264467 | Europe PMC
-- 2025 | What is the Surgical Burden of Treatment for High-Energy Lower Extremity Trauma? A Secondary Analysis of the OUTLET Study. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000002959 | Europe PMC
-- 2025 | Civilian Fatalities Resulting From an Accidental Explosion: An Autopsy Report of Two Cases. | Cureus | https://doi.org/10.7759/cureus.83258 | Europe PMC
-- 2025 | Understanding the impact of blast-induced traumatic brain injury on brain cellular differentiation and mechanics at nanoscale | bioRxiv | https://doi.org/10.1101/2025.04.25.650643 | Europe PMC | preprint
-- 2025 | Resiliency of the Ontario health care system to care for casualties due to conflict with a near-peer adversary: A population-based modeling study. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004627 | Europe PMC
-- 2025 | The consequences of blast wave action on young Kyiv residents (students): preliminary data | INTERNATIONAL NEUROLOGICAL JOURNAL | https://doi.org/10.22141/2224-0713.21.2.2025.1161 | OpenAlex
-- 2025 | Outcomes of vitrectomy for chorioretinitis sclopetaria following blast-related ocular trauma. | International journal of retina and vitreous | https://doi.org/10.1186/s40942-025-00674-5 | Europe PMC
-- 2025 | War-related maxillofacial injuries in Ukraine: a retrospective multicenter study. | Archives of craniofacial surgery | https://doi.org/10.7181/acfs.2024.0074 | Europe PMC, OpenAlex
-- 2025 | Epidemiology and risk factors for hypopituitarism due to traumatic brain injury. | Best practice & research. Clinical endocrinology & metabolism | https://doi.org/10.1016/j.beem.2025.101997 | Europe PMC, OpenAlex
-- 2025 | How Do Gunshot and Explosive Injuries to the Lower Extremities Differ in Severity and Treatment? A Comparative Study From the Israel-Gaza Conflict. | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000003498 | Europe PMC
-- 2025 | Neurocognitive Intraindividual Variability in Veterans with Mild Traumatic Brain Injury History and Posttraumatic Stress Disorder. | Archives of clinical neuropsychology : the official journal of the National Academy of Neuropsychologists | https://doi.org/10.1093/arclin/acae098 | Europe PMC
-- 2025 | Microscopic endonasal transsphenoidal approach for repair of sellar defect from penetrating trauma during wartime: illustrative case. | Journal of neurosurgery. Case lessons | https://doi.org/10.3171/case24875 | Europe PMC
-- 2025 | Comprehensive rehabilitation of a serviceman with triple limb amputation following combat polytrauma: a case study from Ukraine's wartime context. | Journal of rehabilitation medicine | https://doi.org/10.2340/jrm.v57.42950 | Europe PMC
-- 2026 | Traumatic Versus Nontraumatic Hand Digit Amputations: Neuroma Risk, Prevention Success, and Predictive Factors. | The Journal of hand surgery | https://doi.org/10.1016/j.jhsa.2025.02.015 | Europe PMC
-- 2025 | Blast injury and chronic psychiatric disability in military personnel: Exploring the association beyond posttraumatic stress disorder. | Journal of psychiatric research | https://doi.org/10.1016/j.jpsychires.2025.03.026 | Europe PMC
-- 2025 | Quantifying Real-Time Dynamic Responses and Damage Mechanics of Human Tympanic Membranes Exposed to Blast Waves. | Journal of engineering and science in medical diagnostics and therapy | https://doi.org/10.1115/1.4067892 | Europe PMC
-- 2025 | Update on Neuroprotection after Traumatic Brain Injury. | CNS drugs | https://doi.org/10.1007/s40263-025-01173-9 | Europe PMC
-- 2025 | Pediatric orbital emphysema and pneumocephalus following a compressed air gun injury: a case report. | BMC pediatrics | https://doi.org/10.1186/s12887-025-05468-0 | Europe PMC
-- 2025 | [Clinical characteristics and therapeutic effect analysis of blast-induced hearing loss]. | Lin chuang er bi yan hou tou jing wai ke za zhi = Journal of clinical otorhinolaryngology head and neck surgery | https://doi.org/10.13201/j.issn.2096-7993.2025.03.008 | Europe PMC
-- 2025 | Evaluation of the effects of explosions: A ten-year retrospective study. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2024.40088 | Europe PMC
-- 2025 | Death from an improvised explosive device (IED) in Nepal. | The Medico-legal journal | https://doi.org/10.1177/00258172241275287 | Europe PMC
-- 2025 | Damage control packing: How long can it stay? | American journal of surgery | https://doi.org/10.1016/j.amjsurg.2025.116232 | Europe PMC
-- 2025 | No Sky Too High, No Sea Too Rough: Qualitative Investigation of Resilience and Suicide in Special Operations Forces Service Members. | Journal of psychosocial nursing and mental health services | https://doi.org/10.3928/02793695-20250108-01 | Europe PMC
-- 2025 | Chiropractic management of acute low back pain in a U.S. veteran with unilateral transtibial amputation: A case report. | Journal of bodywork and movement therapies | https://doi.org/10.1016/j.jbmt.2025.01.008 | Europe PMC
-- 2025 | Reconstruction of the Tibial Stump After Fibulectomy. | Orthopedic research and reviews | https://doi.org/10.2147/orr.s504597 | Europe PMC
-- 2025 | Efficient evacuation - enhanced survival: Insights from Gaza conflict trauma care. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004531 | Europe PMC
-- 2025 | Risk Factors for Limb Amputations in Modern Warfare Trauma: New Perspectives. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/jaaos-d-24-00935 | Europe PMC
-- 2025 | Influence of oxidative stress caused by a blast wave in acoustic barotrauma on the auditory analyzer. | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek/204995 | Europe PMC
-- 2025 | [Effectiveness of applying the bioacoustic correction method in therapy of phantom pain syndrome in amputees after mine-blast injuries]. | Voprosy kurortologii, fizioterapii, i lechebnoi fizicheskoi kultury | https://doi.org/10.17116/kurort202510205257 | Europe PMC
-- 2025 | [Complications of gunshot wounds and blunt injuries of the spine and spinal cord in early period]. | Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko | https://doi.org/10.17116/neiro20258904130 | Europe PMC
-- 2025 | Electroencephalographic Changes in Patients with Blast-Induced Concussion | Kharkiv National Medical University Repository (Kharkiv National Medical University) | OpenAlex
-- 2025 | Injury modelling of bioengineered human skeletal neuromuscular tissue: toxins, chemical agents, and primary blast exposure | Loughborough University Research Repository (Loughborough University) | https://doi.org/10.26174/thesis.lboro.30752765 | OpenAlex
-- 2024 | PECULIARITIES OF PROVIDING MEDICAL ASSISTANCE TO CIVILIAN VICTIMS OF EXPLOSIVE INJURIES | Актуальні проблеми сучасної медицини Вісник Української медичної стоматологічної академії | https://doi.org/10.31718/2077-1096.24.4.63 | OpenAlex
-- 2025 | Contribution of ultrasound in the management of ballistic nerve injury during the 2020 Nagorno-Karabakh war. | Journal of ultrasound | https://doi.org/10.1007/s40477-024-00974-w | Europe PMC
-- 2024 | Understanding the burden of injury in children from conflict: an analysis of radiological imaging from a Role 3 hospital in Afghanistan in 2011. | BMJ military health | https://doi.org/10.1136/military-2022-002336 | Europe PMC
-- 2024 | Relationship between combat-related traumatic injury and ultrashort term heart rate variability in a UK military cohort: findings from the ADVANCE study. | BMJ military health | https://doi.org/10.1136/military-2022-002316 | Europe PMC
-- 2024 | Biological Effects of a Shock Wave Relating to Blast Injuries | The Review of High Pressure Science and Technology | https://doi.org/10.4131/jshpreview.34.183 | OpenAlex
-- 2024 | Combat injuries of the lungs and pleura: an analysis of clinical cases | Clinical review for general practice | https://doi.org/10.47407/kr2024.5.11.00513 | OpenAlex
-- 2024 | Danish military fatalities in international operations 2002-2018. | BMJ military health | https://doi.org/10.1136/military-2022-002164 | Europe PMC
-- 2025 | Management of combat-related extremity injuries in modern armed conflicts. | Orthopaedics & traumatology, surgery & research : OTSR | https://doi.org/10.1016/j.otsr.2024.104055 | Europe PMC
-- 2024 | Reconstructive and plastic treatment of extensive laryngotracheostomy following mine blast injury | Russian Medicine | https://doi.org/10.17816/medjrf633433 | OpenAlex
-- 2024 | A Mass Casualty Event in a Gaza War Hospital | medRxiv | https://doi.org/10.1101/2024.11.14.24316980 | Europe PMC | preprint
-- 2024 | Design of Mechanics-Guided Helmet Pad and Its Protection Performance Against the Blast Shock Waves. | International journal for numerical methods in biomedical engineering | https://doi.org/10.1002/cnm.3882 | Europe PMC, OpenAlex
-- 2024 | [Science of Mild Traumatic Brain Injury]. | Brain and nerve = Shinkei kenkyu no shinpo | https://doi.org/10.11477/mf.1416202767 | Europe PMC, OpenAlex
-- 2024 | Reconstruction of a Short Tibial Stump with a Long Fibula Using the Ilizarov Technique: A Case Study. | Orthopedic research and reviews | https://doi.org/10.2147/orr.s485430 | Europe PMC
-- 2024 | Case Report and Literature Review: A Severe Case of Blast-Related Traumatic Brain Injury. | Asian journal of neurosurgery | https://doi.org/10.1055/s-0044-1791582 | Europe PMC, OpenAlex
-- 2024 | Focused lasers to investigate injury responses in neurons and glial cells | Optical Trapping and Optical Micromanipulation | https://doi.org/10.1117/12.3029797 | OpenAlex
-- 2024 | War-related Kidney Injuries | Health of Man | https://doi.org/10.30841/2786-7323.3.2024.316671 | OpenAlex
-- 2025 | Blast injuries: The experience of a level 1 trauma center. | Injury | https://doi.org/10.1016/j.injury.2024.111839 | Europe PMC, OpenAlex
-- 2024 | Symptomatic Recovery from Concussion in Military Service Members with and Without Associated Bodily Injuries. | Neurotrauma reports | https://doi.org/10.1089/neur.2024.0041 | Europe PMC
-- 2024 | Understanding how traumatic brain injury-related changes in fluid biomarkers affect quality of life outcomes in veterans: a prospective observational trial protocol (UNTANGLE). | BMJ open | https://doi.org/10.1136/bmjopen-2024-084818 | Europe PMC
-- 2024 | Auditory System Injury on the Battlefield-Solutions for Point-of-Injury and Prolonged Casualty Care: A DOTmLPF-P Analysis. | Military medicine | https://doi.org/10.1093/milmed/usae262 | Europe PMC
-- 2024 | Trauma care supported through a global telemedicine initiative during the 2023-24 military assault on the Gaza Strip, occupied Palestinian territory: a case series. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(24)01170-x | Europe PMC
-- 2024 | Case Report: Multidisciplinary management of severe blast-related craniofacial and ocular injuries at artisanal gold mining sites in Niger: An unusual case report and comprehensive literature review | F1000Res | https://doi.org/10.12688/f1000research.154348.1 | Europe PMC | preprint
-- 2024 | A trauma expert consensus: Capabilities are required early to improve survivability from traumatic injury. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004414 | Europe PMC
-- 2025 | Research Letter: Characterizing Lifetime Mild TBI Exposure Among Female and Male Military Service Members and Veterans in the LIMBIC-CENC Study. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000989 | Europe PMC
-- 2024 | Smartphone Pupillometry and Machine Learning for Detection of Acute Mild Traumatic Brain Injury: Cohort Study. | JMIR neurotechnology | https://doi.org/10.2196/58398 | Europe PMC
-- 2025 | Combat-related peripheral nerve injuries. | Muscle & nerve | https://doi.org/10.1002/mus.28168 | Europe PMC
-- 2024 | Decade Later Presentation of an Intraosseous Metallic Foreign Body in the Pelvis: A Case Report and Literature Review. | Journal of orthopaedic case reports | https://doi.org/10.13107/jocr.2024.v14.i06.4536 | Europe PMC
-- 2024 | Prehospital Care Under Fire: Strategies for Evacuating Victims from the Mega Terrorist Attack in Israel on October 7, 2023. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x24000438 | Europe PMC
-- 2024 | Characteristics of injuries during the 2006 Lebanon conflict: a three-center retrospective study of survivors, 16 years after the conflict. | Frontiers in public health | https://doi.org/10.3389/fpubh.2024.1382514 | Europe PMC
-- 2024 | Prevalence of tinnitus following non-blast related traumatic brain injury: a systematic review of literature. | Brain injury | https://doi.org/10.1080/02699052.2024.2353798 | Europe PMC
-- 2024 | The Perfect Med Bag is One that Doesn't Fall Off a Cliff: A Combat Mass Casualty Case. | Military medicine | https://doi.org/10.1093/milmed/usad444 | Europe PMC
-- 2024 | Laparoscopic repair of a traumatic diaphragmatic rupture. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2024.109644 | Europe PMC
-- 2024 | Outcomes of Nonoperative Management of Penetrating Abdominal Trauma Injury: A Retrospective Study. | Cureus | https://doi.org/10.7759/cureus.58599 | Europe PMC, OpenAlex
-- 2024 | Profile of bomb blast injuries | IP International Journal of Forensic Medicine and Toxicological Sciences | https://doi.org/10.18231/j.ijfmts.2024.007 | OpenAlex
-- 2024 | Effect of blast orientation, multi-point blasts, and repetitive blasts on brain injury. | Medical engineering & physics | https://doi.org/10.1016/j.medengphy.2024.104163 | Europe PMC
-- 2024 | Predictive Utility of Diffusion MRI After Mild Traumatic Brain Injury in Civilian Populations: A Systematic Review. | The Journal of neuropsychiatry and clinical neurosciences | https://doi.org/10.1176/appi.neuropsych.20230122 | Europe PMC
-- 2024 | Military Traumatic Brain Injury. | Physical medicine and rehabilitation clinics of North America | https://doi.org/10.1016/j.pmr.2024.02.008 | Europe PMC
-- 2024 | CSF β-Amyloid and Tau Biomarker Changes in Veterans With Mild Traumatic Brain Injury. | Neurology | https://doi.org/10.1212/wnl.0000000000209197 | Europe PMC
-- 2024 | The relationship between blast-related mild traumatic brain injury and executive function is moderated by white matter integrity. | Brain imaging and behavior | https://doi.org/10.1007/s11682-024-00864-z | Europe PMC
-- 2024 | Exploiting Natural Language Processing to Unveil Topics and Trends of Traumatic Brain Injury Research. | Neurotrauma reports | https://doi.org/10.1089/neur.2023.0102 | Europe PMC, OpenAlex
-- 2024 | Brain volume changes following blast-related mild TBI in service members and veterans: a LIMBIC-CENC study | medRxiv | https://doi.org/10.1101/2024.02.27.24303460 | Europe PMC | preprint
-- 2026 | Anti-personnel mine injuries: pulmonary complications may ensue along unanticipated timelines. | Medical journal, Armed Forces India | https://doi.org/10.1016/j.mjafi.2024.01.005 | Europe PMC
-- 2024 | Periarticular blast wounds without fracture a prospective case series. | Journal of orthopaedic surgery and research | https://doi.org/10.1186/s13018-024-04598-y | Europe PMC
-- 2024 | Landmine Injury Resulting in Comminuted Lumbar Facet Fracture as a Cause of Lumbar Stenosis and Spondylolisthesis. | Military medicine | https://doi.org/10.1093/milmed/usad358 | Europe PMC
-- 2024 | Pulmonary Contusion | StatPearls Publishing, Treasure Island (FL) | Europe PMC
-- 2024 | Blast injuries with contrasting outcomes treated by military surgery strategies: A case report. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2024.01.003 | Europe PMC
-- 2024 | Modern combined approach to the surgical treatment of patients with post-traumatic tympanic membrane perforation due to blast injuries and eustachian tube dysfunction. | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek/197107 | Europe PMC
-- 2024 | [Features of otosurgery in children after blast injuries]. | Vestnik otorinolaringologii | https://doi.org/10.17116/otorino20248902110 | Europe PMC
-- 2024 | Pattern-based wound assessment in explosion-related injuries: A forensic medicine perspective | International Journal of Forensic Medicine | https://doi.org/10.33545/27074447.2024.v6.i1b.123 | OpenAlex
-- 2024 | Delayed Surgical Intervention in Cranio-Maxillofacial Splinter Injury: Report of a Case and A Literature Review. | Journal of maxillofacial and oral surgery | https://doi.org/10.1007/s12663-023-02061-9 | Europe PMC
-- 2023 | Features of blast-induced traumatic brain injury | Russian Military Medical Academy Reports | https://doi.org/10.17816/rmmar611153 | OpenAlex
-- 2023 | Periarticular Blast Wounds Without Fracture: A Prospective Case Series | Research Square | https://doi.org/10.21203/rs.3.rs-3673715/v1 | Europe PMC | preprint
-- 2023 | Investigation of astrocytes’ morphological changes in response to laser-induced shockwave | bioRxiv | https://doi.org/10.1101/2023.11.29.569124 | Europe PMC | preprint
-- 2023 | Mobile battery blast injuries: An emerging ocular health hazard in children. | Indian journal of ophthalmology | https://doi.org/10.4103/ijo.ijo_1169_23 | Europe PMC
-- 2023 | Recommendations for a Military Health System Auditory Blast Injury Prevention Standard. | Military medicine | https://doi.org/10.1093/milmed/usad078 | Europe PMC
-- 2023 | Seasonality of Microbiology of Combat-Related Wounds and Wound Infections in Afghanistan. | Military medicine | https://doi.org/10.1093/milmed/usad115 | Europe PMC
-- 2023 | Heterotopic Ossification Formation in Military Beneficiaries Following Hip- and Pelvic-Level Amputations. | Military medicine | https://doi.org/10.1093/milmed/usad129 | Europe PMC
-- 2023 | Use of Fish Skin Graft in Management of Combat Injuries Following Military Drone Assaults in Field-Like Hospital Conditions. | Military medicine | https://doi.org/10.1093/milmed/usad028 | Europe PMC
-- 2023 | Demographics and Comorbidities of United States Service Members with Combat-Related Lower Extremity Limb Salvage. | Journal of clinical medicine | https://doi.org/10.3390/jcm12216879 | Europe PMC
-- 2023 | Traumatic bilateral testicular amputation in a 31 year old male: A case report. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2023.108893 | Europe PMC
-- 2023 | Headache among combat-exposed veterans and service members and its relation to mild traumatic brain injury history and other factors: a LIMBIC-CENC study. | Frontiers in neurology | https://doi.org/10.3389/fneur.2023.1242871 | Europe PMC
-- 2023 | The Superficial Circumflex Iliac Artery Perforator Flap for Devastating Hand Injuries in Obese Patients. | Annals of plastic surgery | https://doi.org/10.1097/sap.0000000000003644 | Europe PMC
-- 2024 | Survival following Prehospital Traumatic Cardiac Arrest Resuscitation in the Israel Defense Forces: A Retrospective Study. | Prehospital emergency care | https://doi.org/10.1080/10903127.2023.2241542 | Europe PMC
-- 2023 | Ocular Trauma and Traumatic Brain Injury on the Battlefield: A Systematic Review After 20 Years of Fighting the Global War on Terror. | Military medicine | https://doi.org/10.1093/milmed/usac226 | Europe PMC
-- 2023 | United States Military Fatalities During Operation Inherent Resolve and Operation Freedom's Sentinel. | Military medicine | https://doi.org/10.1093/milmed/usac119 | Europe PMC
-- 2023 | Targeted muscle reinnervation in upper extremity amputation in military hand surgery: A systematic review. | Hand surgery & rehabilitation | https://doi.org/10.1016/j.hansur.2023.07.006 | Europe PMC
-- 2023 | Blast Lung Injury in Children: Injury Patterns and Associated Organ Injuries. | Pediatric emergency care | https://doi.org/10.1097/pec.0000000000003021 | Europe PMC
-- 2023 | Self-Reported Symptoms in U.S. Marines Following Blast- and Impact-Related Concussion. | Military medicine | https://doi.org/10.1093/milmed/usad026 | Europe PMC
-- 2023 | Blast Injury Patterns Among Israel Defense Forces Fatalities. | Military medicine | https://doi.org/10.1093/milmed/usac280 | Europe PMC
-- 2023 | Mechanical mechanism and indicator of diffuse axonal injury under blast-type acceleration. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2023.111674 | Europe PMC, OpenAlex
-- 2023 | The pattern and out come of lung contusion post bomb blast attack | Medicine Updates | https://doi.org/10.21608/muj.2023.204528.1136 | OpenAlex
-- 2023 | Treatment of limb combat blast wounds using negative pressure | ORTHOPAEDICS TRAUMATOLOGY and PROSTHETICS | https://doi.org/10.15674/0030-598720223-45-12 | OpenAlex
-- 2023 | Traumatic brain injury and immunological outcomes: the double-edged killer. | Future science OA | https://doi.org/10.2144/fsoa-2023-0037 | Europe PMC
-- 2023 | High risk and low prevalence diseases: Blast injuries. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2023.05.003 | Europe PMC
-- 2023 | Identical tau filaments in subacute sclerosing panencephalitis and chronic traumatic encephalopathy. | Acta neuropathologica communications | https://doi.org/10.1186/s40478-023-01565-2 | Europe PMC
-- 2023 | A Case Report of Combat Blast Injury Requiring Combat Casualty Care, Far-Forward ECMO, Air Transport, and All Levels of Military Critical Care. | Military medicine | https://doi.org/10.1093/milmed/usab354 | Europe PMC
-- 2023 | Tau Filaments from Amyotrophic Lateral Sclerosis/Parkinsonism-Dementia Complex (ALS/PDC) adopt the CTE Fold | bioRxiv | https://doi.org/10.1101/2023.04.26.538417 | Europe PMC | preprint
-- 2023 | Blast loads and variability on cylindrical shells under different charge orientations. | Scientific reports | https://doi.org/10.1038/s41598-023-30785-8 | Europe PMC
-- 2023 | Multi-disciplinary surgical management of ocular and maxillofacial ballistic injury: A case report. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2023.108210 | Europe PMC
-- 2023 | Secondary blast injury: radiological characteristics of shrapnel injuries in children. | Emergency radiology | https://doi.org/10.1007/s10140-023-02132-x | Europe PMC
-- 2023 | 6 Analysis of 983 civilian blast and ballistic casualties and the generation of a predictive model of injury burden | BMJ Military Health | https://doi.org/10.1136/military-2022-ukdsr.6 | OpenAlex
-- 2023 | Ocular, scrotal and abdominal trauma in a secondary blast injury. | Journal of surgical case reports | https://doi.org/10.1093/jscr/rjad126 | Europe PMC
-- 2023 | Challenges in the Head and Neck Department in the Diagnosis and Surgical Treatment of Patients Presenting to a Single Tertiary Hospital of Somalia With Extreme War Injuries. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000009265 | Europe PMC
-- 2023 | Education and training as a key enabler of successful patient care in mass-casualty terrorist incidents. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-023-02232-w | Europe PMC
-- 2023 | Crosstalk between Inflammation and Hemorrhage/Coagulation Disorders in Primary Blast Lung Injury. | Biomolecules | https://doi.org/10.3390/biom13020351 | Europe PMC, OpenAlex
-- 2023 | Identical Tau Filaments in Subacute Sclerosing Panencephalitis and Chronic Traumatic Encephalopathy | bioRxiv | https://doi.org/10.1101/2023.02.02.526771 | Europe PMC | preprint
-- 2023 | Factors associated with the severity of traumatic brain injury. | Medicine and pharmacy reports | https://doi.org/10.15386/mpr-2314 | Europe PMC
-- 2023 | Impact of time and distance on outcomes following tourniquet use in civilian and military settings: A scoping review. | Injury | https://doi.org/10.1016/j.injury.2023.01.031 | Europe PMC
-- 2023 | Explosive eye injuries: characteristics, traumatic mechanisms, and prognostic factors for poor visual outcomes. | Military Medical Research | https://doi.org/10.1186/s40779-022-00438-4 | Europe PMC
-- 2024 | Blunt force trauma and blast injuries to head and chest caused by a potent pyrotechnic device: a case report. | International journal of legal medicine | https://doi.org/10.1007/s00414-022-02943-6 | Europe PMC
-- 2023 | Study on chest injury and bulletproof vest protection under the combined action of blast wave and fragments. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2022.2163848 | Europe PMC
-- 2023 | Nanowired Delivery of Cerebrolysin with Mesenchymal Stem Cells Attenuates Heat Stress-Induced Exacerbation of Neuropathology Following Brain Blast Injury. | Advances in neurobiology | https://doi.org/10.1007/978-3-031-32997-5_6 | Europe PMC
-- 2023 | Mine-explosive injuries. domestic medical assistance to the civilian population in conditions of war | Kharkiv National Medical University Repository (Kharkiv National Medical University) | OpenAlex
-- 2023 | The sensitivity of chest X-ray (CXR) for the detection of significant thoracic injury in children exposed to blast. | Injury | https://doi.org/10.1016/j.injury.2022.12.001 | Europe PMC
-- 2022 | Blast loads and variability on cylindrical shells under different charge orientations | Research Square | https://doi.org/10.21203/rs.3.rs-2266259/v1 | Europe PMC | preprint
-- 2022 | Tinnitus after Blast Injury; a Prospective Study in Basrah, Iraq. | The international tinnitus journal | https://doi.org/10.5935/0946-5448.20220019 | Europe PMC
-- 2023 | Surgical management of injured ADF personnel deployed to Afghanistan 2001-2021. | ANZ journal of surgery | https://doi.org/10.1111/ans.18141 | Europe PMC
-- 2022 | Beirut port blast: a multi-center study to assess injury characteristics and outcomes | Injury Prevention | https://doi.org/10.1136/injuryprev-2022-safety2022.149 | OpenAlex
-- 2023 | Differences in quality-of-life scores across injury categories by mental health status among injured U.S. military service members and veterans. | Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation | https://doi.org/10.1007/s11136-022-03263-3 | Europe PMC
-- 2023 | Relationship Between Tinnitus and Hearing Outcomes Among US Military Personnel After Blast Injury. | Ear and hearing | https://doi.org/10.1097/aud.0000000000001285 | Europe PMC
-- 2022 | Pathophysiology and Management of Neurogenic Pulmonary Edema in Patients with Acute Severe Brain Injury. | Southern medical journal | https://doi.org/10.14423/smj.0000000000001457 | Europe PMC
-- 2022 | Cardiac Rupture Due to a Fall from Height: The 'Water Hammer' Effect. | Aerospace medicine and human performance | https://doi.org/10.3357/amhp.6054.2022 | Europe PMC
-- 2022 | Analysis of 983 civilian blast and ballistic casualties and the generation of a template of injury burden: An observational study. | EClinicalMedicine | https://doi.org/10.1016/j.eclinm.2022.101676 | Europe PMC, OpenAlex
-- 2023 | Effects of orientation and distance of goats on blast lung injury characteristics on a plateau above 4500-meter. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2022.09.001 | Europe PMC, OpenAlex
-- 2022 | Operation "NeuroTeam": rendering the absolute best care for the most deserving patients under the most difficult conditions. | Neurosurgical focus | https://doi.org/10.3171/2022.6.focus22242 | Europe PMC
-- 2022 | Blast-Related Traumatic Brain Injuries Secondary to Thermobaric Explosives: Implications for the War in Ukraine. | World neurosurgery | https://doi.org/10.1016/j.wneu.2022.08.073 | Europe PMC, OpenAlex
-- 2022 | Strengthening the emergency health response to children wounded by explosive weapons in conflict. | World journal of pediatric surgery | https://doi.org/10.1136/wjps-2022-000443 | Europe PMC
-- 2022 | [Forensic assessment of eye blasts in active military personal]. | Journal francais d'ophtalmologie | https://doi.org/10.1016/j.jfo.2022.04.011 | Europe PMC
-- 2022 | Altered Serotonin 2A (5-HT&lt;sub&gt;2A&lt;/sub&gt;) Receptor Signaling Underlies Mild TBI-Elicited Deficits in Social Dominance. | Frontiers in pharmacology | https://doi.org/10.3389/fphar.2022.930346 | Europe PMC
-- 2023 | The influence of tinnitus and hearing loss on the functional status of military Service members and Veterans. | International journal of audiology | https://doi.org/10.1080/14992027.2021.2017494 | Europe PMC
-- 2022 | How Shockwaves Open Tight Junctions of Blood-Brain Barrier: Comparison of Three Biomechanical Effects. | The journal of physical chemistry. B | https://doi.org/10.1021/acs.jpcb.2c02903 | Europe PMC, OpenAlex
-- 2022 | Accidental Blast Injuries While Making Indigenous Explosive Chemical Mixture: A Report of Two Incidents. | Cureus | https://doi.org/10.7759/cureus.26609 | Europe PMC
-- 2022 | Snapping shrimp have helmets that protect their brains by dampening shock waves. | Current biology : CB | https://doi.org/10.1016/j.cub.2022.06.042 | Europe PMC
-- 2022 | Delayed-Onset Neuropathological Complications From a Foramen Magnum and Occipital Crest Focused Traumatic Brain Injury of the Vietnam War and Other Conflicts: Part I, Case Report. | Military medicine | https://doi.org/10.1093/milmed/usab371 | Europe PMC
-- 2022 | A Study of a Protective Container for Combined Blast, Fragmentation and Thermal Effects from Energetic Materials Detonation | Central European Journal of Energetic Materials | https://doi.org/10.22211/cejem/150488 | OpenAlex
-- 2022 | Inhalation injury after a landmine explosion: a case report. | Journal of trauma and injury | https://doi.org/10.20408/jti.2022.0005 | Europe PMC
-- 2022 | Post-traumatic stress symptoms experienced by healthcare workers in Lebanon four months following Beirut's ammonium nitrate explosion: a survey-based study. | Archives of public health = Archives belges de sante publique | https://doi.org/10.1186/s13690-022-00911-5 | Europe PMC
-- 2022 | Cavitation induced fracture of intact brain tissue. | Biophysical journal | https://doi.org/10.1016/j.bpj.2022.06.016 | Europe PMC, OpenAlex
-- 2023 | Poorer prospective memory performance is associated with reduced time monitoring among OEF/OIF/OND Veterans with a history of blast-related mild traumatic brain injury. | The Clinical neuropsychologist | https://doi.org/10.1080/13854046.2022.2068455 | Europe PMC
-- 2022 | Eyelid Reanimation with Free Platysma Graft: Final Stage of Reconstruction after Gunshot Wound to Face. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000004372 | Europe PMC
-- 2022 | Combat-Related Invasive Fungal Wound Infections. | Military medicine | https://doi.org/10.1093/milmed/usab074 | Europe PMC
-- 2022 | IDCRP Combat-Related Extremity Wound Infection Research. | Military medicine | https://doi.org/10.1093/milmed/usab065 | Europe PMC
-- 2022 | Neuro-Psychiatric Symptoms in Civilian Survivors of Urban Missile Attacks | Research Square | https://doi.org/10.21203/rs.3.rs-1500108/v1 | Europe PMC | preprint
-- 2022 | Imaging in paediatric blast injuries: musculoskeletal injuries in the Syrian Civil War. | Clinical radiology | https://doi.org/10.1016/j.crad.2022.03.017 | Europe PMC, OpenAlex
-- 2022 | Blast-related traumatic brain injury: Report of a severe case and review of the literature. | Surgical neurology international | https://doi.org/10.25259/sni_1134_2021 | Europe PMC
-- 2022 | Ventilating the blast lung: Exploring ventilation strategies in primary blast lung injury | Trauma | https://doi.org/10.1177/14604086221080020 | OpenAlex
-- 2022 | Relation of Mild Traumatic Brain Injury history to abnormalities on a preliminary Neuroendocrine screen; A multicenter LIMBIC-CENC analysis. | Brain injury | https://doi.org/10.1080/02699052.2022.2068185 | Europe PMC
-- 2022 | Cavitation Induced Fracture of Intact Brain Tissue | bioRxiv | https://doi.org/10.1101/2022.03.15.484522 | Europe PMC | preprint
-- 2023 | Correlative Factors for Traumatic Brain Injury in Combat Ocular Trauma. | Military medicine | https://doi.org/10.1093/milmed/usac010 | Europe PMC
-- 2022 | Knowledge survey regarding blast wound education of student doctors at a local academic medical university in Japan | Turkish Journal of Surgery | https://doi.org/10.47717/turkjsurg.2022.5537 | OpenAlex
-- 2022 | Brain-lung interaction: a vicious cycle in traumatic brain injury. | Acute and critical care | https://doi.org/10.4266/acc.2021.01193 | Europe PMC
-- 2022 | Health-Care Utilization and Expenditures Associated with Long-Term Treatment After Combat and Non-Combat-Related Orthopaedic Trauma. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.21.01124 | Europe PMC
-- 2022 | Ocular biomechanics during improvised explosive device blast: A computational study using eye-specific models. | Injury | https://doi.org/10.1016/j.injury.2022.02.008 | Europe PMC
-- 2022 | Traumatic proximal brachial artery injury selectively managed non-operatively: A case report and review of the literature. | Trauma case reports | https://doi.org/10.1016/j.tcr.2022.100612 | Europe PMC
-- 2022 | Anxiety, depression and PTSD in children and adolescents following the Beirut port explosion. | Journal of affective disorders | https://doi.org/10.1016/j.jad.2022.01.086 | Europe PMC
-- 2022 | A Retrospective Study of the Effects of Traumatic Brain Injury on Auditory Function: From a Clinical Perspective. | NeuroSci | https://doi.org/10.3390/neurosci3010004 | Europe PMC
-- 2022 | Astrogliosis mapping in individual brains using multidimensional MRI | bioRxiv | https://doi.org/10.1101/2022.01.10.475717 | Europe PMC | preprint
-- 2023 | Evacuation Strategies for U.S. Casualties with Traumatic Brain Injury (TBI) with and without Polytrauma. | Military medicine | https://doi.org/10.1093/milmed/usab543 | Europe PMC
-- 2022 | Observations on Six Rare Cases of Chorioretinitis Sclopetaria. | Nepalese journal of ophthalmology : a biannual peer-reviewed academic journal of the Nepal Ophthalmic Society : NEPJOPH | https://doi.org/10.3126/nepjoph.v14i1.33047 | Europe PMC
-- 2022 | [Treatment of victims with mine-explosive injuries]. | Khirurgiia | https://doi.org/10.17116/hirurgia202212168 | Europe PMC
-- 2021 | Risk factors for low back pain in active military personnel: a systematic review. | Chiropractic & manual therapies | https://doi.org/10.1186/s12998-021-00409-x | Europe PMC
-- 2022 | Immediate rotationplasty for a severely crushed floating knee in a blast injury: A case report. | Trauma case reports | https://doi.org/10.1016/j.tcr.2021.100600 | Europe PMC
-- 2021 | Pathomorphological markers of blast-induced brain injury | Morphologia | https://doi.org/10.26641/1997-9665.2021.3.96-100 | OpenAlex
-- 2022 | A systematic review and data synthesis of longitudinal changes in white matter integrity after mild traumatic brain injury assessed by diffusion tensor imaging in adults. | European journal of radiology | https://doi.org/10.1016/j.ejrad.2021.110117 | Europe PMC
-- 2022 | Acute methemoglobinemia after a blast injury: a case report. | Journal of trauma and injury | https://doi.org/10.20408/jti.2021.0089 | Europe PMC
-- 2022 | Blast injury on harbour porpoises (Phocoena phocoena) from the Baltic Sea after explosions of deposits of World War II ammunition. | Environment international | https://doi.org/10.1016/j.envint.2021.107014 | Europe PMC
-- 2021 | Case Series: Periodic Accommodative Fluctuations after Concussion. | Optometry and vision science : official publication of the American Academy of Optometry | https://doi.org/10.1097/opx.0000000000001810 | Europe PMC
-- 2022 | Prolonged tactical tourniquet application for extremity combat injuries during war against terrorism in the Sahelian strip. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-021-01828-4 | Europe PMC, OpenAlex
-- 2021 | A rare case of iliopsoas abscess caused by a retained shrapnel from a blast injury. | BMJ case reports | https://doi.org/10.1136/bcr-2021-247100 | Europe PMC
-- 2023 | Ranger O Low Titer (ROLO): Whole Blood Transfusion for Forward Deployed Units. | Military medicine | https://doi.org/10.1093/milmed/usab473 | Europe PMC
-- 2021 | Greater Severity and Functional Impact of Post-traumatic Headache in Veterans With Comorbid Neck Pain Following Traumatic Brain Injury. | Military medicine | https://doi.org/10.1093/milmed/usaa532 | Europe PMC
-- 2021 | Carbapenem-Resistant Enterobacterales Infection After Massive Blast Injury: Use of Cefiderocol Based Combination Therapy. | Military medicine | https://doi.org/10.1093/milmed/usab350 | Europe PMC
-- 2021 | 788. Enterobacter cloacae Infection Characteristics and Outcomes in Military Personnel who Sustained Trauma in Iraq and Afghanistan | Open forum infectious diseases | Europe PMC
-- 2023 | Patterns of acute stress disorder in a sample of blast-injured military service members: A latent profile analysis. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0001150 | Europe PMC, OpenAlex
-- 2022 | Outcomes of anterior interosseous nerve transfer to restore intrinsic muscle function after high ulnar nerve injury. | Journal of plastic, reconstructive & aesthetic surgery : JPRAS | https://doi.org/10.1016/j.bjps.2021.09.072 | Europe PMC
-- 2022 | Post-concussion Syndrome Light Sensitivity: A Case Report and Review of the Literature. | Neuro-ophthalmology (Aeolus Press) | https://doi.org/10.1080/01658107.2021.1983612 | Europe PMC
-- 2021 | [Microbiological characteristics of patients with severe burns caused by blast and application of meta- genomics next-generation sequencing in the detection of pathogenic microorganisms]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | https://doi.org/10.3760/cma.j.cn501120-20201017-00440 | Europe PMC
-- 2021 | Persistent posttraumatic headaches and functioning in veterans: Injury type can matter. | Headache | https://doi.org/10.1111/head.14210 | Europe PMC
-- 2022 | Factors associated with return to duty and need for subsequent procedures after calcaneus open reduction internal fixation in the military. | Injury | https://doi.org/10.1016/j.injury.2021.09.032 | Europe PMC
-- 2021 | Blast Injury to the Hand: Assessing the Injury Pattern and Functional Outcome of the Thumb. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000003767 | Europe PMC
-- 2021 | Ocular biomechanics due to ground blast reinforcement. | Computer methods and programs in biomedicine | https://doi.org/10.1016/j.cmpb.2021.106425 | Europe PMC
-- 2021 | Network Analysis of Research on Mild Traumatic Brain Injury in US Military Service Members and Veterans During the Past Decade (2010-2019). | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000675 | Europe PMC
-- 2021 | Blast-induced injury responsive relative gene expression of traumatic brain injury biomarkers in human brain microvascular endothelial cells. | Brain research | https://doi.org/10.1016/j.brainres.2021.147642 | Europe PMC, OpenAlex
-- 2022 | 'BOMBILE' - Newest enemy to our sight? - A case series. | Tropical doctor | https://doi.org/10.1177/00494755211036839 | Europe PMC
-- 2021 | Resistance patterns and clinical outcomes of Klebsiella pneumoniae and invasive Klebsiella variicola in trauma patients. | PloS one | https://doi.org/10.1371/journal.pone.0255636 | Europe PMC
-- 2021 | The Relationship Between Blast-related Hearing Threshold Shift and Insomnia in U.S. Military Personnel. | Military medicine | https://doi.org/10.1093/milmed/usaa567 | Europe PMC
-- 2021 | Long-term prescription opioid use among US military service members injured in combat. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000003133 | Europe PMC
-- 2021 | Effect of blast loading on the risk of rib fractures: a preliminary 3D numerical investigation. | Forensic science international | https://doi.org/10.1016/j.forsciint.2021.110930 | Europe PMC, OpenAlex
-- 2021 | Design and Analysis of Vehicle Mine Blast Using AUTODYN | International Journal for Research in Applied Science and Engineering Technology | https://doi.org/10.22214/ijraset.2021.36750 | OpenAlex
-- 2022 | The four category systematic approach for selecting patients for face transplantation. | Journal of plastic surgery and hand surgery | https://doi.org/10.1080/2000656x.2021.1933995 | Europe PMC
-- 2021 | Noise Outcomes in Servicemembers Epidemiology (NOISE) Study: Design, Methods, and Baseline Results. | Ear and hearing | https://doi.org/10.1097/aud.0000000000000974 | Europe PMC
-- 2021 | Explosion-related deaths: An overview on forensic evaluation and implications. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-021-00383-z | Europe PMC
-- 2021 | Treatment and Rehabilitation Services for Mild to Moderate Traumatic Brain Injury in the Military | Springer Publishing Company eBooks | https://doi.org/10.1891/9780826147684.0067 | OpenAlex
-- 2022 | Explosion fatalities in Sweden, 2000-2018. | Medicine, science, and the law | https://doi.org/10.1177/00258024211025228 | Europe PMC
-- 2022 | Comparing the medical coverage provided by four contemporary military combat helmets against penetrating traumatic brain injury. | BMJ military health | https://doi.org/10.1136/bmjmilitary-2021-001833 | Europe PMC
-- 2021 | Gunshot wounds to the penis and scrotum: a narrative review of management in civilian and military settings. | Translational andrology and urology | https://doi.org/10.21037/tau-20-1175 | Europe PMC
-- 2021 | Imaging findings in patients after the bomb explosion in Somalia on December 28, 2019. | Clinical imaging | https://doi.org/10.1016/j.clinimag.2021.05.018 | Europe PMC
-- 2021 | Time Since Injury as a Factor in Post-Concussion Symptom Reporting among Military Service Members with Blast-Related Concussion. | Journal of neurotrauma | https://doi.org/10.1089/neu.2020.7334 | Europe PMC
-- 2021 | Defining blast loading 'zones of relevance' for primary blast injury research: A consensus of injury criteria for idealised explosive scenarios. | Medical engineering & physics | https://doi.org/10.1016/j.medengphy.2021.05.014 | Europe PMC, OpenAlex
-- 2021 | Testing the blast response of foam inserts for helmets. | Heliyon | https://doi.org/10.1016/j.heliyon.2021.e06990 | Europe PMC, OpenAlex
-- 2021 | Pediatric casualties in contemporary armed conflict: A systematic review to inform standardized reporting. | Injury | https://doi.org/10.1016/j.injury.2021.04.055 | Europe PMC
-- 2021 | Orbital Compartment Syndrome After High-speed Air-Gasoline Blast Injury. | Ophthalmic plastic and reconstructive surgery | https://doi.org/10.1097/iop.0000000000001845 | Europe PMC
-- 2023 | Pattern of upper limb amputation associated with lower limb amputation: the UK military experience from Iraq and Afghanistan. | BMJ military health | https://doi.org/10.1136/bmjmilitary-2021-001783 | Europe PMC
-- 2021 | Blast injuries of the hand and wrist: a 6-year experience | Lithuanian University of Health Sciences | OpenAlex
-- 2021 | An autopsy case of death due to AC compressor blast - A rare case illustrating primary, secondary, tertiary & quaternary blast injuries. | Journal of forensic and legal medicine | https://doi.org/10.1016/j.jflm.2021.102173 | Europe PMC, OpenAlex
-- 2021 | Information Transfer and Multifractal Analysis of EEG in Mild Blast-Induced TBI. | Computational and mathematical methods in medicine | https://doi.org/10.1155/2021/6638724 | Europe PMC, OpenAlex
-- 2021 | Smartphone Application for Measuring Community Participation in Veterans With Traumatic Brain Injury. | OTJR : occupation, participation and health | https://doi.org/10.1177/15394492211004159 | Europe PMC
-- 2021 | How Common Are Civilian Blast Injuries in the National Trauma Databank, and What Are the Most Common Mechanisms and Characteristics of Associated Injuries? | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000001642 | Europe PMC
-- 2021 | Breakdown of Injuries and Their Consequences in Previously Operated Eyes | The EYE GLAZ | https://doi.org/10.33791/2222-4408-2021-1-23-27 | OpenAlex
-- 2021 | Lower Extremity Combat Sustained Peripheral Nerve Injury in US Military Personnel. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000003447 | Europe PMC
-- 2021 | Craniocerebral Dynamic Response and Cumulative Effect of Damage Under Repetitive Blast. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-021-02746-7 | Europe PMC
-- 2021 | Auditory Dysfunction in Non-blast-related TBI: A Guide for Audiologists | The Hearing Journal | https://doi.org/10.1097/01.hj.0000737584.09756.f6 | OpenAlex
-- 2021 | Laser-Induced Shockwave (LIS) to Study Neuronal Ca2+ Responses. | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2021.598896 | Europe PMC, OpenAlex
-- 2021 | Laboratory Scale Slow Cook-Off Testing of Rocket Propellants: The Combustion Rate Analysis of a Slowly Heated Propellant (CRASH-P) Test. | Journal of visualized experiments : JoVE | https://doi.org/10.3791/62216 | Europe PMC
-- 2021 | Advancing Prehospital Combat Casualty Evacuation: Patients Amenable to Aeromedical Evacuation via Unmanned Aerial Vehicles. | Military medicine | https://doi.org/10.1093/milmed/usaa438 | Europe PMC
-- 2021 | Benign Paroxysmal Positional Vertigo in Non-blast-related TBI: A Guide for Audiologists | The Hearing Journal | https://doi.org/10.1097/01.hj.0000734248.25778.90 | OpenAlex
-- 2021 | Independent and Synergistic Associations Between TBI Characteristics and PTSD Symptom Clusters on Cognitive Performance and Postconcussive Symptoms in Iraq and Afghanistan Veterans. | The Journal of neuropsychiatry and clinical neurosciences | https://doi.org/10.1176/appi.neuropsych.20050128 | Europe PMC
-- 2021 | Neuroimaging and advanced research techniques may lead to improved outcomes in military members suffering from traumatic brain injury. | Trauma surgery & acute care open | https://doi.org/10.1136/tsaco-2020-000608 | Europe PMC
-- 2021 | Characterization of traumatized muscle-derived multipotent progenitor cells from low-energy trauma. | Stem cell research & therapy | https://doi.org/10.1186/s13287-020-02038-2 | Europe PMC
-- 2021 | Planning for UK terror attacks: Analysis of blast and ballistic injuries. | Injury | https://doi.org/10.1016/j.injury.2020.11.071 | Europe PMC
-- 2021 | Interventional pain management for a patient with chronic post-traumatic headaches after a traumatic brain injury. | Anaesthesiology intensive therapy | https://doi.org/10.5114/ait.2021.103521 | Europe PMC
-- 2021 | Does tympanic membrane perforation have a protective effect on the inner ear in blast-injured patients? | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2020.87639 | Europe PMC
-- 2021 | Antibodies against the pituitary and hypothalamus in boxers. | Handbook of clinical neurology | https://doi.org/10.1016/b978-0-12-820683-6.00014-2 | Europe PMC
-- 2021 | Medical Challenges in Underground Warfare. | Military medicine | https://doi.org/10.1093/milmed/usaa447 | Europe PMC
-- 2021 | Hypocalcemia in Military Casualties From Point of Injury to Surgical Teams in Afghanistan. | Military medicine | https://doi.org/10.1093/milmed/usaa267 | Europe PMC, OpenAlex
-- 2021 | Blunderbuss: Ocular and Orbital Injuries Due to Muzzle-Loading Firearms. | Ophthalmic plastic and reconstructive surgery | https://doi.org/10.1097/iop.0000000000001709 | Europe PMC
-- 2020 | Retrospective Analysis and Current State of Experimental Models of Blast-induced Trauma | Ukraïnsʹkij žurnal medicini bìologìï ta sportu | https://doi.org/10.26693/jmbs05.06.066 | OpenAlex
-- 2021 | A review of the biomarkers and in vivo models for the diagnosis and treatment of heterotopic ossification following blast and trauma-induced injuries. | Bone | https://doi.org/10.1016/j.bone.2020.115765 | Europe PMC
-- 2020 | Orbital Emphysema: Is it Due to Primary Blast Injury or Nose Blowing? A Case Report | HAL | OpenAlex
-- 2021 | Epidemiology of Blast Neurotrauma: A Meta-analysis of Blast Injury Patterns in the Military and Civilian Populations. | World neurosurgery | https://doi.org/10.1016/j.wneu.2020.11.093 | Europe PMC
-- 2020 | On models of blast overpressure effects to the thorax | SN Applied Sciences | https://doi.org/10.1007/s42452-020-03834-4 | OpenAlex
-- 2020 | An overview of forensic operations performed following the terrorist attacks on November 13, 2015, in Paris. | Forensic sciences research | https://doi.org/10.1080/20961790.2020.1811487 | Europe PMC
-- 2021 | Blast-Induced Traumatic Brain Injuries: Experience from the Deadliest Double Suicide Bombing Attack in Iraq. | World neurosurgery | https://doi.org/10.1016/j.wneu.2020.09.167 | Europe PMC, OpenAlex
-- 2020 | A review of deadly accidents involving fireworks in Denmark. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-020-00299-0 | Europe PMC
-- 2021 | Neurovascular Coupling in Special Operations Forces Combat Soldiers. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-020-02604-y | Europe PMC
-- 2023 | Military experience in the management of pelvic fractures from OIF/OEF. | BMJ military health | https://doi.org/10.1136/bmjmilitary-2020-001469 | Europe PMC
-- 2021 | Frequency of peripheral vestibular pathology following traumatic brain injury: a systematic review of literature. | International journal of audiology | https://doi.org/10.1080/14992027.2020.1811905 | Europe PMC, OpenAlex
-- 2020 | Prevalence of Tinnitus and Association with Self-Rated Health among Military Personnel Injured on Combat Deployment. | Military medicine | https://doi.org/10.1093/milmed/usaa103 | Europe PMC
-- 2020 | A Comparison of Improvised and Commercially Available Point-of-Wounding Tourniquets in Simulated Traumatic Amputation with Catastrophic Hemorrhage. | Military medicine | https://doi.org/10.1093/milmed/usaa085 | Europe PMC
-- 2021 | Hindfoot blast injuries caused by improvised explosive devices: long-term functional assessment in French military personnel. | International orthopaedics | https://doi.org/10.1007/s00264-020-04766-9 | Europe PMC, OpenAlex
-- 2020 | Clinical Presentation of Chronic Traumatic Encephalopathy. | Seminars in neurology | https://doi.org/10.1055/s-0040-1713624 | Europe PMC
-- 2020 | Outpatient Pharmacy Prescriptions During the First Year Following Serious Combat Injury: A Retrospective Analysis. | Military medicine | https://doi.org/10.1093/milmed/usaa038 | Europe PMC
-- 2021 | Manchester Arena Attack: management of paediatric penetrating brain injuries. | British journal of neurosurgery | https://doi.org/10.1080/02688697.2020.1787339 | Europe PMC
-- 2020 | Shock Index as a Predictor of Massive Transfusion and Emergency Surgery on the Modern Battlefield. | The Journal of surgical research | https://doi.org/10.1016/j.jss.2020.06.024 | Europe PMC
-- 2020 | Health Services Utilization, Health Care Costs, and Diagnoses by Mild Traumatic Brain Injury Exposure: A Chronic Effects of Neurotrauma Consortium Study. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2020.06.008 | Europe PMC, OpenAlex
-- 2020 | Examining posttraumatic stress disorder as a key postinjury risk factor in OIF/OEF veterans with blast-induced mild traumatic brain injury. | Neuropsychology | https://doi.org/10.1037/neu0000678 | Europe PMC, OpenAlex
-- 2020 | [; PSYCHOLOGICAL PORTRAIT OF A PARTICIPANT OF MILITARY ACTIONS AND STRESS-ASSOCIATED VIOLATIONS]. | Georgian medical news | Europe PMC
-- 2020 | Prehospital Life-Saving Interventions Performed on Pediatric Patients in a Combat Zone: A Multicenter Prospective Study. | Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies | https://doi.org/10.1097/pcc.0000000000002317 | Europe PMC
-- 2020 | Improvised Explosive Device Blast Injuries to the Craniofacial Region: Wound Characteristics and Management. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000006560 | Europe PMC
-- 2020 | Tornadic Shear Stress Induces a Transient, Calcineurin-Dependent Hypervirulent Phenotype in Mucorales Molds. | mBio | https://doi.org/10.1128/mbio.01414-20 | Europe PMC
-- 2021 | Risk of Acute Kidney Injury in Combat-Injured Patients Associated With Concomitant Vancomycin and Extended-Spectrum β-Lactam Antibiotic Use. | Journal of intensive care medicine | https://doi.org/10.1177/0885066620930994 | Europe PMC
-- 2020 | Primary Blast Lung Injury: The UK Military Experience. | Military medicine | https://doi.org/10.1093/milmed/usz453 | Europe PMC, OpenAlex
-- 2020 | Epidemiology of Injuries Sustained by Civilians and Local Combatants in Contemporary Armed Conflict: An Appeal for a Shared Trauma Registry Among Humanitarian Actors. | World journal of surgery | https://doi.org/10.1007/s00268-020-05428-y | Europe PMC
-- 2020 | A prospective observational study of acute traumatic coagulopathy in traumatic bleeding from the battlefield. | Transfusion | https://doi.org/10.1111/trf.15658 | Europe PMC
-- 2020 | Spinal Immobilization in Disasters: A Systematic Review. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x20000680 | Europe PMC
-- 2020 | Characteristics and treatments of ocular blast injury in Tianjin explosion in China. | BMC ophthalmology | https://doi.org/10.1186/s12886-020-01448-3 | Europe PMC
-- 2020 | Mortality review of US Special Operations Command battle-injured fatalities. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000002610 | Europe PMC
-- 2020 | Advances in research on changes of coagulation system after primary blast injury | PubMed | https://doi.org/10.3760/cma.j.cn121430-20200106-00091 | OpenAlex
-- 2020 | Multimorbidity and quality of life after blast-related injury among US military personnel: a cluster analysis of retrospective data. | BMC public health | https://doi.org/10.1186/s12889-020-08696-4 | Europe PMC, OpenAlex
-- 2020 | Bomb Explosion: Ocular Effects of Primary, Secondary and Tertiary Mechanisms. | Clinical ophthalmology (Auckland, N.Z.) | https://doi.org/10.2147/opth.s253438 | Europe PMC
-- 2020 | Head and neck injuries after a bomb explosion: Diagnostic findings and treatment approaches. | American journal of otolaryngology | https://doi.org/10.1016/j.amjoto.2020.102489 | Europe PMC
-- 2020 | Clinical audiometric patterns of hearing loss following blast-related injury in U.S. military personnel. | International journal of audiology | https://doi.org/10.1080/14992027.2020.1743884 | Europe PMC
-- 2020 | Neuroendocrine function and associated mental health outcomes following mild traumatic brain injury in OEF-deployed service members. | Journal of neuroscience research | https://doi.org/10.1002/jnr.24604 | Europe PMC
-- 2020 | Using Gas-Driven Shock Tubes to Produce Blast Wave Signatures. | Frontiers in neurology | https://doi.org/10.3389/fneur.2020.00090 | Europe PMC
-- 2021 | Blast injury of the hand related to warfare explosive devices: experience from the French Military Health Service. | BMJ military health | https://doi.org/10.1136/jramc-2019-001326 | Europe PMC
-- 2020 | Tornadic shear stress induces a transient, calcineurin-dependent hyper-virulent phenotype in Mucorales molds | bioRxiv | https://doi.org/10.1101/2020.02.14.945998 | Europe PMC | preprint
-- 2020 | Ankara bombing: distribution of injury patterns with radiological imaging. | Polish journal of radiology | https://doi.org/10.5114/pjr.2020.93394 | Europe PMC, OpenAlex
-- 2020 | Endovascular Management of Uncontrollable Orbital Hemorrhage Secondary to Blast Injury. | Cureus | https://doi.org/10.7759/cureus.6713 | Europe PMC
-- 2020 | A Systematic Review and Meta-analysis on PTSD Following TBI Among Military/Veteran and Civilian Populations. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000514 | Europe PMC
-- 2020 | Antibiotic Practice Patterns for Extremity Wound Infections among Blast-Injured Subjects. | Military medicine | https://doi.org/10.1093/milmed/usz211 | Europe PMC
-- 2020 | The Military Medical System and Wartime Injuries to the Spine. | Bulletin of the Hospital for Joint Disease (2013) | Europe PMC
-- 2020 | Modelling primary blast lung injury | University of Nottingham | Europe PMC, OpenAlex
-- 2020 | [Epidemiological investigation of 511 adult inpatients with gas burns]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | https://doi.org/10.3760/cma.j.issn.1009-2587.2020.01.011 | Europe PMC
-- 2020 | blast-induced traumatic brain injury (bTBI): 損傷機序と病態 | venue not given | https://doi.org/10.24723/jsne.25.2_195 | OpenAlex
-- 2020 | The Evolution of Helmet Technology and its Effects on Traumatic Brain Injury Incidences | Murray State's Digital Commons (Murray State University) | OpenAlex
-- 2020 | The mitigation of primary blast injury | venue not given | https://doi.org/10.25560/81033 | OpenAlex
-- 2020 | Study of soft material blast mitigation effects using a shock tube | AIP conference proceedings | https://doi.org/10.1063/12.0001017 | OpenAlex
-- 2020 | Management of combined massive burn and blast injury: A 20-year experience. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2018.11.010 | Europe PMC, OpenAlex
-- 2020 | Blast injuries found on the exhumed remains of Polish postwar partisans killed by the Polish security service in 1946. | Legal medicine (Tokyo, Japan) | https://doi.org/10.1016/j.legalmed.2019.101659 | Europe PMC
-- 2020 | Measurement Properties of the MPAI-4 in Veterans With mTBI. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2019.10.191 | Europe PMC
-- 2020 | Comparison of blast lung injury in infant and adult rabbits. | Pediatric pulmonology | https://doi.org/10.1002/ppul.24593 | Europe PMC
-- 2019 | Injury patterns and causes of death in 953 patients with penetrating abdominal war wounds in a civilian independent non-governmental organization hospital in Lashkargah, Afghanistan. | World journal of emergency surgery : WJES | https://doi.org/10.1186/s13017-019-0272-z | Europe PMC
-- 2019 | Limitations of present models of blast-induced sound power conduction through the external and middle ear. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.5132288 | Europe PMC
-- 2019 | After the Battlefield: Infectious Complications among Wounded Warriors in the Trauma Infectious Disease Outcomes Study. | Military medicine | https://doi.org/10.1093/milmed/usz027 | Europe PMC
-- 2019 | Hospital-Based Ocular Trauma: Factors, Treatment, And Impact Outcome. | Clinical ophthalmology (Auckland, N.Z.) | https://doi.org/10.2147/opth.s223379 | Europe PMC
-- 2019 | Factors associated with surgical site infection in blast-induced traumatic brain injury. | Chinese medical journal | https://doi.org/10.1097/cm9.0000000000000470 | Europe PMC, OpenAlex
-- 2019 | 1725. Shear Forces Induce a Transient, Calcineurin-Dependent Hyper-Virulent Phenotype in Mucorales via Soluble Factors | Open forum infectious diseases | Europe PMC
-- 2019 | Postdeployment Fertility Challenges and Treatment in the Modern Era. | Seminars in reproductive medicine | https://doi.org/10.1055/s-0040-1713430 | Europe PMC
-- 2019 | A descriptive study of US Special Operations Command fatalities, 2001 to 2018. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000002354 | Europe PMC
-- 2019 | Hybrid approach to complex vascular injury secondary to blast induced scapulothoracic dissociation. | Trauma case reports | https://doi.org/10.1016/j.tcr.2019.100236 | Europe PMC
-- 2020 | Developing a blueprint for a civilian-military collaborative program in trauma training for Northern European countries: A South African experience. | Injury | https://doi.org/10.1016/j.injury.2019.07.034 | Europe PMC
-- 2020 | Direct muscle neurotization with long acellular nerve allograft: A case report. | Microsurgery | https://doi.org/10.1002/micr.30498 | Europe PMC
-- 2020 | Cranial Vault Defects and Deformities Resulting from Combat-Related Gunshot, Blast and Splinter Injuries: How Best to Deal with Them. | Journal of maxillofacial and oral surgery | https://doi.org/10.1007/s12663-019-01258-1 | Europe PMC, OpenAlex
-- 2019 | Reconstructing the Face of War. | Military medicine | https://doi.org/10.1093/milmed/usz103 | Europe PMC
-- 2019 | Characterization of a controlled shock wave delivered by a pneumatic table-top gas driven shock tube. | The Review of scientific instruments | https://doi.org/10.1063/1.5099633 | Europe PMC
-- 2019 | The blast wounded of Raqqa, Syria: observational results from an MSF-supported district hospital. | Conflict and health | https://doi.org/10.1186/s13031-019-0214-0 | Europe PMC
-- 2019 | Medicinal plants in traumatic brain injury: Neuroprotective mechanisms revisited. | BioFactors (Oxford, England) | https://doi.org/10.1002/biof.1516 | Europe PMC
-- 2019 | A clinical and pathophysiological approach to traumatic brain injury-induced pituitary dysfunction. | Pituitary | https://doi.org/10.1007/s11102-019-00941-3 | Europe PMC, OpenAlex
-- 2019 | Urinary Tract Infections after Combat-Related Genitourinary Trauma. | Surgical infections | https://doi.org/10.1089/sur.2019.013 | Europe PMC
-- 2019 | FREQUENCY OF DEPRESSION AND GENERAL MENTAL HEALTH AMONG PRIMARY CAREGIVERS OF DISABLED PERSONS WITH BLAST INJURIES: A CROSS SECTIONAL STUDY | Pakistan Armed Forces Medical Journal | OpenAlex
-- 2019 | Outcome of Craniocerebral Penetrating Injuries: Experience from the Syrian War. | Journal of neurological surgery. Part A, Central European neurosurgery | https://doi.org/10.1055/s-0039-1683878 | Europe PMC
-- 2019 | Association of Specific Lower Extremity Injuries With Delayed Amputation. | Military medicine | https://doi.org/10.1093/milmed/usy271 | Europe PMC
-- 2019 | En Route Resuscitation - Utilization of CCATT to Transport and Stabilize Critically Injured and Unstable Casualties. | Military medicine | https://doi.org/10.1093/milmed/usy371 | Europe PMC
-- 2019 | The mechanical behavior of brain surrogates manufactured from silicone elastomers. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2019.04.005 | Europe PMC, OpenAlex
-- 2019 | Changes in Serotonin Receptor Sensitivity is Associated With Social Deficits Following Blast-induced Traumatic Brain Injury | Undergraduate Scholarly Showcase | OpenAlex
-- 2019 | Union Rates and Reported Range of Motion Are Acceptable After Open Forearm Fractures in Military Combatants. | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000000645 | Europe PMC
-- 2019 | Injury Pattern from Electronic Cigarettes (e-Cigs): A Multicenter Experience | Journal of Burn Care & Research | https://doi.org/10.1093/jbcr/irz013.245 | OpenAlex
-- 2019 | Biomechanics of Blast TBI With Time-Resolved Consecutive Primary, Secondary, and Tertiary Loads. | Military medicine | https://doi.org/10.1093/milmed/usy344 | Europe PMC, OpenAlex
-- 2019 | The Utility of a Portable X-ray System. | Air medical journal | https://doi.org/10.1016/j.amj.2019.02.004 | Europe PMC
-- 2019 | Blast injures to the thorax. | Journal of thoracic disease | https://doi.org/10.21037/jtd.2018.11.106 | Europe PMC, OpenAlex
-- 2019 | The dermatologist's role in amputee skin care. | Cutis | Europe PMC
-- 2019 | Pulmonary contusion. | Journal of thoracic disease | https://doi.org/10.21037/jtd.2018.11.53 | Europe PMC
-- 2019 | The influence of head injury on olfactory and gustatory function. | Handbook of clinical neurology | https://doi.org/10.1016/b978-0-444-63855-7.00023-x | Europe PMC
-- 2019 | The generation and function of microvesicles in blast injury | Imperial College London | https://doi.org/10.25560/89549 | Europe PMC
-- 2018 | Blast-induced traumatic brain injury: the experience from a level I trauma center in southern Thailand. | Neurosurgical focus | https://doi.org/10.3171/2018.8.focus18311 | Europe PMC, OpenAlex
-- 2018 | Otologic Outcomes After Blast Injury: The Brussels Bombing Experience. | Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology | https://doi.org/10.1097/mao.0000000000002012 | Europe PMC, OpenAlex
-- 2018 | [The features and treatment of Xixia "May 17th" explosion accident]. | Zhonghua wei zhong bing ji jiu yi xue | https://doi.org/10.3760/cma.j.issn.2095-4352.2018.012.018 | Europe PMC
-- 2019 | Peripheral auditory dysfunction secondary to traumatic brain injury: a systematic review of literature. | Brain injury | https://doi.org/10.1080/02699052.2018.1539868 | Europe PMC
-- 2018 | The Influence of Primary Blast Wave on the Posterior Part of the Eyeball | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2018-88113 | OpenAlex
-- 2018 | Early Tympanoplasty Using a Synthetic Biomembrane for Military-Related Blast Induced Large Tympanic Membrane Perforation. | Military medicine | https://doi.org/10.1093/milmed/usy055 | Europe PMC
-- 2018 | Distribution characteristics of combat-related shrapnel and relationship to weapon type and conflict location: Experience of an operational field hospital. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.5505/tjtes.2018.13402 | Europe PMC
-- 2018 | 1929. Risk of Acute Kidney Injury in Combat-Injured Patients Associated With Concomitant Vancomycin and Extended-Spectrum β-Lactam Antibiotic Use | Open forum infectious diseases | Europe PMC
-- 2018 | 1198. Clinical Characteristics and Outcomes of Klebsiella pneumoniae Infections in Service Members Who Sustained Trauma in Iraq and Afghanistan | Open forum infectious diseases | Europe PMC
-- 2018 | Primary Blast Injury | Oxford University Press eBooks | https://doi.org/10.1093/med/9780190865412.003.0063 | OpenAlex
-- 2019 | A Preliminary High-Definition Fiber Tracking Study of the Executive Control Network in Blast-Induced Traumatic Brain Injury. | Journal of neurotrauma | https://doi.org/10.1089/neu.2018.5725 | Europe PMC, OpenAlex
-- 2019 | A comparison of CT lung voxel density analysis in a blast and non blast injured casualty. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000979 | Europe PMC, OpenAlex
-- 2018 | Painful Craniofacial/Cervical Surface Area and Continuous Headache After Military Concussion: A Morphometric Retrospective Cohort Study. | Headache | https://doi.org/10.1111/head.13416 | Europe PMC
-- 2018 | Laryngeal mask airway as a rescue device for failed endotracheal intubation during scene-to-hospital air transport of combat casualties. | European journal of emergency medicine : official journal of the European Society for Emergency Medicine | https://doi.org/10.1097/mej.0000000000000480 | Europe PMC
-- 2018 | Apoptotic mechanisms in rabbits with blast-induced acute lung injury 1. | Acta cirurgica brasileira | https://doi.org/10.1590/s0102-865020180100000004 | Europe PMC
-- 2018 | Study of Radial Nerve Injury Caused By Gunshot Wounds and Explosive Injuries among Iraqi Soldiers. | Open access Macedonian journal of medical sciences | https://doi.org/10.3889/oamjms.2018.346 | Europe PMC, OpenAlex
-- 2018 | Ballistic weaponry, blast and personal protective equipment development | CRC Press eBooks | https://doi.org/10.1201/9781315148885-10 | OpenAlex
-- 2018 | Aural Blast Injury/Acoustic Trauma and Hearing Loss. | Military medicine | https://doi.org/10.1093/milmed/usy167 | Europe PMC
-- 2018 | Retrospective analyses of high-energy explosive devicerelated injuries of the ear and auricular region: experiences in an operative field hospital emergency room. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.5505/tjtes.2017.60649 | Europe PMC
-- 2018 | Osteomyelitis Risk Factors Related to Combat Trauma Open Tibia Fractures: A Case-Control Analysis. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000001225 | Europe PMC
-- 2018 | High Bilateral Amputations and Dismounted Complex Blast Injury (DCBI). | Military medicine | https://doi.org/10.1093/milmed/usy082 | Europe PMC
-- 2018 | Characterization of Lower Extremity Blast Injury. | Military medicine | https://doi.org/10.1093/milmed/usx126 | Europe PMC
-- 2018 | Calculated Decisions: Blast Lung Injury Severity Score | Emergency medicine practice | Europe PMC, OpenAlex
+- 2025 | Post-traumatic stress disorder (PTSD) in Zoulfa Katouh's As Long as the Lemon Trees Grow. | Philosophy, ethics, and humanities in medicine : PEHM | https://doi.org/10.1186/s13010-025-00196-w | Europe PMC
+- 2025 | Preparing Social Workers to Respond to Emergencies and Human- Made Disasters: Introducing essential elements of Disaster Mental Health in MSW education | Research Square | https://doi.org/10.21203/rs.3.rs-7624064/v1 | Europe PMC | preprint
+- 2025 | Patterns of Firework-blast Injuries: A Descriptive Case Series. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/jets.jets_18_25 | Europe PMC
+- 2025 | Microvascular ALT-Flap Reconstruction for Distal Forearm and Hand Defects: Outcomes and Single-Case Application of a Bone-Anchored Venous Anastomosis. | Journal of clinical medicine | https://doi.org/10.3390/jcm14196807 | Europe PMC
+- 2025 | Patterns of war related trauma in Gaza during armed conflict: survey study of international healthcare workers. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj-2025-087524 | Europe PMC
+- 2025 | Trilateration of blast wave arrival time: an inverse method for determining explosive yield and position. | Philosophical transactions. Series A, Mathematical, physical, and engineering sciences | https://doi.org/10.1098/rsta.2024.0040 | Europe PMC
+- 2025 | Uncommon Scrotal Trauma: Insights from Four Distinct Cases and Review of the Literature | International Journal of Clinical Urology | https://doi.org/10.11648/j.ijcu.20250902.14 | OpenAlex
+- 2025 | Management of penetrating abdominal injuries during the Sudan arm-conflict: descriptive cohort study | Research Square | https://doi.org/10.21203/rs.3.rs-7603574/v1 | Europe PMC | preprint
+- 2025 | Esophageal Perforation Following Explosive Injury: A Case Report. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/dc5q-f42e | Europe PMC
+- 2025 | Esophageal blast injury caused by fireworks in a seven-year-old male child. A rare case report | Research Square | https://doi.org/10.21203/rs.3.rs-7330529/v1 | Europe PMC | preprint
+- 2025 | The importance of data from the atomic bomb survivors for international radiological protection. | Carcinogenesis | https://doi.org/10.1093/carcin/bgaf062 | Europe PMC
+- 2025 | History and current developments of RERF dosimetry. | Carcinogenesis | https://doi.org/10.1093/carcin/bgaf045 | Europe PMC
+- 2025 | Challenges faced by the Iranian health system in response process to terrorist explosive attacks: a descriptive phenomenology qualitative study of live experiences. | BMC emergency medicine | https://doi.org/10.1186/s12873-025-01338-1 | Europe PMC
+- 2025 | Eight decades of research on the long-term health effects of radiation in atomic bomb survivors and their offspring. | Carcinogenesis | https://doi.org/10.1093/carcin/bgaf047 | Europe PMC
+- 2025 | Temporary Internal Stabilisation of Critical Long-bone Defects: A Strategy for Staged Limb Reconstruction. | Strategies in trauma and limb reconstruction | https://doi.org/10.5005/jp-journals-10080-1664 | Europe PMC
+- 2025 | A silent epidemic: Exploring the clinico-epidemiological impact of explosion and gunshot injuries in the emergency department of a tertiary hospital in Somalia. | African journal of emergency medicine : Revue africaine de la medecine d'urgence | https://doi.org/10.1016/j.afjem.2025.100898 | Europe PMC
+- 2025 | Parsimonious inertial cavitation rheometry &lt;i&gt;via&lt;/i&gt; bubble collapse time. | Soft matter | https://doi.org/10.1039/d5sm00397k | Europe PMC
+- 2025 | Emergency Care Interventions for Victims of Explosive Ordnance Reduce Mortality: A Modeling Study. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x25101283 | Europe PMC
+- 2025 | Surgical management of a blast-induced ankle injury complicated by myiasis using cross-leg flap reconstruction: A case report. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2025.111795 | Europe PMC
+- 2025 | Recommendations for victim survivability assessment methodology based on the Manchester Arena Bombing Inquiry. | Forensic science international. Synergy | https://doi.org/10.1016/j.fsisyn.2025.100634 | Europe PMC, OpenAlex
+- 2025 | Psychological Impact of Political Conflict: Prevalence and Severity of PTSD Among Children and Adolescents in the North and Middle West Bank Following the October 7, 2023, Events. | Nursing research and practice | https://doi.org/10.1155/nrp/7304673 | Europe PMC
+- 2025 | Epidemiologic contributions to radiation risk assessment. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/1361-6498/adf1af | Europe PMC
+- 2025 | The pagers explosions in Beirut: Injury profiles, surgical care, and medical interventions-A descriptive study from a tertiary care medical center. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004724 | Europe PMC
+- 2025 | Fragmented memories in the fog of war: Impaired associative memory under ongoing traumatic stress. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0002010 | Europe PMC
+- 2025 | Intracardiac shrapnel fragment after blast injury in a hemodynamically stable patient: a case report from Somalia. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2025.92267 | Europe PMC
+- 2025 | Virtual Reality Simulation for Assessment of Hemorrhage Control and SALT Triage Performance: A Comparison of Prehospital to In-Hospital Emergency Responders. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x25101349 | Europe PMC
+- 2025 | Casualty care in a low-resource conflict setting: injury epidemiology and management among military personnel in Burkina Faso from 2020 to 2024 | BMJ Military Health | https://doi.org/10.1136/military-2025-003045 | OpenAlex
+- 2025 | Arteriovenous fistula in the aortic arch: a case report involving 3D models for surgical planning. | European heart journal. Case reports | https://doi.org/10.1093/ehjcr/ytaf362 | Europe PMC
+- 2025 | Emergency Department Preparedness in a Mega Mass Casualty Incident While Under Missile Fire: Lessons Learned From Israel on October 7, 2023. | The Journal of emergency medicine | https://doi.org/10.1016/j.jemermed.2025.07.032 | Europe PMC
+- 2025 | Do Gunshot and Explosion Injuries Differ in Severity and Management? A Multicenter Study of Upper Extremity Trauma in the 2023 Israel-Gaza Conflict. | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000003618 | Europe PMC
+- 2025 | Emotional Reactions to the Oklahoma City Bombing in Relation to Posttraumatic Stress Disorder in Directly Exposed Survivors. | Traumatology | https://doi.org/10.1037/trm0000601 | Europe PMC
+- 2025 | Head and neck interventions for war injuries in the Syrian civil war. | Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery | https://doi.org/10.1016/j.jcms.2025.06.015 | Europe PMC
+- 2025 | Six cases of collective lightning-induced arc explosion injuries: A case report. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2025.07.016 | Europe PMC
+- 2025 | Role of local flaps in soft tissue reconstruction of upper limbs following blast injuries: Experience from Ghazi Al-Hariri Hospital for Surgical Specialties, Baghdad Medical City | International Journal of Case Reports in Surgery | https://doi.org/10.22271/27081494.2025.v7.i2c.215 | OpenAlex
+- 2025 | Efficacy of autologous fat grafting for breast reconstruction after partial mastectomy in Iraqi women with breast cancer: A prospective clinical study | International Journal of Advance Research in Medical Surgical Nursing | https://doi.org/10.33545/surgicalnursing.2025.v7.i2b.274 | OpenAlex
+- 2025 | Fractured Metallic Tracheostomy Tube as an Unusual Foreign Body in The Left Main Bronchus: A Case Report. | Clinical medicine insights. Case reports | https://doi.org/10.1177/11795476251346991 | Europe PMC
+- 2025 | Healing Under Fire: The Challenges Facing Lebanon's Health Care Amid War. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2025.10070 | Europe PMC
+- 2025 | Patterns of severe burn injury in adults throughout the year. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2025.107575 | Europe PMC
+- 2025 | Explosive injuries due to terror attacks: 10-year clinical outcomes in an emergency department in the Middle East. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2025.06.014 | Europe PMC
+- 2025 | Wrist arthrodesis in blast-induced trauma: a case report from Gaza. | European journal of orthopaedic surgery & traumatology : orthopedie traumatologie | https://doi.org/10.1007/s00590-025-04366-6 | Europe PMC
+- 2025 | Explosion-Related Polytrauma from Illicit Pyrotechnics: Two Case Reports and a Public Health Perspective. | European burn journal | https://doi.org/10.3390/ebj6020031 | Europe PMC
+- 2025 | Explosive Weapons Trauma Care Collective (EXTRACCT) Blast Injury Clinical Practice Guideline: Genito-Urinary Trauma. | World journal of surgery | https://doi.org/10.1002/wjs.12621 | Europe PMC
+- 2025 | Application of platelet autocryolsate in the treatment of mine-blast wounds - case report. | Annals of agricultural and environmental medicine : AAEM | https://doi.org/10.26444/aaem/205388 | Europe PMC
+- 2025 | Injury survivability and death preventability during recent conflicts in French combat fatalities: A retrospective study. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004653 | Europe PMC
+- 2025 | Management of penetrating abdominal trauma | Research Square | https://doi.org/10.21203/rs.3.rs-6719526/v1 | Europe PMC | preprint
+- 2025 | The price of WAR: AMR. | JAC-antimicrobial resistance | https://doi.org/10.1093/jacamr/dlaf083 | Europe PMC
+- 2025 | The Reconsolidation of Traumatic Memories Protocol's adjustments to the remote treatment of injured Ukrainian military personnel in hospital settings. | European journal of psychotraumatology | https://doi.org/10.1080/20008066.2025.2499410 | Europe PMC
+- 2025 | Massive transfusion on the combat field using autonomous drones: A case report. | Transfusion | https://doi.org/10.1111/trf.18279 | Europe PMC, OpenAlex
+- 2025 | A 43-Year-Old Man with a 30-Year History of a Retained Glass Intraocular Foreign Body Presenting with Retinal Detachment. | The American journal of case reports | https://doi.org/10.12659/ajcr.947369 | Europe PMC
+- 2025 | Multiple fractures after an explosive injury in Gaza. | Eastern Mediterranean health journal = La revue de sante de la Mediterranee orientale = al-Majallah al-sihhiyah li-sharq al-mutawassit | https://doi.org/10.26719/2025.31.4.228 | Europe PMC
+- 2025 | EMS Zones of Care (Archived) | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2025 | Investigating Terrorist Use of Improvised Explosive Devices in the United States: Evidence from US Federal Court Cases, 2009 - 2024. | Perspectives on terrorism (Lowell, Mass.) | Europe PMC
+- 2025 | Identifying radiation-induced symptoms from an interview survey. | Journal of radiation research | https://doi.org/10.1093/jrr/rraf014 | Europe PMC, OpenAlex
+- 2025 | Life-saving hip disarticulation following necrotizing myofasciitis from invasive mucormycosis after blast injury: A case report. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2025.111331 | Europe PMC, OpenAlex
+- 2025 | Forensic reconstruction of an explosion related mass casualty event in a confined space. | Research Square | https://doi.org/10.21203/rs.3.rs-6148002/v1 | Europe PMC | preprint
+- 2025 | A pedicled anterolateral thigh flap for reconstruction of abdominal wall soft tissue defect in the absence of microsurgical services- case report. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2025.111266 | Europe PMC
+- 2025 | Public Health Response Model Estimates Bombing Consequences of Three Historical Events | Journal of Contingencies and Crisis Management | https://doi.org/10.1111/1468-5973.70043 | OpenAlex
+- 2025 | Lessons Learned From a Large-Scale Military Mass Casualty Incident: Reevaluation of the Response to the Khobar Towers Bombing. | Military medicine | https://doi.org/10.1093/milmed/usae316 | Europe PMC
+- 2025 | Total Hip Arthroplasty After Gunshot-Related Hip Injuries: Case Series and Review of Literature. | Arthroplasty today | https://doi.org/10.1016/j.artd.2025.101671 | Europe PMC
+- 2025 | Study Of Mechanism Of Injury, Pattern Of Injury And Mode Of Transport Influencing Outcome Of Trauma Patients At Level I Trauma Center: A Retrospective And Prospective Observational Study | Journal of Neonatal Surgery | https://doi.org/10.52783/jns.v14.2578 | OpenAlex
+- 2025 | MODELING THE EFFECTS OF MOSQUE EXPLOSION ON PRAYERS | Yanbu Journal of Engineering and Science | https://doi.org/10.53370/001c.117614 | OpenAlex
+- 2025 | Preventing Man-Made Disaster Through Proactive Policing: Reducing Road Accident Deaths and Injuries in Delhi | Indian Journal of Public Administration | https://doi.org/10.1177/00195561241309146 | OpenAlex
+- 2025 | What is known about the use of pagers as improvised explosive devices: The mechanism of action, the injuries, and what to expect in a hospital setting | American Journal of Disaster Medicine | https://doi.org/10.5055/ajdm.0496 | OpenAlex
+- 2025 | Management of Burn and Soft Tissue Injuries During the Israel-Hamas War | Journal of Burn Care & Research | https://doi.org/10.1093/jbcr/iraf019.373 | OpenAlex
+- 2025 | A Qualitative Analysis of Opportunities to Strengthen Coordination Between Humanitarian Mine Action and Emergency Care for Civilian Casualties of Explosive Injury. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2025.30 | Europe PMC
+- 2025 | Religious moderation in Instagram: An Islamic interpretation perspective. | Heliyon | https://doi.org/10.1016/j.heliyon.2025.e42816 | Europe PMC
+- 2025 | Calculation of Integral Indicators of the Metabolic Status and Filtration Function of Kidneys in Patients with a Combat Mine-Explosive Injury who Lost Significant Body Weight due to Limb Amputation. | Acta medica Lituanica | https://doi.org/10.15388/amed.2025.32.1.2 | Europe PMC
+- 2025 | The impact of the Hamas-Israel conflict on the U.S. defense industry stock market return. | PloS one | https://doi.org/10.1371/journal.pone.0314677 | Europe PMC
+- 2025 | Retrospective Observational Analysis of Computed Tomography Scans of Trauma Patients in Overseas Operations (SCANOPEX Study). | Military medicine | https://doi.org/10.1093/milmed/usae458 | Europe PMC, OpenAlex
+- 2025 | Religious moderation in Instagram: An Islamic interpretation perspective | Heliyon | Europe PMC
+- 2025 | [Early liver injury risk assessment in critically injured trauma patients using intelligent calculation method: a retrospective study]. | Zhonghua wei zhong bing ji jiu yi xue | https://doi.org/10.3760/cma.j.cn121430-20240801-00653 | Europe PMC
+- 2025 | Surgical Removal of a Long-standing Impacted Tooth in Upper Alveolus Following Blast Injury: A Case Report. | JNMA; journal of the Nepal Medical Association | https://doi.org/10.31729/jnma.8864 | Europe PMC
+- 2025 | Review of Blast Injury and Developing Threshold Values for Human Injury | El-Cezeri Fen ve Mühendislik Dergisi | https://doi.org/10.31202/ecjse.1514208 | OpenAlex
+- 2025 | Orthopedic War-Related Injuries in Gaza: In-Depth Insights from within the Strip | European Journal of Medical and Health Sciences | https://doi.org/10.24018/ejmed.2025.7.1.2234 | OpenAlex
+- 2025 | Injury Spectrum and Radiology Department Response Assessment Following the Beirut Blast. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2024.338 | Europe PMC
+- 2025 | Serious lower limb injuries following car gearbox explosion: A rare case report. | Trauma case reports | https://doi.org/10.1016/j.tcr.2025.101130 | Europe PMC
+- 2025 | Urologic Trauma Management for Military Providers. | Military medicine | https://doi.org/10.1093/milmed/usae341 | Europe PMC, OpenAlex
+- 2025 | [Dissociation of posttraumatic arteriovenous fistula on the leg]. | Khirurgiia | https://doi.org/10.17116/hirurgia2025091128 | Europe PMC
+- 2025 | Post-Exposure Prophylaxis after Blast Injury | OSF Preprints (OSF Preprints) | https://doi.org/10.17605/osf.io/usp6k | OpenAlex | preprint
+- 2024 | Improvised explosive device injuries to the maxillofacial region: Diagnostic findings and treatment approaches in north-eastern Nigeria | South Sudan Medical Journal | https://doi.org/10.4314/ssmj.v17i4.5 | OpenAlex
+- 2024 | Epidemiology and outcome analysis of blast injury patients in Japan: An analysis of the nationwide trauma registry database. | Medicine | https://doi.org/10.1097/md.0000000000041058 | Europe PMC, OpenAlex
+- 2024 | [Preclinical Treatment of Gunshot and Blast Injuries in Germany]. | Anasthesiologie, Intensivmedizin, Notfallmedizin, Schmerztherapie : AINS | https://doi.org/10.1055/a-2412-3200 | Europe PMC
+- 2024 | [Gunshot and Blast Injuries from a Trauma Surgery Perspective]. | Anasthesiologie, Intensivmedizin, Notfallmedizin, Schmerztherapie : AINS | https://doi.org/10.1055/a-2176-3888 | Europe PMC
+- 2024 | Assessing the Public Health Implications of Aviation Terrorism: A Retrospective Analysis of Global Trends and Response Strategies. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2024.286 | Europe PMC
+- 2024 | A Risk Management Approach to Global Pandemics of Infectious Disease and Anti-Microbial Resistance. | Tropical medicine and infectious disease | https://doi.org/10.3390/tropicalmed9110280 | Europe PMC
+- 2024 | [Civil protection and disaster medicine-Options for basic and advanced training]. | Unfallchirurgie (Heidelberg, Germany) | https://doi.org/10.1007/s00113-024-01495-1 | Europe PMC
+- 2024 | Use of Augmentative and Alternative Communication Technology to Retrain Attention and Enhance Functional Communication Following Severe Traumatic Brain Injury: A Clinical Case Report | Perspectives of the ASHA Special Interest Groups | https://doi.org/10.1044/2024_persp-24-00011 | OpenAlex
+- 2024 | Detection of organic explosive residues from outdoor detonations using confocal Raman microscopy. | Forensic science international | https://doi.org/10.1016/j.forsciint.2024.112292 | Europe PMC
+- 2024 | Management of Fracture-Related Infection in Conflict Zones: Lessons Learned from Medical Missions to Gaza. | Antibiotics (Basel, Switzerland) | https://doi.org/10.3390/antibiotics13111020 | Europe PMC
+- 2024 | Injury and violence in the context of sustainable development01. Optimizing of uptake of 3 WHO injury surveillance guidelines through digitization02. Prospective study of pediatric neurotrauma surgery in Addis Ababa, Ethiopia: clinical presentation, injury types, and trauma causes03. Injury Surveillance Tanzania — a 10-year experience04. Characteristics of traumatic injury requiring surgical care in Ethiopia05. Surgical, obstetric, trauma, and anesthesia-related health policies in Ghana: analysis and opportunities06. Trauma: a significant risk of catastrophic expenditure in Hawassa, Ethiopia07. Improvements in trauma care and outcome using a trauma intake form with built-in decision support prompts at non-tertiary hospitals in Ghana: a randomized clinical trial08. Burden of injury in Africa, 2010–2021: analysis of Global Burden of Disease 202109. A non-lethal left-sided thoracic impalement injury10. Withdrawn11. Pediatric falls: an analysis of patterns of injury and associated mortality from falls in urban India12. Injuries to the maxillofacial region from improvised explosive devices: diagnostic findings and treatment approaches in a resource-limited setting13. Adult surgical admissions at a Botswana tertiary teaching hospital — spectrum, comorbidity profile, and outcomes14. Exploring police officers’ perspectives on road traffic accident dynamics, management, and prevention in Jimma, Ethiopia: a phenomenological qualitative study15. Effectiveness of steam sterilization practice on reusable surgical instruments and factors associated with ineffective sterilization in selected public hospitals16. Soft-tissue reconstruction of type IIIB open tibial fractures in low- and middle-income countries: a literature review17. What are the core competencies for global surgical training? A scoping review18. Delays in care for children with low anorectal malformations in southwestern Uganda: a cross-sectional survey19. Prehospital care for trauma patients in Ethiopia: a systematic review20. Improving access to pediatric foot and ankle surgery in low-resource areas using smart glasses technology for telementoring of surgeons — a pilot study21. Pathways to equitable clinical exchanges: a review of licensure requirements of 52 medical boards in the United States22. Effectiveness of a hybrid trauma training course for health care providers in Kenya23. Incisional negative-pressure wound therapy as breakthrough adjunct in preventing surgical site infection in contaminated and dirty laparotomy wounds in sub-Saharan African children24. Comparing clinical with microbiological assessment in predicting skin graft take at National Hospital, Abuja25. Etiology and patterns of pediatric long bone fractures seen at a regional referral and university teaching hospital in southwestern Uganda26. Late-presenting developmental dysplasia of the hip in Ethiopia: a retrospective cohort study of 116 hips27. Addressing critical challenges: aortoiliac occlusive disease management in Ethiopia28. Patient-centred surgical care for children in low- and middle-income countries — a systematic scoping review of the literature29. Virtual and augmented reality for simulation training in low- and middle-income countries — a systematic review30. Clinical profile and outcome of penetrating traumatic brain injury war victim military patients in Ethiopia: a prospective study31. Addressing the paramedic shortage in Ethiopia: a critical analysis for emergency medical service improvement32. Empowering voices: the role of social media in civilian agency during the Sudanese Civil War33. Assessment of knowledge, attitude, and practice of Basic Life Support (BLS) among medical interns of Tikur Anbessa Specialized Hospital, Addis Ababa, Ethiopia34. Snapshot of trauma and anesthesia care capacity and preparedness in resource-limited setup in the face of war: the case of northern Ethiopia35. Prehospital features of trauma victims and their association with outcomes in southern Ethiopia36. Assessing prioritization of trauma and surgical care in Uganda’s health policy documents: a bibliometric analysis37. Readiness of tertiary care hospitals in Ethiopia for trauma registry implementation38. Rapid review: humanitarian organizations and existing policy on sustainable surgical care in conflict and post-conflict zones39. The United Nations Global Surgery Learning Hub: enhancing human resource capacity in surgical care40. Disaster surge capacity rise through reverse triage in Addis Ababa hospitals41. Outcome of major burn injury management involving high-dose multivitamins in Enugu, Nigeria42. A collaboration between Hawassa and Houston in a competitive hackathon for surgical innovation43. Humanitarian surgery: an experience from the Afar region of Ethiopia | Canadian Journal of Surgery | https://doi.org/10.1503/cjs.009624 | OpenAlex
+- 2024 | What I don't know can hurt you: Collateral combat damage seems more acceptable when bystander victims are unidentified. | PloS one | https://doi.org/10.1371/journal.pone.0298842 | Europe PMC
+- 2024 | Spontaneous Mobile Phone Blast Burn Injury | Indian Journal of Plastic Surgery | https://doi.org/10.1055/s-0044-1791767 | OpenAlex
+- 2024 | Are hospitals collateral damage? Assessing geospatial proximity of 2000 lb bomb detonations to hospital facilities in the Gaza Strip from October 7 to November 17, 2023. | PLOS global public health | https://doi.org/10.1371/journal.pgph.0003178 | Europe PMC, OpenAlex
+- 2024 | Resistance is reality: findings from the first Ukrainian cumulative antibiogram. | JAC-antimicrobial resistance | https://doi.org/10.1093/jacamr/dlae156 | Europe PMC
+- 2024 | Experimental and numerical study on the effectiveness of the barrier protecting explosive against electric initiation systems | Advances in Science and Technology – Research Journal | https://doi.org/10.12913/22998624/194205 | OpenAlex
+- 2024 | MODELING THE EFFECTS OF MOSQUE EXPLOSION ON PRAYERS | Yanbu Journal of Engineering and Science | https://doi.org/10.53370/001c.118792 | OpenAlex
+- 2024 | Traumatised youth harbour feelings of revenge: investigating the association between PTSD symptomatology, vengeance, and willingness to forgive among the Congolese adolescent refugees in Uganda. | European journal of psychotraumatology | https://doi.org/10.1080/20008066.2024.2406169 | Europe PMC
+- 2024 | Fourth of July Hazards: A Case Report on a Blast Injury to the Right Hand in a 21-Year-Old Male. | Cureus | https://doi.org/10.7759/cureus.70657 | Europe PMC
+- 2024 | Advancements in seawater immersion wound management: Current treatments and innovations. | International wound journal | https://doi.org/10.1111/iwj.70070 | Europe PMC
+- 2024 | Case Series of Traumatic Peripheral Nerve Injuries in Pediatric Patients Treated with Allograft Repair. | Journal of hand surgery global online | https://doi.org/10.1016/j.jhsg.2024.05.008 | Europe PMC
+- 2024 | Paediatric mass casualty response through the lens of Functional Resonance Analytical Methodology- lessons learned. | Scandinavian journal of trauma, resuscitation and emergency medicine | https://doi.org/10.1186/s13049-024-01264-4 | Europe PMC
+- 2024 | Learner evaluation of an immersive virtual reality mass casualty incident simulator for triage training. | BMC digital health | https://doi.org/10.1186/s44247-024-00117-5 | Europe PMC
+- 2025 | Viability and Functional Prognosis in Mangled Hand Casualties Depending on Their Etiological Factors. A Study of 31 Cases. | Journal of hand surgery global online | https://doi.org/10.1016/j.jhsg.2024.06.014 | Europe PMC
+- 2024 | A Case of Ocular Infection with Clostridium tertium Caused by a Salute Gun Explosion. | Clinical laboratory | https://doi.org/10.7754/clin.lab.2024.240342 | Europe PMC
+- 2024 | Cancer metastasis of an unknown primary location into a postoperative kelody scar after a mine blast wound of the neck | Pathologia | https://doi.org/10.14739/2310-1237.2024.2.301356 | OpenAlex
+- 2024 | Blessures Maxillo-faciales par Engins Explosifs Improvisés au Mali: Maxillofacial Injuries Caused by Improvised Explosive Devices in Mali | HEALTH SCIENCES AND DISEASE | OpenAlex
+- 2024 | Lithium-ion battery related burns and emerging trends: a retrospective case series and data analysis of emergency presentations. | ANZ journal of surgery | https://doi.org/10.1111/ans.19218 | Europe PMC
+- 2024 | Immediate and evolving emotions among directly exposed survivors 7 years after the Oklahoma City bombing. | Npj mental health research | https://doi.org/10.1038/s44184-024-00081-y | Europe PMC
+- 2024 | Post-traumatic pseudoaneurysm of the right hepatic artery: Two case reports - New Ukrainian reality. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2024.110143 | Europe PMC
+- 2024 | October 7th Mass Casualty Attack in Israel: Injury Profiles of Hospitalized Casualties. | Annals of surgery open : perspectives of surgical history, education, and clinical approaches | https://doi.org/10.1097/as9.0000000000000481 | Europe PMC
+- 2024 | Femoral artery and vein injuries in a child due to firecracker explosion: a case report. | Translational pediatrics | https://doi.org/10.21037/tp-23-553 | Europe PMC
+- 2025 | Empirical and modified hemostatic resuscitation for liver blast injury combined with seawater immersion: A preliminary study. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2024.07.008 | Europe PMC
+- 2024 | Defence Engagement (Health) between the UK and Ireland since the Good Friday Agreement in 1998. | BMJ military health | https://doi.org/10.1136/military-2023-002657 | Europe PMC
+- 2024 | It matters what you see: Graphic media images of war and terror may amplify distress. | Proceedings of the National Academy of Sciences of the United States of America | https://doi.org/10.1073/pnas.2318465121 | Europe PMC
+- 2024 | Patterns of Injury in a Gaza War Hospital | medRxiv | https://doi.org/10.1101/2024.06.27.24309570 | Europe PMC | preprint
+- 2024 | The statistical analysis based on GTD terrorist incident record data. | Heliyon | https://doi.org/10.1016/j.heliyon.2024.e33804 | Europe PMC
+- 2024 | [Ban on New year's Fireworks Reduces Severe Hand Injuries: A Nationwide Multicentre Study On The Prohibition Of Pyrotechnics Due To Covid-19 Restrictions]. | Handchirurgie, Mikrochirurgie, plastische Chirurgie : Organ der Deutschsprachigen Arbeitsgemeinschaft fur Handchirurgie : Organ der Deutschsprachigen Arbeitsgemeinschaft fur Mikrochirurgie der Peripheren Nerven und Gefasse : Organ der V... | https://doi.org/10.1055/a-2322-1414 | Europe PMC
+- 2024 | [Microbiological challenges in the treatment of war injuries]. | Unfallchirurgie (Heidelberg, Germany) | https://doi.org/10.1007/s00113-024-01444-y | Europe PMC
+- 2024 | Long-Term Outcomes of Cricothyroidotomy Versus Endotracheal Intubation in Military Personnel: A Retrospective Comparative Analysis Cohort Study. | The Journal of surgical research | https://doi.org/10.1016/j.jss.2024.05.015 | Europe PMC
+- 2025 | Surgical Firework Injury of the Thumb: Injury Pattern and Treatment Algorithm. | Journal of hand surgery global online | https://doi.org/10.1016/j.jhsg.2024.04.012 | Europe PMC, OpenAlex
+- 2024 | Healthcare and legal systems responses to coercive control: an embodied performance of one woman's experience. | Health sociology review : the journal of the Health Section of the Australian Sociological Association | https://doi.org/10.1080/14461242.2024.2347969 | Europe PMC
+- 2024 | A Descriptive Study of Casualties Evacuated Out of Afghanistan by Critical Care Air Transport Teams During the Withdrawal of U.S. Troops. | Military medicine | https://doi.org/10.1093/milmed/usad342 | Europe PMC
+- 2024 | A longitudinal follow-up study of rescue and recovery narratives of Oklahoma City bombing responders nearly a quarter century later. | Journal of emergency management (Weston, Mass.) | https://doi.org/10.5055/jem.0803 | Europe PMC
+- 2024 | The long-term association between exposure to wartime bombing earlier in life and post-traumatic stress later in life among today's older Vietnamese population. | Acta psychologica | https://doi.org/10.1016/j.actpsy.2024.104293 | Europe PMC
+- 2024 | Cognitive function following early life war-time stress exposure in a cohort of Vietnamese older adults. | Social science & medicine (1982) | https://doi.org/10.1016/j.socscimed.2024.116800 | Europe PMC
+- 2024 | Managing the environmental impacts of war: What can be learned from conflict-vulnerable communities? | The Science of the total environment | https://doi.org/10.1016/j.scitotenv.2024.171974 | Europe PMC
+- 2024 | The Public Health Crisis Conceptual Model: Historical Application to the World's First Nuclear Bomb Test. | Social sciences (Basel, Switzerland) | https://doi.org/10.3390/socsci13040186 | Europe PMC
+- 2024 | Implications of Russia-Ukraine war on land surface temperature and air quality: long-term and short-term analysis. | Environmental science and pollution research international | https://doi.org/10.1007/s11356-024-32800-5 | Europe PMC
+- 2024 | Guns, Bombs, and Pollution: Unraveling the Nexus between Warfare, Terrorism, and Ecological Devastation in Iraq | The journal of social encounters. | https://doi.org/10.69755/2995-2212.1240 | OpenAlex
+- 2024 | Risk of burns in pressure cooker usage: a comprehensive analysis of explosive injuries. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2024.38131 | Europe PMC
+- 2024 | Terrorist attacks in Iran: A counter-terrorism medicine analysis. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.0464 | Europe PMC
+- 2024 | Forging alliances: examining civil-military partnerships and their impact on war-time casualty care in Sri Lanka | Sri Lanka Journal of Trauma | https://doi.org/10.62474/dgjr2507 | OpenAlex
+- 2024 | A Functional Resonance Analytical Methodology exploration of the essential functions of a paediatric major trauma centre responding to a mass casualty incident | Research Square | https://doi.org/10.21203/rs.3.rs-3937622/v1 | Europe PMC | preprint
+- 2024 | Explosive field trial for repetitive testing of VBIEDs to probabilistically measure blast and fragmentation hazards | International Journal of Protective Structures | https://doi.org/10.1177/20414196241233757 | OpenAlex
+- 2024 | Learner Evaluation of an Immersive Virtual Reality Mass Casualty Incident Simulator for Triage Training | Research Square | https://doi.org/10.21203/rs.3.rs-3914970/v1 | Europe PMC | preprint
+- 2024 | Comparing the top 100 attacks in the Global Terrorism Database: high injury rate versus high fatality rate attacks. | Acta chirurgica Belgica | https://doi.org/10.1080/00015458.2024.2312493 | Europe PMC, OpenAlex
+- 2024 | Evaluating Pelvis Response During Simulated Underbody Blast Loading. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4064214 | Europe PMC, OpenAlex
+- 2024 | Operational data for the risk management of victim operated explosive devices in humanitarian mine action: A Practitioner's perspective | Heliyon | Europe PMC
+- 2024 | 50 Years of terrorism in Belgium: a review of 121 incidents in the global terrorism database. | Acta chirurgica Belgica | https://doi.org/10.1080/00015458.2024.2308400 | Europe PMC
+- 2024 | Operational data for the risk management of victim operated explosive devices in humanitarian mine action: A Practitioner's perspective. | Heliyon | https://doi.org/10.1016/j.heliyon.2024.e25311 | Europe PMC
+- 2024 | Trends and Characteristics of Terrorist Attacks Against Nightclub Venues Over 5 Decades. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2023.236 | Europe PMC
+- 2024 | Alteraciones de la salud humana por artefactos explosivos improvisados. Revisión sistemática exploratoria | Medicina UPB | https://doi.org/10.18566/medupb.v43n1.a04 | OpenAlex
+- 2024 | Clinical aspects of War Injuries in the Emergency Reception Department of the Sominé Dolo Hospital in Mopti (Mali) | SAS Journal of Medicine | https://doi.org/10.36347/sasjm.2024.v10i01.009 | OpenAlex
+- 2024 | Epidemiological Profile of War Wounded in the Emergency Reception Department of the Sominé Dolo Hospital in Mopti | Scholars Journal of Applied Medical Sciences | https://doi.org/10.36347/sjams.2024.v12i01.011 | OpenAlex
+- 2024 | A systematic review of otologic injuries sustained in civilian terrorist explosions. | European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery | https://doi.org/10.1007/s00405-023-08393-z | Europe PMC, OpenAlex
+- 2024 | Impact of the 4th of August Beirut explosion mass casualty incident on a university hospital microbial Flora. | BMC infectious diseases | https://doi.org/10.1186/s12879-023-08818-4 | Europe PMC
+- 2024 | Surface Wrinkled Microsphere Enhanced Irregular Wound Healing Through Synergistic Hygroscopicity, Reversible Wet-Adhesion and Antibacterial Properties. | Small science | https://doi.org/10.1002/smsc.202300216 | Europe PMC
+- 2024 | Custom Iris Prosthesis for Subtotal Traumatic Aniridia From Combat Ocular Trauma. | Military medicine | https://doi.org/10.1093/milmed/usad278 | Europe PMC
+- 2024 | Availability of rehabilitation for victims of mine-explosive injury in the conditions of territorial community. | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek202405107 | Europe PMC
+- 2024 | Vascular surgery experience for major vascular injuries in the Beirut Blast: Lessons learned | JVS-Vascular Insights | https://doi.org/10.1016/j.jvsvi.2024.100104 | OpenAlex
+- 2024 | Case Study on the Advancements in Diagnosis and Treatment Technologies for Military Personnel with Complex Explosive Injuries | Salud Ciencia y Tecnología - Serie de Conferencias | https://doi.org/10.56294/sctconf20241023 | OpenAlex
+- 2023 | Injuries Due to Improvised Explosive Devices | Medico-Legal Journal of Sri Lanka | https://doi.org/10.4038/mljsl.v11i2.7486 | OpenAlex
+- 2024 | Forensic-medical characteristics of penetrating wounds as manifestations of explosive trauma in the case of decomposed bodies examination. | Legal medicine (Tokyo, Japan) | https://doi.org/10.1016/j.legalmed.2023.102373 | Europe PMC
+- 2023 | A REVIEW ON IMPROVISED EXPLOSIVE DEVICES AND THE HUMANITARIAN HARM CAUSED BY THEM | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | https://doi.org/10.55041/ijsrem27681 | OpenAlex
+- 2023 | PATTERNS OF INJURIES IN BOMB BLAST VICTIMS: A TERTIARY CARE HOSPITAL | Journal of Population Therapeutics and Clinical Pharmacology | https://doi.org/10.53555/790b7531 | OpenAlex
+- 2023 | Do we need a ban on firecrackers? Explosion injuries to hands caused by pyrotechnic objects during the turn of the year in Berlin/Brandenburg | Research Square | https://doi.org/10.21203/rs.3.rs-3749135/v1 | Europe PMC | preprint
+- 2023 | Russia's attacks on civilians strengthen Ukrainian resistance. | PNAS nexus | https://doi.org/10.1093/pnasnexus/pgad386 | Europe PMC
+- 2023 | Long-term burden of war injuries among civilians in LMICs: case of the July 2006 war in Lebanon. | Frontiers in public health | https://doi.org/10.3389/fpubh.2023.1305021 | Europe PMC
+- 2023 | The hidden toll of war: a comprehensive study of orthopedic injuries in Yemen. | Conflict and health | https://doi.org/10.1186/s13031-023-00551-8 | Europe PMC
+- 2023 | Intact peritoneum in a child with ileal perforation from a firearm injury | Trauma | https://doi.org/10.1177/14604086231205720 | OpenAlex
+- 2023 | Triage and Evaluation of Blast-Injured Patients in Wenling Liquefied Petroleum Gas Tanker Explosion. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1093/jbcr/irad068 | Europe PMC, OpenAlex
+- 2023 | Neurocognitive Function in Aged Survivors Exposed to Atomic Bomb Radiation In Utero: The Radiation Effects Research Foundation Adult Health Study. | Radiation research | https://doi.org/10.1667/rade-22-00008.1 | Europe PMC
+- 2023 | World war munitions as a source of mercury in the southwest Baltic Sea. | Chemosphere | https://doi.org/10.1016/j.chemosphere.2023.140522 | Europe PMC
+- 2023 | Analysis of the Medical Consequences of Global Terrorist Attacks in Turkic States in the Last 50 Years by Weapon and Attack Type. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2023.172 | Europe PMC
+- 2023 | Imaging findings of the injured in the massive Beirut blast. | Emergency radiology | https://doi.org/10.1007/s10140-023-02175-0 | Europe PMC
+- 2023 | Clinical Courses and Outcome in Patients with Blast Injuries: An Observational Case Series Study | International Journal of Surgery | https://doi.org/10.60122/j.ijs.2023.30.06 | OpenAlex
+- 2023 | Identification of Absorption Spectrum for IED Precursors Using Laser Photoacoustic Spectroscopy. | Molecules (Basel, Switzerland) | https://doi.org/10.3390/molecules28196908 | Europe PMC
+- 2023 | Multiple Hospital In-Situ Mass Casualty Incident Training Simulation for Emergency Medicine Residents: A Sarin Bomb Scenario. | Rhode Island medical journal (2013) | Europe PMC
+- 2023 | Simultaneous Bilateral Open-Globe Repair and Vitreoretinal Surgery for Explosive-Related Ocular Injury. | Journal of vitreoretinal diseases | https://doi.org/10.1177/24741264231202073 | Europe PMC
+- 2023 | E-cigarette explosion injuries in the oral and maxillofacial region and a protocol for their management. | Evidence-based dentistry | https://doi.org/10.1038/s41432-023-00936-x | Europe PMC
+- 2023 | Safe small scale mine blasting operation: An application of soft computing techniques to predict blast-induced flyrock distance | Research Square | https://doi.org/10.21203/rs.3.rs-3066450/v1 | Europe PMC | preprint
+- 2023 | Decreased mononuclear cell NR3C1 SKA2 and FKPB5 expression levels among adult survivors of suicide bombing terror attacks in childhood are associated with the development of PTSD. | Molecular psychiatry | https://doi.org/10.1038/s41380-023-02278-7 | Europe PMC
+- 2023 | Can a Bullet be Dangerous without a Weapon? | Chirurgia (Bucharest, Romania : 1990) | https://doi.org/10.21614/chirurgia.118.ec.2847 | Europe PMC
+- 2023 | Topical Losartan Decreases Myofibroblast Generation But Not Corneal Opacity After Surface Blast-Simulating Irregular PTK in Rabbits. | Translational vision science & technology | https://doi.org/10.1167/tvst.12.9.20 | Europe PMC
+- 2023 | Experimental testing of liner tray walls subjected to near field blast | ce/papers | https://doi.org/10.1002/cepa.2594 | OpenAlex
+- 2023 | Perceptions of death and memory transmission among residents of Hiroshima and Nagasaki, Japan: A qualitative study. | PLOS global public health | https://doi.org/10.1371/journal.pgph.0002061 | Europe PMC
+- 2023 | Delayed cardiac tamponade secondary to blast injury from gunshot wound. | Trauma case reports | https://doi.org/10.1016/j.tcr.2023.100914 | Europe PMC
+- 2024 | Tourniquet Use in the Prehospital Setting. | Prehospital emergency care | https://doi.org/10.1080/10903127.2023.2240383 | Europe PMC
+- 2023 | Biologic, Chemical, and Radiation Terrorism Review | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2023 | EMS Terrorism Response | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2023 | Trajectories of distress and recovery, secondary stressors and social cure processes in people who used the resilience hub after the Manchester Arena bombing. | BJPsych open | https://doi.org/10.1192/bjo.2023.527 | Europe PMC
+- 2023 | A Quantitative and Qualitative Literature Analysis of the Orthopedic Surgeons' Experience: Reflecting on 20 Years in the Global War on Terror. | Military medicine | https://doi.org/10.1093/milmed/usac219 | Europe PMC
+- 2023 | Desmond Beall - a Canadian's contribution to understanding rhabdomyolysis. | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.013722 | Europe PMC
+- 2023 | [Gunshot wounds of low urinary tract in period of security crisis at the Sominé Dolo Hospital of Mopti (Mali): Epidemiological and diagnostic aspects]. | Progres en urologie : journal de l'Association francaise d'urologie et de la Societe francaise d'urologie | https://doi.org/10.1016/j.purol.2023.07.002 | Europe PMC, OpenAlex
+- 2023 | Effects of war exposure on pubertal development in refugee children. | Developmental psychology | https://doi.org/10.1037/dev0001569 | Europe PMC
+- 2023 | Predicting profiles of post-trauma adaptation in first responders and civilians after the 2013 Boston Marathon bombings: The role of distress, growth, and emotion regulation. | Journal of emergency management (Weston, Mass.) | https://doi.org/10.5055/jem.0754 | Europe PMC
+- 2023 | The Hidden Toll of War: A Comprehensive Study of Orthopedic Injuries in Yemen | Research Square | https://doi.org/10.21203/rs.3.rs-3079796/v1 | Europe PMC | preprint
+- 2023 | War-related urethral and penile injuries' management and short-term outcomes: Experience from war in Yemen | Current Urology | https://doi.org/10.1097/cu9.0000000000000211 | OpenAlex
+- 2025 | Should the artery be trimmed before anastomosis in every finger replantation/revascularization case? Prospective, single-center, multidisciplinary study over 46 months. | Orthopaedics & traumatology, surgery & research : OTSR | https://doi.org/10.1016/j.otsr.2023.103646 | Europe PMC
+- 2023 | Association between war-related traumatic events and blood pressure trajectory: a population-based study among the mid-aged and older Palestinian adults living in Gaza. | Frontiers in public health | https://doi.org/10.3389/fpubh.2023.1073284 | Europe PMC
+- 2023 | An Epidemiological Analysis of Terrorist Attacks in the Nordic and Baltic Countries from 1970 through 2020. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x23005794 | Europe PMC
+- 2023 | Transtibial Amputation With Fibulectomy and Fibular Collateral Ligament-Biceps Reconstruction: Surgical Technique and Clinical Experience. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000002570 | Europe PMC
+- 2023 | Mine Induced Airblast prediction: An Application of Chaos Game Optimization based soft computing approaches | Research Square | https://doi.org/10.21203/rs.3.rs-2992457/v1 | Europe PMC | preprint
+- 2023 | The last days: The medical response of United States and allied military teams during the Afghanistan Exodus. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004062 | Europe PMC
+- 2023 | Pediatric trauma surgery in Iraq and Afghanistan: Mortality, indicators, and most common operating room interventions from 2007 to 2016. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004048 | Europe PMC
+- 2023 | Quantum Dot-Doped Electrospun Polymer Fibers for Explosive Vapor Sensors. | ACS applied nano materials | https://doi.org/10.1021/acsanm.3c00370 | Europe PMC
+- 2023 | Drones Paired with Hyperspectral Imaging Paired with LiDAR to Locate Explosive Ordnance | EGU General Assembly Conference Abstracts | https://doi.org/10.5194/egusphere-egu23-4516 | OpenAlex
+- 2023 | Some reflections on war for countries at peace: Would we know what to do? | Journal of plastic, reconstructive & aesthetic surgery : JPRAS | https://doi.org/10.1016/j.bjps.2023.05.003 | Europe PMC
+- 2023 | Interpreting perimortem blast trauma from skeletal remains: Complications and considerations. | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.15270 | Europe PMC
+- 2023 | Photographs From Operation Bushmaster 2022 | Military Medicine | https://doi.org/10.1093/milmed/usad090 | OpenAlex
+- 2023 | A longitudinal follow-up study of Oklahoma City bombing survivors in the first quarter century after the disaster. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.12788/acp.0095 | Europe PMC
+- 2023 | The correlation between hemostatic blood parameters and sepsis in patients with gunshot wounds referred to a training and research hospital. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2023.37734 | Europe PMC, OpenAlex
+- 2023 | Radiation Exposure In Pregnancy | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2023 | CASE REPORT ON ACCIDENTAL BLAST INJURY | INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH | https://doi.org/10.36106/ijsr/9709081 | OpenAlex
+- 2023 | Mortality from Landmines and Explosive Hazards: Findings from a Global Epidemiological Analysis | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x23004934 | OpenAlex
+- 2023 | Implications for future humanitarian aid missions: Lessons from point-of injury and hospital care for Syrian refugees. | Injury | https://doi.org/10.1016/j.injury.2023.04.039 | Europe PMC
+- 2023 | Factors Influencing the Outcome of Spontaneous Healing of Traumatic Tympanic Membrane Perforation: A Clinical Prospective Observational Study. | Indian journal of otolaryngology and head and neck surgery : official publication of the Association of Otolaryngologists of India | https://doi.org/10.1007/s12070-023-03722-4 | Europe PMC
+- 2023 | Clinical efficacy of a new surgical technique of oral mucosal epithelial transplantation for severe ocular surface disorders. | BMC ophthalmology | https://doi.org/10.1186/s12886-023-02879-4 | Europe PMC
+- 2023 | Epidemiology and Treatment Outcome of Blast Injuries to the Hand at a Tertiary Hospital of Kashmir Valley, India | International Journal of Recent Surgical and Medical Sciences | https://doi.org/10.1055/s-0043-1762569 | OpenAlex
+- 2023 | Explosive odor signature profiling: A review of recent advances in technical analysis and detection. | Forensic science international | https://doi.org/10.1016/j.forsciint.2023.111652 | Europe PMC
+- 2023 | Rapid and selective screening of organic peroxide explosives using acid-hydrolysis induced chemiluminescence. | Analytica chimica acta | https://doi.org/10.1016/j.aca.2023.341156 | Europe PMC
+- 2023 | Exposure to Ionizing Radiation and Risk of Dementia: A Systematic Review and Meta-Analysis. | Radiation research | https://doi.org/10.1667/rade-22-00153.1 | Europe PMC
+- 2023 | Terrorist Attacks against Health Care Targets that Provide Abortion Services. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x23000341 | Europe PMC
+- 2023 | Terrorist Attacks against Sports Venues: Emerging Trends and Characteristics Spanning 50 Years. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x23000377 | Europe PMC
+- 2023 | Navigating health systems for burn care: Patient journeys and delays in Uttar Pradesh, India. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2023.03.009 | Europe PMC
+- 2023 | A Contemporary Analysis of Combat-related Urological Injuries: Data From the Department of Defense Trauma Registry. | The Journal of urology | https://doi.org/10.1097/ju.0000000000003392 | Europe PMC
+- 2023 | A Review of Ambulance Terrorism on the African Continent. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x23000213 | Europe PMC
+- 2023 | A Prospective Post-disaster Longitudinal Follow-up Study of Emotional and Psychosocial Outcomes of the Oklahoma City Bombing Rescue and Recovery Workers During the First Quarter Century Afterward. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2022.296 | Europe PMC
+- 2023 | Evaluation of the decision-making process within the table-top exercise of the Terror and Disaster Surgical Care (TDSC®) course. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-022-02217-1 | Europe PMC
+- 2023 | Oral and Maxillofacial Injuries Associated With E-Cigarette Explosions: A Systematic Review and Management Guidelines Proposal. | Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons | https://doi.org/10.1016/j.joms.2023.01.009 | Europe PMC
+- 2023 | Injury and death to armored passenger-vehicle occupants and ground personnel from explosive shock waves. | Scientific reports | https://doi.org/10.1038/s41598-023-29686-7 | Europe PMC
+- 2023 | Diagnosis and management of blast injuries in the emergency department. | Emergency medicine practice | Europe PMC, OpenAlex
+- 2023 | The Association of Radiation Exposure with Stable Chromosome Aberrations in Atomic Bomb Survivors Based on DS02R1 Dosimetry and FISH Methods. | Radiation research | https://doi.org/10.1667/rade-22-00154.1 | Europe PMC
+- 2023 | Weapons, means, and methods | Routledge eBooks | https://doi.org/10.4324/9781003167051-8 | OpenAlex
+- 2023 | Rethinking the Current "Stage-and-Wait" Paradigm. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x23000079 | Europe PMC
+- 2023 | Outside Breach of Aircraft | CRC Press eBooks | https://doi.org/10.4324/9781003336457-36 | OpenAlex
+- 2023 | Post-Incident Stabilization | CRC Press eBooks | https://doi.org/10.4324/9781003336457-37 | OpenAlex
+- 2023 | Total Reconstruction of Lower Lip and Chin Following Firework Injury Using Composite Bilateral Radial Forearm-Fascia Lata Flaps: A Case Report. | Eplasty | Europe PMC
+- 2023 | Epidemiological characteristics and comparative outcome of blast versus gunshot injuries of the extremities in Somalia. | Journal of orthopaedic surgery and research | https://doi.org/10.1186/s13018-023-03527-9 | Europe PMC
+- 2023 | Chronic pain in patients with mine-explosive wounds | Research Square | https://doi.org/10.21203/rs.3.rs-2392448/v1 | Europe PMC | preprint
+- 2023 | A Comparison of Injury Patterns and Interventions among US Military Special Operations Versus Conventional Forces Combatants. | Medical journal (Fort Sam Houston, Tex.) | Europe PMC
+- 2023 | [Traumatic intracranial aneurysms following combat damage]. | Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko | https://doi.org/10.17116/neiro20238706125 | Europe PMC
+- 2023 | A longitudinal study of Oklahoma City bombing rescue and recovery responders providing qualitative introspections of their experience nearly a quarter century later. | Journal of emergency management (Weston, Mass.) | https://doi.org/10.5055/jem.0740 | Europe PMC
+- 2023 | [Treatment and prevention phantom pain syndrome in mine-explosive injuries]. | Khirurgiia | https://doi.org/10.17116/hirurgia202312183 | Europe PMC
+- 2023 | [Endoscopic treatment of mine-explosive spine injuries: 3 clinical cases and literature review]. | Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko | https://doi.org/10.17116/neiro20238703183 | Europe PMC
+- 2023 | Blast syndrome - pathophysiology, diagnosis and treatment of blast injuries. | Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti | https://doi.org/10.33699/pis.2023.102.6.236-243 | Europe PMC
+- 2023 | Prepare for the Unexpected: A New Look at Trauma Triage and Care in Mass Participation Sporting Events. | Current sports medicine reports | https://doi.org/10.1249/jsr.0000000000001025 | Europe PMC
+- 2023 | MODERN APPROACHES TO THE DIAGNOSIS AND ASSISTANCE IN ACUTE RADIATION INJURIES IN REGIONAL MILITARY CONFLICTS | Military Medicine | https://doi.org/10.51922/2074-5044.2023.2.22 | OpenAlex
+- 2023 | Pattern of Injuries from Improvised Explosive Devices Who Survived in Somalia | Van Medical Journal | https://doi.org/10.5505/vtd.2023.47827 | OpenAlex
+- 2023 | Pathogenesis of acquired heterotopic ossification: Risk factors, cellular mechanisms, and therapeutic implications. | Bone | https://doi.org/10.1016/j.bone.2022.116655 | Europe PMC
+- 2023 | Terrorist Attacks against Concerts and Festivals: A Review of 146 Incidents in the Global Terrorism Database. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22002382 | Europe PMC
+- 2022 | Calcaneal reconstruction using a femoral head allograft and biologic adjuncts: A case report. | SAGE open medical case reports | https://doi.org/10.1177/2050313x221129782 | Europe PMC, OpenAlex
+- 2022 | Predictors of treatment failure pain among patients with mine-explosive wounds | Research Square | https://doi.org/10.21203/rs.3.rs-2348693/v1 | Europe PMC | preprint
+- 2022 | Where Loyalties Lie: English Catholic Responses to Allied Strategic Bombing in the Second World War | Boydell and Brewer eBooks | https://doi.org/10.1017/9781800108783.009 | OpenAlex
+- 2022 | Blast Injuries by an Improvised Explosive Device in Japan: A Case Report. | Cureus | https://doi.org/10.7759/cureus.32118 | Europe PMC, OpenAlex
+- 2022 | Experience With Trauma-Induced ARDS: A Retrospective Study of US Wartime Casualties 2003-2015. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/mtvh-oncm | Europe PMC
+- 2022 | Nature Immersion in an Extreme Environment: Hiroshima Survivors' Personal Emergence Following Their Atomic Bomb Experience. | International journal of environmental research and public health | https://doi.org/10.3390/ijerph192315894 | Europe PMC
+- 2022 | The clinical efficacy of a new surgical technique of oral mucosal epithelial transplantation for severe ocular surface disorders | Research Square | https://doi.org/10.21203/rs.3.rs-2244305/v1 | Europe PMC | preprint
+- 2023 | A Medevac Maverick's Personal Ukraine Mission to Save Lives. | Air medical journal | https://doi.org/10.1016/j.amj.2022.10.001 | Europe PMC
+- 2022 | Experimental and numerical study on protective effect of RC blast wall against air shock wave | Defence Technology | https://doi.org/10.1016/j.dt.2022.11.005 | OpenAlex
+- 2022 | The impact of violence on healthcare workers' mental health in conflict based settings amidst COVID-19 pandemic, and potential interventions: A narrative review. | Health science reports | https://doi.org/10.1002/hsr2.920 | Europe PMC
+- 2023 | AAOS Clinical Practice Guideline Summary: Prevention of Surgical Site Infection After Major Extremity Trauma. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/jaaos-d-22-00792 | Europe PMC
+- 2022 | Assessment of policy and services for war-related injuries in Kabul, Afghanistan | Injury Prevention | https://doi.org/10.1136/injuryprev-2022-safety2022.246 | OpenAlex
+- 2022 | Fractura tibial por explosivo: a propósito de un caso | Revista Española de Traumatología Laboral | https://doi.org/10.24129/j.retla.05210.fs2209019 | OpenAlex
+- 2022 | Characterization and modeling of partial-thickness cutaneous injury from debris-simulating kinetic projectiles | Communications Engineering | https://doi.org/10.1038/s44172-022-00031-6 | OpenAlex
+- 2022 | Terror-related injuries in Somalia: a retrospective cohort of 2426 hospitalized cases along 7 years. | Scientific reports | https://doi.org/10.1038/s41598-022-22276-z | Europe PMC, OpenAlex
+- 2023 | Making Meaning of Surviving the Oklahoma City Bombing Seven Years Later. | Psychiatry | https://doi.org/10.1080/00332747.2022.2120309 | Europe PMC
+- 2022 | Assessing the psychological impact of Beirut Port blast: A cross-sectional study. | Medicine | https://doi.org/10.1097/md.0000000000031117 | Europe PMC
+- 2022 | The Relationship between Brain Computed Tomography Scan Findings and Prognosis in Patients with Missile-penetrating Head Injuries | Medical Journal of Babylon | https://doi.org/10.4103/mjbl.mjbl_184_22 | OpenAlex
+- 2022 | EMS Improvised Explosive Devices and Terrorist Activity (Archived) | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2022 | EMS Confined Space Care | StatPearls Publishing, Treasure Island (FL) | Europe PMC
+- 2022 | Visual Expressions of Children's Strengths, Difficulties and Wishes in Person Picking an Apple from a Tree Drawings among Preschoolers Living in Areas of Persistent Political Violence. | Children (Basel, Switzerland) | https://doi.org/10.3390/children9091387 | Europe PMC
+- 2022 | Headaches in Veterans: Different or the Same? | Neurology | https://doi.org/10.1212/wnl.0000000000201081 | OpenAlex
+- 2022 | Treatment of exogenous hyperpigmentary disorders following silver ion-related chemical exposure with 1,064nm Q-switched laser: a 10-year follow-up. | Journal of cosmetic and laser therapy : official publication of the European Society for Laser Dermatology | https://doi.org/10.1080/14764172.2022.2120617 | Europe PMC
+- 2022 | Advancements in the treatment of traumatic spinal cord injury during military conflicts. | Neurosurgical focus | https://doi.org/10.3171/2022.6.focus22262 | Europe PMC, OpenAlex
+- 2022 | Reconstruction of the cranial vault, surgical drainage of brain abscesses, and the treatment of rhinoliquorrhea: the "Luftwaffen Lazarett 6/XVII Bad Ischl," the first neurosurgical department in Austria. | Neurosurgical focus | https://doi.org/10.3171/2022.6.focus22257 | Europe PMC
+- 2022 | From Henry Shrapnel (1761-1842) to today's neurosurgery: how antipersonnel weapons have laid the foundation of clinical and surgical management of head injury fractures and penetrating brain injuries. | Neurosurgical focus | https://doi.org/10.3171/2022.6.focus22250 | Europe PMC, OpenAlex
+- 2022 | [Traumatic Lung Injury]. | Kyobu geka. The Japanese journal of thoracic surgery | Europe PMC
+- 2022 | Early-Life War Exposure and Later-Life Frailty Among Older Adults in Vietnam: Does War Hasten Aging? | The journals of gerontology. Series B, Psychological sciences and social sciences | https://doi.org/10.1093/geronb/gbab190 | Europe PMC
+- 2022 | Schizophrenia spectrum disorders following past exposure to ionizing radiation and SARS CoV-2 infection | European psychiatry : the journal of the Association of European Psychiatrists | Europe PMC
+- 2022 | Iraq/Afghanistan war lung injury reflects burn pits exposure. | Scientific reports | https://doi.org/10.1038/s41598-022-18252-2 | Europe PMC, OpenAlex
+- 2023 | A Prospective Longitudinal Study of Qualitative Disaster Narratives of Highly Trauma-Exposed Survivors of the Oklahoma City Bombing Nearly a Quarter Century Later. | Psychiatry | https://doi.org/10.1080/00332747.2022.2114269 | Europe PMC
+- 2022 | Male Sexual Health Related Complications Among Combat Veterans. | Sexual medicine reviews | https://doi.org/10.1016/j.sxmr.2022.06.002 | Europe PMC, OpenAlex
+- 2023 | The Beirut ammonium nitrate blast: A multicenter study to assess injury characteristics and outcomes. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000003745 | Europe PMC, OpenAlex
+- 2022 | Femur fractures and hemorrhagic shock: Implications for point of injury treatment. | Injury | https://doi.org/10.1016/j.injury.2022.08.053 | Europe PMC
+- 2023 | The survival rate of patients with burns induced by explosions was significantly higher than that of common burn cases: A nationwide observational study using the Japan Trauma Data Bank. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2022.08.001 | Europe PMC
+- 2022 | A Qualitative Longitudinal Study of Workplace Issues, Authorities and Media, and Relationships Recounted by Oklahoma City Bombing Survivors After Nearly a Quarter Century. | Journal of occupational and environmental medicine | https://doi.org/10.1097/jom.0000000000002681 | Europe PMC
+- 2022 | A Qualitative Longitudinal Study of Injuries and Medical Care, Assistance, and Losses Recounted by Oklahoma City Bombing Survivors after Nearly a Quarter Century. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22001133 | Europe PMC, OpenAlex
+- 2022 | Terrorist Attacks Against Performing Arts Venues: Global Trends and Characteristics Spanning 50 Years. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22001145 | Europe PMC
+- 2022 | Crime Script Sequencing: An optimal forensic combination for cold case analysis. | Forensic science international. Synergy | https://doi.org/10.1016/j.fsisyn.2022.100278 | Europe PMC
+- 2022 | Solid cancer mortality risk among a cohort of Hiroshima early entrants after the atomic bombing, 1970-2010: implications regarding health effects of residual radiation. | Journal of radiation research | https://doi.org/10.1093/jrr/rrac036 | Europe PMC
+- 2022 | Dissociation and psychopathology in Kenyan survivors of a terrorist bombing. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.12788/acp.0076 | Europe PMC
+- 2022 | Microdistribution of internal radiation dose in biological tissues exposed to 56Mn dioxide microparticles. | Journal of radiation research | https://doi.org/10.1093/jrr/rrac023 | Europe PMC
+- 2022 | Case Studies on Blast Behaviour of Glass Façades: Sri Lanka Easter Bombings | Moratuwa Engineering Research Conference (MERCon) | https://doi.org/10.1109/mercon55799.2022.9906182 | OpenAlex
+- 2022 | SimEx: A Tool for the Rapid Evaluation of the Effects of Explosions | Preprints.org | https://doi.org/10.20944/preprints202207.0373.v1 | Europe PMC | preprint
+- 2022 | Association between war-related traumatic events and blood pressure trajectory: A population-based study among Palestinian adults living in Gaza | Research Square | https://doi.org/10.21203/rs.3.rs-1865021/v1 | Europe PMC | preprint
+- 2022 | Bomb explosions fatalities in civilian area: Two unusual cases | IP International Journal of Forensic Medicine and Toxicological Sciences | https://doi.org/10.18231/j.ijfmts.2022.015 | OpenAlex
+- 2022 | Survivors' experiences of informal social support in coping and recovering after the 2017 Manchester Arena bombing. | BJPsych open | https://doi.org/10.1192/bjo.2022.528 | Europe PMC
+- 2022 | An Analysis of Firearm and Explosives Injury in Imphal: A 2 Years Autopsy Based Descriptive Study | Indian Journal of Forensic Medicine & Toxicology | https://doi.org/10.37506/ijfmt.v16i3.18245 | OpenAlex
+- 2022 | Incidental blast injuries to the hands of hunters in suburban Africa. | Annals of African medicine | https://doi.org/10.4103/aam.aam_113_20 | Europe PMC
+- 2022 | The Ruptured Globe, Sympathetic Ophthalmia, and the 14-Day Rule. | Ophthalmic plastic and reconstructive surgery | https://doi.org/10.1097/iop.0000000000002068 | Europe PMC
+- 2022 | Primary Care as Primary Target: A Review of Terrorist Attacks Against Primary Care Providers and Their Offices. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000954 | Europe PMC
+- 2022 | July 2022 Sleep Case of the Month: A Sleepy Scout | Southwest Journal of Pulmonary Critical Care & Sleep | https://doi.org/10.13175/swjpccs027-22 | OpenAlex
+- 2022 | The Beirut Port Blast: spectrum of injuries and clinical outcomes at a large tertiary care center in Beirut, Lebanon. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-022-02023-9 | Europe PMC
+- 2022 | Outcome After Treatment With 15% Trichloroacetic Acid Peeling After Facial Black Powder Injury. | Aesthetic surgery journal. Open forum | https://doi.org/10.1093/asjof/ojac056 | Europe PMC
+- 2022 | Fish-Bombing in Sabah : A Diving Tragedy | Malaysian Journal of Emergency Medicine | OpenAlex
+- 2023 | Exposure to Starvation: Associations with HbA1c, Anthropometrics, and Trauma Symptoms Four Decades Later Among Cambodians Resettled in the USA. | International journal of behavioral medicine | https://doi.org/10.1007/s12529-022-10108-3 | Europe PMC
+- 2022 | Kabul airport suicide bombing attack: Mass casualty management at the EMERGENCY NGO Hospital. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000003724 | Europe PMC, OpenAlex
+- 2022 | Pediatric Blast Trauma: A Systematic Review and Meta-Analysis of Factors Associated with Mortality and Description of Injury Profiles. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000747 | Europe PMC
+- 2022 | The new face of war: Craniofacial injuries from Operation Inherent Resolve. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000003700 | Europe PMC, OpenAlex
+- 2022 | Assaults and Injuries | Oxford University Press eBooks | https://doi.org/10.1093/oso/9780197558645.003.0011 | OpenAlex
+- 2022 | Evaluation of a Gene-Environment Interaction of PON1 and Low-Level Nerve Agent Exposure with Gulf War Illness: A Prevalence Case-Control Study Drawn from the U.S. Military Health Survey's National Population Sample. | Environmental health perspectives | https://doi.org/10.1289/ehp9009 | Europe PMC
+- 2022 | Effects of War Exposure on Pubertal Development in Refugee Children | PsyArXiv | https://doi.org/10.31234/osf.io/qx6ku | Europe PMC | preprint
+- 2022 | Delayed return of urinary continence following the removal of neglected sacral shrapnel | The Egyptian Journal of Neurosurgery : the official publication of the Egyptian Society of Neurological Surgeons/Egyptian journal of neurosurgery | https://doi.org/10.1186/s41984-022-00154-0 | OpenAlex
+- 2022 | Combat-related ocular trauma and visual outcomes during counter-terrorism urban warfare operations in Turkey. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2021.25822 | Europe PMC, OpenAlex
+- 2022 | Seawater immersion exacerbates the pathological changes caused by incisive corneal injury in rabbit eyes. | Annals of translational medicine | https://doi.org/10.21037/atm-22-2198 | Europe PMC
+- 2022 | Comparison of All Solid Cancer Mortality and Incidence Dose-Response in the Life Span Study of Atomic Bomb Survivors, 1958-2009. | Radiation research | https://doi.org/10.1667/rade-21-00059.1 | Europe PMC
+- 2022 | They’re bombing the open-air market! | Oxford University Press eBooks | https://doi.org/10.1093/med/9780197577516.003.0014 | OpenAlex
+- 2022 | From fireball to mushroom cloud | Oxford University Press eBooks | https://doi.org/10.1093/med/9780197577516.003.0017 | OpenAlex
+- 2023 | [Bone Reconstruction in the Upper Extremity other than the Scaphoid with the free vascularized Medial Femoral Condyle]. | Handchirurgie, Mikrochirurgie, plastische Chirurgie : Organ der Deutschsprachigen Arbeitsgemeinschaft fur Handchirurgie : Organ der Deutschsprachigen Arbeitsgemeinschaft fur Mikrochirurgie der Peripheren Nerven und Gefasse : Organ der V... | https://doi.org/10.1055/a-1750-9456 | Europe PMC
+- 2022 | [The Health Effects and Anesthetic Management for Patients Using E-Cigarettes and Heat-Not-Burn Tobacco Products: A Narrative Review]. | Acta medica portuguesa | https://doi.org/10.20344/amp.16904 | Europe PMC
+- 2022 | Epidemiology of mass casualty incidents in a tertiary care trauma center in eastern India: A retrospective observational study. | Turkish journal of emergency medicine | https://doi.org/10.4103/2452-2473.342806 | Europe PMC
+- 2022 | Craniocerebral Gunshot Injuries in Chad: A Study of 44 Cases. | World neurosurgery | https://doi.org/10.1016/j.wneu.2022.04.001 | Europe PMC, OpenAlex
+- 2022 | The response of Military Lower Extremity and Hybrid III leg using the Hybrid III and EuroSID-2 ATD in vertical loading impacts. | Traffic injury prevention | https://doi.org/10.1080/15389588.2022.2051168 | Europe PMC, OpenAlex
+- 2022 | Attacks on Educational Institutions. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000590 | Europe PMC
+- 2022 | Combat injury profiles among U.S. military personnel who survived serious wounds in Iraq and Afghanistan: A latent class analysis. | PloS one | https://doi.org/10.1371/journal.pone.0266588 | Europe PMC, OpenAlex
+- 2022 | Quantitative analysis of smokeless powder particles in post-blast debris via gas chromatography/vacuum ultraviolet spectroscopy (GC/VUV). | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.15037 | Europe PMC
+- 2022 | Radiation Effects on Late-life Neurocognitive Function in Childhood Atomic Bomb Survivors: A Radiation Effects Research Foundation Adult Health Study. | Radiation research | https://doi.org/10.1667/rade-21-00122.1 | Europe PMC
+- 2022 | Incidence of Diabetes in the Atomic Bomb Survivors: 1969-2015. | The Journal of clinical endocrinology and metabolism | https://doi.org/10.1210/clinem/dgab902 | Europe PMC
+- 2022 | The Rising Threat of Terrorist Attacks Against Hospitals. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000413 | Europe PMC
+- 2022 | Radiation exposure by medical X-ray applications. | German medical science : GMS e-journal | https://doi.org/10.3205/000308 | Europe PMC
+- 2023 | Burn injuries in US service members: 2001-2018. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2022.03.011 | Europe PMC, OpenAlex
+- 2022 | Long-Term Posttraumatic Growth in Victims of Terrorism in Spain. | Frontiers in psychology | https://doi.org/10.3389/fpsyg.2022.847099 | Europe PMC
+- 2022 | Hand grenade blast injuries in the Eastern Democratic Republic of Congo: a case series of 38 patients. | BMC emergency medicine | https://doi.org/10.1186/s12873-022-00599-4 | Europe PMC
+- 2022 | [Research progress of traumatic heterotopic ossification]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | https://doi.org/10.7507/1002-1892.202110078 | Europe PMC
+- 2022 | Brachial artery injuries - the impact of the anatomical site of injury on postoperative outcomes. | South African journal of surgery. Suid-Afrikaanse tydskrif vir chirurgie | https://doi.org/10.17159/2078-5151/2022/v60n1a3672 | Europe PMC
+- 2022 | Description of oral and maxillofacial ballistic missile injuries based on tactics and terrain of conflict in Yemen civil war: account from a level 1 trauma center in Najran, Saudi Arabia | European Journal of Oral and Maxillofacial Surgery | https://doi.org/10.23736/s2532-3466.21.00259-9 | OpenAlex
+- 2022 | MEASURES OF FIRE AND EXPLOSION SAFETY OF EXPLOSIVES AND TECHNICAL MEANS DURING CARRIAGE OF FORENSIC EXPLOSION TECHNICAL EXAMINATIONS | Ukrainian Journal of Civil Engineering and Architecture | https://doi.org/10.30838/j.bpsacea.2312.281221.54.814 | OpenAlex
+- 2023 | Association of Hypocalcemia With Mortality of Combat Casualties With Brain Injury and Polytrauma Transported by Critical Care Air Transport Teams. | Military medicine | https://doi.org/10.1093/milmed/usac029 | Europe PMC
+- 2022 | More than Half: Multiracial Families in the World War II Japanese American Incarceration Camps. | Journal of child and family studies | https://doi.org/10.1007/s10826-022-02255-8 | Europe PMC
+- 2022 | [Blast injuries part 2 : Principles of medical treatment]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-021-01135-y | Europe PMC
+- 2022 | Perspectives of Survivors of the Oklahoma City Bombing with and without PTSD 17 Months Postdisaster: A Qualitative Study. | Journal of religion & spirituality in social work | https://doi.org/10.1080/15426432.2022.2035299 | Europe PMC
+- 2022 | Direct skeletal fixation: A new treatment option for Canadian war amputees | Journal of Military Veteran and Family Health | https://doi.org/10.3138/jmvfh-2021-0096 | OpenAlex
+- 2022 | People's experiences of distress and psychosocial care following a terrorist attack: interviews with survivors of the Manchester Arena bombing in 2017. | BJPsych open | https://doi.org/10.1192/bjo.2022.2 | Europe PMC
+- 2022 | Terrorist Attacks Against Emergency Medical Services: Secondary Attacks are an Emerging Risk. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000140 | Europe PMC
+- 2022 | The Beirut Port Explosion Injuries and Lessons Learned: Results of the Beirut Blast Assessment for Surgical Services (BASS) Multicenter Study. | Annals of surgery | https://doi.org/10.1097/sla.0000000000005322 | Europe PMC
+- 2022 | Management of a Retained Rare Earth Magnetic Finger Mass Sustained from a Semiconductor Explosion Injury: A Case Report. | JBJS case connector | https://doi.org/10.2106/jbjs.cc.21.00714 | Europe PMC
+- 2022 | Encouraging Firework Safety Through Public Service Announcements. | The Journal of hand surgery | https://doi.org/10.1016/j.jhsa.2021.11.030 | Europe PMC
+- 2022 | Terrorist Attacks against Hospitals: World-Wide Trends and Attack Types. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000012 | Europe PMC
+- 2022 | Lightning Strike. | Journal of education & teaching in emergency medicine | https://doi.org/10.21980/j8sd2m | Europe PMC
+- 2022 | [Lesions of the cortical part of the auditory analyzer in explosive injury]. | Vestnik otorinolaringologii | https://doi.org/10.17116/otorino20228701114 | Europe PMC
+- 2022 | A Case Report of External Cardiac Pads Used for Internal Cardiac Defibrillation During Resuscitative Thoracotomy. | Military medicine | https://doi.org/10.1093/milmed/usab433 | Europe PMC
+- 2022 | [Experience in diagnosis and treatment of KD- ⅢM dislocation of knee joint]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | https://doi.org/10.7507/1002-1892.202105117 | Europe PMC
+- 2022 | A letter about Jean Fernel by Charles Sherrington and the mind-brain connection. | Journal of medical biography | https://doi.org/10.1177/0967772019858235 | Europe PMC
+- 2021 | Blast Injury: A Very Rare Cause of Left Coronary Artery Dissection. | JACC. Case reports | https://doi.org/10.1016/j.jaccas.2021.09.015 | Europe PMC, OpenAlex
+- 2021 | Estimation of radiation-induced health hazards from a "dirty bomb" attack with radiocesium under different assault and rescue conditions. | Military Medical Research | https://doi.org/10.1186/s40779-021-00349-w | Europe PMC, OpenAlex
+- 2021 | Deployment Of Robot Arms With A Leader-Follower Approach For Bomb Disposal | venue not given | https://doi.org/10.32920/17131631 | OpenAlex
+- 2022 | The Impact of Death Anxiety, Meaning and Coping on Posttraumatic Stress Disorder and Psychiatric Co-Morbidity Among Iraqi Civilians Exposed to a Car Bomb Attack A Latent Class Analysis. | Journal of interpersonal violence | https://doi.org/10.1177/08862605211055152 | Europe PMC
+- 2021 | The 2020 Beirut Explosion: A Healthcare Perspective. | Annals of burns and fire disasters | Europe PMC
+- 2021 | POSTERIOR SEGMENT INJURIES IN OPERATION IRAQI FREEDOM AND OPERATION ENDURING FREEDOM: 2001 to 2011. | Retina (Philadelphia, Pa.) | https://doi.org/10.1097/iae.0000000000003221 | Europe PMC, OpenAlex
+- 2021 | The use of a predictive threat analysis to propose revisions to existing risk assessments for precursor chemicals used in the manufacture of home-made explosives (HME) | Heliyon | Europe PMC
+- 2021 | ["And she turns around and sees it fully …" Psychological consequences in children of survivors of the "Hamburg Firestorm" (1943) in a systematic evaluation]. | Zeitschrift fur Psychosomatische Medizin und Psychotherapie | https://doi.org/10.13109/zptm.2021.67.4.468 | Europe PMC
+- 2022 | Microbial diversity in a military impacted lagoon (Vieques, Puerto Rico) and description of "Candidatus Biekeibacterium resiliens" gen. nov., sp. nov. comprising a new bacterial family. | Systematic and applied microbiology | https://doi.org/10.1016/j.syapm.2021.126288 | Europe PMC
+- 2022 | Severe visual loss caused by inhalational methanol poisoning in fireworks production: A report on 3 cases. | American journal of industrial medicine | https://doi.org/10.1002/ajim.23315 | Europe PMC
+- 2021 | Role of Particulate Matter from Afghanistan and Iraq in Deployment-Related Lung Disease. | Chemical research in toxicology | https://doi.org/10.1021/acs.chemrestox.1c00090 | Europe PMC, OpenAlex
+- 2021 | Lower Leg Injury Mechanism Investigation During an IED Blast Under a Vehicle Using an Anatomic Leg Model. | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2021.725006 | Europe PMC, OpenAlex
+- 2021 | The use of a predictive threat analysis to propose revisions to existing risk assessments for precursor chemicals used in the manufacture of home-made explosives (HME). | Heliyon | https://doi.org/10.1016/j.heliyon.2021.e08343 | Europe PMC
+- 2022 | Injury scoring systems for blast injuries: a narrative review. | British journal of anaesthesia | https://doi.org/10.1016/j.bja.2021.10.007 | Europe PMC
+- 2022 | [Atypical blast injury of the left hand : Multiple trauma with severe injury especially of the left hand]. | Unfallchirurgie (Heidelberg, Germany) | https://doi.org/10.1007/s00113-021-01104-5 | Europe PMC
+- 2021 | Blast injury of the finger caused by mobile battery explosion: A case report. | Trauma case reports | https://doi.org/10.1016/j.tcr.2021.100551 | Europe PMC
+- 2022 | Learning from terrorist mass casualty incidents: a global survey. | British journal of anaesthesia | https://doi.org/10.1016/j.bja.2021.10.003 | Europe PMC
+- 2021 | Electronic Cigarette-Related Injuries Presenting to Five Large Burn Centers, 2015-2019. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1093/jbcr/irab114 | Europe PMC
+- 2021 | Invited Commentary: Ionizing Radiation and Future Reproductive Health-Old Cohorts Still Deserve Attention. | American journal of epidemiology | https://doi.org/10.1093/aje/kwab156 | Europe PMC
+- 2021 | Preparation of hospitals for mass casualty incidents in Bavaria, Germany: care capacities for penetrating injuries and explosions in TerrorMASCALs. | Scandinavian journal of trauma, resuscitation and emergency medicine | https://doi.org/10.1186/s13049-021-00970-7 | Europe PMC
+- 2021 | Suicide Bombing Terrorism. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x21001151 | Europe PMC, OpenAlex
+- 2021 | Ultrasound-Guided Nerve Blocks for Painful Hand Injuries: A Randomized Control Trial. | Cureus | https://doi.org/10.7759/cureus.18978 | Europe PMC
+- 2021 | Lateral supramalleolar flap: Is it based on perforator of peroneal / anterior tibial artery; A cross-sectional study at tertiary care centre. | Annals of medicine and surgery (2012) | https://doi.org/10.1016/j.amsu.2021.102916 | Europe PMC
+- 2022 | Making Meaning of Disaster Experience in Highly Trauma-exposed Survivors of the Oklahoma City Bombing. | Traumatology | https://doi.org/10.1037/trm0000326 | Europe PMC
+- 2021 | What I Don’t Know Can Hurt You: Collateral Combat Damage Seems More Acceptable when Bystander Victims are Unidentified | PsyArXiv | https://doi.org/10.31234/osf.io/9etwm | Europe PMC | preprint
+- 2021 | What I Don’t Know Can Hurt You: Collateral Combat Damage Seems More Acceptable when Bystander Victims are Unidentified | PsyArXiv | https://doi.org/10.31234/osf.io/9etwm_v1 | Europe PMC | preprint
+- 2022 | [Explosion trauma part 1 : Physical principles and pathophysiology]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-021-01073-9 | Europe PMC
+- 2021 | Military thoracic gunshot wounds: A systematic review | Journal of Military Studies | https://doi.org/10.2478/jms-2021-0009 | OpenAlex
+- 2021 | The possible impact of passive smoke exposure on radiation-related risk estimates for lung cancer among women: the life span study of atomic bomb survivors. | International journal of radiation biology | https://doi.org/10.1080/09553002.2021.1976863 | Europe PMC
+- 2021 | Clash of Identities and Ethno-Religious Conflict in Kaduna State Nigeria | Cross-cultural communication | https://doi.org/10.3968/12234 | OpenAlex
+- 2021 | Transmediastinal penetrating trauma. | Mediastinum (Hong Kong, China) | https://doi.org/10.21037/med-21-14 | Europe PMC
+- 2022 | Adaptations to practice and resilience in a paediatric major trauma centre during a mass casualty incident. | British journal of anaesthesia | https://doi.org/10.1016/j.bja.2021.07.024 | Europe PMC
+- 2021 | Jos christmas eve bomb blast: confronting new challenges with old resources | Highland Medical Research Journal | OpenAlex
+- 2021 | Cancer risk from chronic exposures to chemicals and radiation: a comparison of the toxicological reference value with the radiation detriment. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-021-00938-2 | Europe PMC
+- 2021 | Functional Outcome of Staged Reconstruction of Blast Injury of the Hand. | Nigerian journal of clinical practice | https://doi.org/10.4103/njcp.njcp_329_20 | Europe PMC
+- 2021 | Exploring Medical Response Preparation Strategies for Terrorist Subway Dirty Bomb Explosion Based on A Simulation System | Research Square | https://doi.org/10.21203/rs.3.rs-820788/v1 | Europe PMC | preprint
+- 2021 | 50 Years of Mass-Fatality Terrorist Attacks: A Retrospective Study of Target Demographics, Modalities, and Injury Patterns to Better Inform Future Counter-Terrorism Medicine Preparedness and Response. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x21000819 | Europe PMC, OpenAlex
+- 2021 | Trauma and sexual dysfunction | Routledge eBooks | https://doi.org/10.4324/9781003145745-7 | OpenAlex
+- 2021 | Coverage of a Firecracker Blast Injury of the Right Hand With a Chest Wall Flap Under Wide Awake Local Anaesthesia no Tourniquet Technique. | Cureus | https://doi.org/10.7759/cureus.16962 | Europe PMC
+- 2021 | Severe Visual Loss Caused by Inhalational Methanol Poisoning in Fireworks Production: A Report on 3 Cases | Research Square | https://doi.org/10.21203/rs.3.rs-744859/v1 | Europe PMC | preprint
+- 2021 | Point-of-care ultrasound for treatment and triage in austere military environments. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000003308 | Europe PMC
+- 2021 | Forensic considerations on the two major civilian terrorist events occurred in Milan: A retrospective autopsy-based study. | Forensic science international | https://doi.org/10.1016/j.forsciint.2021.110929 | Europe PMC, OpenAlex
+- 2021 | Posttraumatic stress disorder and death anxiety among Iraqi civilians exposed to a suicide car bombing: the role of religious coping and attachment. | Journal of mental health (Abingdon, England) | https://doi.org/10.1080/09638237.2021.1952954 | Europe PMC
+- 2023 | Buccal mucosa graft tube urethroplasty for the treatment of bulbopenile urethral trauma accompanied with massive tissue loss due to improvised explosive device injury. | Aktuelle Urologie | https://doi.org/10.1055/a-1490-5244 | Europe PMC, OpenAlex
+- 2021 | Descemet Membrane Endothelial Keratoplasty for corneal decompensation due to migrating metallic intracorneal foreign bodies in an aphakic eye following a 39-year-old blast injury: A case report. | American journal of ophthalmology case reports | https://doi.org/10.1016/j.ajoc.2021.101162 | Europe PMC
+- 2021 | Improvised Explosive Devices and cosmic rays | International Cosmic Ray Conference | https://doi.org/10.22323/1.395.0480 | OpenAlex
+- 2021 | Better be prepared: the spectrum of neuropsychiatric impairment among Libyan war victims transferred to Germany for trauma rehabilitation. | Neurological research and practice | https://doi.org/10.1186/s42466-021-00134-z | Europe PMC
+- 2021 | Hyperbaric oxygen adjuvant therapy in severe mangled extremities. | Injury | https://doi.org/10.1016/j.injury.2021.06.033 | Europe PMC
+- 2021 | Daily experiences and strategies for psychological survival during the 2014 assaults in Gaza: a retrospective analysis of chronological diaries. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(21)01535-x | Europe PMC
+- 2021 | Ethical, legal and social implications of human genome studies in radiation research: a workshop report for studies on atomic bomb survivors at the Radiation Effects Research Foundation. | Journal of radiation research | https://doi.org/10.1093/jrr/rrab043 | Europe PMC
+- 2021 | An audit of emergency response to terrorist-related bomb blasts and gunshot injuries | Nigerian Journal of Basic and Clinical Sciences. | https://doi.org/10.65843/gqh3j133 | OpenAlex
+- 2021 | GENITOURINARY INJURIES DURING WAR AGAINST TERROR: A SINGLE-CENTER EXPERIENCE | Pakistan Armed Forces Medical Journal | https://doi.org/10.51253/pafmj.v71i3.3443 | OpenAlex
+- 2022 | Injuries from civilian under-vehicle improvised explosive devices: an analysis of the Israeli National Trauma Registry during the years 2006-2020. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-021-01739-4 | Europe PMC, OpenAlex
+- 2021 | Oesophageal rupture from a pneumatic blast injury: an unusual mechanism of blunt oesophageal trauma. | BMJ case reports | https://doi.org/10.1136/bcr-2021-242218 | Europe PMC
+- 2021 | Long-term outcomes of the MICOF keratoprosthesis surgery. | The ocular surface | https://doi.org/10.1016/j.jtos.2021.06.005 | Europe PMC
+- 2021 | Influence of the level of arterial resection on the replanting and revascularization results in hand surgery: prospective study over 22 months. | Hand surgery & rehabilitation | https://doi.org/10.1016/j.hansur.2021.06.002 | Europe PMC
+- 2021 | Lifetime risk of suicide among survivors of the atomic bombings of Japan. | Epidemiology and psychiatric sciences | https://doi.org/10.1017/s204579602100024x | Europe PMC, OpenAlex
+- 2022 | Shattered Voices: Daughters' Meaning Reconstruction in Loss of a Mother to Intimate Partner Homicide. | Journal of interpersonal violence | https://doi.org/10.1177/08862605211021981 | Europe PMC
+- 2021 | Comparative Analysis of Open Reduction Internal Fixation and Closed Reduction Percutaneous Pinning of Hand Fractures: Single Academic Center Retrospective Review. | Annals of plastic surgery | https://doi.org/10.1097/sap.0000000000002877 | Europe PMC
+- 2021 | Military Medicine in Contemporary Armed Conflict: Iraq and Afghanistan Revisited | Oxford University Press eBooks | https://doi.org/10.1093/med/9780190694944.003.0005 | OpenAlex
+- 2021 | Training for major incidents. | Surgery (Oxford, Oxfordshire) | https://doi.org/10.1016/j.mpsur.2021.05.007 | Europe PMC
+- 2021 | COVID-19 and the Blitz compared: mental health outcomes in the UK. | The lancet. Psychiatry | https://doi.org/10.1016/s2215-0366(21)00118-8 | Europe PMC
+- 2021 | A rare case of pneumomediastinum after blown tire. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2021.01901 | Europe PMC
+- 2021 | [Effectiveness of combined tissue transplantation to repair serially damaged injuries on radial side of hand]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | https://doi.org/10.7507/1002-1892.202012068 | Europe PMC
+- 2021 | Psychosocial Effects on US Government Personnel of Exposure to the 1998 Terrorist Attack on the US Embassy in Nairobi. | Psychiatry | https://doi.org/10.1080/00332747.2021.1907931 | Europe PMC
+- 2021 | BLAST LUNG INJURY: OUR EXPERIENCE AT A TERTIARY CARE MILITARY HOSPITAL | Pakistan Armed Forces Medical Journal | https://doi.org/10.51253/pafmj.v71i2.2601 | OpenAlex
+- 2021 | Healthcare system impacts of the 2017 Manchester Arena bombing: evidence from a national trauma registry patient case series and hospital performance data. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emermed-2019-208575 | Europe PMC, OpenAlex
+- 2021 | The ‘Hiroshima Maidens’ on Different Shores: Decentralising Scarred Japanese Femininity in the A‐Bomb Victimhood | Gender & History | https://doi.org/10.1111/1468-0424.12527 | OpenAlex
+- 2021 | Patterns of Injury | CRC Press eBooks | https://doi.org/10.1201/9781003005469-2 | OpenAlex
+- 2021 | Forensic injury characteristics in explosive trauma mass case | Bulletin of the Medical Institute REAVIZ (REHABILITATION DOCTOR AND HEALTH) | https://doi.org/10.20340/vmi-rvz.2021.1.morph.1 | OpenAlex
+- 2021 | CORR Insights®: How Common Are Civilian Blast Injuries in the National Trauma Databank, and What Are the Most Common Mechanisms and Characteristics of Associated Injuries? | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000001673 | Europe PMC, OpenAlex
+- 2021 | Comminuted middle third orbito-zygomatic complex fracture leading to blindness due to unanticipated tyre rim explosion during service - A rare case. | Indian journal of dental research : official publication of Indian Society for Dental Research | https://doi.org/10.4103/ijdr.ijdr_652_18 | Europe PMC
+- 2021 | Design and simulation of a Mine Proof Mechanism | IOP Conference Series Materials Science and Engineering | https://doi.org/10.1088/1757-899x/1116/1/012120 | OpenAlex
+- 2021 | Let Chromosomes Speak: The Cytogenetics Project at the Atomic Bomb Casualty Commission (ABCC). | Journal of the history of biology | https://doi.org/10.1007/s10739-021-09628-7 | Europe PMC
+- 2021 | The posterior interosseous artery flap versus the adipofascial radial artery perforator flap in reconstruction of firecracker and homemade bomb blast injuries of the hand | International Surgery Journal | https://doi.org/10.18203/2349-2902.isj20210962 | OpenAlex
+- 2021 | Suicide Bombing in a Money Lending Shop – A Rare NonTerrorist Explosion Scene Report | Indian Journal of Forensic Medicine & Toxicology | https://doi.org/10.37506/ijfmt.v15i2.14474 | OpenAlex
+- 2022 | "No safe place": Applying the transactional stress and coping model to active warfare. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0001023 | Europe PMC
+- 2021 | Spatiotemporal characteristics and driving forces of terrorist attacks in Belt and Road regions. | PloS one | https://doi.org/10.1371/journal.pone.0248063 | Europe PMC
+- 2021 | Survivor narratives of the Oklahoma City bombing: The story over time | Journal of Contingencies and Crisis Management | https://doi.org/10.1111/1468-5973.12357 | OpenAlex
+- 2021 | Bomb blast: imaging findings, treatment and clinical course of extremity traumas. | BMC emergency medicine | https://doi.org/10.1186/s12873-021-00421-7 | Europe PMC, OpenAlex
+- 2021 | What's in a name? Comparing alternative conceptualizations of posttraumatic stress disorder among preadolescent children following the Boston Marathon bombing and manhunt. | Anxiety, stress, and coping | https://doi.org/10.1080/10615806.2021.1894330 | Europe PMC
+- 2021 | High-Energy Blast Injury Requiring Transradial Amputation with Associated Essex Lopresti and Terrible Triad Injuries of the Elbow: A Rare Presentation. | Case reports in orthopedics | https://doi.org/10.1155/2021/6645082 | Europe PMC
+- 2021 | Developing a Custom Anthropometric Test Device for Experimental Evaluation of Blast Mitigation Seats | International Journal of Automotive and Mechanical Engineering | https://doi.org/10.15282/ijame.18.1.2021.12.0647 | OpenAlex
+- 2021 | [Epidemiology of suicide in Buenos Aires province, Argentina, 2001-2017]. | Vertex (Buenos Aires, Argentina) | https://doi.org/10.53680/vertex.v32i151.26 | Europe PMC
+- 2021 | Caught in crossfire: health care workers' experiences of violence in Syria. | Medicine, conflict, and survival | https://doi.org/10.1080/13623699.2021.1889654 | Europe PMC
+- 2021 | Mechanisms of Soft Tissue Injury and Repair from Ballistics. | Facial plastic surgery : FPS | https://doi.org/10.1055/s-0041-1725130 | Europe PMC, OpenAlex
+- 2021 | Prevention of firecracker injuries via the digital platform: A Malaysian experience. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2021.02.007 | Europe PMC
+- 2021 | Terrorism in Australia: A Decade of Escalating Deaths and Injuries Supporting the Need for Counter-Terrorism Medicine. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x21000157 | Europe PMC, OpenAlex
+- 2021 | Orbital Compressed Air and Diesel Explosion Injury Resembling Orbital Cellulitis: An Unusual Case. | The American journal of case reports | https://doi.org/10.12659/ajcr.929671 | Europe PMC
+- 2021 | The Role of Workplace on Work Participation and Sick Leave after a Terrorist Attack: A Qualitative Study. | International journal of environmental research and public health | https://doi.org/10.3390/ijerph18041920 | Europe PMC
+- 2021 | Reconstruction of firearm and blast injuries in Syrian war refugees. | International journal of clinical practice | https://doi.org/10.1111/ijcp.13995 | Europe PMC
+- 2021 | The long-term effects of war exposure on civic engagement. | Proceedings of the National Academy of Sciences of the United States of America | https://doi.org/10.1073/pnas.2015539118 | Europe PMC
+- 2021 | Problems and Needs Persist for Oklahoma City Bombing Survivors Many Years Later. | Behavioral sciences (Basel, Switzerland) | https://doi.org/10.3390/bs11020019 | Europe PMC, OpenAlex
+- 2021 | Beirut port explosion: unusual presentation of bilateral blast-related extensor mechanism rupture. | Skeletal radiology | https://doi.org/10.1007/s00256-020-03707-2 | Europe PMC
+- 2022 | Otologic Injuries Secondary to Explosive Attack. | Indian journal of otolaryngology and head and neck surgery : official publication of the Association of Otolaryngologists of India | https://doi.org/10.1007/s12070-021-02384-4 | Europe PMC, OpenAlex
+- 2021 | Demographic Profile of Hand Injuries in North India: A Tertiary Care Hospital Experience. | Albanian Journal of Trauma and Emergency Surgery | https://doi.org/10.32391/ajtes.v5i1.150 | OpenAlex
+- 2021 | [Spontaneous course of traumatic tympanic membrane perforations]. | HNO | https://doi.org/10.1007/s00106-020-00991-1 | Europe PMC
+- 2021 | Renal Shell injuries with Retaining renal shell fragments due to improvised explosive devices. Acute conservative approach and long term follow-up | Research Square | https://doi.org/10.21203/rs.3.rs-142874/v1 | Europe PMC, OpenAlex | preprint
+- 2021 | Using 3D printing to fabricate realistic test projectiles for natural fragmentation from buried charges. | Discover materials | https://doi.org/10.1007/s43939-020-00004-6 | Europe PMC, OpenAlex
+- 2021 | Mechanism and prognostic indicators for explosion-related eye trauma: eye injury vitrectomy study. | Acta ophthalmologica | https://doi.org/10.1111/aos.14713 | Europe PMC
+- 2021 | Postmortem CT and autopsy findings in nine victims of terrorist attack. | International journal of legal medicine | https://doi.org/10.1007/s00414-020-02492-w | Europe PMC, OpenAlex
+- 2021 | Mass Casualty Management After a Boiling Liquid Expanding Vapor Explosion in an Urban Area. | The Journal of emergency medicine | https://doi.org/10.1016/j.jemermed.2020.11.029 | Europe PMC
+- 2021 | Screening for M-proteinemia consisting of monoclonal gammopathy of undetermined significance and multiple myeloma for 30 years among atomic bomb survivors in Hiroshima. | International journal of hematology | https://doi.org/10.1007/s12185-020-03045-y | Europe PMC
+- 2021 | Explosives detection by swabbing for improvised explosive devices. | The Analyst | https://doi.org/10.1039/d0an01312a | Europe PMC
+- 2021 | Extraction of a bullet floating in the pulmonary artery after a gunshot wound. | The Journal of international medical research | https://doi.org/10.1177/0300060520985661 | Europe PMC, OpenAlex
+- 2021 | Telementorship in Underway Naval Operations: Leveraging Operational Virtual Health for Tactical Combat Casualty Care. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/atk4-kwc0 | Europe PMC, OpenAlex
+- 2021 | [The current state of the issue on explosive injury]. | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed20216404168 | Europe PMC
+- 2021 | Explosions, Burn Injuries and Adverse Health Effects of Electronic Nicotine Delivery Systems: A Review of Current Regulations and Future Perspectives. | Journal of pharmacy & pharmaceutical sciences : a publication of the Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques | https://doi.org/10.18433/jpps32242 | Europe PMC
+- 2021 | Risk of Prostate Cancer Incidence among Atomic Bomb Survivors: 1958-2009. | Radiation research | https://doi.org/10.1667/rr15481.1 | Europe PMC
+- 2021 | Supraclavicular artery island flap for head and neck reconstruction. | Acta chirurgiae plasticae | https://doi.org/10.48095/ccachp202152 | Europe PMC
+- 2021 | Seventy-five years on : an ethnographic exploration of oral histories on the atomic bombing of Hiroshima. | University of Canterbury Research Repository (University of Canterbury) | https://doi.org/10.26021/10824 | OpenAlex
+- 2021 | Damage control surgery (DCS) in the management of maxillofacial bomb blast patients during the Yemen civil conflict. Neighboring Level 1 trauma hospital experience | Craniomaxillofacial Trauma & Reconstruction Open | https://doi.org/10.1177/24727512211038331 | OpenAlex
+- 2021 | War-related ocular injuries in Damascus during the Syrian Crisis. | Injury | https://doi.org/10.1016/j.injury.2020.11.069 | Europe PMC, OpenAlex
+- 2020 | Executive Agreements Database, Statement Regarding the Humanitarian Payment By The United States to the People's Republic Of China For The Settlement Of Chinese Claims Involving The Deaths, Injuries, Or Losses Suffered By Chinese Personnel As A Result of the Bombing of the Chinese Embassy In Belgrade, Yugoslavia Memorandum of Understanding Signed At Beijing July 30, 1999 | Harvard Dataverse | https://doi.org/10.7910/dvn/ow7pec | OpenAlex
+- 2020 | Executive Agreements Database, Statement Regarding the Humanitarian Payment By The United States to the People's Republic Of China For The Settlement Of Chinese Claims Involving The Deaths, Injuries, Or Losses Suffered By Chinese Personnel As A Result of the Bombing of the Chinese Embassy In Belgrade, Yugoslavia Memorandum of Understanding Signed At Beijing July 30, 1999 | Harvard Dataverse | https://doi.org/10.7910/dvn/9bzkcl | OpenAlex
+- 2021 | Emergency service experience following the terrorist attack in Mogadishu, 14 October 2017, a scene of lay rescuer triage. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2020.12.005 | Europe PMC
+- 2020 | Spatiotemporal variation in disturbance impacts derived from simultaneous tracking of aircraft and shorebirds | Journal of Applied Ecology | https://doi.org/10.1111/1365-2664.13742 | Europe PMC
+- 2020 | Assessing the pattern of war related injuries and its hospital and rehabilitation services in selected centers of kabul, Afghanistan | eCommons - AKU (Aga Khan University) | OpenAlex
+- 2020 | Prosthetic Facial Reconstruction in a Blast Injury Case. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000003255 | Europe PMC
+- 2021 | Diagnosis of a 09 cm pheochromocytoma mistaken to be an intramesenteric pancreatic tumor: Case report complying with the scare guidelines. | International journal of surgery case reports | https://doi.org/10.1016/j.ijscr.2020.10.092 | Europe PMC
+- 2021 | Caravan explosions: a case series of burns patients at the Royal Brisbane and Women's Hospital. | ANZ journal of surgery | https://doi.org/10.1111/ans.16436 | Europe PMC, OpenAlex
+- 2020 | Field test and probabilistic analysis of irregular steel debris casualty risks from a person-borne improvised explosive device | Defence Technology | https://doi.org/10.1016/j.dt.2020.10.009 | OpenAlex
+- 2020 | Ionising radiation as a risk factor for lymphoma: a review. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/1361-6498/abbe37 | Europe PMC
+- 2022 | Thoracoabdominal injuries after a bomb explosion: blast injuries and their clinical effects. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-020-01539-2 | Europe PMC, OpenAlex
+- 2021 | UK healthcare staff experiences and perceptions of a mass casualty terrorist incident response: a mixed-methods study. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emermed-2019-208966 | Europe PMC
+- 2021 | Combat injuries sustained by troops on counter terrorism and counter-insurgency operations in North east Nigeria: Implications for intervention. | African journal of emergency medicine : Revue africaine de la medecine d'urgence | https://doi.org/10.1016/j.afjem.2020.10.002 | Europe PMC, OpenAlex
+- 2021 | Cognitive Function Among Elderly Survivors Prenatally Exposed to Atomic Bombings. | The American journal of medicine | https://doi.org/10.1016/j.amjmed.2020.09.043 | Europe PMC
+- 2020 | [Composite bone and skin flap transplantation combined with bone lengthening for repairing lower limb burn with soft tissue and bone defect]. | Zhongguo gu shang = China journal of orthopaedics and traumatology | https://doi.org/10.12200/j.issn.1003-0034.2020.11.015 | Europe PMC
+- 2020 | Emergency Healthcare Providers' Perceptions of Preparedness and Willingness to Work during Disasters and Public Health Emergencies. | Healthcare (Basel, Switzerland) | https://doi.org/10.3390/healthcare8040442 | Europe PMC
+- 2021 | Terrorists Use of Ambulances for Terror Attacks: A Review. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x20001260 | Europe PMC
+- 2020 | Guidelines for first responders based on results from deploying a mockup radiological dispersal device. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/1361-6498/abb833 | Europe PMC
+- 2020 | Analysis of Injury Pattern & Forensic Medicine Management in a Case of Bomb Blast Injury | Medico-Legal Update | https://doi.org/10.37506/mlu.v20i4.2022 | OpenAlex
+- 2020 | Hypothyroidism after radiation exposure: brief narrative review. | Journal of neural transmission (Vienna, Austria : 1996) | https://doi.org/10.1007/s00702-020-02260-5 | Europe PMC
+- 2021 | Pars plana vitrectomy timing in deadly weapon-related open-globe injuries. | Eye (London, England) | https://doi.org/10.1038/s41433-020-01204-3 | Europe PMC, OpenAlex
+- 2022 | Leslie Wallace Lauste MBE (1908-2001): Brighton surgeon and prisoner of war in occupied Europe. | Journal of medical biography | https://doi.org/10.1177/0967772020939374 | Europe PMC
+- 2020 | Late reconstruction of extensive orbital floor fracture with a patient-specific implant in a bombing victim. | Journal of the Korean Association of Oral and Maxillofacial Surgeons | https://doi.org/10.5125/jkaoms.2020.46.5.353 | Europe PMC
+- 2020 | The Methodology Used to Assess Doses from the First Nuclear Weapons Test (Trinity) to the Populations of New Mexico. | Health physics | https://doi.org/10.1097/hp.0000000000001331 | Europe PMC
+- 2020 | PREDICTIVE VALUE OF TYMPANIC MEMBRANE INJURY IN DETERMINING MORTALITY/MORBIDITY ASSOCIATED WITH TERRORIST BOMB BLASTS | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2021 | Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis. | Ophthalmic epidemiology | https://doi.org/10.1080/09286586.2020.1828494 | Europe PMC, OpenAlex
+- 2020 | The predisposing factors of AKI for prophylactic strategies in burn care. | PeerJ | https://doi.org/10.7717/peerj.9984 | Europe PMC
+- 2020 | Designed Antimicrobial Peptides Against Trauma-Related Cutaneous Invasive Fungal Wound Infections. | Journal of fungi (Basel, Switzerland) | https://doi.org/10.3390/jof6030184 | Europe PMC
+- 2021 | The Power of Documentary Theatre to Promote Cross-National Understanding: Personal Impact of Performing With Their Voices Raised by Japanese and American Youth Actors. | Journal of holistic nursing : official journal of the American Holistic Nurses' Association | https://doi.org/10.1177/0898010120959871 | Europe PMC
+- 2022 | Partial tibial nerve transfer for foot drop from deep peroneal palsy: Lessons from three pediatric cases. | Microsurgery | https://doi.org/10.1002/micr.30650 | Europe PMC
+- 2020 | The importance of anatomical zonal classification in the early management of penetrating neck injuries | AL-Kindy College Medical Journal | https://doi.org/10.47723/kcmj.v16i1.198 | OpenAlex
+- 2020 | mTBI in the Military and Contact Sports | CRC Press eBooks | https://doi.org/10.1201/9780429344947-4 | OpenAlex
+- 2020 | Veterans' Health Issues | Wiley eBooks | https://doi.org/10.1002/9781119057840.ch206 | OpenAlex
+- 2020 | Craniomaxillofacial War Injuries in Misrata, Libya | Journal of Dentistry Open Access | https://doi.org/10.31487/j.jdoa.2020.02.05 | OpenAlex
+- 2020 | Recurrence of macular corneal dystrophy on the graft 50 years after penetrating keratoplasty. | GMS ophthalmology cases | https://doi.org/10.3205/oc000161 | Europe PMC
+- 2020 | Blast and Aircraft Crash Trauma: A Selection of WWII Cases from the Defense POW/MIA Accounting Agency Laboratory*, †. | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.14528 | Europe PMC, OpenAlex
+- 2020 | The psychological consequences of (perceived) ionizing radiation exposure: a review on its role in radiation-induced cognitive dysfunction. | International journal of radiation biology | https://doi.org/10.1080/09553002.2020.1793017 | Europe PMC
+- 2021 | Five Decades of Global Chemical Terror Attacks: Data Analysis to Inform Training and Preparedness. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2020.176 | Europe PMC
+- 2020 | Periodic Refresher Emails for Emergency Department Mass Casualty Incident Plans. | Journal of education & teaching in emergency medicine | https://doi.org/10.21980/j8c05w | Europe PMC
+- 2020 | Terrorist attacks: cutaneous patterns of gunshot and secondary blast injuries. | Forensic sciences research | https://doi.org/10.1080/20961790.2020.1771859 | Europe PMC
+- 2020 | Combined circular external fixation and flexible intramedullary nailing for pediatric bilateral open tibia fractures in blast injury. | Journal of biological regulators and homeostatic agents | Europe PMC
+- 2020 | Study on the Testing Method of Aerial Blast Point based on Shock Wave Overpressure | International Conference on Computer Vision, Image and Deep Learning (CVIDL) | https://doi.org/10.1109/cvidl51233.2020.00-63 | OpenAlex
+- 2020 | The effects of Blast on Vascular Endothelium | University of Birmingham Institutional Research Archive (University of Birmingham) | OpenAlex
+- 2020 | Commentary: Serving the nation, serving the people: echoes of war in the early NHS. | Medical humanities | https://doi.org/10.1136/medhum-2019-011760 | Europe PMC
+- 2020 | Role of Whole Body CT (WBCT) in Trauma Patients “Life Saver or Needless Radiation Exposure?” | medRxiv | https://doi.org/10.1101/2020.06.20.20136267 | Europe PMC | preprint
+- 2020 | Military training exercises, pollution, and their consequences for health. | Journal of health economics | https://doi.org/10.1016/j.jhealeco.2020.102345 | Europe PMC
+- 2020 | Social media forensics applied to assessment of post-critical incident social reaction: The case of the 2017 Manchester Arena terrorist attack. | Forensic science international | https://doi.org/10.1016/j.forsciint.2020.110364 | Europe PMC
+- 2020 | Bomb Blast: Imaging Findings, Treatment and Clinical Course of Extremity Traumas | Research Square | https://doi.org/10.21203/rs.3.rs-34671/v1 | Europe PMC | preprint
+- 2021 | Killed in action (KIA): an analysis of military personnel who died of their injuries before reaching a definitive medical treatment facility in Afghanistan (2004-2014). | BMJ military health | https://doi.org/10.1136/bmjmilitary-2020-001490 | Europe PMC, OpenAlex
+- 2020 | Pelvic injury patterns in blast: Morbidity and mortality. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000002659 | Europe PMC
+- 2020 | Development of prehospital assessment findings associated with massive transfusion. | Transfusion | https://doi.org/10.1111/trf.15595 | Europe PMC
+- 2020 | Modeling Partially Surveyed Point Process Data: Inferring Spatial Point Intensity of Geomagnetic Anomalies | Journal of agricultural, biological, and environmental statistics | https://doi.org/10.1007/s13253-020-00387-2 | Europe PMC
+- 2020 | The role of emergency preparedness exercises in the response to a mass casualty terrorist incident: A mixed methods study. | International journal of disaster risk reduction : IJDRR | https://doi.org/10.1016/j.ijdrr.2020.101503 | Europe PMC
+- 2020 | PATTERN OF INJURIES IN COUNTER TERRORISM OPERATIONS: AN EXPERIENCE AT A TERTIARY CARE HOSPITAL | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2020 | The Poetics of Narrativity: Understanding Trauma, Temporality, and Spatiality Forty Years after the Birmingham Pub Bombings | Journal of Social History | https://doi.org/10.1093/jsh/shz004 | OpenAlex
+- 2020 | The Light Role CCP: A Blueprint for Far Forward Medical Support to Contemporary Operations. | BMJ military health | https://doi.org/10.1136/bmjmilitary-2020-001435 | Europe PMC
+- 2020 | Carpet Bombings: A Drama of Chemical Injury in Three Acts | Catalyst Feminism Theory Technoscience | https://doi.org/10.28968/cftt.v6i1.32532 | OpenAlex
+- 2020 | A Critical Needs Assessment for Research in Companion Animals and Livestock Following the Pandemic of COVID-19 in Humans. | Vector borne and zoonotic diseases (Larchmont, N.Y.) | https://doi.org/10.1089/vbz.2020.2650 | Europe PMC
+- 2020 | Terrorist attacks: common injuries and initial surgical management. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-020-01342-z | Europe PMC
+- 2020 | A Systematic Review of The Professional Medical Conversation Regarding Conflict Related Chronic Post Amputation & Neuropathic Pain 1914-1985 | OSF Preprints (OSF Preprints) | https://doi.org/10.31219/osf.io/bkwdr | OpenAlex | preprint
+- 2020 | The International Convention for the Suppression of Terrorist Bombings | Edward Elgar Publishing eBooks | https://doi.org/10.4337/9781788972222.00015 | OpenAlex
+- 2020 | TGF-β1 plays a protective role in glucocorticoid-induced dystrophic calcification. | Bone | https://doi.org/10.1016/j.bone.2020.115355 | Europe PMC
+- 2020 | Predicting Human Injury from IED Blast Fragmentation | ASCE Structures Congress | https://doi.org/10.1061/9780784482896.012 | OpenAlex
+- 2020 | ANTIPERSONNEL IMPROVISED EXPLOSIVE DEVICE (AP--IED) BLAST AT MUZAFFARABAD, AJK: ORTHOPAEDIC INJURY PROFILE OF VICTIMS | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2020 | Gold panner blast hand. | Hand surgery & rehabilitation | https://doi.org/10.1016/j.hansur.2020.03.001 | Europe PMC
+- 2020 | Bomb Blast: Imaging Findings, Treatment and Clinical Course of Extremity Traumas | Research Square | https://doi.org/10.21203/rs.3.rs-18787/v1 | Europe PMC | preprint
+- 2020 | Early phase child and adolescent psychiatry response after mass trauma: Lessons learned from the Easter Sunday attack in Sri Lanka. | The International journal of social psychiatry | https://doi.org/10.1177/0020764020913314 | Europe PMC
+- 2020 | Perimortem versus postmortem damage: The recent case of Cioclovina 1. | American journal of physical anthropology | https://doi.org/10.1002/ajpa.24045 | Europe PMC
+- 2020 | Using Simulation to Train Medical Units for Deployment. | Military medicine | https://doi.org/10.1093/milmed/usz427 | Europe PMC
+- 2020 | Assessment of firearm injuries undergoing advanced airway management: Role II hospital experience. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2020.59956 | Europe PMC
+- 2020 | Syrian Civil War: a systematic review of trauma casualty epidemiology. | BMJ military health | https://doi.org/10.1136/jramc-2019-001304 | Europe PMC
+- 2020 | Post-traumatic stress reactions and doctor-certified sick leave after a workplace terrorist attack: Norwegian cohort study. | BMJ open | https://doi.org/10.1136/bmjopen-2019-032693 | Europe PMC
+- 2020 | After the Violence. | Journal of religion and health | https://doi.org/10.1007/s10943-019-00965-w | Europe PMC
+- 2020 | Free flap reconstruction after lower limb trauma - outcome analysis using National Surgical Quality Improvement Programme (NSQIP) parameters. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC
+- 2020 | Radiation risk of central nervous system tumors in the Life Span Study of atomic bomb survivors, 1958-2009. | European journal of epidemiology | https://doi.org/10.1007/s10654-019-00599-y | Europe PMC
+- 2020 | Preliminary evaluation of the VIsion PERformance (VIPER) simulator. | Military Medical Research | https://doi.org/10.1186/s40779-020-0231-8 | Europe PMC
+- 2020 | Prehospital Use of Ketamine in the Combat Setting: A Sub-Analysis of Patients With Head Injuries Evaluated in the Prospective Life Saving Intervention Study. | Military medicine | https://doi.org/10.1093/milmed/usz302 | Europe PMC
+- 2020 | Consequences, challenges and future solutions in combat lower limb trauma | University of Warwick | Europe PMC
+- 2020 | Prehospital Battlefield Casualty Intervention Decision Cognitive Study. | Military medicine | https://doi.org/10.1093/milmed/usz226 | Europe PMC
+- 2020 | [Treatment strategy for non-combat mine - explosive injury of the lower limbs]. | Khirurgiia | https://doi.org/10.17116/hirurgia202007197 | Europe PMC
+- 2020 | [Features of an explosive lower extremities injury protected by sapper shoes]. | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed20206305113 | Europe PMC
+- 2020 | The effects of heat and explosions on forensic DNA analyses | University of Leicester | https://doi.org/10.25392/leicester.data.11798913.v1 | Europe PMC
+- 2020 | Validation of new ETS material Patient bank for Bomb blast victims Tested by ICRC Jordan | DiVA (Linkoping University) | https://doi.org/10.5281/zenodo.20489046 | OpenAlex
+- 2020 | Assessment of Injuries Following Terrorist Attacks: A Narrative Review | Trauma Monthly | https://doi.org/10.30491/tm.2020.105838 | OpenAlex
+- 2020 | Mitigating the Effects of Blast-Related Burn Injuries from Prolonged Field Care to Rehabilitation and Resilience: Proceedings and Expert Findings from a U.S. Department of Defense International State-of-the-Science Meeting | RAND Corporation eBooks | https://doi.org/10.7249/cfa807-2 | OpenAlex
+- 2020 | Compensating what we Cannot See - Combat Veterans and the “Invisible injury” of Chronic Traumatic Encephalopathy | Seton Hall University eRepository (Seton Hall University) | OpenAlex
+- 2020 | Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis | Figshare | https://doi.org/10.6084/m9.figshare.13031764 | OpenAlex
+- 2019 | Toxic Metals Depuration Profiles from a Population Adjacent to a Military Target Range (Vieques) and Main Island Puerto Rico. | International journal of environmental research and public health | https://doi.org/10.3390/ijerph17010264 | Europe PMC
+- 2019 | Retained Shrapnel from a Blast Injury as a Rare Cause of Secondary Osteoarthritis of the Hip Joint: A Case Report and Review of Literature. | Case reports in surgery | https://doi.org/10.1155/2019/7190781 | Europe PMC
+- 2020 | Is Kragujevac city still a "hot spot" area, twenty years after the bombing? | Chemosphere | https://doi.org/10.1016/j.chemosphere.2019.125610 | Europe PMC
+- 2019 | You're It-You've Got to Save Someone: Immediate Responders, Not Bystanders. | Frontiers in public health | https://doi.org/10.3389/fpubh.2019.00361 | Europe PMC
+- 2020 | Primary abdominal Tyre blast injury: A rare case of intra-abdominal trauma. | Trauma case reports | https://doi.org/10.1016/j.tcr.2019.100260 | Europe PMC, OpenAlex
+- 2019 | The health of Italian troops and prisoners during World War I. | Le infezioni in medicina | Europe PMC
+- 2019 | Silicon foil patching for blast tympanic membrane perforation: a retrospective study. | Croatian medical journal | Europe PMC
+- 2019 | Workplace Stress in the University Clinical Settings: Comparison between the Cardiac Unit snd Emergency Center Medical Staff. | Psychiatria Danubina | Europe PMC
+- 2019 | Application of ultrasound in pre-hospital rescue for blast injury: an experimental study | Chin J Med Ultrasound(Electronic Edition) | https://doi.org/10.3877/cma.j.issn.1672-6448.2019.12.015 | OpenAlex
+- 2019 | Management of war-related vascular injuries: A civilian surgeon experience in the treatment of war casualties at a secondary care hospital | Romanian Journal of Military Medicine | https://doi.org/10.55453/rjmm.2019.122.3.5 | OpenAlex
+- 2020 | VRAM flap for an above knee amputation stump. | JPRAS open | https://doi.org/10.1016/j.jpra.2019.11.002 | Europe PMC
+- 2019 | Review of Design Techniques of Armored Vehicles for Protection Against Blast From Improvised Explosive Devices | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2019-10227 | OpenAlex
+- 2020 | Experimental fragmentation of pipe bombs with varying case thickness. | Forensic science international | https://doi.org/10.1016/j.forsciint.2019.110034 | Europe PMC, OpenAlex
+- 2019 | Characteristics of traumatic brain injury during Operation Enduring Freedom-Afghanistan: a retrospective case series. | Neurosurgical focus | https://doi.org/10.3171/2019.8.focus19493 | Europe PMC
+- 2019 | The relationship between maternal psychopathology and parental perceptions of their children's reactions in survivors of the 1998 US Embassy bombing in Nairobi, Kenya. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1177/154733251903100410 | Europe PMC
+- 2019 | Design and measurement in a study of war exposure, health, and aging: protocol for the Vietnam health and aging study. | BMC public health | https://doi.org/10.1186/s12889-019-7680-6 | Europe PMC
+- 2019 | Environmental challenges for the nervous system and the brain in Japan. | Revue neurologique | https://doi.org/10.1016/j.neurol.2019.09.002 | Europe PMC
+- 2019 | US Adult Smokers' Perceived Risk of Fire or Explosion-Related Injury Caused by Electronic Nicotine Delivery Systems. | Public health reports (Washington, D.C. : 1974) | https://doi.org/10.1177/0033354919878433 | Europe PMC
+- 2019 | Analysis Regarding the Risk of Injuries of Soldiers Inside a Vehicle during Accidents Caused by Improvised Explosive Devices | Applied Sciences | https://doi.org/10.3390/app9194077 | OpenAlex
+- 2020 | Exposure to prior negative life events and responses to the Boston marathon bombings. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0000486 | Europe PMC
+- 2019 | Patterns of Mandibular Fractures and Associated Comorbidities in Peshawar, Khyber Pakhtunkhwa. | Cureus | https://doi.org/10.7759/cureus.5753 | Europe PMC
+- 2020 | The Importance of Primary Reconstruction in the Treatment of Blast Related Hand Injuries During Childhood. | Zeitschrift fur Orthopadie und Unfallchirurgie | https://doi.org/10.1055/a-0965-7542 | Europe PMC, OpenAlex
+- 2019 | Healthcare under siege: a qualitative study of health-worker responses to targeting and besiegement in Syria. | BMJ open | https://doi.org/10.1136/bmjopen-2019-029651 | Europe PMC
+- 2019 | Blast injuries in children: a mixed-methods narrative review. | BMJ paediatrics open | https://doi.org/10.1136/bmjpo-2019-000452 | Europe PMC
+- 2019 | Prehospital and First Hospital System Response to a Terrorist Attack in Bogotá, Colombia. | Panamerican journal of trauma, critical care & emergency surgery | https://doi.org/10.5005/jp-journals-10030-1254 | Europe PMC
+- 2019 | The Anterolateral Thigh-Medial Femoral Condyle Chimeric Flow-through Flap for Posttraumatic Wrist Arthrodesis. | Techniques in hand & upper extremity surgery | https://doi.org/10.1097/bth.0000000000000247 | Europe PMC
+- 2019 | Association Between Gender, Surgery and Mortality for Patients Treated at Médecins Sans Frontières Trauma Centre in Kunduz, Afghanistan. | World journal of surgery | https://doi.org/10.1007/s00268-019-05015-w | Europe PMC
+- 2019 | [Osseointegrated implant supported prostheses in the rehabilitation of severe orbital deformity in 6 cases]. | [Zhonghua yan ke za zhi] Chinese journal of ophthalmology | https://doi.org/10.3760/cma.j.issn.0412-4081.2019.09.008 | Europe PMC
+- 2019 | Core Disaster Medicine Education (CDME) for Emergency Medicine Residents in the United States. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x19004746 | Europe PMC
+- 2020 | Changes in Psychiatric Emergency Room Visits Following the Boston Marathon Bombing. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2019.70 | Europe PMC
+- 2019 | Analysis of the medical response to November 2015 Paris terrorist attacks: resource utilization according to the cause of injury. | Intensive care medicine | https://doi.org/10.1007/s00134-019-05724-9 | Europe PMC
+- 2019 | Preparation for the next major incident: are we ready? A 12-year update. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emermed-2019-208436 | Europe PMC
+- 2019 | Assessing the Relative Biological Effectiveness of Neutrons across Organs of Varying Depth among the Atomic Bomb Survivors. | Radiation research | https://doi.org/10.1667/rr15391.1 | Europe PMC
+- 2019 | The Impact of Blast Implosions and Bullet Injury on Maxillary Air Sinus. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000005354 | Europe PMC, OpenAlex
+- 2019 | [Monoclonal gammopathy of uncertain significance (MGUS) and occupational risk factors: criteria to carry out the health surveillance]. | Giornale italiano di medicina del lavoro ed ergonomia | Europe PMC
+- 2019 | THE ANALYSIS OF EAR TRAUMAS CAUSED FROM HAND-MADE EXPLOSIVES | ENT Updates | https://doi.org/10.32448/entupdates.576616 | OpenAlex
+- 2019 | Suicide Decapitation by a Detonating Cord: A Case Report. | The American journal of forensic medicine and pathology | https://doi.org/10.1097/paf.0000000000000446 | Europe PMC
+- 2019 | Trends and Characteristics of Security Incidents Involving Aid Workers in Health Care Settings: A 20-Year Review. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x19004333 | Europe PMC
+- 2019 | Post-Traumatic Stress (Disorder) in the Post-9/11 World | The University Press of Kentucky eBooks | https://doi.org/10.5810/kentucky/9780813177571.003.0019 | OpenAlex
+- 2019 | Indirect Traumatic Optic Neuropathy in Mild Chronic Traumatic Brain Injury. | Investigative ophthalmology & visual science | https://doi.org/10.1167/iovs.18-26094 | Europe PMC, OpenAlex
+- 2019 | Enucleations and Eviscerations for Combat Ocular Trauma Performed During Operations Iraqi and Enduring Freedom: 2001 to 2011. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000005294 | Europe PMC, OpenAlex
+- 2019 | When political solutions for acute conflict in Yemen seem distant, demand for reproductive health services is immediate: a programme model for resilient family planning and post-abortion care services. | Sexual and reproductive health matters | https://doi.org/10.1080/26410397.2019.1610279 | Europe PMC
+- 2019 | Hybrid controller of magnetorheological semi-active seat suspension system for both shock and vibration mitigation | Journal of Intelligent Material Systems and Structures | https://doi.org/10.1177/1045389x19844009 | OpenAlex
+- 2019 | Media exposure to mass violence events can fuel a cycle of distress. | Science advances | https://doi.org/10.1126/sciadv.aav3502 | Europe PMC
+- 2019 | Exaggeration and cooption of innate immunity for social defense. | Proceedings of the National Academy of Sciences of the United States of America | https://doi.org/10.1073/pnas.1900917116 | Europe PMC
+- 2019 | Risk factors and failures in the management of limb injuries in combat casualties. | International orthopaedics | https://doi.org/10.1007/s00264-019-04329-7 | Europe PMC, OpenAlex
+- 2019 | Operating Rooms Scheduling for Elective Surgeries in a Hospital Affected by War-Related Incidents. | Journal of medical systems | https://doi.org/10.1007/s10916-019-1263-z | Europe PMC
+- 2019 | Do Gait and Functional Parameters Change After Transtibial Amputation Following Attempted Limb Preservation in a Military Population? | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000000409 | Europe PMC
+- 2019 | Securing the Emergency Department During Terrorism Incidents: Lessons Learned From the Boston Marathon Bombings. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2018.148 | Europe PMC
+- 2019 | Anatomy of Mine Rescue Teams' Casualty Incidents: A Basis for Medical Emergency Preparedness and Injury Prevention. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2018.140 | Europe PMC, OpenAlex
+- 2019 | Combat-Related Extremity Wounds: Injury Factors Predicting Early Onset Infections. | Military medicine | https://doi.org/10.1093/milmed/usy336 | Europe PMC, OpenAlex
+- 2019 | Surgical options in the management of landmine blast injuries of lower limb: a randomised prospective study. | Acta orthopaedica Belgica | Europe PMC
+- 2019 | Suicide by Detonation of Intraoral Firecracker: Case Report and Review of the Literature. | The American journal of forensic medicine and pathology | https://doi.org/10.1097/paf.0000000000000441 | Europe PMC
+- 2019 | Ionising radiation and childhood leukaemia revisited. | Medicine, conflict, and survival | https://doi.org/10.1080/13623699.2019.1571684 | Europe PMC
+- 2020 | Grief intensity, coping and psychological health among family members and friends following a terrorist attack. | Death studies | https://doi.org/10.1080/07481187.2019.1578302 | Europe PMC
+- 2019 | Trauma electives in South Africa provide valuable training for international surgeons. | South African medical journal = Suid-Afrikaanse tydskrif vir geneeskunde | https://doi.org/10.7196/samj.2019.v109i3.13551 | Europe PMC
+- 2019 | EMS, Improvised Explosive Devices And Terrorist Activity | StatPearls | OpenAlex
+- 2019 | Killing methods in Sicilian Mafia families. | The Medico-legal journal | https://doi.org/10.1177/0025817218823675 | Europe PMC
+- 2019 | Epidemiology of Trauma Patients from the Mosul Offensive, 2016-2017: Results from a Dedicated Trauma Center in Erbil, Iraqi Kurdistan. | World journal of surgery | https://doi.org/10.1007/s00268-018-4817-1 | Europe PMC, OpenAlex
+- 2019 | Fatal delayed hemopericardium and hemothorax following blunt chest trauma. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-018-0069-5 | Europe PMC
+- 2019 | The trajectory of bombing-related posttraumatic stress disorder among Iraqi civilians: Shattered world assumptions and altered self-capacities as mediators; attachment and crisis support as moderators. | Psychiatry research | https://doi.org/10.1016/j.psychres.2019.01.001 | Europe PMC
+- 2019 | Adaptation of biophysical platforms to the study of blast injury | University of Cambridge | https://doi.org/10.17863/cam.46575 | Europe PMC
+- 2019 | Hyperbaric oxygen therapy for severe blast injury of lower extremity after terrorist attack: case report. | Undersea & hyperbaric medicine : journal of the Undersea and Hyperbaric Medical Society, Inc | https://doi.org/10.22462/01.03.2019.9 | Europe PMC, OpenAlex
+- 2019 | Survival of Casualties Undergoing Prehospital Supraglottic Airway Placement Versus Cricothyrotomy. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/d4c5-pvhk | Europe PMC
+- 2019 | Survival of Casualties Undergoing Prehospital Supraglottic Airway Placement Versus Cricothyrotomy. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/zyti-1ro2 | Europe PMC
+- 2019 | The visceral response to underbody blast | Imperial College London | https://doi.org/10.25560/78496 | Europe PMC
+- 2019 | Development of Blast Risk Assessment Framework for Financial Loss and Casualty Estimation | TigerPrints (Clemson University) | OpenAlex
+- 2019 | Ocular injuries caused by improvised explosion devices - case series of patients seen in national eye centre, Kaduna Nigeria | Nigerian Journal of Medicine | https://doi.org/10.4103/1115-2613.278588 | OpenAlex
+- 2019 | War rectal injuries with its complications during civil violence in Iraq | International Journal of Surgery Open | https://doi.org/10.1016/j.ijso.2019.10.004 | OpenAlex
+- 2019 | Equipping Public Spaces to Facilitate Rapid Point-of-Injury Hemorrhage Control After Mass Casualty. | American journal of public health | https://doi.org/10.2105/ajph.2018.304773 | Europe PMC, OpenAlex
+- 2018 | Bladder Explosion during Transurethral Resection of the Prostate Repaired Laparoscopically: A Case Report and Review of the Literature. | Medical principles and practice : international journal of the Kuwait University, Health Science Centre | https://doi.org/10.1159/000494434 | Europe PMC
+- 2019 | Sick leave before and after a work-place targeted terror attack. | International archives of occupational and environmental health | https://doi.org/10.1007/s00420-018-1390-8 | Europe PMC
+- 2018 | The improvised explosive device (IED) as a threat to infectious hospital wards | The Science For Population Protection | OpenAlex
+- 2018 | Impact of traumatic upper-extremity amputation on the outcome of injury caused by an antipersonnel improvised explosive device | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.014518 | Europe PMC, OpenAlex
+- 2018 | The shipboard Beirut terrorist bombing experience: a historical account and recommendations for preparedness in events of mass neurological injuries. | Neurosurgical focus | https://doi.org/10.3171/2018.9.focus18390 | Europe PMC, OpenAlex
+- 2018 | Care of victims of suicide bombing | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.015618 | Europe PMC
+- 2018 | Association Between Prevalence of Peripheral Artery Disease and Radiation Exposure in the Atomic Bomb Survivors. | Journal of the American Heart Association | https://doi.org/10.1161/jaha.118.008921 | Europe PMC
+- 2018 | Anti-predator defences of a bombardier beetle: is bombing essential for successful escape from frogs? | PeerJ | https://doi.org/10.7717/peerj.5942 | Europe PMC, OpenAlex
+- 2019 | Gunshot and blast injuries of the extremities: a review of 45 cases. | European journal of orthopaedic surgery & traumatology : orthopedie traumatologie | https://doi.org/10.1007/s00590-018-2350-4 | Europe PMC
+- 2020 | Four years of orthopaedic activities in Chinese Role 2 Hospital of eastern Mali peacekeeping area. | BMJ military health | https://doi.org/10.1136/jramc-2018-000981 | Europe PMC, OpenAlex
+- 2019 | E-cigarette burn injuries: Comprehensive review and management guidelines proposal. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2018.09.015 | Europe PMC
+- 2020 | Peacekeepers suffered combat-related injuries in Mali: a retrospective, descriptive study. | BMJ military health | https://doi.org/10.1136/jramc-2018-001010 | Europe PMC, OpenAlex
+- 2019 | Adopting a multidisciplinary approach to maximising performance during military visual search tasks. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-001051 | Europe PMC
+- 2018 | Visual Dysfunction and Associated Co-morbidities as Predictors of Mild Traumatic Brain Injury Seen Among Veterans in Non-VA Facilities: Implications for Clinical Practice. | Military medicine | https://doi.org/10.1093/milmed/usy102 | Europe PMC, OpenAlex
+- 2018 | Analysis of the Frequency and Mechanism of Injury to Warfighters in the Under-body Blast Environment. | Stapp car crash journal | https://doi.org/10.4271/2018-22-0014 | Europe PMC, OpenAlex
+- 2018 | Electrical injuries in the emergency department: an evidence-based review. | Emergency medicine practice | Europe PMC
+- 2018 | Points & Pearls: Electrical injuries in the emergency department: an evidence-based review | Emergency medicine practice | Europe PMC
+- 2018 | Room saturation with acetylene: a new and lethal manner of theft. A medico-legal case. | La Clinica terapeutica | https://doi.org/10.7417/ct.2018.2088 | Europe PMC
+- 2018 | SEEING THE SILVER LININGS: AGE-RELATED SHIFTS IN THE RELATION BETWEEN MEMORY POSITIVITY AND DETAIL RETRIEVAL | Innovation in aging | Europe PMC
+- 2019 | Bone Grafting in Total Wrist Arthrodesis With Large Bone Defects Using the Reamer-Irrigator-Aspirator: A Case Study of 2 Patients. | The Journal of hand surgery | https://doi.org/10.1016/j.jhsa.2018.08.021 | Europe PMC
+- 2019 | Pathophysiology of primary blast injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-001058 | Europe PMC, OpenAlex
+- 2018 | Mass casualty events: what to do as the dust settles? | Trauma surgery & acute care open | https://doi.org/10.1136/tsaco-2018-000210 | Europe PMC
+- 2018 | Improvised Laparostomy Pack to Manage Laparostomy for Injuries due to Improvised Explosive Devices (IEDs). | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | https://doi.org/3023 | Europe PMC
+- 2018 | Tourniquet usage in prehospital care and resuscitation of pediatric trauma patients-Pediatric Trauma Society position statement. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001839 | Europe PMC
+- 2018 | Improvised Laparostomy Pack to Manage Laparostomy for Injuries due to Improvised Explosive Devices (IEDs). | PubMed | OpenAlex
+- 2018 | Impact of Traumatic Upper Extremity Amputation on the Outcome of Injury Caused by the Antipersonnel Improvised Explosive Device | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2018.08.105 | OpenAlex
+- 2019 | Hemodynamic consequences of extremity injuries following a terrorist bombing attack: retrospective cohort study. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-018-1017-5 | Europe PMC, OpenAlex
+- 2019 | Developing a hospital-based combat injury registry at the Chinese Peacekeeping Level 2 Military Hospital in GAO, Mali. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000995 | Europe PMC, OpenAlex
+- 2018 | Penetrating shrapnel injury to the chest presenting as a delayed tracheoesophageal fistula (TEF). A case report. | Trauma case reports | https://doi.org/10.1016/j.tcr.2018.09.002 | Europe PMC
+- 2019 | Community organizations and mental health after the 2013 Boston Marathon bombings. | Social science & medicine (1982) | https://doi.org/10.1016/j.socscimed.2018.08.019 | Europe PMC
+- 2018 | Evaluation of factors affecting prognosis in penetrating thoracic injuries. | Turk gogus kalp damar cerrahisi dergisi | https://doi.org/10.5606/tgkdc.dergisi.2018.15734 | Europe PMC
+- 2018 | Anaesthesia and pain management | CRC Press eBooks | https://doi.org/10.1201/9781315148885-5 | OpenAlex
+- 2018 | Limb trauma | CRC Press eBooks | https://doi.org/10.1201/9781315148885-9 | OpenAlex
+- 2018 | Wartime Soft Tissue Coverage Techniques for the Deployed Surgeon. | Military medicine | https://doi.org/10.1093/milmed/usy022 | Europe PMC, OpenAlex
+- 2018 | Treatment of Suspected Invasive Fungal Infection in War Wounds. | Military medicine | https://doi.org/10.1093/milmed/usy079 | Europe PMC
+- 2018 | Tourniquet use is not associated with limb loss following military lower extremity arterial trauma. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000002016 | Europe PMC
+- 2019 | Combat vascular injury: Influence of mechanism of injury on outcome. | Injury | https://doi.org/10.1016/j.injury.2018.06.037 | Europe PMC
+- 2018 | Calculated Decisions: Bastion Classification of Lower Limb Blast Injuries | Emergency medicine practice | Europe PMC
 - 2019 | The Untold Story of the First Hand Transplant: Dedicated to the Memory of one of the Great Minds of the Ecuadorian Medical Community and the World. | Journal of reconstructive microsurgery | https://doi.org/10.1055/s-0038-1668535 | Europe PMC
-- 2018 | Comparison of the non-mortal gunshot and handmade explosive blast traumas during a low-intensity conflict on urban terrain. | Turkish journal of surgery | https://doi.org/10.5152/turkjsurg.2018.3889 | Europe PMC
-- 2019 | Primary blast lung injury simulator: a new computerised model. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000989 | Europe PMC, OpenAlex
-- 2018 | Use of Telemedicine in Surgical Education: A Seven-Year Experience. | The American surgeon | https://doi.org/10.1177/000313481808400831 | Europe PMC
-- 2018 | Epidemiology of civilian blast injuries inflicted by terrorist bombings from 1970-2016 | Defence Technology | https://doi.org/10.1016/j.dt.2018.07.014 | OpenAlex
-- 2018 | Preliminary study of hearing protection and non-impact, blast-induced concussion in US military personnel. | Brain injury | https://doi.org/10.1080/02699052.2018.1496476 | Europe PMC, OpenAlex
-- 2018 | Epidemiology, Clinical Features and Consequences of Spinal Cord Injury in Children. | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | https://doi.org/10.29271/jcpsp.2018.07.532 | Europe PMC
-- 2018 | Has the Proportion of Combat-Related Amputations That Develop Heterotopic Ossification Increased? | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000001158 | Europe PMC
-- 2019 | From Northern Ireland to Afghanistan: half a century of blast injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2017-000892 | Europe PMC
-- 2018 | Explosive Blast Mild Traumatic Brain Injury | InTech eBooks | https://doi.org/10.5772/intechopen.74035 | OpenAlex
-- 2018 | Effect of Blast Injury on Auditory Localization in Military Service Members. | Ear and hearing | https://doi.org/10.1097/aud.0000000000000517 | Europe PMC, OpenAlex
-- 2019 | Music therapy applied to complex blast injury in interdisciplinary care: a case report. | Disability and rehabilitation | https://doi.org/10.1080/09638288.2018.1462412 | Europe PMC
-- 2019 | Fatal head and neck injuries in military underbody blast casualties. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000942 | Europe PMC
-- 2018 | Outcome of open abdominal management following military trauma. | The British journal of surgery | https://doi.org/10.1002/bjs.10813 | Europe PMC
-- 2018 | A Retrospective Study of Predictors of Return to Duty versus Medical Retirement in an Active Duty Military Population with Blast-Related Mild Traumatic Brain Injury. | Journal of neurotrauma | https://doi.org/10.1089/neu.2017.5141 | Europe PMC
-- 2018 | Imaging of Combat-Related Thoracic Trauma - Blunt Trauma and Blast Lung Injury. | Military medicine | https://doi.org/10.1093/milmed/usx033 | Europe PMC, OpenAlex
-- 2018 | Characteristics and Health Outcomes of Post-9/11 Caregivers of US Service Members and Veterans Following Traumatic Brain Injury. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000384 | Europe PMC
-- 2018 | Recovery from Mild Traumatic Brain Injury Following Uncomplicated Mounted and Dismounted Blast: A Natural History Approach. | Military medicine | https://doi.org/10.1093/milmed/usx036 | Europe PMC
-- 2018 | Imaging of Combat-Related Thoracic Trauma - Review of Penetrating Trauma. | Military medicine | https://doi.org/10.1093/milmed/usx034 | Europe PMC
-- 2018 | Management of Mangled Extremities and Orthopaedic War Injuries. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000001121 | Europe PMC
-- 2018 | Descriptive Findings of the VA Polytrauma Rehabilitation Centers TBI Model Systems National Database. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2017.12.035 | Europe PMC
-- 2018 | Combat-related foot injuries: impact on gait and functional outcome. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2017-000870 | Europe PMC
-- 2018 | On the Accurate Determination of Shock Wave Time-Pressure Profile in the Experimental Models of Blast-Induced Neurotrauma. | Frontiers in neurology | https://doi.org/10.3389/fneur.2018.00052 | Europe PMC
-- 2018 | Bibliometric analysis of military trauma publications: 2000-2016. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2017-000858 | Europe PMC
-- 2018 | Ocular Injuries and Cultural Influences in Afghanistan During 5 Months of Operation Enduring Freedom. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/nh9n-b5la | Europe PMC
-- 2018 | Delayed Cardiac Rupture Induced by Traumatic Myocardial Infarction: Consequence of a 45-Magnum Blast Injury; A Comprehensive Case Review. | Bulletin of emergency and trauma | https://doi.org/10.29252/beat-060101 | Europe PMC
-- 2018 | Survey of Casualty Evacuation Missions Conducted by the 160th Special Operations Aviation Regiment During the Afghanistan Conflict. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/rh08-br6j | Europe PMC
-- 2018 | Unusual Cause for Maxillofacial Injury. | Annals of maxillofacial surgery | https://doi.org/10.4103/ams.ams_173_17 | Europe PMC, OpenAlex
-- 2018 | Response of polymers to low amplitude blast waves | AIP conference proceedings | https://doi.org/10.1063/1.5044858 | OpenAlex
-- 2018 | Retrospective and Prospective Memory Among OEF/OIF/OND Veterans With a Self-Reported History of Blast-Related mTBI. | Journal of the International Neuropsychological Society : JINS | https://doi.org/10.1017/s1355617717001217 | Europe PMC
-- 2018 | Combat-related acetabular fractures: Outcomes of open versus closed injuries. | Injury | https://doi.org/10.1016/j.injury.2017.11.035 | Europe PMC
-- 2018 | Cavitation nucleation in gelatin: Experiment and mechanism. | Acta biomaterialia | https://doi.org/10.1016/j.actbio.2017.11.030 | Europe PMC
-- 2017 | Burn injuries from the london suicide bombings: a new classification of blast-related thermal injuries. | Annals of burns and fire disasters | Europe PMC
-- 2017 | Visual outcome and its prognostic factors in patients presenting with ocular war injuries at an army hospital in Pakistan. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC
-- 2017 | A numerical model for blast injury of human thorax based on digitized visible human. | Technology and health care : official journal of the European Society for Engineering and Medicine | https://doi.org/10.3233/thc-170885 | Europe PMC
-- 2017 | Successful use of intrapelvic Quikclot in life-threatening blast injury. | Trauma case reports | https://doi.org/10.1016/j.tcr.2017.10.021 | Europe PMC
-- 2018 | Reparative Effects of Poloxamer P188 in Astrocytes Exposed to Controlled Microcavitation. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-017-1953-y | Europe PMC
-- 2017 | A case of traumatic infraorbital neuroma. | Oral and maxillofacial surgery | https://doi.org/10.1007/s10006-017-0658-6 | Europe PMC
-- 2018 | Pathophysiological Bases of Comorbidity: Traumatic Brain Injury and Post-Traumatic Stress Disorder. | Journal of neurotrauma | https://doi.org/10.1089/neu.2016.4953 | Europe PMC
-- 2017 | Management of Soft-Tissue and Bone Defects in a Local Population: Plastic and Reconstructive Surgery in a Deployed Military Setting. | Military medicine | https://doi.org/10.7205/milmed-d-16-00372 | Europe PMC
-- 2017 | Lipid Peroxidation and Antioxidant Depletion Induced by Blast Overpressure | CRC Press eBooks | https://doi.org/10.1201/9780203744673-18 | OpenAlex
-- 2017 | Radiologic Features of Blast Injuries from 2015 Bangkok Bombing | Journal of the Medical Association of Thailand | OpenAlex
-- 2018 | Surgical management of penetrating spinal cord injury primarily due to shrapnel and its effect on neurological outcome: a literature review and meta-analysis. | Journal of neurosurgery. Spine | https://doi.org/10.3171/2017.5.spine161037 | Europe PMC
-- 2018 | Fatigue - but not mTBI history, PTSD, or sleep quality - directly contributes to reduced prospective memory performance in Iraq and Afghanistan era Veterans. | The Clinical neuropsychologist | https://doi.org/10.1080/13854046.2017.1381277 | Europe PMC
-- 2017 | A retrospective study of ketamine administration and the development of acute or post-traumatic stress disorder in 274 war-wounded soldiers. | Anaesthesia | https://doi.org/10.1111/anae.14079 | Europe PMC
-- 2017 | Wound ballistics and blast injuries. | Journal of visceral surgery | https://doi.org/10.1016/j.jviscsurg.2017.07.005 | Europe PMC, OpenAlex
-- 2017 | Vagus Nerve Stimulation Paired with Tones for the Treatment of Tinnitus: A Prospective Randomized Double-blind Controlled Pilot Study in Humans. | Scientific reports | https://doi.org/10.1038/s41598-017-12178-w | Europe PMC
-- 2017 | Blast Injury and Cardiopulmonary Symptoms in U.S. Veterans: Analysis of a National Registry. | Annals of internal medicine | https://doi.org/10.7326/m17-0711 | Europe PMC, OpenAlex
-- 2017 | Self-inflicted explosive death by intra-oral detonation of a firecracker: a case report. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-017-9910-5 | Europe PMC
-- 2017 | Effects of bomb blast injury on the ears: The Aga Khan University Hospital experience. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC
-- 2017 | Additive Manufacturing of Cranial Simulants for Blast Induced Traumatic Brain Injury | venue not given | OpenAlex
-- 2017 | [Characteristics and Treatment Strategies for Penetrating Injuries on the Example of Gunshot and Blast Victims without Ballistic Body Armour in Afghanistan (2009 - 2013)]. | Zentralblatt fur Chirurgie | https://doi.org/10.1055/s-0043-113821 | Europe PMC
-- 2017 | Air blast injuries killed the crew of the submarine H.L. Hunley. | PloS one | https://doi.org/10.1371/journal.pone.0182244 | Europe PMC
-- 2017 | The vestibulocochlear bases for wartime posttraumatic stress disorder manifestations. | Medical hypotheses | https://doi.org/10.1016/j.mehy.2017.06.027 | Europe PMC
-- 2017 | Tympanoplasty following Blast Injury. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599817717486 | Europe PMC, OpenAlex
-- 2017 | Case control study: hyperbaric oxygen treatment of mild traumatic brain injury persistent post-concussion syndrome and post-traumatic stress disorder. | Medical gas research | https://doi.org/10.4103/2045-9912.215745 | Europe PMC, OpenAlex
-- 2017 | Nutritional Supplements for the Treatment and Prevention of Sports-Related Concussion-Evidence Still Lacking. | Current sports medicine reports | https://doi.org/10.1249/jsr.0000000000000387 | Europe PMC
-- 2017 | Battlefield pain management: A view of 17 years in Israel Defense Forces. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001481 | Europe PMC
-- 2017 | Controlled single bubble cavitation collapse results in jet-induced injury in brain tissue. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2017.06.018 | Europe PMC, OpenAlex
-- 2017 | A Case-Based Review of the Management of Penetrating Brain Trauma. | Cureus | https://doi.org/10.7759/cureus.1342 | Europe PMC
-- 2017 | Analysis of Otologic Injuries Due to Blast Trauma by Handmade Explosives. | Turkish archives of otorhinolaryngology | https://doi.org/10.5152/tao.2017.2328 | Europe PMC, OpenAlex
-- 2017 | Blast injury prevalence in skeletal remains: Are there differences between Bosnian war samples and documented combat-related deaths? | Science & justice : journal of the Forensic Science Society | https://doi.org/10.1016/j.scijus.2017.05.010 | Europe PMC
-- 2017 | Electrical bioimpedance enabling prompt intervention in traumatic brain injury | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE | https://doi.org/10.1117/12.2263672 | OpenAlex
-- 2017 | A survey of proteomic biomarkers for heterotopic ossification in blood serum. | Journal of orthopaedic surgery and research | https://doi.org/10.1186/s13018-017-0567-2 | Europe PMC
-- 2017 | Urinary Biomarkers are Associated with Severity and Mechanism of Injury. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000784 | Europe PMC
-- 2017 | Primary blast waves induced brain dynamics influenced by head orientations. | Biomedical engineering letters | https://doi.org/10.1007/s13534-017-0027-2 | Europe PMC, OpenAlex
-- 2017 | Multiscale Modelling of Blast-Induced TBI Mechanobiology - From Body to Neuron to Molecule | Defence Life Science Journal | https://doi.org/10.14429/dlsj.2.10369 | OpenAlex
-- 2017 | Clinical and Magnetic Resonance Spectroscopic Imaging Findings in Veterans With Blast Mild Traumatic Brain Injury and Post-Traumatic Stress Disorder. | Military medicine | https://doi.org/10.7205/milmed-d-16-00177 | Europe PMC
-- 2017 | Primary blast lung injury - a review. | British journal of anaesthesia | https://doi.org/10.1093/bja/aew385 | Europe PMC, OpenAlex
-- 2017 | Prehospital Blood Transfusion During Aeromedical Evacuation of Trauma Patients in Israel: The IDF CSAR Experience. | Military medicine | https://doi.org/10.7205/milmed-d-16-00081 | Europe PMC
-- 2017 | Regenerative and Antibacterial Properties of Acellular Fish Skin Grafts and Human Amnion/Chorion Membrane: Implications for Tissue Preservation in Combat Casualty Care. | Military medicine | https://doi.org/10.7205/milmed-d-16-00142 | Europe PMC
-- 2017 | Below knee long stump guillotine amputation for mine blast injury foot: a safe need to do primary management in war zone: an experience in 18 cases over 10 months | International Surgery Journal | https://doi.org/10.18203/2349-2902.isj20170845 | OpenAlex
-- 2017 | Multi-Drug-Resistant Gram-Negative Infections in Deployment-Related Trauma Patients. | Surgical infections | https://doi.org/10.1089/sur.2017.002 | Europe PMC
-- 2017 | Blast injury of the ear by massive explosion: a review of 41 cases. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2016-000733 | Europe PMC, OpenAlex
-- 2017 | A decision tree framework for understanding blast-induced mild Traumatic Brain Injury in a military medical database | The Journal of Defense Modeling and Simulation Applications Methodology Technology | https://doi.org/10.1177/1548512916683841 | OpenAlex
-- 2017 | Visual Dysfunctions at Different Stages after Blast and Non-blast Mild Traumatic Brain Injury. | Optometry and vision science : official publication of the American Academy of Optometry | https://doi.org/10.1097/opx.0000000000000825 | Europe PMC, OpenAlex
-- 2017 | Traumatic Hearing Loss in the Context of Blast-Related Tympanic Membrane Perforation. | Military medicine | https://doi.org/10.7205/milmed-d-15-00463 | Europe PMC
-- 2017 | Neuroimaging in Blast-Related Mild Traumatic Brain Injury. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000213 | Europe PMC
-- 2017 | Spinal Epidural Hematoma Due To Tyre-Blast Injury: A Case Report. | Spine | https://doi.org/10.1097/brs.0000000000001727 | Europe PMC
-- 2017 | Postdischarge Cause-of-Death Analysis of Combat-Related Burn Patients. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1097/bcr.0000000000000319 | Europe PMC
-- 2017 | Urinary Tract Infections After Combat-related Genitourinary Trauma | Open forum infectious diseases | Europe PMC
-- 2017 | Fungal Mechanobiology: High Shear Forces Increase Rhizopus Virulence | Open forum infectious diseases | Europe PMC
-- 2017 | Characterization of GFAP as a Serum Biomarker for Blast Induced Traumatic Brain Injury | ODU Digital Commons (Old Dominion University) | OpenAlex
-- 2016 | Transcranial, Red/Near-Infrared Light-Emitting Diode Therapy to Improve Cognition in Chronic Traumatic Brain Injury. | Photomedicine and laser surgery | https://doi.org/10.1089/pho.2015.4037 | Europe PMC
-- 2017 | Tympanoplasty Outcomes for Blast-Induced Perforations from Iraq and Afghanistan. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599816677693 | Europe PMC
-- 2016 | Etiology and severity of various forms of ocular war injuries in patients presenting at an Army Hospital in Pakistan. | Pakistan journal of medical sciences | https://doi.org/10.12669/pjms.326.11158 | Europe PMC
-- 2017 | Prospective Tracking and Analysis of Traumatic Brain Injury in Veterans and Military Personnel. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2016.09.131 | Europe PMC
-- 2016 | E-cigarette Blast Injury: Complex Facial Fractures and Pneumocephalus. | The western journal of emergency medicine | https://doi.org/10.5811/westjem.2016.7.31354 | Europe PMC
-- 2016 | Management and reconstruction of blast wounds of the head and neck. | Current opinion in otolaryngology & head and neck surgery | https://doi.org/10.1097/moo.0000000000000285 | Europe PMC
-- 2016 | A Surgeon's Guide to Obtaining Hemorrhage Control in Combat-Related Dismounted Lower Extremity Blast Injuries. | Military medicine | https://doi.org/10.7205/milmed-d-15-00324 | Europe PMC
-- 2016 | Impact of Operational Theater on Combat and Noncombat Trauma-Related Infections. | Military medicine | https://doi.org/10.7205/milmed-d-15-00368 | Europe PMC
-- 2016 | [Civilian blast injuries: an underestimated problem? : Results of a retrospective analysis of the TraumaRegister DGU®]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-015-0046-3 | Europe PMC
-- 2016 | Debridement and Irrigation: Evolution and Current Recommendations. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000000671 | Europe PMC
-- 2016 | Infection After Orthopaedic Trauma: Prevention and Treatment. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000000667 | Europe PMC
-- 2016 | Hyperbaric Oxygen Therapy in the Treatment of Chronic Mild-Moderate Blast-Induced Traumatic Brain Injury Post-Concussion Syndrome (PCS) and Post Traumatic Stress Disorder (PTSD) | venue not given | OpenAlex
-- 2016 | Pulmonary microvascular dysfunction and pathological changes induced by blast injury in a rabbit model. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.5505/tjtes.2015.06005 | Europe PMC, OpenAlex
-- 2016 | Dismounted Blast Injuries in Patients Treated at a Role 3 Military Hospital in Afghanistan: Patterns of Injury and Mortality. | Military medicine | https://doi.org/10.7205/milmed-d-15-00264 | Europe PMC
-- 2016 | Blast pulmonaire primaire chez le brûlé. a propos d’un cas et revue de la littérature. | Annals of burns and fire disasters | Europe PMC, OpenAlex
-- 2017 | The surgical management of facial trauma in British soldiers during combat operations in Afghanistan. | Injury | https://doi.org/10.1016/j.injury.2016.08.009 | Europe PMC
-- 2017 | Patients with multiple traumatic amputations: An analysis of operation enduring freedom joint theatre trauma registry data. | Injury | https://doi.org/10.1016/j.injury.2016.08.008 | Europe PMC
-- 2016 | Simulation and Correlation of Blast-Induced Early-Time Intracranial Wave Physics with Traumatic Brain Injury. | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) | OpenAlex
-- 2016 | Baseline EEG abnormalities in mild traumatic brain injury from the BIMA study. | Undersea & hyperbaric medicine : journal of the Undersea and Hyperbaric Medical Society, Inc | Europe PMC
-- 2016 | Baseline neurological evaluations in a hyperbaric trial of post-concussive syndrome. | Undersea & hyperbaric medicine : journal of the Undersea and Hyperbaric Medical Society, Inc | Europe PMC
-- 2016 | Hyperbaric oxygen for mild traumatic brain injury: Design and baseline summary. | Undersea & hyperbaric medicine : journal of the Undersea and Hyperbaric Medical Society, Inc | Europe PMC, OpenAlex
-- 2017 | Negative pressure wound therapy in the management of mine blast injuries of lower limbs: Lessons learnt at a tertiary care center. | Medical journal, Armed Forces India | https://doi.org/10.1016/j.mjafi.2016.06.002 | Europe PMC
-- 2016 | Changing spectrum of traumatic head injuries: Demographics and outcome analysis in a tertiary care referral center. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC
-- 2017 | Early venous thromboembolism chemoprophylaxis in combat-related penetrating brain injury. | Journal of neurosurgery | https://doi.org/10.3171/2016.4.jns16101 | Europe PMC
-- 2016 | Use of Perturbation-Based Gait Training in a Virtual Environment to Address Mediolateral Instability in an Individual With Unilateral Transfemoral Amputation. | Physical therapy | https://doi.org/10.2522/ptj.20150566 | Europe PMC
-- 2017 | CFD modeling of the underwash effect of military helmets as a possible mechanism for blast-induced traumatic brain injury. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2016.1193597 | Europe PMC, OpenAlex
-- 2016 | OPEN GLOBE INJURIES WITH INTRAOCULAR FOREIGN BODY: SURGICAL OUTCOME | Journal of Postgraduate Medical Institute | OpenAlex
-- 2016 | Bomb Blast and Its Consequences: Successful Intensive Care Management of Massive Pulmonary Embolsim. | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | Europe PMC
-- 2016 | Comment on the "fatal accident due to anti-personnel ARGES EM01 rifle grenade explosion". | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2015.09.010 | Europe PMC
-- 2016 | Cervical spine injuries in civilian victims of explosions: Should cervical collars be used? | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001040 | Europe PMC
-- 2016 | Headache Prevalence at 4-11 Years After Deployment-Related Traumatic Brain Injury in Veterans of Iraq and Afghanistan Wars and Comparison to Controls: A Matched Case-Controlled Study. | Headache | https://doi.org/10.1111/head.12837 | Europe PMC
-- 2016 | The Study of a Human Head Simulant’s Dynamic Response to a Blast Wave | CERES (Cranfield University) | OpenAlex
-- 2016 | Physical Rehabilitation Interventions for Post-mTBI Symptoms Lasting Greater Than 2 Weeks: Systematic Review. | Physical therapy | https://doi.org/10.2522/ptj.20150557 | Europe PMC
-- 2016 | COMPUTATIONAL ANALYSIS OF BLAST INDUCED DAMAGE ON NEURONS IN BRAIN DURING TRAUMATIC BRAIN INJURY | UTA ResearchCommons (University of Texas Arlington) | OpenAlex
-- 2016 | VIRTUAL SIMULATION OF THE EFFECTS OF INTRACRANIAL FLUID CAVITATION IN BLAST-INDUCED TRAUMATIC BRAIN INJURY. | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) | OpenAlex
-- 2016 | Bayesian Scoring Systems for Military Pelvic and Perineal Blast Injuries: Is it Time to Take a New Approach? | Military medicine | https://doi.org/10.7205/milmed-d-15-00171 | Europe PMC
-- 2016 | Assessing Quantitative Changes in Intrinsic Thalamic Networks in Blast and Nonblast Mild Traumatic Brain Injury: Implications for Mechanisms of Injury. | Brain connectivity | https://doi.org/10.1089/brain.2015.0403 | Europe PMC, OpenAlex
-- 2016 | Demographics of Lower Limb Amputations in the Pakistan Military: A Single Center, Three-Year Prospective Survey. | Cureus | https://doi.org/10.7759/cureus.566 | Europe PMC
-- 2016 | Rehabilitation of the Combat Casualty: Lessons Learned from Past and Current Conflicts. | U.S. Army Medical Department journal | Europe PMC
-- 2016 | Dismounted Complex Blast Injuries Including Invasive Fungal Infections. | U.S. Army Medical Department journal | Europe PMC
-- 2016 | Blast From the Past: A Retrospective Analysis of Blast-induced Head Injury. | The neurologist | https://doi.org/10.1097/nrl.0000000000000077 | Europe PMC
-- 2016 | Is Blast Injury a Modern Phenomenon?: Early Historical Descriptions of Mining and Volcanic Traumatic Brain Injury With Relevance to Modern Terrorist Attacks and Military Warfare. | The neurologist | https://doi.org/10.1097/nrl.0000000000000068 | Europe PMC
-- 2016 | [Advances in the research of blast lung injury]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | https://doi.org/10.3760/cma.j.issn.1009-2587.2016.03.007 | Europe PMC
-- 2016 | Diagnosis and treatment of mild brain injury induced by explosive blast wave | Chin J Diagnostics(Electronic Edition) | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.008 | OpenAlex
-- 2016 | Application of cytokines/biomarkers in the detection of acute lung injury induced by explosions | Chin J Diagnostics(Electronic Edition) | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.006 | OpenAlex
-- 2016 | Pathophysiology and Treatment of Severe Traumatic Brain Injuries in Children. | The Journal of neuroscience nursing : journal of the American Association of Neuroscience Nurses | https://doi.org/10.1097/jnn.0000000000000176 | Europe PMC
-- 2016 | Tranexamic acid in life-threatening military injury and the associated risk of infective complications. | The British journal of surgery | https://doi.org/10.1002/bjs.10055 | Europe PMC
-- 2018 | "Academic racism" and the neglected scholarship of the anatomist M. Wharton Young, MD, PhD (1904-1986). | Journal of medical biography | https://doi.org/10.1177/0967772015622628 | Europe PMC
-- 2016 | Sensitivity of the Balance Error Scoring System and the Sensory Organization Test in the Combat Environment. | Journal of neurotrauma | https://doi.org/10.1089/neu.2015.4060 | Europe PMC
-- 2016 | Prospective Associations Between Traumatic Brain Injury and Postdeployment Tinnitus in Active-Duty Marines. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000117 | Europe PMC
-- 2016 | Neurosteroids and Traumatic Brain Injury: Translating Biomarkers to Therapeutics; Overview and Pilot Investigations in Iraq and Afghanistan Era Veterans | CRC Press/Taylor and Francis Group, Boca Raton (FL) | Europe PMC
-- 2016 | Blast Injuries: From Improvised Explosive Device Blasts to the Boston Marathon Bombing. | Radiographics : a review publication of the Radiological Society of North America, Inc | https://doi.org/10.1148/rg.2016150114 | Europe PMC, OpenAlex
-- 2016 | Improvised explosive device-related lower genitourinary trauma in current overseas combat operations. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000864 | Europe PMC
-- 2016 | The characterisation of a shock tube system for blast injury studies | Imperial College London | https://doi.org/10.25560/43160 | Europe PMC
-- 2016 | Management of External Hemorrhage in Tactical Combat Casualty Care: The Adjunctive Use of XStat™ Compressed Hemostatic Sponges: TCCC Guidelines Change 15-03. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/6cem-36iy | Europe PMC
-- 2016 | Management of burn wounds of the head and neck region. | B-ENT | Europe PMC
-- 2016 | Pulmonary Primary Blast Injuries | OpenCommons - UConn (University of Connecticut) | OpenAlex
-- 2016 | Prevalence and patterns of cracker blast injuries of the hand | International Surgery Journal | https://doi.org/10.18203/2349-2902.isj20161157 | OpenAlex
-- 2015 | Pathophysiology and Treatment of Severe Traumatic Brain Injuries in Children | Journal of Neuroscience Nursing | https://doi.org/10.1097/01.jnn.0000479467.47737.92 | OpenAlex
-- 2015 | Microbubble generation by piezotransducer for biological studies. | The Review of scientific instruments | https://doi.org/10.1063/1.4936555 | Europe PMC
-- 2015 | Virtual Simulation of the Effects of Intracranial Fluid Cavitation in Blast-Induced Traumatic Brain Injury | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2015-52696 | OpenAlex
-- 2015 | Blast-mediated traumatic amputation: underlying mechanisms and associated injuries | venue not given | https://doi.org/10.25560/58867 | OpenAlex
-- 2015 | The Cornea after Primary Blast Trauma | International Journal of Ophthalmology and Clinical Research | https://doi.org/10.23937/2378-346x/1410040 | OpenAlex
-- 2016 | Computational biomechanics of human brain with and without the inclusion of the body under different blast orientation. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2015.1088525 | Europe PMC
-- 2015 | Update on TBI and Cognitive Impairment in Military Veterans. | Current neurology and neuroscience reports | https://doi.org/10.1007/s11910-015-0591-8 | Europe PMC
-- 2015 | Relevance of Blood Vessel Networks in Blast-Induced Traumatic Brain Injury. | Computational and mathematical methods in medicine | https://doi.org/10.1155/2015/928236 | Europe PMC, OpenAlex
-- 2015 | Effectiveness of the combat pelvic protection system in the prevention of genital and urinary tract injuries: An observational study. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000735 | Europe PMC, OpenAlex
-- 2015 | Clusters of Low (18)F-Fluorodeoxyglucose Uptake Voxels in Combat Veterans with Traumatic Brain Injury and Post-Traumatic Stress Disorder. | Journal of neurotrauma | https://doi.org/10.1089/neu.2014.3660 | Europe PMC
-- 2015 | Evaluation of Cortical Thickness after Traumatic Brain Injury in Military Veterans. | Journal of neurotrauma | https://doi.org/10.1089/neu.2015.3918 | Europe PMC
-- 2015 | Optimal internal fixation of anatomically shaped synthetic bone grafts for massive segmental defects of long bones. | Clinical biomechanics (Bristol, Avon) | https://doi.org/10.1016/j.clinbiomech.2015.08.016 | Europe PMC
-- 2015 | Challenges in definitive fracture management of blast injuries. | Current reviews in musculoskeletal medicine | https://doi.org/10.1007/s12178-015-9286-7 | Europe PMC
-- 2015 | Clinical efficacy of nerve growth factor in the treatment of blast-induced hearing loss: a pilot study. | European review for medical and pharmacological sciences | Europe PMC
-- 2015 | What Risk Factors Predict Recurrence of Heterotopic Ossification After Excision in Combat-related Amputations? | Clinical orthopaedics and related research | https://doi.org/10.1007/s11999-015-4266-1 | Europe PMC
-- 2015 | HOT WAX. | JEMS : a journal of emergency medical services | Europe PMC
-- 2015 | Blast Injury in the Spine: Dynamic Response Index Is Not an Appropriate Model for Predicting Injury. | Clinical orthopaedics and related research | https://doi.org/10.1007/s11999-015-4281-2 | Europe PMC
-- 2015 | Characteristics of Improvised Explosive Device Trauma Casualties in the Gaza Strip and Other Combat Regions: The Israeli Experience. | Wounds : a compendium of clinical research and practice | Europe PMC
-- 2015 | SIMULATION STUDY TO COMPARE THE RELATIONSHIP BETWEEN THE BLAST-INDUCED OBJECTIVE INDICES AND THE SURVIVAL RATE OF SUBJECTS WITH PRIMARY BLAST LUNG INJURY | Journal of Mechanics in Medicine and Biology | https://doi.org/10.1142/s0219519415500438 | OpenAlex
-- 2015 | Pupillary responses to light in chronic non-blast-induced mTBI. | Brain injury | https://doi.org/10.3109/02699052.2015.1045029 | Europe PMC, OpenAlex
-- 2015 | AMERICAN ASSOCIATION OF CLINICAL ENDOCRINOLOGISTS AND AMERICAN COLLEGE OF ENDOCRINOLOGY DISEASE STATE CLINICAL REVIEW: A NEUROENDOCRINE APPROACH TO PATIENTS WITH TRAUMATIC BRAIN INJURY. | Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists | https://doi.org/10.4158/ep14567.dscr | Europe PMC, OpenAlex
-- 2016 | Paediatric traumatic cardiac arrest: data from the Joint Theatre Trauma Registry. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2015-000464 | Europe PMC
-- 2016 | Impact of primary blast lung injury during combat operations in Afghanistan. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2015-000481 | Europe PMC, OpenAlex
-- 2015 | Demographic Properties of Civilians with Blast Injuries in Southeastern Anatolia Region. | Turkish journal of emergency medicine | https://doi.org/10.5505/1304.7361.2015.25993 | Europe PMC
-- 2015 | Cervical spine injury in dismounted improvised explosive device trauma. | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.013114 | Europe PMC
-- 2015 | Traumatic ulnar artery pseudoaneurysm following a grenade blast: report of a case. | Military medicine | https://doi.org/10.7205/milmed-d-14-00400 | Europe PMC, OpenAlex
-- 2015 | All the right moves: the need for the timely use of hyperbaric oxygen therapy for treating TBI/CTE/PTSD. | Medical gas research | https://doi.org/10.1186/s13618-015-0028-0 | Europe PMC
-- 2015 | Head and neck injuries from the Boston Marathon bombing at four hospitals. | Emergency radiology | https://doi.org/10.1007/s10140-015-1322-9 | Europe PMC
-- 2015 | Inpatient physical therapy rehabilitation provided for a patient with complete vision loss following a traumatic brain injury. | Brain injury | https://doi.org/10.3109/02699052.2015.1022877 | Europe PMC
-- 2015 | Pituitary dysfunction after traumatic brain injury: a clinical and pathophysiological approach. | Endocrine reviews | https://doi.org/10.1210/er.2014-1065 | Europe PMC
-- 2015 | [Efficacies of fluid resuscitation volume after combined burn-blast injury shock]. | Zhonghua yi xue za zhi | Europe PMC
-- 2015 | Hearing aid or tinnitus masker: which one is the best treatment for blast-induced tinnitus? The results of a long-term study on 974 patients. | Audiology & neuro-otology | https://doi.org/10.1159/000377617 | Europe PMC
-- 2016 | Ocular blast injuries related to explosive military ammunition. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2015-000408 | Europe PMC
-- 2015 | Antifungal wound penetration of amphotericin and voriconazole in combat-related injuries: case report. | BMC infectious diseases | https://doi.org/10.1186/s12879-015-0918-8 | Europe PMC
-- 2015 | Blast Testing Issues and TBI: Experimental Models That Lead to Wrong Conclusions. | Frontiers in neurology | https://doi.org/10.3389/fneur.2015.00072 | Europe PMC
-- 2015 | Preliminary Study of Realistic Blast Impact on Cultured Brain Slices | venue not given | OpenAlex
-- 2015 | No Significant Acute and Subacute Differences between Blast and Blunt Concussions across Multiple Neurocognitive Measures and Symptoms in Deployed Soldiers. | Journal of neurotrauma | https://doi.org/10.1089/neu.2014.3637 | Europe PMC
-- 2015 | The role of computerised tomography in predicting visual outcome in ocular trauma patients. | Eye (London, England) | https://doi.org/10.1038/eye.2015.39 | Europe PMC
-- 2015 | Blast injury: impact on brain and internal organs. | Critical care nursing clinics of North America | https://doi.org/10.1016/j.cnc.2015.02.007 | Europe PMC
-- 2015 | Lessons learned from the analysis of soldier collected blast data. | Military medicine | https://doi.org/10.7205/milmed-d-14-00431 | Europe PMC
-- 2015 | An 8-year review of operation enduring freedom and operation iraqi freedom resuscitative thoracotomies. | Military medicine | https://doi.org/10.7205/milmed-d-14-00440 | Europe PMC
-- 2016 | The role of biomarkers and MEG-based imaging markers in the diagnosis of post-traumatic stress disorder and blast-induced mild traumatic brain injury. | Psychoneuroendocrinology | https://doi.org/10.1016/j.psyneuen.2015.02.008 | Europe PMC, OpenAlex
-- 2015 | What are the ethical issues in treating a patient with bilateral leg gangrene incapable of consenting to amputation secondary to psychiatric illness? | Clinical orthopaedics and related research | https://doi.org/10.1007/s11999-015-4199-8 | Europe PMC
-- 2015 | Structured interview for mild traumatic brain injury after military blast: inter-rater agreement and development of diagnostic algorithm. | Journal of neurotrauma | https://doi.org/10.1089/neu.2014.3433 | Europe PMC
-- 2015 | Onabotulinum toxin a for the treatment of headache in service members with a history of mild traumatic brain injury: a cohort study. | Headache | https://doi.org/10.1111/head.12495 | Europe PMC
-- 2015 | Heterotopic ossification in victims of the London 7/7 bombings. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2014-000370 | Europe PMC
-- 2015 | Mechanisms of traumatic brain injury. | Seminars in neurology | https://doi.org/10.1055/s-0035-1549095 | Europe PMC
-- 2015 | Visual field dysfunctions in warfighters during different stages following blast and nonblast mTBI. | Military medicine | https://doi.org/10.7205/milmed-d-14-00230 | Europe PMC
-- 2015 | [Lines of research in the field of cellular technologies and its application in military medicine]. | Voenno-meditsinskii zhurnal | Europe PMC
-- 2015 | Blast-induced traumatic brain injury: a new trend of blast injury research. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2015.10.002 | Europe PMC, OpenAlex
-- 2015 | Combat TBI: History, Epidemiology, and Injury Modes | CRC Press/Taylor & Francis, Boca Raton (FL) | Europe PMC
-- 2015 | Auditory difficulties in blast-exposed Veterans with clinically normal hearing. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2014.11.0275 | Europe PMC
-- 2015 | Development of a new biomechanical indicator for primary blast-induced brain injury. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2014.10.001 | Europe PMC, OpenAlex
-- 2015 | Identification of pseudobulbar affect symptoms in Veterans with possible traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2014.08.0191 | Europe PMC
-- 2015 | Brain injury from explosive blast: description and clinical management. | Handbook of clinical neurology | https://doi.org/10.1016/b978-0-444-52892-6.00011-8 | Europe PMC
-- 2015 | The past and present of blast injury research in China. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2015.11.001 | Europe PMC
-- 2015 | Significant reduction in phantom limb pain after low-frequency repetitive transcranial magnetic stimulation to the primary sensory cortex. | Military medicine | https://doi.org/10.7205/milmed-d-14-00236 | Europe PMC
-- 2015 | Numerical Study on the Mechanism of Blast-induced Traumatic Brain Injury by using the Simulated Brain Model | The Proceedings of the Materials and Mechanics Conference | https://doi.org/10.1299/jsmemm.2015._os1508-36 | OpenAlex
-- 2015 | Numerical simulation of wave propagation in a realistic model of the human external ear. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2014.974578 | Europe PMC
-- 2014 | Improvised explosive device bombing police bus: Pattern of injuries, patho-physiology and early management. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC, OpenAlex
-- 2014 | A lightning strike causing a cholesteatoma: a unique form of otologic blast injury. | Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology | https://doi.org/10.1097/mao.0000000000000536 | Europe PMC, OpenAlex
-- 2014 | Otologic outcomes after blast injury: the Boston Marathon experience. | Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology | https://doi.org/10.1097/mao.0000000000000616 | Europe PMC
-- 2014 | Combat-Related Invasive Fungal Wound Infections. | Current fungal infection reports | https://doi.org/10.1007/s12281-014-0205-y | Europe PMC
-- 2014 | A literature review of the military uses of silver-nylon dressings with emphasis on wartime operations. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2014.09.017 | Europe PMC
-- 2014 | IMPACT OF PRIMARY BLAST LUNG INJURY DURING COMBAT OPERATIONS IN AFGHANISTAN | Critical Care Medicine | https://doi.org/10.1097/01.ccm.0000458552.78740.2d | OpenAlex
-- 2014 | Multiscale Simulation of Ballistic Composites for Blast Induced Traumatic Brain Injury Mitigation | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2014-40262 | OpenAlex
-- 2014 | Moderate-to-severe traumatic brain injury. | Seminars in neurology | https://doi.org/10.1055/s-0034-1396010 | Europe PMC
-- 2014 | Utility of a sports medicine model in military combat concussion and musculoskeletal restoration care. | Military medicine | https://doi.org/10.7205/milmed-d-14-00191 | Europe PMC
-- 2014 | Nutritional armor for the injured warfighter: omega-3 fatty acids in surgery, trauma, and intensive care. | Military medicine | https://doi.org/10.7205/milmed-d-14-00177 | Europe PMC
-- 2014 | Aeromedical evacuation of combat patients by military critical care air transport teams with a lower hemoglobin threshold approach is safe. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000446 | Europe PMC
-- 2014 | Demyelination as a Target for Cell-Based Therapy of Chronic Blast-Induced Traumatic Brain Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada613175 | OpenAlex
-- 2014 | Demyelination as a Target for Cell-Based Therapy of Chronic Blast-Induced Traumatic Brain Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada613176 | OpenAlex
-- 2014 | Impact of complex blast waves on the human head: a computational study. | International journal for numerical methods in biomedical engineering | https://doi.org/10.1002/cnm.2668 | Europe PMC
-- 2014 | Cardiomyopathy induced by sinus tachycardia in combat wounded: a case study. | Military medicine | https://doi.org/10.7205/milmed-d-13-00463 | Europe PMC
-- 2014 | [Medical approaches to development and testing of anti-mine defence for combat vehicle crews]. | Voenno-meditsinskii zhurnal | Europe PMC
-- 2014 | Nontherapeutic laparotomy in American combat casualties: a 10-year review. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000367 | Europe PMC
-- 2014 | Masquelet technique for reconstruction of osseous defects in a gunshot fracture of the proximal thigh--a case study. | Military medicine | https://doi.org/10.7205/milmed-d-13-00530 | Europe PMC
-- 2014 | Hyperbaric Oxygen Therapy for Adults with Mental Illness: A Review of the Clinical Effectiveness | Canadian Agency for Drugs and Technologies in Health, Ottawa (ON) | Europe PMC
-- 2014 | The science from ocular war injuries | Acta Ophthalmologica | https://doi.org/10.1111/j.1755-3768.2014.3231.x | OpenAlex
-- 2014 | Radiologic features of injuries from the Boston Marathon bombing at three hospitals. | AJR. American journal of roentgenology | https://doi.org/10.2214/ajr.14.12549 | Europe PMC, OpenAlex
-- 2014 | Initial management and outcome of modern battlefield anal trauma. | Diseases of the colon and rectum | https://doi.org/10.1097/dcr.0000000000000141 | Europe PMC
-- 2015 | Heterotopic ossification: a systematic review. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2014-000277 | Europe PMC
-- 2014 | Facial firework injury: a case series. | The western journal of emergency medicine | https://doi.org/10.5811/westjem.2014.1.19857 | Europe PMC
-- 2015 | Cognitive and self-reported psychological outcomes of blast-induced mild traumatic brain injury in veterans: a preliminary study. | Applied neuropsychology. Adult | https://doi.org/10.1080/23279095.2013.845823 | Europe PMC, OpenAlex
-- 2014 | Biomechanical analysis of blast-induced traumatic brain injury | Annals of Military and Health Sciences Research | OpenAlex
-- 2014 | Magnetoencephalography in the diagnosis of concussion. | Progress in neurological surgery | https://doi.org/10.1159/000358768 | Europe PMC
-- 2014 | Ocular blast injuries in mass-casualty incidents: the marathon bombing in Boston, Massachusetts, and the fertilizer plant explosion in West, Texas. | Ophthalmology | https://doi.org/10.1016/j.ophtha.2014.04.004 | Europe PMC
-- 2014 | Effect of early screening for invasive fungal infections in U.S. service members with explosive blast injuries. | Surgical infections | https://doi.org/10.1089/sur.2012.245 | Europe PMC
-- 2014 | Risk factors associated with invasive fungal infections in combat trauma. | Surgical infections | https://doi.org/10.1089/sur.2013.123 | Europe PMC
-- 2014 | Significant improvements in cognitive performance post-transcranial, red/near-infrared light-emitting diode treatments in chronic, mild traumatic brain injury: open-protocol study. | Journal of neurotrauma | https://doi.org/10.1089/neu.2013.3244 | Europe PMC
-- 2014 | From battleside to stateside: the reconstructive journey of our wounded warriors. | Annals of plastic surgery | https://doi.org/10.1097/sap.0000000000000168 | Europe PMC
-- 2014 | A terrorist bomb blast, a real challenge for any tertiary care health provider. | Anesthesia, essays and researches | https://doi.org/10.4103/0259-1162.134517 | Europe PMC, OpenAlex
-- 2014 | Gulf War and Health, Volume 9: Long-Term Effects of Blast Exposures | National Academies Press (US), Washington (DC) | Europe PMC
-- 2014 | Linking traumatic brain injury to chronic traumatic encephalopathy: identification of potential mechanisms leading to neurofibrillary tangle development. | Journal of neurotrauma | https://doi.org/10.1089/neu.2013.3303 | Europe PMC, OpenAlex
-- 2014 | A theoretical analysis of stress wave propagation in the head under primary blast loading. | Proceedings of the Institution of Mechanical Engineers. Part H, Journal of engineering in medicine | https://doi.org/10.1177/0954411914530882 | Europe PMC, OpenAlex
-- 2014 | Abdominal blast injuries: different patterns, severity, management, and prognosis according to the main mechanism of injury. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-014-0397-4 | Europe PMC, OpenAlex
-- 2014 | Sexual Healthcare for Wounded Warriors with Serious Combat-Related Injuries and Disabilities. | Sexual medicine reviews | https://doi.org/10.1002/smrj.24 | Europe PMC
-- 2014 | The epidemiology and type of injuries seen at the accident and emergency unit of a Nigerian referral center. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/0974-2700.130875 | Europe PMC
-- 2014 | Hyperbaric oxygen therapy ameliorates local brain metabolism, brain edema and inflammatory response in a blast-induced traumatic brain injury model in rabbits. | Neurochemical research | https://doi.org/10.1007/s11064-014-1292-4 | Europe PMC, OpenAlex
-- 2014 | Blast-related mild traumatic brain injury in the acute phase: acute stress reactions partially mediate the relationship between loss of consciousness and symptoms. | Brain injury | https://doi.org/10.3109/02699052.2014.891761 | Europe PMC, OpenAlex
-- 2014 | Shock wave interaction with interfaces between materials having different acoustic impedances | Applied Physics Letters | https://doi.org/10.1063/1.4867883 | OpenAlex
-- 2014 | Blast injury and the human skeleton: an important emerging aspect of conflict-related trauma. | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.12361 | Europe PMC, OpenAlex
-- 2014 | Regenerative medicine applications in combat casualty care. | Regenerative medicine | https://doi.org/10.2217/rme.13.96 | Europe PMC
-- 2014 | Surgical management of modern combat-related pancreatic injuries: traditional management and unique strategies. | Military medicine | https://doi.org/10.7205/milmed-d-13-00375 | Europe PMC
-- 2014 | Experience with proctectomy to manage combat casualties sustaining catastrophic perineal blast injury complicated by invasive mucor soft-tissue infections. | Military medicine | https://doi.org/10.7205/milmed-d-13-00493 | Europe PMC
-- 2014 | Surgical interventions for pediatric blast injury: an analysis from Afghanistan and Iraq 2002 to 2010. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182aa2e66 | Europe PMC
-- 2014 | Combat Casualty Care research programme. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2014-000254 | Europe PMC
-- 2014 | Manual of Traumatic Brain Injury Management | Archives of Clinical Neuropsychology | https://doi.org/10.1093/arclin/act119 | OpenAlex
-- 2014 | Hyperbaric oxygen for blast-related postconcussion syndrome: three-month outcomes. | Annals of neurology | https://doi.org/10.1002/ana.24067 | Europe PMC
-- 2014 | Disaster preparedness, pediatric considerations in primary blast injury, chemical, and biological terrorism. | World journal of critical care medicine | https://doi.org/10.5492/wjccm.v3.i1.15 | Europe PMC, OpenAlex
-- 2014 | Gunshot wounds and blast injuries to the face are associated with significant morbidity and mortality: results of an 11-year multi-institutional study of 720 patients. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182aaa5b8 | Europe PMC
-- 2014 | Chronic traumatic encephalopathy and other neurodegenerative proteinopathies. | Frontiers in human neuroscience | https://doi.org/10.3389/fnhum.2014.00030 | Europe PMC
-- 2014 | Primary blast lung injury at a NATO Role 3 hospital. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000216 | Europe PMC, OpenAlex
-- 2014 | Embedded fragments from U.S. military personnel--chemical analysis and potential health implications. | International journal of environmental research and public health | https://doi.org/10.3390/ijerph110201261 | Europe PMC
-- 2014 | Chronic visual dysfunction after blast-induced mild traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2013.01.0008 | Europe PMC, OpenAlex
-- 2014 | [Penetrating head and brain injuries with nonmetal foreign bodies]. | Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko | https://doi.org/10.17116/neiro2014786101-106 | Europe PMC
-- 2014 | Experience in treating combat burns in Afghanistan by using silver-nylon dressing. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/4hmg-7so2 | Europe PMC
-- 2014 | Contingency: the likely spectrum of injuries based upon a review of three recent undeveloped theatres of operations--CORPORATE, TELIC 1 and HERRICK 4. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-100-40 | Europe PMC
-- 2014 | N-acetyl cysteine prevents synergistic, severe toxicity from two hits of oxidative stress. | Neuroscience letters | https://doi.org/10.1016/j.neulet.2013.12.023 | Europe PMC
-- 2013 | Characteristics and mechanisms of cardiopulmonary injury caused by mine blasts in shoals: a randomized controlled study in a rabbit model. | PloS one | https://doi.org/10.1371/journal.pone.0081310 | Europe PMC
-- 2013 | Neuroimaging of Brain Injuries and Disorders at Cleveland Clinic | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada595250 | OpenAlex
-- 2014 | Smooth muscle phenotype switching in blast traumatic brain injury-induced cerebral vasospasm. | Translational stroke research | https://doi.org/10.1007/s12975-013-0300-3 | Europe PMC, OpenAlex
-- 2014 | Wartime vascular injuries in the pediatric population of Iraq and Afghanistan: 2002-2011. | Journal of pediatric surgery | https://doi.org/10.1016/j.jpedsurg.2013.10.002 | Europe PMC
-- 2013 | What the Intensive Care Doctor Needs to Know about Blast-Related Lung Injury | Journal of the Intensive Care Society | https://doi.org/10.1177/175114371301400407 | OpenAlex
-- 2013 | Effects of interactive metronome therapy on cognitive functioning after blast-related brain injury: a randomized controlled pilot trial. | Neuropsychology | https://doi.org/10.1037/a0034117 | Europe PMC, OpenAlex
-- 2013 | Subjective sleep disturbance in veterans receiving care in the Veterans Affairs Polytrauma System following blast-related mild traumatic brain injury. | Military medicine | https://doi.org/10.7205/milmed-d-13-00037 | Europe PMC
-- 2013 | Mechanism of injury and microbiological flora of the geographical location are essential for the prognosis in soldiers with serious warfare injuries. | Danish medical journal | Europe PMC
-- 2013 | Pattern of thoracic injuries among victims of mass causality suicide bomb blast incidents in Karachi | European Respiratory Journal | https://doi.org/10.1183/13993003/erj.42.suppl_57.p2658 | OpenAlex
-- 2013 | Early implementation of continuous renal replacement therapy optimizes casualty evacuation for combat-related acute kidney injury. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318299d97a | Europe PMC
-- 2013 | Primary blast lung injury prevalence and fatal injuries from explosions: insights from postmortem computed tomographic analysis of 121 improvised explosive device fatalities. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318299d93e | Europe PMC, OpenAlex
-- 2013 | Blast-related traumatic brain injury. | The Lancet. Neurology | https://doi.org/10.1016/s1474-4422(13)70161-3 | Europe PMC
-- 2013 | Blast effect on the lower extremities and its mitigation: a computational study. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2013.07.010 | Europe PMC
-- 2013 | Influence of combat blast-related mild traumatic brain injury acute symptoms on mental health and service discharge outcomes. | Journal of neurotrauma | https://doi.org/10.1089/neu.2012.2537 | Europe PMC
-- 2014 | [Blast injuries of the hands in precarious health situation]. | Annales de chirurgie plastique et esthetique | https://doi.org/10.1016/j.anplas.2013.05.006 | Europe PMC
-- 2013 | Impact of high ratios of plasma-to-red cell concentrate on the incidence of acute respiratory distress syndrome in UK transfused combat casualties. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0b013e3182991f37 | Europe PMC
-- 2013 | Management of war-related vascular injuries: experience from the second gulf war. | World journal of emergency surgery : WJES | https://doi.org/10.1186/1749-7922-8-22 | Europe PMC, OpenAlex
-- 2013 | Effect of biomechanism mine explosion on children: craniofacial injuries and management. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0b013e318288b935 | Europe PMC
-- 2013 | Descriptive characteristics and rehabilitation outcomes in active duty military personnel and veterans with disorders of consciousness with combat- and noncombat-related brain injury. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2013.05.027 | Europe PMC
-- 2013 | Effectiveness of Eye Armor During Blast Loading | Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions | https://doi.org/10.1115/sbc2013-14235 | OpenAlex
-- 2013 | Modeling a Surrogate Head Response Under Blast Loading | Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions | https://doi.org/10.1115/sbc2013-14388 | OpenAlex
-- 2013 | Mechanics of Interaction of Blast Waves on Surrogate Head: Effect of Head Orientation | Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions | https://doi.org/10.1115/sbc2013-14754 | OpenAlex
-- 2013 | Extracorporeal lung support in trauma patients with severe chest injury and acute lung failure: a 10-year institutional experience. | Critical care (London, England) | https://doi.org/10.1186/cc12782 | Europe PMC, OpenAlex
-- 2013 | Blast wave loading pathways in heterogeneous material systems-experimental and numerical approaches. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4024132 | Europe PMC, OpenAlex
-- 2013 | [Application of 3.0T susceptibility weighted imaging in the diagnosis of hemorrhagic foci and the outcome prediction of rabbits with brain blast injury]. | Zhongguo yi xue ke xue yuan xue bao. Acta Academiae Medicinae Sinicae | https://doi.org/10.3881/j.issn.1000-503x.2013.03.013 | Europe PMC
-- 2013 | Intra-operative correction of acidosis, coagulopathy and hypothermia in combat casualties with severe haemorrhagic shock. | Anaesthesia | https://doi.org/10.1111/anae.12316 | Europe PMC
-- 2013 | Pneumoperitoneum without visceral trauma: an under-recognised phenomenon after blast injury? | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000066 | Europe PMC
-- 2013 | Transitioning home: comprehensive case management for America's heroes. | Rehabilitation nursing : the official journal of the Association of Rehabilitation Nurses | https://doi.org/10.1002/rnj.102 | Europe PMC
-- 2013 | Delayed presentation of diaphragmatic rupture after blast injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000068 | Europe PMC
-- 2013 | [Development of coloproctology in the Vishnevsky Central Military Clinical Hospital N 3]. | Voenno-meditsinskii zhurnal | Europe PMC
-- 2013 | Screening CT angiography for detection of blunt carotid and vertebral artery injury in the setting of combat-related trauma. | Military medicine | https://doi.org/10.7205/milmed-d-12-00108 | Europe PMC
-- 2013 | Chronic traumatic encephalopathy - neuropathology in athletes and war veterans. | Neurological research | https://doi.org/10.1179/1743132813y.0000000177 | Europe PMC
-- 2013 | Otologic manifestations from blast injuries among military personnel in Thailand. | American journal of otolaryngology | https://doi.org/10.1016/j.amjoto.2012.12.007 | Europe PMC, OpenAlex
-- 2013 | Microglia activation as a biomarker for traumatic brain injury. | Frontiers in neurology | https://doi.org/10.3389/fneur.2013.00030 | Europe PMC
-- 2013 | Traumatic corneal endothelial rings from homemade explosives. | International ophthalmology | https://doi.org/10.1007/s10792-013-9755-1 | Europe PMC
-- 2013 | Outcomes of IED foot and ankle blast injuries. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.k.01666 | Europe PMC
-- 2013 | Developing a cumulative anatomic scoring system for military perineal and pelvic blast injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000020 | Europe PMC
-- 2013 | Pelvic fracture-related urethral and bladder injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000025 | Europe PMC
-- 2013 | The physical basis of explosion and blast injury processes. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000030 | Europe PMC, OpenAlex
-- 2013 | Blast injury to the perineum. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000024 | Europe PMC
-- 2013 | Anorectal injury in pelvic blast. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000027 | Europe PMC
-- 2013 | Research progress experimental and detection method on pulmonary blast injury | Guoji shengwu yixue gongcheng zazhi | https://doi.org/10.3760/cma.j.issn.1673-4181.2013.01.009 | OpenAlex
-- 2013 | Ultrafast Fabry-Perot fiber-optic pressure sensors for multimedia blast event measurements. | Applied optics | https://doi.org/10.1364/ao.52.001248 | Europe PMC, OpenAlex
-- 2013 | Mechanisms of TBI and visual consequences in military and veteran populations. | Optometry and vision science : official publication of the American Academy of Optometry | https://doi.org/10.1097/opx.0b013e31827f15a1 | Europe PMC
-- 2013 | TRAUMATIC AMPUTATION FROM EXPLOSIVE BLAST: EVIDENCE FOR A NEW INJURY MECHANISM | Journal of Bone and Joint Surgery - British Volume | OpenAlex
-- 2013 | Transfusion-transmitted human T-lymphotropic virus Type I infection in a United States military emergency whole blood transfusion recipient in Afghanistan, 2010. | Transfusion | https://doi.org/10.1111/trf.12101 | Europe PMC
-- 2013 | Characterization of mandibular fractures incurred from battle injuries in Iraq and Afghanistan from 2001-2010. | Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons | https://doi.org/10.1016/j.joms.2012.10.030 | Europe PMC
-- 2013 | The joint facial and invasive neck trauma (J-FAINT) project, Iraq and Afghanistan 2003-2011. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599812472874 | Europe PMC
-- 2013 | Blast Injuries and Explosive Material- A Review Article | Medico-Legal Update | OpenAlex
-- 2013 | A new model for mild blast injury utilizing Drosophila melanogaster - biomed 2013. | Biomedical sciences instrumentation | Europe PMC
-- 2013 | Changes in personality after mild traumatic brain injury from primary blast vs. blunt forces. | Brain injury | https://doi.org/10.3109/02699052.2012.722252 | Europe PMC, OpenAlex
-- 2013 | Do sleep problems mediate the relationship between traumatic brain injury and development of mental health symptoms after deployment? | Sleep | https://doi.org/10.5665/sleep.2306 | Europe PMC
-- 2013 | Combat blast injuries: injury severity and posttraumatic stress disorder interaction on career outcomes in male servicemembers. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2012.01.0004 | Europe PMC
-- 2013 | Mild traumatic brain injury from primary blast vs. blunt forces: post-concussion consequences and functional neuroimaging. | NeuroRehabilitation | https://doi.org/10.3233/nre-130861 | Europe PMC, OpenAlex
-- 2013 | Development of a miniaturized position sensing system for measuring brain motion during impact - biomed 2013. | Biomedical sciences instrumentation | Europe PMC
-- 2013 | FASS is a better predictor of poor outcome in lower limb blast injury than AIS: implications for blast research. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0b013e3182519664 | Europe PMC
-- 2013 | Visual Dysfunction in Combat-related Mild Traumatic Brain Injury—A Review | touchREVIEWS in Neurology | https://doi.org/10.17925/usn.2013.09.01.61 | OpenAlex
-- 2013 | Visual Dysfunction in Combat Related Mild Traumatic Brain Injury: A Review | touchREVIEWS in Ophthalmology | https://doi.org/10.17925/usor.2013.06.01.48 | OpenAlex
-- 2013 | The re-emergence of solid blast injury: outcomes from foot and ankle blast injuries | Journal of Bone and Joint Surgery - British Volume | OpenAlex
-- 2013 | Management of Ballistics Injuries | Jaypee Brothers Medical Publishers (P) Ltd. eBooks | https://doi.org/10.5005/jp/books/11942_4 | OpenAlex
-- 2013 | THE MECHANICS OF INTRACRANIAL LOADING DURING BLAST AND BLUNT IMPACTS – EXPERIMENTAL AND NUMERICAL STUDIES | Lincoln (University of Nebraska) | OpenAlex
-- 2013 | Design of Experimental Methods to Test the Performance of Pads and Helmets under Blast Loading Conditions | Lincoln (University of Nebraska) | OpenAlex
-- 2013 | Understanding and treating blast traumatic brain injury in the combat theater. | Neurological research | https://doi.org/10.1179/1743132812y.0000000138 | Europe PMC, OpenAlex
-- 2012 | Long-term outcomes of combat casualties sustaining penetrating traumatic brain injury. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318270e179 | Europe PMC
-- 2012 | Ten years of war: a characterization of craniomaxillofacial injuries incurred during operations Enduring Freedom and Iraqi Freedom. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182754868 | Europe PMC, OpenAlex
-- 2012 | Ballistic Helmets: Their Design, Materials, and Performance Against Traumatic Brain Injury | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2012-86340 | OpenAlex
-- 2012 | Therapeutic horse back riding of a spinal cord injured veteran: a case study. | Rehabilitation nursing : the official journal of the Association of Rehabilitation Nurses | https://doi.org/10.1002/rnj.027 | Europe PMC
-- 2012 | Blast injury in children: an analysis from Afghanistan and Iraq, 2002-2010. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318270d3ee | Europe PMC
-- 2012 | Return to combat duty after concussive blast injury. | Archives of clinical neuropsychology : the official journal of the National Academy of Neuropsychologists | https://doi.org/10.1093/arclin/acs092 | Europe PMC
-- 2012 | Identical fracture patterns in combat vehicle blast injuries due to improvised explosive devices; a case series. | BMC emergency medicine | https://doi.org/10.1186/1471-227x-12-12 | Europe PMC
-- 2012 | Invasive mold infections following combat-related injuries. | Clinical infectious diseases : an official publication of the Infectious Diseases Society of America | https://doi.org/10.1093/cid/cis749 | Europe PMC
-- 2012 | Hyperbaric Oxygen Therapy in the Treatment of Chronic Mild-Moderate Blast-Induced Traumatic Brain Injury PCS and PTSD | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada574341 | OpenAlex
-- 2012 | Head Kinematics Resulting from Simulated Blast Loading Scenarios | venue not given | OpenAlex
-- 2014 | Mechanical ventilation after injury. | Journal of intensive care medicine | https://doi.org/10.1177/0885066612457339 | Europe PMC, OpenAlex
-- 2013 | Tympanoplasty for blast-induced perforations: the Walter Reed experience. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599812459326 | Europe PMC
-- 2012 | Sleep disturbances among soldiers with combat-related traumatic brain injury. | Chest | https://doi.org/10.1378/chest.11-1603 | Europe PMC
-- 2012 | Isolated basal ganglia hemorrhage due to blast injury. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.5505/tjtes.2012.35033 | Europe PMC
-- 2012 | Lung injury similar to blast lung in a case of shotgun wound of the head. | The American journal of forensic medicine and pathology | https://doi.org/10.1097/paf.0b013e3182558179 | Europe PMC, OpenAlex
-- 2012 | Management dilemma in penetrating head injuries in comatose patients: Scenario in underdeveloped countries. | Surgical neurology international | https://doi.org/10.4103/2152-7806.99930 | Europe PMC
-- 2013 | Intraoperative cell salvage in a combat support hospital: a prospective proof of concept study. | Transfusion | https://doi.org/10.1111/j.1537-2995.2012.03835.x | Europe PMC
-- 2012 | Reoperations following combat-related upper-extremity amputations. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.k.00197 | Europe PMC
-- 2012 | Traumatic Injury Due to Explosives and Blast Effects | Springer Publishing Company eBooks | https://doi.org/10.1891/9780826108654.0015 | OpenAlex
-- 2013 | Mechanics of blast loading on the head models in the study of traumatic brain injury using experimental and computational approaches. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-012-0421-8 | Europe PMC, OpenAlex
-- 2012 | Initial predictors associated with outcome in injured multiple traumatic limb amputations: a Kandahar-based combat hospital experience. | Injury | https://doi.org/10.1016/j.injury.2012.06.030 | Europe PMC
-- 2013 | The role of CT angiography in military trauma. | Clinical radiology | https://doi.org/10.1016/j.crad.2012.05.013 | Europe PMC
-- 2012 | Explosions and human health: the long-term effects of blast injury. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x12000891 | Europe PMC
-- 2012 | Battlefield radiology. | The British journal of radiology | https://doi.org/10.1259/bjr/33335273 | Europe PMC
-- 2012 | Investigations of Tissue-Level Mechanisms of Primary Blast Injury Through Modeling, Simulation, Neuroimaging and Neuropathological Studies | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada573887 | OpenAlex
-- 2012 | Visual dysfunctions and symptoms during the subacute stage of blast-induced mild traumatic brain injury. | Military medicine | https://doi.org/10.7205/milmed-d-12-00061 | Europe PMC, OpenAlex
-- 2012 | Blast wave transmission through transparent armour materials | Journal of battlefield technology | OpenAlex
-- 2012 | Treating the Signature Injury | ASHA Leader | https://doi.org/10.1044/leader.ftr3.17082012.np | OpenAlex
-- 2012 | Human Eye Response to Blast Overpressure | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2012-80909 | OpenAlex
-- 2012 | The Mechanics of Brain Motion During Free-Field Blast Loading | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2012-80880 | OpenAlex
-- 2012 | Neuropsychological outcomes of U.S. Veterans with report of remote blast-related concussion and current psychopathology. | Journal of the International Neuropsychological Society : JINS | https://doi.org/10.1017/s1355617712000616 | Europe PMC, OpenAlex
-- 2012 | Pediatric blast lung injury from a fireworks-related explosion. | Pediatric emergency care | https://doi.org/10.1097/pec.0b013e318258af60 | Europe PMC
-- 2012 | The invisible injury | Mental Health Clinician | https://doi.org/10.9740/mhc.n109223 | OpenAlex
-- 2012 | Post deployment care for returning combat veterans. | Journal of general internal medicine | https://doi.org/10.1007/s11606-012-2061-1 | Europe PMC
-- 2012 | Primary blast injuries--an updated concise review. | World journal of surgery | https://doi.org/10.1007/s00268-012-1500-9 | Europe PMC, OpenAlex
-- 2012 | Mild Traumatic Brain Injury from Primary Blast vs. Blunt Forces: Post-Concussion Consequences and Functional Neuroimaging (P01.178) | Neurology | https://doi.org/10.1212/wnl.78.1_meetingabstracts.p01.178 | OpenAlex
-- 2012 | An automatic MEG low-frequency source imaging approach for detecting injuries in mild and moderate TBI patients with blast and non-blast causes. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2012.04.029 | Europe PMC, OpenAlex
-- 2012 | [A rare trauma-associated cause of central retinal vein occlusion in a young subject]. | Journal francais d'ophtalmologie | https://doi.org/10.1016/j.jfo.2011.11.008 | Europe PMC
-- 2012 | LOWER LIMB TRAUMATIC AMPUTATIONS: THE IMPORTANCE OF PELVIC BINDING FOR ASSOCIATED PELVIC FRACTURES IN BLAST INJURY | Orthopaedic Proceedings | OpenAlex
-- 2012 | Chronic daily headache in U.S. soldiers after concussion. | Headache | https://doi.org/10.1111/j.1526-4610.2012.02112.x | Europe PMC
-- 2012 | Post-traumatic stress disorder symptom severity in service members returning from Iraq and Afghanistan with different types of injuries. | CNS spectrums | https://doi.org/10.1017/s1092852912000016 | Europe PMC
-- 2012 | Traumatic tympanic membrane perforations: a study of etiology and factors affecting outcome. | American journal of otolaryngology | https://doi.org/10.1016/j.amjoto.2012.01.010 | Europe PMC
-- 2012 | Diagnosis and management of evacuated casualties with cervical vascular injuries resulting from combat-related explosive blasts. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2011.11.125 | Europe PMC, OpenAlex
-- 2012 | Ultrasound triage of ocular blast injury in the military emergency department. | Military medicine | https://doi.org/10.7205/milmed-d-11-00217 | Europe PMC
-- 2012 | Cerebrovascular Injury Caused by a High Strain Rate Insult in the Thorax | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada554690 | OpenAlex
-- 2012 | Biomechanical Perspective on Blast Injury Comorbid Brain and Somatic Trauma | CRC Press eBooks | https://doi.org/10.1201/b10562-19 | OpenAlex
-- 2012 | Serum neutrophil gelatinase-associated lipocalin in ballistic injuries: a comparison between blast injuries and gunshot wounds. | Journal of critical care | https://doi.org/10.1016/j.jcrc.2011.08.019 | Europe PMC
-- 2012 | Factors influencing injury severity score regarding Thai military personnel injured in mass casualty incident April 10, 2010: lessons learned from armed conflict casualties: a retrospective study. | BMC emergency medicine | https://doi.org/10.1186/1471-227x-12-1 | Europe PMC
-- 2012 | Traumatic brain injury and its neuropsychiatric sequelae in war veterans. | Annual review of medicine | https://doi.org/10.1146/annurev-med-061610-154046 | Europe PMC, OpenAlex
-- 2012 | Virtual reality paced serial assessment test for neuropsychological assessment of a military cohort. | Studies in health technology and informatics | https://doi.org/10.3233/978-1-61499-022-2-331 | Europe PMC
-- 2012 | Audiological issues and hearing loss among Veterans with mild traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.01.0001 | Europe PMC
-- 2012 | Multisensory impairment reported by veterans with and without mild traumatic brain injury history. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.06.0099 | Europe PMC
-- 2012 | Case report highlighting how wound path identification on CT can help identify organ damage in abdominal blast injuries. | Military medicine | https://doi.org/10.7205/milmed-d-11-00130 | Europe PMC
-- 2012 | IED blast postconcussive syncope and autonomic dysregulation. | Military medicine | https://doi.org/10.7205/milmed-d-11-00214 | Europe PMC
-- 2012 | Factors associated with mortality in combat-related pelvic fractures. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/jaaos-20-08-s7 | Europe PMC
-- 2012 | Effectiveness of computerized oculomotor vision screening in a military population: pilot study. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.07.0128 | Europe PMC
-- 2012 | Rehabilitation of injured U.S. servicemember with traumatic brain injury, stroke, spinal cord injury, and bilateral amputations: a case report. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.11.0224 | Europe PMC
-- 2012 | Insomnia treatment acceptability and preferences of male Iraq and Afghanistan combat veterans and their healthcare providers. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.06.0114 | Europe PMC
-- 2012 | Dismounted complex blast injuries: patterns of injuries and resource utilization associated with the multiple extremity amputee. | Journal of surgical orthopaedic advances | Europe PMC
-- 2012 | Resuscitation and blood utilization guidelines for the multiply injured, multiple amputee. | Journal of surgical orthopaedic advances | Europe PMC
-- 2012 | Evolution of orthopaedic reconstructive care. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/jaaos-20-08-s74 | Europe PMC
-- 2012 | Impact of visual disorders on vestibular and balance rehabilitation therapy outcomes in soldiers with blast injury. | The international tinnitus journal | https://doi.org/10.5935/0946-5448.20120023 | Europe PMC
-- 2012 | [Blasting damage in manmade disasters and terrorist attacks]. | Voenno-meditsinskii zhurnal | Europe PMC
-- 2012 | Management of scalp hemorrhage and lacerations. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/2ifq-sdjh | Europe PMC
-- 2012 | Complex dismounted IED blast injuries: the initial management of bilateral lower extremity amputations with and without pelvic and perineal involvement. | Journal of surgical orthopaedic advances | Europe PMC
-- 2012 | Paediatric admissions to the British military hospital at Camp Bastion, Afghanistan. | Annals of the Royal College of Surgeons of England | https://doi.org/10.1308/rcsann.2012.94.1.e52 | Europe PMC
-- 2012 | A Magnetic Resonance Imaging Study to Define Optimal Needle Length for Humeral Head IO Devices. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/g6cy-1p5n | Europe PMC
-- 2012 | Clinical management and multipotential treatment strategies for blast-induced traumatic brain injury (bTBI) | Digital Commons - PCOM (Philadelphia College of Osteopathic Medicine) | OpenAlex
-- 2012 | Fluid-filled helmet liner concept for protection against blast-induced traumatic brain injury | DSpace@MIT (Massachusetts Institute of Technology) | OpenAlex
-- 2012 | Mild Brain Injury | Rehabilitation Research and Practice | https://doi.org/10.1155/2012/469475 | OpenAlex
-- 2012 | It Transforms All of You: Lived Experiences of Partners of Iraq Combat Veterans with Traumatic Brain Injuries | venue not given | OpenAlex
-- 2012 | Axial Spine Injuries in the Current Conflicts in Iraq and Afghanistan | Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-201208001-00006 | OpenAlex
-- 2011 | A fixation of the right humerus to the iliac crest. | BMJ case reports | https://doi.org/10.1136/bcr.10.2011.5043 | Europe PMC
-- 2012 | Surgical response to the 2008 Mumbai terror attack. | The British journal of surgery | https://doi.org/10.1002/bjs.7738 | Europe PMC
-- 2011 | Investigating white matter injury after mild traumatic brain injury. | Current opinion in neurology | https://doi.org/10.1097/wco.0b013e32834cd523 | Europe PMC
-- 2011 | Management and outcomes of traumatic colon injury in civilian and military patients. | The American surgeon | https://doi.org/10.1177/000313481107701244 | Europe PMC, OpenAlex
-- 2011 | Hyperbaric Oxygen Therapy as an Adjunct to Pre-hospital Advanced Trauma Life Support. | Surgical technology international | Europe PMC
-- 2012 | A phase I study of low-pressure hyperbaric oxygen therapy for blast-induced post-concussion syndrome and post-traumatic stress disorder. | Journal of neurotrauma | https://doi.org/10.1089/neu.2011.1895 | Europe PMC, OpenAlex
-- 2012 | The immediate lifesaving management of maxillofacial, life-threatening haemorrhages due to IED and/or shrapnel injuries: "when hazard is in hesitation, not in the action". | Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery | https://doi.org/10.1016/j.jcms.2011.09.005 | Europe PMC, OpenAlex
-- 2011 | Causes of death in Canadian Forces members deployed to Afghanistan and implications on tactical combat casualty care provision. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318232e53f | Europe PMC
-- 2011 | Indirect colonic injury after military wounding: a case series. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31822af672 | Europe PMC, OpenAlex
-- 2012 | Diffuse and spatially variable white matter disruptions are associated with blast-related mild traumatic brain injury. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2011.10.050 | Europe PMC
-- 2012 | Development of a multimodal blast sensor for measurement of head impact and over-pressurization exposure. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-011-0410-6 | Europe PMC, OpenAlex
-- 2011 | Concussions and the military: issues specific to service members. | PM & R : the journal of injury, function, and rehabilitation | https://doi.org/10.1016/j.pmrj.2011.08.005 | Europe PMC
-- 2011 | Inflammatory response is associated with critical colonization in combat wounds. | Surgical infections | https://doi.org/10.1089/sur.2010.110 | Europe PMC
-- 2011 | Hemoconcentration caused by microvascular dysfunction after blast injuries to the chest and abdomen of rabbits. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318224595f | Europe PMC
-- 2011 | Blast-induced lower extremity fractures with arterial injury: prevalence and risk factors for amputation after initial limb-preserving treatment. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0b013e3181fc6062 | Europe PMC
-- 2012 | [Mild traumatic brain injury and postconcussive syndrome: a re-emergent questioning]. | L'Encephale | https://doi.org/10.1016/j.encep.2011.07.003 | Europe PMC
-- 2012 | Blast-related mild traumatic brain injury is associated with a decline in self-rated health amongst US military personnel. | Injury | https://doi.org/10.1016/j.injury.2011.07.021 | Europe PMC, OpenAlex
-- 2011 | Correction for Nyein et al., Reply to Moss et al.: Military and medically relevant models of blast-induced traumatic brain injury vs. ellipsoidal heads and helmets | Proceedings of the National Academy of Sciences | https://doi.org/10.1073/pnas.1111680108 | OpenAlex
-- 2011 | Injury-specific correlates of combat-related traumatic brain injury in Operation Iraqi Freedom. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0b013e3181e94404 | Europe PMC
-- 2011 | Penetrating Blast Injury to the Knee of a United States Soldier Treated with Allograft Mosaicplasty. | Cartilage | https://doi.org/10.1177/1947603510392024 | Europe PMC, OpenAlex
-- 2011 | Tympanic membrane rupture in the survivors of the July 7, 2005, London bombings. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599811411143 | Europe PMC, OpenAlex
-- 2011 | Evidence of central and peripheral vestibular pathology in blast-related traumatic brain injury. | Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology | https://doi.org/10.1097/mao.0b013e318210b8fa | Europe PMC
-- 2011 | Heterotopic ossification in complex orthopaedic combat wounds: quantification and characterization of osteogenic precursor cell activity in traumatized muscle. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.j.01417 | Europe PMC
-- 2011 | Treatment outcomes of chronic post-traumatic headaches after mild head trauma in US soldiers: an observational study. | Headache | https://doi.org/10.1111/j.1526-4610.2011.01909.x | Europe PMC
-- 2011 | Accidental head explosion: an unusual blast wave injury as a result of self-made fireworks. | Forensic science international | https://doi.org/10.1016/j.forsciint.2011.04.013 | Europe PMC
-- 2011 | Combat versus civilian open tibia fractures: the effect of blast mechanism on limb salvage. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3182095b52 | Europe PMC
-- 2011 | Noise-induced hearing injury and comorbidities among postdeployment U.S. Army soldiers: April 2003-June 2009. | American journal of audiology | https://doi.org/10.1044/1059-0889(2011/10-0033) | Europe PMC, OpenAlex
-- 2011 | Retrospective review of lumbosacral dissociations in blast injuries. | Spine | https://doi.org/10.1097/brs.0b013e3182077fd7 | Europe PMC
-- 2011 | [Experimental study on acute respiratory distress syndrome and analysis of relevant factors in rabbits subjected to thoracic blast trauma]. | Zhongguo wei zhong bing ji jiu yi xue = Chinese critical care medicine = Zhongguo weizhongbing jijiuyixue | https://doi.org/10.3760/cma.j.issn.1003-0603.2011.04.018 | Europe PMC
-- 2011 | Neuropsychological evaluation of blast-related concussion: illustrating the challenges and complexities through OEF/OIF case studies. | Brain injury | https://doi.org/10.3109/02699052.2011.558040 | Europe PMC
-- 2011 | Blast injury. | Military medicine | https://doi.org/10.7205/milmed-d-10-00147 | Europe PMC, OpenAlex
-- 2011 | Evaluation of traumatic brain injury: brain potentials in diagnosis, function, and prognosis. | International journal of psychophysiology : official journal of the International Organization of Psychophysiology | https://doi.org/10.1016/j.ijpsycho.2011.02.013 | Europe PMC, OpenAlex
-- 2011 | Abdominal trauma in primary blast injury. | The British journal of surgery | https://doi.org/10.1002/bjs.7268 | Europe PMC, OpenAlex
-- 2011 | Repeated concussion among U.S. military personnel during Operation Iraqi Freedom. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.01.0013 | Europe PMC
-- 2011 | Blast injuries to the lung: epidemiology and management. | Philosophical transactions of the Royal Society of London. Series B, Biological sciences | https://doi.org/10.1098/rstb.2010.0252 | Europe PMC
-- 2011 | The injured eye. | Philosophical transactions of the Royal Society of London. Series B, Biological sciences | https://doi.org/10.1098/rstb.2010.0234 | Europe PMC
-- 2011 | Primary Blast-induced Traumatic Brain Injury : Current Understandings and Translational Research(Traumatic Head Injury Update) | Japanese Journal of Neurosurgery | https://doi.org/10.7887/jcns.20.896 | OpenAlex
-- 2011 | Analysis of Blast Induced Intracranial Pressure Dynamics in Cerebrospinal Fluid Leading to Traumatic Brain Injury | International Journal of Emerging Multidisciplinary Fluid Sciences | https://doi.org/10.1260/1756-8315.3.2-3.135 | OpenAlex
-- 2011 | Vestibular function following blast injury | The Scholarship East Carolina University's Institutional Repository (East Carolina University) | OpenAlex
-- 2011 | Model for pulmonary response resulting from high deformation rate loading | Proceedings of the International Research Council on the Biomechanics of Injury conference | OpenAlex
-- 2011 | The effects of loss versus alteration of consciousness on inhibition-related brain activity among individuals with a history of blast-related concussion. | Psychiatry research | https://doi.org/10.1016/j.pscychresns.2010.09.013 | Europe PMC
-- 2010 | Note: A table-top blast driven shock tube. | The Review of scientific instruments | https://doi.org/10.1063/1.3518970 | Europe PMC, OpenAlex
-- 2010 | Traumatic brain injury in operation enduring freedom/operation iraqi freedom: a primer. | The Nursing clinics of North America | https://doi.org/10.1016/j.cnur.2010.06.003 | Europe PMC
-- 2011 | Blast-related fracture patterns: a forensic biomechanical approach. | Journal of the Royal Society, Interface | https://doi.org/10.1098/rsif.2010.0476 | Europe PMC, OpenAlex
-- 2010 | Compartment syndrome of the foot--implications for military surgeons. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-156-04-07 | Europe PMC
-- 2010 | Complex regional pain syndrome type II associated with lumbosacral plexopathy: a case report. | Pain medicine (Malden, Mass.) | https://doi.org/10.1111/j.1526-4637.2010.00996.x | Europe PMC
-- 2011 | Visual dysfunction following blast-related traumatic brain injury from the battlefield. | Brain injury | https://doi.org/10.3109/02699052.2010.536195 | Europe PMC, OpenAlex
-- 2011 | Comparison of concussive symptoms, cognitive performance, and psychological symptoms between acute blast-versus nonblast-induced mild traumatic brain injury. | Journal of the International Neuropsychological Society : JINS | https://doi.org/10.1017/s1355617710001207 | Europe PMC, OpenAlex
-- 2011 | Mandibular fractures in British military personnel secondary to blast trauma sustained in Iraq and Afghanistan. | The British journal of oral & maxillofacial surgery | https://doi.org/10.1016/j.bjoms.2010.10.006 | Europe PMC, OpenAlex
-- 2010 | The pattern of thoracic trauma after suicide terrorist bombing attacks. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181f35c71 | Europe PMC
-- 2010 | Helmet-mounted blast dosimeter for the military: Electronics and signal processing challenges | International Symposium on Applied Sciences in Biomedical and Communication Technologies | https://doi.org/10.1109/isabel.2010.5702790 | OpenAlex
-- 2011 | Ear injuries sustained by British service personnel subjected to blast trauma. | The Journal of laryngology and otology | https://doi.org/10.1017/s0022215110002215 | Europe PMC
-- 2011 | Oral and maxillofacial surgical contribution to 21 months of operating theatre activity in Kandahar Field Hospital: 1 February 2007-31 October 2008. | The British journal of oral & maxillofacial surgery | https://doi.org/10.1016/j.bjoms.2010.08.002 | Europe PMC
-- 2010 | Military traumatic brain injury: an examination of important differences. | Annals of the New York Academy of Sciences | https://doi.org/10.1111/j.1749-6632.2010.05696.x | Europe PMC, OpenAlex
-- 2010 | Blast Injuries. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(10)80005-x | Europe PMC, OpenAlex
-- 2011 | Evidence of disrupted functional connectivity in the brain after combat-related blast injury. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2010.09.007 | Europe PMC
-- 2011 | Doctor on board? What is the optimal skill-mix in military pre-hospital care? | Emergency medicine journal : EMJ | https://doi.org/10.1136/emj.2010.097642 | Europe PMC
-- 2010 | Blast injuries--and the pivotal role of trauma surgeons. | Acta chirurgica Belgica | https://doi.org/10.1080/00015458.2010.11680667 | Europe PMC, OpenAlex
-- 2010 | [The disguised face of blast injuries: shock waves]. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | Europe PMC
-- 2010 | Anaesthetic and critical care management of thoracic injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-156-03-03 | Europe PMC
-- 2010 | Minimally invasive shortening humeral osteotomy to salvage a through-elbow amputation. | Military medicine | https://doi.org/10.7205/milmed-d-10-00053 | Europe PMC
-- 2010 | Postconcussive symptoms after blast and nonblast-related mild traumatic brain injuries in Afghanistan and Iraq war veterans. | Journal of the International Neuropsychological Society : JINS | https://doi.org/10.1017/s1355617710000743 | Europe PMC
-- 2010 | Drosophila melanogaster larvae as a model for blast lung injury. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181c42649 | Europe PMC, OpenAlex
-- 2010 | Care of the returning veteran. | American family physician | Europe PMC
-- 2010 | The use of silver-impregnated dressings in blast injuries. | British journal of nursing (Mark Allen Publishing) | https://doi.org/10.12968/bjon.2010.19.13.48860 | Europe PMC
-- 2010 | Mechanisms of Head Injury During High-Rate Blast and Blunt Impact Events | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2010-19610 | OpenAlex
-- 2011 | Blast-induced electromagnetic fields in the brain from bone piezoelectricity. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2010.05.042 | Europe PMC
-- 2010 | Incidence of primary blast injury in US military overseas contingency operations: a retrospective study. | Annals of surgery | https://doi.org/10.1097/sla.0b013e3181e01270 | Europe PMC, OpenAlex
-- 2010 | Otologic considerations of blast injury. | Disaster medicine and public health preparedness | https://doi.org/10.1001/dmphp.d-08-00057r2 | Europe PMC, OpenAlex
-- 2010 | Use of tourniquets in combat and civilian trauma situations. | Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association | https://doi.org/10.7748/en2010.06.18.3.32.c7828 | Europe PMC
-- 2010 | Blast eye injuries: a review for first responders. | Disaster medicine and public health preparedness | https://doi.org/10.1001/dmp.v4n2.hra10003 | Europe PMC
-- 2010 | Avoiding cavity surgery in penetrating torso trauma: the role of the computed tomography scan. | Annals of the Royal College of Surgeons of England | https://doi.org/10.1308/003588410x12699663903511 | Europe PMC
-- 2010 | Facial skin-mucosal biodynamic blast injuries and management. | Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons | https://doi.org/10.1016/j.joms.2010.03.003 | Europe PMC
-- 2011 | Experimental modeling of explosive blast-related traumatic brain injuries. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2010.05.030 | Europe PMC, OpenAlex
-- 2011 | Suicide by head explosion: unusual blast wave injuries to the cardiovascular system. | International journal of legal medicine | https://doi.org/10.1007/s00414-010-0452-6 | Europe PMC
-- 2010 | The role of speech-language pathology and audiology in the optimal management of the service member returning from Iraq or Afghanistan with a blast-related head injury: position of the Communication Sciences and Disorders Clinical Trials Research Group. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0b013e3181dc82c1 | Europe PMC, OpenAlex
-- 2010 | Cranioplasty complications following wartime decompressive craniectomy. | Neurosurgical focus | https://doi.org/10.3171/2010.2.focus1026 | Europe PMC
-- 2010 | Delayed detection of carotid-cavernous fistulas associated with wartime blast-induced craniofacial trauma. | Neurosurgical focus | https://doi.org/10.3171/2010.2.focus09257 | Europe PMC
-- 2010 | Can surgery improve neurological function in penetrating spinal injury? A review of the military and civilian literature and treatment recommendations for military neurosurgeons. | Neurosurgical focus | https://doi.org/10.3171/2010.2.focus1036 | Europe PMC
-- 2010 | Behavioral activation for treatment of PTSD and depression in an Iraqi combat veteran with multiple physical injuries. | Behavioural and cognitive psychotherapy | https://doi.org/10.1017/s1352465810000081 | Europe PMC
-- 2010 | Wartime thoracic injury: perspectives in modern warfare. | The Annals of thoracic surgery | https://doi.org/10.1016/j.athoracsur.2010.01.014 | Europe PMC
-- 2010 | Civilian spinal cord injuries due to terror explosions. | Spinal cord | https://doi.org/10.1038/sc.2010.22 | Europe PMC
-- 2010 | Medical imaging of explosion injuries. | Radiologic technology | Europe PMC
-- 2010 | Neuropsychological test performance in soldiers with blast-related mild TBI. | Neuropsychology | https://doi.org/10.1037/a0017966 | Europe PMC, OpenAlex
-- 2010 | Strategies for managing massive defects of the foot in high-energy combat injuries of the lower extremity. | Foot and ankle clinics | https://doi.org/10.1016/j.fcl.2009.10.003 | Europe PMC
-- 2010 | Recent advances in lower extremity amputations and prosthetics for the combat injured patient. | Foot and ankle clinics | https://doi.org/10.1016/j.fcl.2009.10.001 | Europe PMC
-- 2010 | Blast-induced traumatic brain injury research at Lawrence Livermore National Laboratory. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.3383970 | OpenAlex
-- 2010 | Blast induced electromagnetic pulses in the brain from bone piezolectricity. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.3383966 | OpenAlex
-- 2010 | Basics of blast physics. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.3383963 | OpenAlex
-- 2010 | A signature wound of war: mild traumatic brain injury. | Journal of psychosocial nursing and mental health services | https://doi.org/10.3928/02793695-20100108-02 | Europe PMC
-- 2010 | Comparison of vacuum-assisted closure to the antibiotic bead pouch for the treatment of blast injury of the extremity. | Orthopedics | https://doi.org/10.3928/01477447-20100104-06 | Europe PMC
-- 2010 | Morphological changes of the neural cells after blast injury of spinal cord and neuroprotective effects of sodium beta-aescinate in rabbits. | Injury | https://doi.org/10.1016/j.injury.2009.12.003 | Europe PMC
-- 2010 | Posttraumatic stress symptoms in OIF/OEF service members with blast-related and non-blast-related mild TBI. | NeuroRehabilitation | https://doi.org/10.3233/nre-2010-0558 | Europe PMC
-- 2010 | Symptoms in military service members after blast mTBI with and without associated injuries. | NeuroRehabilitation | https://doi.org/10.3233/nre-2010-0555 | Europe PMC
-- 2010 | Military traumatic brain injury and blast. | NeuroRehabilitation | https://doi.org/10.3233/nre-2010-0553 | Europe PMC
-- 2010 | Maxillofacial air-containing cavities, blast implosion injuries, and management. | Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons | https://doi.org/10.1016/j.joms.2009.07.077 | Europe PMC, OpenAlex
-- 2010 | Bullet and Blast ENT Injuries in Counter-Insurgency Area. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(10)80088-7 | Europe PMC
-- 2010 | Use of negative pressure wound therapy during aeromedical evacuation of patients with combat-related blast injuries. | Journal of surgical orthopaedic advances | Europe PMC
-- 2010 | Matching prosthetics order records in VA National Prosthetics Patient Database to healthcare utilization databases. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2009.07.0098 | Europe PMC
-- 2010 | Combat foot and ankle trauma. | Journal of surgical orthopaedic advances | Europe PMC
-- 2010 | Development of a helmet liner for protection against blast induced trauma | DSpace@MIT (Massachusetts Institute of Technology) | OpenAlex
-- 2010 | Blast-Induced Neurotrauma: Characterizing the Blast Wave Impact and Tissue Deformation | ASME Joint US-European Fluids Engineering Summer Meeting (FEDSM) | https://doi.org/10.1115/fedsm-icnmm2010-30747 | OpenAlex
-- 2010 | Blast injuries of large tyres: case series. | International journal of surgery (London, England) | https://doi.org/10.1016/j.ijsu.2009.12.002 | Europe PMC
-- 2009 | Application of a new resource-constrained triage method to military-age victims. | Military medicine | https://doi.org/10.7205/milmed-d-04-1608 | Europe PMC
-- 2009 | Acute lung injury in patients with severe brain injury: a double hit model. | Neurocritical care | https://doi.org/10.1007/s12028-009-9242-8 | Europe PMC, OpenAlex
-- 2009 | Inflammatory biomarkers in combat wound healing. | Annals of surgery | https://doi.org/10.1097/sla.0b013e3181b248d9 | Europe PMC
-- 2009 | Patterns of hearing loss in tympanic membrane perforation resulting from physical blow to the ear: a prospective controlled cohort study. | Clinical otolaryngology : official journal of ENT-UK ; official journal of Netherlands Society for Oto-Rhino-Laryngology & Cervico-Facial Surgery | https://doi.org/10.1111/j.1749-4486.2009.02035.x | Europe PMC
-- 2009 | Blast mines: physics, injury mechanisms and vehicle protection. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-155-04-06 | Europe PMC, OpenAlex
-- 2009 | Blast-induced neurotrauma: surrogate use, loading mechanisms, and cellular responses. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181bb8e84 | Europe PMC, OpenAlex
-- 2010 | In-flight thoracic ultrasound detection of pneumothorax in combat. | The Journal of emergency medicine | https://doi.org/10.1016/j.jemermed.2009.08.026 | Europe PMC
-- 2010 | Simultaneous pedicled flaps for coverage of complex blast injuries to the forearm and hand (with supplemental external fixation to the iliac crest for immobilization). | The Journal of hand surgery, European volume | https://doi.org/10.1177/1753193409347428 | Europe PMC
-- 2009 | Non-explosive blast injury of the tympanic membrane in Umuahia, Nigeria. | Nigerian journal of medicine : journal of the National Association of Resident Doctors of Nigeria | https://doi.org/10.4314/njm.v18i4.51227 | Europe PMC
-- 2009 | Infectious complications of damage control orthopedics in war trauma. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181af6aa6 | Europe PMC
-- 2009 | Skull flexure from blast waves: a mechanism for brain injury with implications for helmet design. | Physical review letters | https://doi.org/10.1103/physrevlett.103.108702 | Europe PMC, OpenAlex
-- 2009 | Prurigo nodularis-like skin eruptions after bomb-blast injury | Clinical and Experimental Dermatology | https://doi.org/10.1111/j.1365-2230.2009.03531.x | OpenAlex
-- 2010 | Traumatic brain injury and aeromedical evacuation: when is the brain fit to fly? | The Journal of surgical research | https://doi.org/10.1016/j.jss.2009.07.040 | Europe PMC, OpenAlex
-- 2009 | Echelon I interventions and triage are effective and concordant with echelon II care in combat operations. | Military medicine | https://doi.org/10.7205/milmed-d-04-1508 | Europe PMC
-- 2009 | Blast injuries. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(09)60257-9 | Europe PMC, OpenAlex
-- 2009 | Study of Disabled Treated at Artifical Limb Centre. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(09)80010-5 | Europe PMC
-- 2009 | Terrorist suicide bombings: lessons learned in Metropolitan Haifa from September 2000 to January 2006. | American journal of disaster medicine | Europe PMC
-- 2009 | Outcome of ear blast injury | International Bulletin of Otorhinolaryngology | https://doi.org/10.14748/orl.v5i2.7080 | OpenAlex
-- 2009 | Low pressure hyperbaric oxygen therapy and SPECT brain imaging in the treatment of blast-induced chronic traumatic brain injury (post-concussion syndrome) and post traumatic stress disorder: a case report. | Cases journal | https://doi.org/10.4076/1757-1626-2-6538 | Europe PMC
-- 2009 | Low pressure hyperbaric oxygen therapy and SPECT brain imaging in the treatment of blast-induced chronic traumatic brain injury (post-concussion syndrome) and post traumatic stress disorder: a case report | Cases Journal | https://doi.org/10.1186/1757-1626-0002-0000006538 | OpenAlex
-- 2009 | In-vitro approaches for studying blast-induced traumatic brain injury. | Journal of neurotrauma | https://doi.org/10.1089/neu.2008.0645 | Europe PMC, OpenAlex
-- 2009 | Improvised explosive devices and traumatic brain injury: the military experience in Iraq and Afghanistan. | Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists | https://doi.org/10.1080/10398560902878679 | Europe PMC
-- 2009 | Antibiotic-impregnated calcium sulfate use in combat-related open fractures. | Orthopedics | https://doi.org/10.3928/01477447-20090501-03 | Europe PMC
-- 2009 | MS03 BRAIN INJURIES | ANZ Journal of Surgery | https://doi.org/10.1111/j.1445-2197.2009.04923_3.x | OpenAlex
-- 2009 | Posttraumatic stress disorder in combat casualties with burns sustaining primary blast and concussive injuries. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31819ce2d6 | Europe PMC, OpenAlex
-- 2009 | Assessment and treatment of pain associated with combat-related polytrauma. | Pain medicine (Malden, Mass.) | https://doi.org/10.1111/j.1526-4637.2009.00589.x | Europe PMC
-- 2009 | Military traumatic brain and spinal column injury: a 5-year study of the impact blast and other military grade weaponry on the central nervous system. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31819d88c8 | Europe PMC, OpenAlex
-- 2009 | An analysis of in-hospital deaths at a modern combat support hospital. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31819d86ad | Europe PMC
-- 2009 | Skull flexure from blast waves: A mechanism for brain injury with implications for helmet design. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.4784141 | OpenAlex
-- 2009 | Pulmonary hypertension in patient with elevated homocystein level and blast injuries. | Collegium antropologicum | Europe PMC
-- 2009 | An fMRI Study of TBI Associated with Blast Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada501624 | OpenAlex
-- 2009 | Case report of a soldier with primary blast brain injury. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2009.01.060 | Europe PMC, OpenAlex
-- 2009 | Injuries of the thoracolumbar spine from tertiary blast injury in Thai military personnel during conflict in southern Thailand. | Journal of the Medical Association of Thailand = Chotmaihet thangphaet | Europe PMC
-- 2009 | Characteristics and distribution of blast and firearm injuries in Thai military personnel during conflict in southern Thailand. | Journal of the Medical Association of Thailand = Chotmaihet thangphaet | Europe PMC
-- 2009 | Tyre-blast injuries. | Journal of forensic and legal medicine | https://doi.org/10.1016/j.jflm.2008.12.027 | Europe PMC
-- 2009 | Pathology of blast-related brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2008.08.0100 | Europe PMC, OpenAlex
-- 2009 | Blunt and blast head trauma: different entities. | The international tinnitus journal | Europe PMC
-- 2009 | Auditory and visual impairments in patients with blast-related traumatic brain injury: Effect of dual sensory impairment on Functional Independence Measure. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2008.09.0129 | Europe PMC
-- 2009 | Cognitive sequelae of blast-related versus other mechanisms of brain trauma. | Journal of the International Neuropsychological Society : JINS | https://doi.org/10.1017/s1355617708090036 | Europe PMC
-- 2009 | Infectious complications in OIF/OEF veterans with traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2008.09.0113 | Europe PMC
-- 2009 | Bomb blast mass casualty incidents: initial triage and management of injuries. | Singapore medical journal | Europe PMC
-- 2009 | Improving sleep: initial headache treatment in OIF/OEF veterans with blast-induced mild traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2009.05.0062 | Europe PMC, OpenAlex
-- 2009 | Shear wave propagation in anisotropic soft tissues and gels. | Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference | https://doi.org/10.1109/iembs.2009.5333418 | Europe PMC
-- 2009 | Central nervous system and musculoskeletal medication profile of a veteran cohort with blast-related injuries. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2008.09.0017 | Europe PMC
-- 2009 | Incorporating the prosthetic: traumatic, limb-loss, rehabilitation and refigured military bodies. | Disability and rehabilitation | https://doi.org/10.3109/09638280902943223 | Europe PMC
-- 2009 | Issues of PTSD and Blast-induced Traumatic Brain Injury in Armed Conflicts and Terrorists Attacks | Psychologica | https://doi.org/10.14195/1647-8606_50_12 | OpenAlex
-- 2009 | Helping Our Heroes: Investigating Blast Induced Neurotrauma in U.S. Troops | Human Biology | OpenAlex
-- 2009 | Explosive blast loading experiments for TBI scenarios: Characterization and mitigation | Purdue e-Pubs (Purdue University System) | OpenAlex
-- 2009 | BLAST LOADING EXPERIMENTS OF SURROGATE MODELS FOR TBI SCENARIOS | AIP conference proceedings | https://doi.org/10.1063/1.3295069 | OpenAlex
-- 2009 | Severe tyre blast injuries during servicing. | Injury | https://doi.org/10.1016/j.injury.2008.08.042 | Europe PMC
-- 2008 | Blast injury: lessons learned from an autopsy. | Hong Kong medical journal = Xianggang yi xue za zhi | Europe PMC
-- 2008 | Battlefield brain: unexplained symptoms and blast-related mild traumatic brain injury. | Canadian family physician Medecin de famille canadien | Europe PMC, OpenAlex
-- 2008 | Combat ocular trauma and systemic injury. | Current opinion in ophthalmology | https://doi.org/10.1097/icu.0b013e3283140e98 | Europe PMC, OpenAlex
-- 2008 | Extremity war injuries: challenges in definitive reconstruction. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200811000-00003 | Europe PMC
-- 2008 | Nursing leadership collaboration for rehabilitation of polytrauma patients. | Rehabilitation nursing : the official journal of the Association of Rehabilitation Nurses | https://doi.org/10.1002/j.2048-7940.2008.tb00235.x | Europe PMC
-- 2008 | Injuries from roadside improvised explosive devices. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181848cf6 | Europe PMC, OpenAlex
-- 2009 | An autopsy case related to a terrorist attack using a ball-bearing bomb. | Legal medicine (Tokyo, Japan) | https://doi.org/10.1016/j.legalmed.2008.07.007 | Europe PMC
-- 2008 | Pulmonary injury risk assessment for short-duration blasts. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181454ab4 | Europe PMC, OpenAlex
-- 2008 | A telerehabilitation model for victims of polytrauma. | Rehabilitation nursing : the official journal of the Association of Rehabilitation Nurses | https://doi.org/10.1002/j.2048-7940.2008.tb00230.x | Europe PMC
-- 2008 | Prevalence of chronic pain after traumatic brain injury: a systematic review. | JAMA | https://doi.org/10.1001/jama.300.6.711 | Europe PMC
-- 2008 | In the line of fire: traumatic brain injury among Iraq War veterans. | AAOHN journal : official journal of the American Association of Occupational Health Nurses | https://doi.org/10.3928/08910162-20080801-03 | Europe PMC
-- 2008 | Moderate and severe traumatic brain injury in adults. | The Lancet. Neurology | https://doi.org/10.1016/s1474-4422(08)70164-9 | Europe PMC
-- 2009 | Firework injuries: a ten-year study. | Journal of plastic, reconstructive & aesthetic surgery : JPRAS | https://doi.org/10.1016/j.bjps.2007.12.080 | Europe PMC, OpenAlex
-- 2008 | Primary blast injury: update on diagnosis and treatment. | Critical care medicine | https://doi.org/10.1097/ccm.0b013e31817e2a8c | Europe PMC, OpenAlex
-- 2008 | Traumatic brain injuries sustained in the Afghanistan and Iraq wars. | Journal of trauma nursing : the official journal of the Society of Trauma Nurses | https://doi.org/10.1097/01.jtn.0000337149.29549.28 | Europe PMC
-- 2008 | Benchmark data on the utilization and acquisition costs of central nervous system and muscular skeletal drugs among veterans with combat-related injuries. | Military medicine | https://doi.org/10.7205/milmed.173.7.626 | Europe PMC
-- 2008 | Injury patterns from major urban terrorist bombings in trains: the Madrid experience. | World journal of surgery | https://doi.org/10.1007/s00268-008-9557-1 | Europe PMC
-- 2008 | The Approach to Suicide Bombing Attacks: Changing Concepts. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-008-8901-3 | Europe PMC
-- 2008 | Blast-induced Traumatic Brain Injury: A Review of Current Neurosurgical Experience in Operation Iraqi Freedom 837 | Neurosurgery | https://doi.org/10.1227/01.neu.0000333492.48818.1b | OpenAlex
-- 2008 | Mild Traumatic Brain Injury in U.S. Soldiers Returning from Iraq | New England Journal of Medicine | https://doi.org/10.1056/nejmc086083 | OpenAlex
-- 2008 | Traumatic brain injuries sustained in the Afghanistan and Iraq wars. | The American journal of nursing | https://doi.org/10.1097/01.naj.0000315260.92070.3f | Europe PMC
-- 2008 | Mechanism and emergency management of blast eye/orbital injuries | Expert Review of Ophthalmology | https://doi.org/10.1586/17469899.3.2.229 | OpenAlex
-- 2008 | Blast injury in a civilian trauma setting is associated with a delay in diagnosis of traumatic brain injury. | The American surgeon | https://doi.org/10.1177/000313480807400319 | Europe PMC
-- 2008 | The effect of vein repair on the risk of venous thromboembolic events: a review of more than 100 traumatic military venous injuries. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2007.10.056 | Europe PMC
-- 2008 | Long-term functional outcome of penetrating sciatic nerve injury. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000245904.54302.a2 | Europe PMC
-- 2008 | Characteristics and rehabilitation outcomes among patients with blast and other injuries sustained during the Global War on Terror. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2007.05.025 | Europe PMC, OpenAlex
-- 2008 | Otologic and audiologic lesions due to blast injury. | Journal of basic and clinical physiology and pharmacology | https://doi.org/10.1515/jbcpp.2008.19.3-4.185 | Europe PMC
-- 2008 | Provider perspectives on rehabilitation of patients with polytrauma. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2007.10.017 | Europe PMC
-- 2008 | The significance of penetrating gluteal injuries: an analysis of the Operation Iraqi Freedom experience. | Journal of surgical education | https://doi.org/10.1016/j.jsurg.2007.08.004 | Europe PMC, OpenAlex
-- 2008 | The role of C5a in the innate immune response after experimental blunt chest trauma. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0b013e3180556a0b | Europe PMC
-- 2008 | Measurement Techniques Using Both Shock Tube and Explosive Tests to Assess Material Performance in Reducing Primary Blast Lung Injury | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2008-69130 | OpenAlex
-- 2007 | Blast injury of the ears: the experience from Yala Hospital, Southern Thailand. | Journal of the Medical Association of Thailand = Chotmaihet thangphaet | Europe PMC
-- 2007 | Traumatic pseudoaneurysms of the head and neck: early endovascular intervention. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2007.08.021 | Europe PMC
-- 2007 | Frequency and causes of bilateral occular trauma. | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | Europe PMC
-- 2007 | [Terrorism--a new dimension in trauma care]. | Der Chirurg; Zeitschrift fur alle Gebiete der operativen Medizen | https://doi.org/10.1007/s00104-007-1409-2 | Europe PMC
-- 2007 | Characteristics of and strategies for patients with severe burn-blast combined injury. | Chinese medical journal | https://doi.org/10.1097/00029330-200710020-00010 | Europe PMC
-- 2007 | What Is the Effectiveness of Lung Assist Devices in Blast Lung Injury: A Literature Review | UniSC Research Bank (University of the Sunshine Coast) | OpenAlex
-- 2009 | Traumatic brain injury biomarker diagnostic | venue not given | Europe PMC
-- 2007 | The Approach to Suicide Bombing Attacks: Changing Concepts. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-007-6171-0 | Europe PMC
-- 2007 | Characterizing self-reported dizziness and otovestibular impairment among blast-injured traumatic amputees: a pilot study. | Military medicine | https://doi.org/10.7205/milmed.172.7.731 | Europe PMC, OpenAlex
-- 2007 | Bioartificial dermal substitute: a preliminary report on its use for the management of complex combat-related soft tissue wounds. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0b013e318070c028 | Europe PMC
-- 2007 | [Acute unilateral total deafness and vestibular findings after gunshot noise]. | Laryngo- rhino- otologie | https://doi.org/10.1055/s-2007-966576 | Europe PMC
-- 2007 | Retinal sequelae of primary ocular blast injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-153-02-11 | Europe PMC, OpenAlex
-- 2007 | Nonconventional uses of the rocket-propelled grenade and its consequences. | Military medicine | https://doi.org/10.7205/milmed.172.6.622 | Europe PMC
-- 2007 | Acute blindness in a dog caused by an explosive blast. | Veterinary ophthalmology | https://doi.org/10.1111/j.1463-5224.2007.00533.x | Europe PMC, OpenAlex
-- 2007 | Civilian hospital response to a mass casualty event: the role of the intensive care unit. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000210483.04535.e0 | Europe PMC
-- 2007 | Mechanisms of injury by explosive devices. | Anesthesiology clinics | https://doi.org/10.1016/j.anclin.2006.11.002 | Europe PMC, OpenAlex
-- 2007 | Heterotopic ossification following traumatic and combat-related amputations. Prevalence, risk factors, and preliminary results of excision. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.f.00412 | Europe PMC
-- 2007 | Creating order from chaos: part I: triage, initial care, and tactical considerations in mass casualty and disaster response. | Military medicine | https://doi.org/10.7205/milmed.172.3.232 | Europe PMC
-- 2007 | Auditory dysfunction in traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2007.09.0140 | Europe PMC
-- 2007 | Gait rehabilitation with body weight-supported treadmill training for a blast injury survivor with traumatic brain injury. | Brain injury | https://doi.org/10.1080/02699050601149104 | Europe PMC
-- 2007 | The quinary pattern of blast injury | American Journal of Disaster Medicine | https://doi.org/10.5055/ajdm.2007.0005 | OpenAlex
-- 2007 | Mechanism of primary and secondary injury in lung injury of chest explosive wounds | Journal of Traumatic Surgery | OpenAlex
-- 2007 | Team approach to diagnosis and management of traumatic brain injury and its comorbidities. | PubMed | OpenAlex
-- 2006 | Wartime traumatic cerebral vasospasm: recent review of combat casualties. | Neurosurgery | https://doi.org/10.1227/01.neu.0000249190.46033.94 | Europe PMC
-- 2006 | Outcome of tissue sparing surgical intervention in mine blast limb injuries. | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | Europe PMC, OpenAlex
-- 2006 | Blast injuries from Madrid terrorist bombing attacks on March 11, 2004. | Emergency radiology | https://doi.org/10.1007/s10140-006-0534-4 | Europe PMC
-- 2006 | [Blast injuries of the hands. Patterns of trauma and plastic surgical treatment]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-006-1139-9 | Europe PMC
-- 2006 | A neurosurgeon in Iraq: a personal perspective. | Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia | https://doi.org/10.1016/j.jocn.2005.11.013 | Europe PMC
-- 2006 | Lung injury and recovery after exposure to blast overpressure. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000233742.75450.47 | Europe PMC, OpenAlex
-- 2006 | The neurological consequences of explosives. | Journal of the neurological sciences | https://doi.org/10.1016/j.jns.2006.06.005 | Europe PMC
-- 2006 | Military TBI during the Iraq and Afghanistan wars. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/00001199-200609000-00004 | Europe PMC, OpenAlex
-- 2006 | Blast injuries: from triage to critical care. | Critical care nursing clinics of North America | https://doi.org/10.1016/j.ccell.2006.05.005 | Europe PMC
-- 2006 | [Blast injury to the spleen and pancreas after a non-penetrating gunshot wound--result after 12 years]. | Acta medica Croatica : casopis Hravatske akademije medicinskih znanosti | Europe PMC
-- 2006 | Terrorism and blast explosions: lessons for the Australian surgical community. | ANZ journal of surgery | https://doi.org/10.1111/j.1445-2197.2006.03795.x | Europe PMC
-- 2006 | Delayed evaluation of combat-related penetrating neck trauma. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2006.02.058 | Europe PMC
-- 2006 | Mechanism-of-injury approach to evaluating patients with blast-related polytrauma. | The Journal of the American Osteopathic Association | Europe PMC, OpenAlex
-- 2006 | Blast lung injury. | Prehospital emergency care | https://doi.org/10.1080/10903120500540912 | Europe PMC, OpenAlex
-- 2006 | Is Staged External Fixation a Valuable Strategy for War Injuries to the Limbs? | Clinical Orthopaedics and Related Research | https://doi.org/10.1097/01.blo.0000214411.60722.f8 | OpenAlex
-- 2006 | Foot and ankle reconstruction after blast injuries. | Foot and ankle clinics | https://doi.org/10.1016/j.fcl.2005.10.002 | Europe PMC
-- 2006 | Predictors of mortality in close proximity blast injuries during Operation Iraqi Freedom. | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2005.11.011 | Europe PMC, OpenAlex
-- 2006 | Treatment of acute infection. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00024 | Europe PMC
-- 2006 | Blast and penetrating fragment injuries to the extremities. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00031 | Europe PMC
-- 2006 | Combat orthopaedics: a view from the trenches. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00004 | Europe PMC
-- 2006 | The United States Armed Forces Amputee Patient Care Program. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00040 | Europe PMC
-- 2006 | The Effectiveness of Different Personal Protective Ensembles in Preventing Blast Injury to the Thorax | Defense Technical Information Center (DTIC) | OpenAlex
-- 2006 | The quinary pattern of blast injury | Journal of Emergency Management | https://doi.org/10.5055/jem.2006.0009 | OpenAlex
-- 2005 | Is the Australian hospital system adequately prepared for terrorism? | The Medical journal of Australia | https://doi.org/10.5694/j.1326-5377.2005.tb00036.x | Europe PMC
-- 2006 | Modeling of weak blast wave propagation in the lung. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2005.05.033 | Europe PMC
-- 2005 | [Clinical observation and treatment of extensive severe burn accompanied by blast injury of the lungs]. | Di 1 jun yi da xue xue bao = Academic journal of the first medical college of PLA | Europe PMC
-- 2005 | Tissue injury and healing. | Oral and maxillofacial surgery clinics of North America | https://doi.org/10.1016/j.coms.2005.05.005 | Europe PMC
-- 2005 | Letter 1: The role of primary repair for colonic injuries in wartime (Br J Surg 2004; 92: 643-647) | British journal of surgery | https://doi.org/10.1002/bjs.5130 | OpenAlex
-- 2005 | Utility of mechanism-of-injury-based assessment and treatment: Blast Injury Program case illustration. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2004.08.0095 | Europe PMC, OpenAlex
-- 2005 | Protecting military convoys in Iraq: an examination of battle injuries sustained by a mechanized battalion during Operation Iraqi Freedom II. | Military medicine | https://doi.org/10.7205/milmed.170.6.546 | Europe PMC
-- 2005 | Can external signs of trauma guide management?: Lessons learned from suicide bombing attacks in Israel. | Archives of surgery (Chicago, Ill. : 1960) | https://doi.org/10.1001/archsurg.140.4.390 | Europe PMC
-- 2005 | Blast Injuries | New England Journal of Medicine | https://doi.org/10.1056/nejmra042083 | Crossref, OpenAlex
-- 2005 | Blast trauma: the fourth weapon of mass destruction. | Scandinavian journal of surgery : SJS : official organ for the Finnish Surgical Society and the Scandinavian Surgical Society | https://doi.org/10.1177/145749690509400406 | Europe PMC, OpenAlex
-- 2005 | Conventional terrorism and critical care. | Critical care medicine | https://doi.org/10.1097/01.ccm.0000151068.33935.3e | Europe PMC
-- 2005 | Casualties treated at the closest hospital in the Madrid, March 11, terrorist bombings. | Critical care medicine | https://doi.org/10.1097/01.ccm.0000151072.17826.72 | Europe PMC
-- 2005 | Oxidative stress in blast-induced acute lung injury is independent of enzymatic nitric oxide production | Acta veterinaria | https://doi.org/10.2298/avb0506385k | OpenAlex
-- 2005 | On safety distance in regard to blast impact wave | 安全与环境学报 | OpenAlex
-- 2005 | 11 March 2004: The terrorist bomb explosions in Madrid, Spain--an analysis of the logistics, injuries sustained and clinical management of casualties treated at the closest hospital. | Critical care (London, England) | https://doi.org/10.1186/cc2995 | Europe PMC
-- 2004 | Pulmonary effects of combined blast injury and radiation poisoning. | Journal of the Royal Army Medical Corps | Europe PMC
-- 2006 | Hedge breaching device | venue not given | Europe PMC
-- 2004 | [Blast injury. Acute blindness caused by thoracoabdominal compression trauma]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-004-0755-5 | Europe PMC, Crossref
-- 2004 | A survey assessment of the level of preparedness for domestic terrorism and mass casualty incidents among Eastern Association for the Surgery of Trauma members. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000127771.06138.7d | Europe PMC
-- 2004 | Management of blast injuries and shock lung. | Current opinion in anaesthesiology | https://doi.org/10.1097/00001503-200404000-00011 | Europe PMC, Crossref
-- 2004 | Methemoglobinemia after a Blast Injury | Anesthesiology | https://doi.org/10.1097/00000542-200402000-00040 | Crossref, OpenAlex
-- 2004 | Hemodynamic responses in dogs exposed to blast-burn combined injuries followed by immersion in seawater | Jie fang jun yi xue za zhi | Europe PMC
-- 2004 | Musculoskeletal war wounds during Operation BRAVA in Sri Lanka. | Military medicine | https://doi.org/10.7205/milmed.169.1.61 | Europe PMC
-- 2004 | Blunt thoracic trauma: flail chest, pulmonary contusion, and blast injury. | Critical care clinics | https://doi.org/10.1016/s0749-0704(03)00098-8 | Europe PMC, Crossref
+- 2018 | A Six-month Retrospective Study of Resources Burden by Trauma Victims in the Surgical Intensive Care Unit of a University Hospital in Pakistan. | Cureus | https://doi.org/10.7759/cureus.3236 | Europe PMC
+- 2018 | Performance of police personal protective equipment challenged with a military grenade | The Police Journal Theory Practice and Principles | https://doi.org/10.1177/0032258x18785859 | OpenAlex
+- 2018 | Microbial Diversity in a Military Impacted Lagoon (Vieques, Puerto Rico) as Revealed by Metagenomics | bioRxiv | https://doi.org/10.1101/389379 | Europe PMC | preprint
+- 2018 | Mandibular war injuries caused by bullets and shell fragments: a comparative study. | Oral and maxillofacial surgery | https://doi.org/10.1007/s10006-018-0710-1 | Europe PMC, OpenAlex
+- 2019 | Effects of weapon types, interventions, and transport times on complications in combat injuries to musculoskeletal system. | Northern clinics of Istanbul | https://doi.org/10.14744/nci.2018.09225 | Europe PMC
+- 2018 | Tube Thoracostomy Management in the Combat Wounded. | The American surgeon | https://doi.org/10.1177/000313481808400852 | Europe PMC, OpenAlex
+- 2018 | A latent profile analysis of co-occurring youth posttraumatic stress and conduct problems following community trauma. | Journal of child and family studies | https://doi.org/10.1007/s10826-018-1205-2 | Europe PMC
+- 2018 | Population Density in Hiroshima and Nagasaki Before the Bombings in 1945: Its Measurement and Impact on Radiation Risk Estimates in the Life Span Study of Atomic Bomb Survivors. | American journal of epidemiology | https://doi.org/10.1093/aje/kwy066 | Europe PMC
+- 2018 | On the human consequences of terrorism | Public Choice | https://doi.org/10.1007/s11127-018-0590-9 | OpenAlex
+- 2018 | Mapping the Mental Health of Residents After the 2013 Boston Marathon Bombings. | Journal of traumatic stress | https://doi.org/10.1002/jts.22312 | Europe PMC
+- 2018 | Extraordinary bleeding control technique for massive bleeding in maxillofacial injury due to improvised explosive device | Praxis of Otorhinolaryngology | https://doi.org/10.5606/kbbu.2018.30502 | OpenAlex
+- 2020 | Military assistance to the civil authority: medical liaison with the Manchester clinicians after the Arena bombing. | BMJ military health | https://doi.org/10.1136/jramc-2018-000944 | Europe PMC
+- 2018 | Analysis of isolated transverse process fractures sustained during blast-related events. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001815 | Europe PMC, OpenAlex
+- 2018 | Genitourinary Injuries Among Female U.S. Service Members During Operation Iraqi Freedom and Operation Enduring Freedom: Findings from the Trauma Outcomes and Urogenital Health (TOUGH) Project. | Military medicine | https://doi.org/10.1093/milmed/usx079 | Europe PMC, OpenAlex
+- 2018 | Clinical Outcomes of Explosion Injuries to the Hand. | Annals of plastic surgery | https://doi.org/10.1097/sap.0000000000001447 | Europe PMC
+- 2018 | Predicting the Public Health Consequences of a Nuclear Terrorism Attack: Drawing on The Experiences of Hiroshima and Fukushima. | Health physics | https://doi.org/10.1097/hp.0000000000000870 | Europe PMC
+- 2018 | Autoradiographic analysis of internal plutonium radiation exposure in Nagasaki atomic bomb victims. | Heliyon | https://doi.org/10.1016/j.heliyon.2018.e00666 | Europe PMC
+- 2018 | 2017 Manchester Arena Bombing – otological injuries and the need for a standard operating procedure for patients with acute hearing loss post blast injury | venue not given | https://doi.org/10.26226/morressier.5adde3c3d462b80290b59693 | OpenAlex
+- 2018 | Second Place: Dismounted complex blast injuries: patterns of remaining limb injuries in patients with single-limb lower extremity amputations | Current Orthopaedic Practice | https://doi.org/10.1097/bco.0000000000000643 | OpenAlex
+- 2018 | The aftermath of the Kuwait mosque bombing: A retrospective cohort analysis and lessons learned. | International journal of surgery (London, England) | https://doi.org/10.1016/j.ijsu.2018.06.003 | Europe PMC, OpenAlex
+- 2019 | Environmental toxicology of blast exposures: injury metrics, modelling, methods and standards. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000963 | Europe PMC, OpenAlex
+- 2018 | Tinnitus, Traumatic Brain Injury, and Posttraumatic Stress Disorder in the Military. | International journal of behavioral medicine | https://doi.org/10.1007/s12529-017-9702-z | Europe PMC, OpenAlex
+- 2018 | Weapons, means, and methods | Routledge eBooks | https://doi.org/10.4324/9781315693408-8 | OpenAlex
+- 2018 | Polytrauma from Unintentional Pressure Cooker Explosion: A Case Report. | The Journal of emergency medicine | https://doi.org/10.1016/j.jemermed.2018.04.059 | Europe PMC
+- 2018 | Towards developing a test method for military pelvic protection | Journal of the Textile Institute | https://doi.org/10.1080/00405000.2018.1471966 | OpenAlex
+- 2018 | [Management of medical assistance to the victims of terrorist attacks in Mali]. | The Pan African medical journal | https://doi.org/10.11604/pamj.2018.30.28.14610 | Europe PMC
+- 2018 | Bones heal, teeth don't! The involvement of dentists in the acute and long-term management of patients injured in the Manchester Arena Bomb. | British dental journal | https://doi.org/10.1038/sj.bdj.2018.353 | Europe PMC, OpenAlex
+- 2018 | Penetrating Foreign Bodies in Head and Neck Trauma: A Surgical Challenge. | Craniomaxillofacial trauma & reconstruction | https://doi.org/10.1055/s-0038-1642035 | Europe PMC
+- 2018 | Blunt abdominal trauma following gunshot wound Case report and literature review. | Annali italiani di chirurgia | Europe PMC
+- 2019 | Guidelines for conducting epidemiological studies of blast injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000948 | Europe PMC
+- 2018 | Comparison of endoscopic-assisted and temporary keratoprosthesis-assisted vitrectomy in combat ocular trauma: experience at a tertiary eye center in Turkey. | The Journal of international medical research | https://doi.org/10.1177/0300060518769798 | Europe PMC, OpenAlex
+- 2018 | Stifling stateness: The Assad regime's campaign against rebel governance. | Security dialogue | https://doi.org/10.1177/0967010618768622 | Europe PMC
+- 2020 | Manchester Arena bombing: lessons learnt from a mass casualty incident. | BMJ military health | https://doi.org/10.1136/jramc-2018-000930 | Europe PMC, OpenAlex
+- 2018 | Dangerous games: Pool shock chemical burn to the face. | JPRAS open | https://doi.org/10.1016/j.jpra.2018.03.004 | Europe PMC
+- 2018 | President's message: TBI | Journal of Addictive Diseases | https://doi.org/10.1080/10550887.2018.1447790 | OpenAlex
+- 2018 | Operational impact of canine teams in the fight against drug trafficking in Colombia: review of their contribution, strategies and recent trends. | Revue scientifique et technique (International Office of Epizootics) | https://doi.org/10.20506/rst.37.1.2751 | Europe PMC
+- 2018 | Radiation Exposure and Health Risks for Orthopaedic Surgeons. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/jaaos-d-16-00342 | Europe PMC
+- 2018 | The Phenomenon of Community Reintegration for Veterans with Burn Injury: Supportive Communities and Future-Oriented Thinking | Journal of Burn Care & Research | https://doi.org/10.1093/jbcr/iry006.349 | OpenAlex
+- 2019 | Emergency Treatment of Blast, Shell Fragment and Bullet Injuries to the Central Midface Complex. | Journal of maxillofacial and oral surgery | https://doi.org/10.1007/s12663-018-1107-2 | Europe PMC, OpenAlex
+- 2018 | The burden of gunshot wounding of UK military personnel in Iraq and Afghanistan from 2003-14. | Injury | https://doi.org/10.1016/j.injury.2018.03.028 | Europe PMC
+- 2018 | Demonstration of the Effectiveness of Augmented Reality Telesurgery in Complex Hand Reconstruction in Gaza. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000001708 | Europe PMC, OpenAlex
+- 2018 | Surgical management of severe ocular surface injury due to Roman candle explosion accidents. | The ocular surface | https://doi.org/10.1016/j.jtos.2018.03.005 | Europe PMC
+- 2018 | Corrigendum to "Successful use of intrapelvic Quikclot in life-threatening blast injury" [Trauma Case Rep. 12 (2017) 59-62]. | Trauma case reports | https://doi.org/10.1016/j.tcr.2018.03.001 | Europe PMC
+- 2018 | Japanese Legacy Cohorts: The Life Span Study Atomic Bomb Survivor Cohort and Survivors' Offspring. | Journal of epidemiology | https://doi.org/10.2188/jea.je20170321 | Europe PMC
+- 2018 | The Association Between Dissatisfaction with Debriefing and Post-Traumatic Stress Disorder (PTSD) in Rescue and Recovery Workers for the Oklahoma City Bombing. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2017.153 | Europe PMC
+- 2018 | Thermal injuries from exploding electronic cigarettes. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2018.02.008 | Europe PMC
+- 2018 | Retrospective Analysis of Injuries in Underbody Blast Events: 2007-2010. | Military medicine | https://doi.org/10.1093/milmed/usx216 | Europe PMC, OpenAlex
+- 2018 | Military Trauma and Surgical Procedures in Conflict Area: A Review for the Utilization of Forward Surgical Team. | Military medicine | https://doi.org/10.1093/milmed/usx048 | Europe PMC
+- 2018 | 40 YEARS OF TERRORIST BOMBINGS: A META-ANALYSIS OF 167 INCIDENTS | Orthopaedic Proceedings | OpenAlex
+- 2018 | FUTURE ‘UNEXPECTED’ SURVIVORS? CAUSE OF DEATH ANALYSIS IN EXPLOSIVE BLAST FATALITIES | Orthopaedic Proceedings | OpenAlex
+- 2018 | BILATERAL LEG AMPUTATION FOLLOWING COMBAT INJURY: THE UK EXPERIENCE 2004–2010 | Orthopaedic Proceedings | OpenAlex
+- 2018 | [Hiroshima/Nagasaki survivors and their offspring: results of longterm epidemiological studies]. | Medecine sciences : M/S | https://doi.org/10.1051/medsci/20183402016 | Europe PMC
+- 2018 | Institutional Review of Hemorrhagic Pelvic Emergencies Effectively Managed with Percutaneous Arterial Embolization. | Cureus | https://doi.org/10.7759/cureus.2194 | Europe PMC
+- 2018 | Militaires brûlés en service : étude épidémiologique rétrospective dans les armées françaises sur la période 2001-2017 | HAL | OpenAlex
+- 2018 | Bomb blast imaging: bringing order to chaos. | Clinical radiology | https://doi.org/10.1016/j.crad.2017.12.001 | Europe PMC, OpenAlex
+- 2018 | An Impaled Potential Unexploded Device in the Civilian Trauma Setting: A Case Report and Review of the Literature. | The Journal of emergency medicine | https://doi.org/10.1016/j.jemermed.2017.12.018 | Europe PMC
+- 2018 | Pattern and nature of Neyshabur train explosion blast injuries. | World journal of emergency surgery : WJES | https://doi.org/10.1186/s13017-018-0164-7 | Europe PMC
+- 2018 | The blast pelvis | Imperial College London | https://doi.org/10.25560/65755 | Europe PMC, OpenAlex
+- 2018 | An investigation into trauma related amputations from recent military operations regarding the formation of heterotopic ossification | Imperial College London | https://doi.org/10.25560/67608 | Europe PMC, OpenAlex
+- 2018 | Analyses of combat-related injuries to the maxillofacial and cervical regions and experiences in an operational field hospital. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.5505/tjtes.2017.75333 | Europe PMC, OpenAlex
+- 2018 | Medical Missions in Jordan: A Series of Upper-Extremity Orthopedic Injuries. | Journal of long-term effects of medical implants | https://doi.org/10.1615/jlongtermeffmedimplants.2018029099 | Europe PMC, OpenAlex
+- 2018 | [Antimicrobial anti-inflammatory photodynamic and light-emitting-diode phototherapy of the consequences of the gunshot and mine-blast injury to the face, head, and neck including damage to the ENT organs]. | Vestnik otorinolaringologii | https://doi.org/10.17116/otorino201883162-64 | Europe PMC
+- 2018 | Surgery at Sea: The Effect of Simulated High Sea States on Surgical Performance. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/emq7-rozp | Europe PMC, OpenAlex
+- 2018 | Cancer mortality in residents of the terrain-shielded area exposed to fallout from the Nagasaki atomic bombing. | Journal of radiation research | https://doi.org/10.1093/jrr/rrx047 | Europe PMC
+- 2018 | Terrorist attacks with explosive weapons: pattern of injuries and health constraints | International Journal of Emergency Management | https://doi.org/10.1504/ijem.2018.089165 | OpenAlex
+- 2018 | Embedded Fragments Registry (EFR) | venue not given | OpenAlex
+- 2017 | A Proposed Mechanism for Development of CTE Following Concussive Events: Head Impact, Water Hammer Injury, Neurofilament Release, and Autoimmune Processes. | Brain sciences | https://doi.org/10.3390/brainsci7120164 | Europe PMC, OpenAlex
+- 2018 | Patterns of civilian and child deaths due to war-related violence in Syria: a comparative analysis from the Violation Documentation Center dataset, 2011-16. | The Lancet. Global health | https://doi.org/10.1016/s2214-109x(17)30469-2 | Europe PMC
+- 2017 | Selection of reference groups in the Life Span Study of atomic bomb survivors. | European journal of epidemiology | https://doi.org/10.1007/s10654-017-0337-9 | Europe PMC
+- 2018 | Extensive Hand Thermal and Blast Injury From Electronic Cigarette Explosion: A Case Report. | Hand (New York, N.Y.) | https://doi.org/10.1177/1558944717744333 | Europe PMC
+- 2017 | Head and neck surgical reconstruction in Operation Iraqi Freedom and Operation Enduring Freedom-Afghanistan: A systematic review. | Ear, nose, & throat journal | https://doi.org/10.1177/014556131709601206 | Europe PMC, OpenAlex
+- 2017 | Early free flap reconstruction of blast injuries with thermal component. | Annals of burns and fire disasters | Europe PMC
+- 2017 | Gender Differences in Posttraumatic Stress Symptoms after a Terrorist Attack: A Network Approach. | Frontiers in psychology | https://doi.org/10.3389/fpsyg.2017.02091 | Europe PMC
+- 2017 | Head and neck surgical reconstruction in Operation Iraqi Freedom and Operation Enduring Freedom-Afghanistan: A systematic review. | PubMed | OpenAlex
+- 2017 | BATTLEFIELD SURGERY: AN EXPERIENCE FROM FORWARD TREATMENT CENTRE WANA | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2018 | Longitudinal survey of lead, cadmium, and copper in seagrass Syringodium filiforme from a former bombing range (Vieques, Puerto Rico). | Toxicology reports | https://doi.org/10.1016/j.toxrep.2017.11.007 | Europe PMC
+- 2017 | A systematic literature review of the pre-hospital lessons identified following mass casualty deliberate bombing incidents | Emergency Medicine Journal | https://doi.org/10.1136/emermed-2017-207308.34 | OpenAlex
+- 2017 | Explosive Injuries | CRC Press eBooks | https://doi.org/10.1201/9781315107271-25 | OpenAlex
+- 2017 | Blast and Frag Response of Composite Metal Foam Armor Systems | American Society for Composites Technical Conference (ASC) | https://doi.org/10.12783/asc2017/15184 | OpenAlex
+- 2017 | The Use of Dermestidae in Documenting Underbody Blast Injuries to Foot-Ankle-Leg Complex | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2017-70413 | OpenAlex
+- 2017 | Traumatic coagulopathy and massive transfusion: improving outcomes and saving blood | NIHR Journals Library, Southampton (UK) | https://doi.org/10.3310/pgfar05190 | Europe PMC
+- 2017 | Injury characteristics and injury analysis in Beagle dogs after multi-cabin explosion | Jiefangjun yixue zazhi | OpenAlex
+- 2017 | Trauma training: mandatory ‘fire training’ for general surgeons? | Bulletin of The Royal College of Surgeons of England | https://doi.org/10.1308/rcsbull.2017.312 | OpenAlex
+- 2020 | The pattern of paediatric blast injury in Afghanistan. | BMJ military health | https://doi.org/10.1136/jramc-2017-000795 | Europe PMC, OpenAlex
+- 2017 | Finding the signal in the noise: Could social media be utilized for early hospital notification of multiple casualty events? | PloS one | https://doi.org/10.1371/journal.pone.0186118 | Europe PMC
+- 2017 | MISSILE AND BLAST INJURIES IN NIGERIA - THE SOUTHEAST EXPERIENCE. | Journal of the West African College of Surgeons | Europe PMC, OpenAlex
+- 2017 | [Approach to liver, spleen and pancreatic injuries including damage control surgery of terrorist attacks]. | Der Chirurg; Zeitschrift fur alle Gebiete der operativen Medizen | https://doi.org/10.1007/s00104-017-0503-3 | Europe PMC
+- 2017 | A Combined Distal Tibial Turn-up Plasty and Intercalary Calcaneal Osteocutaneous Fillet Flap for Salvage of a Transtibial Amputation: A Case Report. | JBJS case connector | https://doi.org/10.2106/jbjs.cc.16.00255 | Europe PMC
+- 2018 | Management of extensive maxillofacial injury related to a Tyre Blast: A rare case report. | The Saudi dental journal | https://doi.org/10.1016/j.sdentj.2017.08.002 | Europe PMC, OpenAlex
+- 2017 | Outcomes of Talus Fractures Associated With High-Energy Combat Trauma. | Foot & ankle international | https://doi.org/10.1177/1071100717729124 | Europe PMC, OpenAlex
+- 2018 | Developing a Hospital Disaster Preparedness Plan for Mass Casualty Incidents: Lessons Learned From the Downtown Beirut Bombing. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2017.83 | Europe PMC
+- 2018 | A Study of Selected Ethnic Affiliations in the Development of Post-traumatic Stress Disorder and Other Psychopathology After a Terrorist Bombing in Nairobi, Kenya. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2017.85 | Europe PMC, OpenAlex
+- 2017 | Blood component transfusions in mass casualty events. | Vox sanguinis | https://doi.org/10.1111/vox.12564 | Europe PMC
+- 2018 | Neuropathic pain treatment and research: experiences from the United Kingdom mission to Afghanistan and future prospects. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2017-000820 | Europe PMC, OpenAlex
+- 2017 | The hidden costs of terrorism: The effects on health at birth. | Journal of health economics | https://doi.org/10.1016/j.jhealeco.2017.08.006 | Europe PMC
+- 2017 | PATTERN OF ABDOMINAL INJURIES IN BOMB BLAST PATIENTS | Journal of Medical Sciences | OpenAlex
+- 2017 | Part II: Muslims perceptions of British cobat troops. | Psychiatria Danubina | Europe PMC
+- 2017 | Is There a Threat Towards Medical Institutions, and What to Do? | Chirurgia (Bucharest, Romania : 1990) | https://doi.org/10.21614/chirurgia.112.5.627 | Europe PMC
+- 2017 | Prejudice and Health Anxiety about Radiation Exposure from Second-Generation Atomic Bomb Survivors: Results from a Qualitative Interview Study. | Frontiers in psychology | https://doi.org/10.3389/fpsyg.2017.01462 | Europe PMC
+- 2018 | Do Direct Survivors of Terrorism Remaining in the Disaster Community Show Better Long-Term Outcome than Survivors Who Relocate? | Community mental health journal | https://doi.org/10.1007/s10597-017-0160-5 | Europe PMC
+- 2017 | Alpha Particles and X Rays Interact in Inducing DNA Damage in U2OS Cells. | Radiation research | https://doi.org/10.1667/rr14803.1 | Europe PMC
+- 2017 | EPIDEMIOLOGY OF SPINAL CORD INJURIES DUE TO BOMB BLAST ATTACKS, MANAGED AT PARAPLEGIC CENTRE PESHAWAR, PAKISTAN: A NINE YEARS RETROSPECTIVE STUDY | Khyber Medical University Journal | OpenAlex
+- 2017 | Gut microbiota trajectory in patients with severe burn: A time series study. | Journal of critical care | https://doi.org/10.1016/j.jcrc.2017.08.020 | Europe PMC
+- 2017 | The future of resuscitative endovascular balloon occlusion in combat operations. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2017-000788 | Europe PMC, OpenAlex
+- 2017 | Injury profile suffered by targets of antipersonnel improvised explosive devices: prospective cohort study. | BMJ open | https://doi.org/10.1136/bmjopen-2016-014697 | Europe PMC, OpenAlex
+- 2017 | Experiences with Regional Anesthesia for Analgesia During Prolonged Aeromedical Evacuation. | Aerospace medicine and human performance | https://doi.org/10.3357/amhp.4760.2017 | Europe PMC
+- 2017 | Point of injury tourniquet application during Operation Protective Edge-What do we learn? | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001403 | Europe PMC, OpenAlex
+- 2017 | Characteristics of mandibular injuries caused by bullets and improvised explosive devices: a comparative study. | International journal of oral and maxillofacial surgery | https://doi.org/10.1016/j.ijom.2017.06.024 | Europe PMC, OpenAlex
+- 2017 | Medical Missions in the Middle East: An Orthopaedic Surgeon's Experience of a Series of Lower Extremity Cases. | Surgical technology international | Europe PMC
+- 2017 | Thyroid Cancer Following Childhood Low-Dose Radiation Exposure: A Pooled Analysis of Nine Cohorts. | The Journal of clinical endocrinology and metabolism | https://doi.org/10.1210/jc.2016-3529 | Europe PMC
+- 2017 | Thyroid Dysfunction and Autoimmune Thyroid Diseases Among Atomic Bomb Survivors Exposed in Childhood. | The Journal of clinical endocrinology and metabolism | https://doi.org/10.1210/jc.2017-00102 | Europe PMC
+- 2017 | Management of high velocity and high-energy blast Injuries to the maxillofacial region at Nasserr Institute | Egyptian Dental Journal /Egyptian Dental Journal | https://doi.org/10.21608/edj.2017.75751 | OpenAlex
+- 2017 | Conventional Weapons: Explosives and Ballistics | Oxford University Press eBooks | https://doi.org/10.1093/med/9780199238088.003.0011 | OpenAlex
+- 2017 | Martial arts-based high intensity interval training in the rehabilitation of combat amputees. | PubMed | OpenAlex
+- 2017 | Assessing the mental health impact of the Omagh bombing | Manchester University Press eBooks | https://doi.org/10.7765/9781526116390.00011 | OpenAlex
+- 2018 | [Terrorism and human behavior]. | L'Encephale | https://doi.org/10.1016/j.encep.2017.05.002 | Europe PMC
+- 2017 | Making connections: exploring the centrality of posttraumatic stress symptoms and covariates after a terrorist attack. | European journal of psychotraumatology | https://doi.org/10.1080/20008198.2017.1333387 | Europe PMC
+- 2017 | Pathomorphological aspects of explosive injury (comparative characteristics of damage mines OZM-72 and MON 50) | Sudovo-medična ekspertiza | https://doi.org/10.24061/2707-8728.1.2017.25 | OpenAlex
+- 2017 | Contemporary management of maxillofacial ballistic trauma. | The British journal of oral & maxillofacial surgery | https://doi.org/10.1016/j.bjoms.2017.05.001 | Europe PMC, OpenAlex
+- 2018 | Measuring Soldier Performance During the Patrol-Exertion Multitask: Preliminary Validation of a Postconcussive Functional Return-to-Duty Metric. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2017.04.012 | Europe PMC
+- 2017 | Introduction: Hibakusha’s hope to ban the bomb | Civil society and disarmament | https://doi.org/10.18356/ed540438-en | OpenAlex
+- 2017 | Space: The Final Frontier-Research Relevant to Mars. | Health physics | https://doi.org/10.1097/hp.0000000000000656 | Europe PMC
+- 2017 | The First Aid and Hospital Treatment of Gunshot and Blast Injuries. | Deutsches Arzteblatt international | https://doi.org/10.3238/arztebl.2017.0237 | Europe PMC
+- 2017 | Factors that differentiate Traumatic Brain Injury (TBI) patients from Post‐Traumatic Stress Disorder (PTSD) patients among Operation Enduring Freedom/Operation Iraqi Freedom (OEF/OIF) veterans | The FASEB Journal | https://doi.org/10.1096/fasebj.31.1_supplement.612.4 | OpenAlex
+- 2017 | Epidemiology of injuries caused by civil unrest in Yemen. A case series of the first wave of patients treated at the National Trauma Center of the Sultanate of Oman | Disaster and Emergency Medicine Journal | https://doi.org/10.5603/demj.2017.0002 | OpenAlex
+- 2017 | The mental health response to the Boston bombing: A three-year review | International Journal of Mental Health | https://doi.org/10.1080/00207411.2017.1294969 | OpenAlex
+- 2017 | Rapid Extremity Pain Relief by Battlefield Acupuncture after Orthopedic Surgery: A Randomized Clinical Trial | venue not given | OpenAlex
+- 2017 | Solid Cancer Incidence among the Life Span Study of Atomic Bomb Survivors: 1958-2009. | Radiation research | https://doi.org/10.1667/rr14492.1 | Europe PMC
+- 2017 | Uncontacted tire explosion causing trauma to bilateral lower extremities: A case report. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2016.03.010 | Europe PMC
+- 2017 | Central cord syndrome from blast injury after gunshot wound to the spine: a case report and a review of the literature. | Spinal cord series and cases | https://doi.org/10.1038/scsandc.2017.3 | Europe PMC
+- 2018 | Finding the good in the bad: age and event experience relate to the focus on positive aspects of a negative event. | Cognition & emotion | https://doi.org/10.1080/02699931.2017.1301387 | Europe PMC
+- 2017 | Before the bombing: High burden of traumatic injuries in Kunduz Trauma Center, Kunduz, Afghanistan. | PloS one | https://doi.org/10.1371/journal.pone.0165270 | Europe PMC, OpenAlex
+- 2017 | Assessment of the Knowledge of Blast Injuries Management among Physicians Working in Tripoli Hospitals (Libya). | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x17000127 | Europe PMC
+- 2017 | Frequency of Improvised Explosive Devices and Suicide Attempts in the U.S. Army. | Military medicine | https://doi.org/10.7205/milmed-d-16-00270 | Europe PMC, OpenAlex
+- 2017 | Two Decades of Saving Lives on the Battlefield: Tactical Combat Casualty Care Turns 20. | Military medicine | https://doi.org/10.7205/milmed-d-16-00214 | Europe PMC
+- 2017 | Understanding Suicide Bombing Through Suicide Research: The Case of Pakistan | Psychiatric Annals | https://doi.org/10.3928/00485713-20170214-01 | OpenAlex
+- 2017 | SPECTRUM OF COMBAT OCULAR INJURIES IN PAKISTANI TROOPS: Combat Ocular Injuries in Troops | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2017 | Cardiovascular disease among atomic bomb survivors. | International journal of radiation biology | https://doi.org/10.1080/09553002.2017.1290849 | Europe PMC
+- 2017 | Avoiding Facial Incisions with Midface Free Tissue Transfer. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000001218 | Europe PMC
+- 2017 | The importance of search strategy for finding targets in open terrain. | Cognitive research: principles and implications | https://doi.org/10.1186/s41235-017-0049-4 | Europe PMC
+- 2017 | Sentinels of Breach: Lexical Choice as a Measure of Urgency in Social Media. | Human factors | https://doi.org/10.1177/0018720817691612 | Europe PMC
+- 2017 | Endovascular Treatment of Carotid-Internal Jugular Venous Fistula in a Bomb Blast Victim. | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | Europe PMC, OpenAlex
+- 2017 | SPECTRUM OF COMBAT OCULAR INJURIES IN PAKISTANI TROOPS | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2017 | Xabier Irujo. Gernika, 1937: The Market Day Massacre. | The American Historical Review | https://doi.org/10.1093/ahr/122.1.263 | OpenAlex
+- 2017 | A correlation analysis of metacarpal & phalangeal injury pattern from improvised explosive devices amongst armed force personnel. | Injury | https://doi.org/10.1016/j.injury.2017.01.034 | Europe PMC, OpenAlex
+- 2017 | For Whom Does Time Heal Wounds? Individual Differences in Stability and Change in Posttraumatic Stress After the 2011 Oslo Bombing. | Journal of traumatic stress | https://doi.org/10.1002/jts.22158 | Europe PMC
+- 2017 | Antemortem biomarker support for a diagnosis of clinically probable chronic traumatic encephalopathy | Molecular Psychiatry | https://doi.org/10.1038/mp.2016.236 | OpenAlex
+- 2017 | Prehospital Cricothyrotomy Kits Used in Combat. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/mtto-uknj | Europe PMC
+- 2017 | [Implementation of the Hartford Consensus and Tactical Combat Casualty Care recommendations in emergency services: a review of the literature]. | Emergencias : revista de la Sociedad Espanola de Medicina de Emergencias | Europe PMC
+- 2017 | TCCC Updates: Two Decades of Saving Lives on the Battlefield: Tactical Combat Casualty Care Turns 20. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/pcuc-u3tv | Europe PMC
+- 2017 | Prevalence and Course of Symptom-Defined PTSD in Individuals Directly or Indirectly Exposed to Terror: A Longitudinal Study. | Psychiatry | https://doi.org/10.1080/00332747.2016.1230983 | Europe PMC
+- 2017 | DS02R1: Improvements to Atomic Bomb Survivors' Input Data and Implementation of Dosimetry System 2002 (DS02) and Resulting Changes in Estimated Doses. | Health physics | https://doi.org/10.1097/hp.0000000000000598 | Europe PMC
+- 2017 | Can Living in the Shadow of Terror Leave no Marks? Long-Term Effects of Traumatic Environments of Varying Intensity. | Israel journal of psychiatry | Europe PMC
+- 2017 | Blast response of Glass Facades: Retrofit for blast effect mitigation in the event of a terrorist bombing attack | Research Repository (Delft University of Technology) | OpenAlex
+- 2017 | How an Un-deflagrated Flare Deployed from a Military Aircraft Caused a 50%TBSA Burn Injury | Trauma & acute care | OpenAlex
+- 2017 | improvised-explosive-devices-inflict-much-more-serious-injuries-than-land-mines | Scholarship@Western (Western University) | OpenAlex
+- 2017 | Land Mines Being Replaced by More Deadly Explosive Devices: Study | Scholarship@Western (Western University) | OpenAlex
+- 2017 | Impact of Soldiers' Inventories on the Risk of Injury During IED Blast Under a Light Armored Vehicle | Engineering Transactions | https://doi.org/10.24423/engtrans.797.2017 | OpenAlex
+- 2017 | Multiple amputations, pelvic injuries common with IEDs | Scholarship@Western (Western University) | OpenAlex
+- 2017 | Researchers call for end of IED use in warfare | Scholarship@Western (Western University) | OpenAlex
+- 2017 | Salivary Biometrics and Assessment of Autonomous Nervous System Activation During Emergency and Mascal Training | VCU Scholars Compass (Virginia Commonwealth University) | OpenAlex
+- 2017 | Investigation of Brass Tubes as Energy Damper in the Underbody Blast Environment | OhioLink ETD Center (Ohio Library and Information Network) | OpenAlex
+- 2017 | Benefit of extracorporeal membrane oxygenation in major burns after stun grenade explosion: Experience from a single military medical center. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2016.08.035 | Europe PMC
+- 2016 | Terrorism, Radicalisation, Extremism, Authoritarianism and Fundamentalism: A Systematic Review of the Quality and Psychometric Properties of Assessments. | PloS one | https://doi.org/10.1371/journal.pone.0166947 | Europe PMC
+- 2017 | Amputation: Not a failure for severe lower extremity combat injury. | Injury | https://doi.org/10.1016/j.injury.2016.12.001 | Europe PMC, OpenAlex
+- 2017 | Hospitals: Soft Target for Terrorism? | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x16001217 | Europe PMC
+- 2016 | Functional and anatomical outcome in closed globe combat ocular injuries. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC, OpenAlex
+- 2016 | Blast Injuries Caused by Vape Devices: 2 Case Reports. | Annals of plastic surgery | https://doi.org/10.1097/sap.0000000000000875 | Europe PMC
+- 2016 | Remembering Pearl Harbor at 75 Years. | The American journal of nursing | https://doi.org/10.1097/01.naj.0000508670.41586.11 | Europe PMC
+- 2016 | Initial healthcare to pediatric population under the radiation events. | Problemy radiatsiinoi medytsyny ta radiobiolohii | https://doi.org/10.33145/2304-8336-2016-21-21-44 | Europe PMC
+- 2016 | Numerical Analysis of the Risk of Neck Injuries Caused By IED Explosion under the Vehicle in Military Environments | Acta Mechanica et Automatica | https://doi.org/10.1515/ama-2016-0039 | OpenAlex
+- 2016 | Low dose radiation risks for women surviving the a-bombs in Japan: generalized additive model. | Environmental health : a global access science source | https://doi.org/10.1186/s12940-016-0191-3 | Europe PMC
+- 2017 | Identification of the Emplacement of Improvised Explosive Devices by Experienced Mission Payload Operators. | Applied ergonomics | https://doi.org/10.1016/j.apergo.2016.10.012 | Europe PMC
+- 2016 | Incidence, risk factors, and mortality associated with acute respiratory distress syndrome in combat casualty care. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001183 | Europe PMC
+- 2016 | Glasgow Coma Scale Score in Survivors of Explosion With Possible Traumatic Brain Injury in Need of Neurosurgical Intervention. | JAMA surgery | https://doi.org/10.1001/jamasurg.2016.1742 | Europe PMC, OpenAlex
+- 2016 | Intracardiac Penetrating Injury with Right Femoral Artery Embolism due to Blast Injury. | Heart views : the official journal of the Gulf Heart Association | https://doi.org/10.4103/1995-705x.201780 | Europe PMC
+- 2017 | Does optimism act as a buffer against posttraumatic stress over time? A longitudinal study of the protective role of optimism after the 2011 Oslo bombing. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0000188 | Europe PMC
+- 2016 | Media Use and Exposure to Graphic Content in the Week Following the Boston Marathon Bombings. | American journal of community psychology | https://doi.org/10.1002/ajcp.12073 | Europe PMC
+- 2016 | Towards an exposure-dependent model of post-traumatic stress: longitudinal course of post-traumatic stress symptomatology and functional impairment after the 2011 Oslo bombing. | Psychological medicine | https://doi.org/10.1017/s0033291716001860 | Europe PMC
+- 2016 | Noninvasive Continuous Hemoglobin Monitoring in Combat Casualties: A Pilot Study. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000654 | Europe PMC, OpenAlex
+- 2016 | Civilian casualties of terror-related explosions: The impact of vascular trauma on treatment and prognosis. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001123 | Europe PMC, OpenAlex
+- 2016 | High Excess Risk of Heart Disease Mortality among Hiroshima Atomic Bomb Male Survivors Exposed Near the Hypocenter. | Hiroshima journal of medical sciences | Europe PMC
+- 2016 | High Initial-dose Dependency of Cerebrovascular Disease Mortality among Female Survivors of the Hiroshima Atomic Bomb Exposed in Teens: A Cohort Study, 1970-2010. | Hiroshima journal of medical sciences | Europe PMC
+- 2016 | Modeling Exposures of a Nylon-Cotton Fabric to High Radiant Heat Flux | Journal of Engineered Fibers and Fabrics | https://doi.org/10.1177/155892501601100308 | OpenAlex
+- 2016 | Review of Injuries From Terrorist Bombings and Earthquakes | venue not given | OpenAlex
+- 2016 | Evaluation of trauma patterns in blast injuries using multiple correspondence analysis. | Forensic science international | https://doi.org/10.1016/j.forsciint.2016.08.004 | Europe PMC
+- 2016 | Effect of kenaf fibers on trauma penetration depth and ballistic impact resistance for laminated composites | Textile Research Journal | https://doi.org/10.1177/0040517516663155 | OpenAlex
+- 2016 | Treating Blast and Explosion Victims: An Overview | IRA-International Journal of Applied Sciences | https://doi.org/10.21013/jas.v4.n1.p18 | OpenAlex
+- 2016 | Occult Pneumomediastinum in the Deployed Setting: Evaluation and Management. | Military medicine | https://doi.org/10.7205/milmed-d-15-00334 | Europe PMC, OpenAlex
+- 2016 | Impact of the Boston Marathon Bombing and Its Aftermath on Refugees and Survivors of Torture. | Journal of immigrant and minority health | https://doi.org/10.1007/s10903-015-0263-4 | Europe PMC
+- 2017 | Disqualified qualifiers: evaluating the utility of the revised DSM-5 definition of potentially traumatic events among area youth following the Boston marathon bombing. | Depression and anxiety | https://doi.org/10.1002/da.22543 | Europe PMC
+- 2016 | Blast-Burn Combined Injury Followed by Immediate Seawater Immersion Induces Hemodynamic Changes and Metabolic Acidosis: An Experimental Study in a Canine Model. | Clinical laboratory | https://doi.org/10.7754/clin.lab.2015.150929 | Europe PMC
+- 2016 | Emergency Management of High-Energy Shell Fragment Midface Complex Injuries. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000002802 | Europe PMC, OpenAlex
+- 2016 | Total Phallic Reconstruction Using the Radial Artery Based Forearm Free Flap After Traumatic Penile Amputation. | The journal of sexual medicine | https://doi.org/10.1016/j.jsxm.2016.05.003 | Europe PMC
+- 2016 | Caregiver-reports of Internet Exposure and Posttraumatic Stress Among Boston-Area Youth Following the 2013 Marathon Bombing. | Evidence-based practice in child and adolescent mental health | https://doi.org/10.1080/23794925.2016.1203737 | Europe PMC
+- 2016 | Operative management of complex lumbosacral dissociations in combat injuries. | The spine journal : official journal of the North American Spine Society | https://doi.org/10.1016/j.spinee.2016.06.008 | Europe PMC, OpenAlex
+- 2016 | Seminal vesicle sperm aspiration from wounded warriors. | Fertility and sterility | https://doi.org/10.1016/j.fertnstert.2016.05.028 | Europe PMC, OpenAlex
+- 2016 | Evaluation of blast injury patients from the 2015 Tianjin explosions in China. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2016.03.004 | Europe PMC, OpenAlex
+- 2016 | Bodies of Anger: Atomic Survivors in Nakazawa Keiji’s Black Series Manga | Palgrave Macmillan US eBooks | https://doi.org/10.1057/978-1-137-55143-6_4 | OpenAlex
+- 2016 | Imaging of lower extremity trauma from Boston Marathon bombing. | Emergency radiology | https://doi.org/10.1007/s10140-016-1414-1 | Europe PMC, OpenAlex
+- 2016 | A New Paradigm of Injuries From Terrorist Explosions as a Function of Explosion Setting Type. | Annals of surgery | https://doi.org/10.1097/sla.0000000000001338 | Europe PMC, OpenAlex
+- 2016 | Long term effects of radiation exposure on telomere lengths of leukocytes and its associated biomarkers among atomic-bomb survivors. | Oncotarget | https://doi.org/10.18632/oncotarget.8801 | Europe PMC
+- 2016 | A Short History Of Suicide Bombing | The Islamic Culture As-Saqafat-ul Islamia الثقافة الإسلامية - Research Journal - Sheikh Zayed Islamic Centre University of Karachi | OpenAlex
+- 2016 | Association of Acute Radiation Syndrome and Rain after the Bombings in Atomic Bomb Survivors. | Radiation research | https://doi.org/10.1667/rr14038.1 | Europe PMC
+- 2016 | A Geographic Simulation Model for the Treatment of Trauma Patients in Disasters. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x16000510 | Europe PMC
+- 2016 | Long-term relationships between perceived social support and posttraumatic stress after the 2011 Oslo bombing: A three-year longitudinal study. | Journal of affective disorders | https://doi.org/10.1016/j.jad.2016.05.037 | Europe PMC
+- 2016 | A Serious Game for Massive Training and Assessment of French Soldiers Involved in Forward Combat Casualty Care (3D-SC1): Development and Deployment. | JMIR serious games | https://doi.org/10.2196/games.5340 | Europe PMC
+- 2016 | Ultrasensitive, Real-time and Discriminative Detection of Improvised Explosives by Chemiresistive Thin-film Sensory Array of Mn(2+) Tailored Hierarchical ZnS. | Scientific reports | https://doi.org/10.1038/srep25588 | Europe PMC
+- 2016 | Exploratory Laparotomy for Proximal Vascular Control in Combat-Related Injuries. | Military medicine | https://doi.org/10.7205/milmed-d-15-00155 | Europe PMC, OpenAlex
+- 2016 | A review of three cases of mobile blast: The new culprit of hand injury. | Indian journal of plastic surgery : official publication of the Association of Plastic Surgeons of India | https://doi.org/10.4103/0970-0358.191309 | Europe PMC
+- 2016 | Demining Dogs in Colombia - A Review of Operational Challenges, Chemical Perspectives, and Practical Implications. | Science & justice : journal of the Forensic Science Society | https://doi.org/10.1016/j.scijus.2016.03.002 | Europe PMC
+- 2016 | Thinking that one's life was in danger: perceived life threat in individuals directly or indirectly exposed to terror. | The British journal of psychiatry : the journal of mental science | https://doi.org/10.1192/bjp.bp.115.170167 | Europe PMC
+- 2016 | The association between alcohol, medicinal drug use and post-traumatic stress symptoms among Norwegian rescue workers after the 22 July twin terror attacks. | International emergency nursing | https://doi.org/10.1016/j.ienj.2016.03.003 | Europe PMC
+- 2016 | Role of Human Health Care Providers and Medical Treatment Facilities in Military Working Dog Care and Accessibility Difficulties with Military Working Dog Blood Products. | U.S. Army Medical Department journal | Europe PMC
+- 2016 | Pediatric Wartime Injuries in Afghanistan and Iraq: What Have We Learned? | U.S. Army Medical Department journal | Europe PMC
+- 2016 | UK parliamentary debate analysis: bombing ISIL in Syria. | Medicine, conflict, and survival | https://doi.org/10.1080/13623699.2016.1229920 | Europe PMC
+- 2016 | Survivors and scientists: Hiroshima, Fukushima, and the Radiation Effects Research Foundation, 1975-2014. | Social studies of science | https://doi.org/10.1177/0306312716632933 | Europe PMC
+- 2016 | French Ministry of Health's response to Paris attacks of 13 November 2015. | Critical care (London, England) | https://doi.org/10.1186/s13054-016-1259-8 | Europe PMC
+- 2016 | Low-energy explosive fragmentation injuries to the neck and face | Oxford University Press eBooks | https://doi.org/10.1093/med/9780199653553.003.0010 | OpenAlex
+- 2016 | Helping the Child Cope With Injury to the Parent | Oxford University Press eBooks | https://doi.org/10.1093/med:psych/9780199353996.003.0024 | OpenAlex
+- 2016 | Reconstructive challenges following blast injuries to the facial soft tissue and skeleton | Oxford University Press eBooks | https://doi.org/10.1093/med/9780199653553.003.0009 | OpenAlex
+- 2016 | Epidemiological research on radiation-induced cancer in atomic bomb survivors. | Journal of radiation research | https://doi.org/10.1093/jrr/rrw005 | Europe PMC
+- 2016 | Imaging features of blast injuries: experience from 2015 Ankara bombing in Turkey. | The British journal of radiology | https://doi.org/10.1259/bjr.20160063 | Europe PMC, OpenAlex
+- 2016 | A decade of pelvic vascular injuries during the Global War on Terror. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2015.12.045 | Europe PMC, OpenAlex
+- 2017 | Near-Death and Other Transpersonal Experiences Occurring During Catastrophic Events. | The American journal of hospice & palliative care | https://doi.org/10.1177/1049909116631298 | Europe PMC
+- 2016 | [Fatal explosion injuries from blasting a cigarette machine]. | Archiv fur Kriminologie | Europe PMC
+- 2016 | The Explosive Effects of Lightning: What are the Risks? | Academic forensic pathology | https://doi.org/10.23907/2016.008 | Europe PMC
+- 2016 | Identifying Spinal Injury Patterns in Underbody Blast to Develop Mechanistic Hypotheses. | Spine | https://doi.org/10.1097/brs.0000000000001213 | Europe PMC, OpenAlex
+- 2016 | Civilian blast-related burn injuries. | Annals of burns and fire disasters | Europe PMC
+- 2016 | A Box Lift and Place Assessment is Related to Performance of Several Military Manual Handling Tasks. | Military medicine | https://doi.org/10.7205/milmed-d-15-00070 | Europe PMC
+- 2016 | Improvised explosive devices (IED) blast injuries in Maiduguri north eastern Nigeria | International journal of applied research | OpenAlex
+- 2016 | Successive change and precision diagnosis of blast injury | Chin J Diagnostics(Electronic Edition) | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.001 | OpenAlex
+- 2016 | Prophylaxis for blood-borne diseases during the London 7/7 mass casualty terrorist bombing: a review and the role of bioethics. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2015-000546 | Europe PMC
+- 2016 | A case of Tannerite(®) target mixture causing severe blast injury. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2016.01.020 | Europe PMC
+- 2016 | Psychiatric disorders after terrorist bombings among rescue workers and bombing survivors in Nairobi and rescue workers in Oklahoma City. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1177/104012371602800104 | Europe PMC
+- 2016 | The Dynamic Behaviour of the Floor of a Surrogate Vehicle Under Explosive Blast Loading | Journal of Materials Science Research | https://doi.org/10.5539/jmsr.v5n2p65 | OpenAlex
+- 2016 | The Dynamic Behaviour of the Floor of a Surrogate Vehicle Under Explosive Blast Loading | Journal of Materials Science Research | https://doi.org/10.5539/jmsr.v5n2p59 | OpenAlex
+- 2016 | Long-Term Surgical Management of Severe Pelvic Injury and Resulting Neurogenic Bladder From an Improvised Explosive Device. | Federal practitioner : for the health care professionals of the VA, DoD, and PHS | Europe PMC, OpenAlex
+- 2016 | Spinal injury in underbody blast | Imperial College London | https://doi.org/10.25560/65758 | Europe PMC, OpenAlex
+- 2016 | Reducing the Impact of Attacks against Healthcare by Curbing the Use of Explosive Weapons in Populated Areas: Developments at the Global Level. | World health & population | https://doi.org/10.12927/whp.2016.24672 | Europe PMC, OpenAlex
+- 2016 | [How to deal with blast injuries. 15 tips for healthcare providers]. | Nederlands tijdschrift voor geneeskunde | Europe PMC
+- 2016 | Pedicled Breast Flap for Soft Tissue Coverage of a Forearm Blast Injury. | Plastic and reconstructive surgery. Global open | https://doi.org/10.1097/gox.0000000000000577 | Europe PMC
+- 2016 | Collaborative Development and Results of a Nigerian Trauma Registry. | Journal of registry management | Europe PMC
+- 2016 | Analysis of the First 100 Patients From the Syrian Civil War Treated in an Israeli District Hospital. | Annals of surgery | https://doi.org/10.1097/sla.0000000000001230 | Europe PMC
+- 2016 | Zasto: Belgrade and the remains of the NATO bombing | ScholarWorks@UMassAmherst (University of Massachusetts Amherst) | OpenAlex
+- 2016 | Missile injuries to the external genitalia: a five year experience in Maiduguri, North Eastern Nigeria | International Journal of Research in Medical Sciences | https://doi.org/10.18203/2320-6012.ijrms20161986 | OpenAlex
+- 2016 | Behavioral and neural correlates of chronic blast-related mild traumatic brain injury | OpenBU (Boston University) | OpenAlex
+- 2016 | 40 years of terrorist bombings - A meta-analysis of the casualty and injury profile. | Injury | https://doi.org/10.1016/j.injury.2015.12.021 | Europe PMC, OpenAlex
+- 2016 | Time-lagged relationships between leadership behaviors and psychological distress after a workplace terrorist attack. | International archives of occupational and environmental health | https://doi.org/10.1007/s00420-015-1106-2 | Europe PMC
+- 2017 | Reconstruction of ulnar defect with vascularized rib graft: A case report. | Microsurgery | https://doi.org/10.1002/micr.30012 | Europe PMC
+- 2017 | Proposed Iraq/Afghanistan War-Lung Injury (IAW-LI) Clinical Practice Recommendations: National Academy of Sciences' Institute of Medicine Burn Pits Workshop. | American journal of men's health | https://doi.org/10.1177/1557988315619005 | Europe PMC, OpenAlex
+- 2015 | Bomb blast injuries: an exploration of patient characteristics and outcome using Pakistan National Emergency Departments Surveillance (Pak-NEDS) data. | BMC emergency medicine | https://doi.org/10.1186/1471-227x-15-s2-s7 | Europe PMC, OpenAlex
+- 2017 | Tympanic membrane perforation impact on severity of injury and resource use in victims of explosion. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-015-0609-6 | Europe PMC, OpenAlex
+- 2015 | Shaken but prepared: Analysis of disaster response at an academic medical centre following the Boston Marathon bombings. | Journal of business continuity & emergency planning | https://doi.org/10.69554/pxbr2095 | Europe PMC
+- 2015 | Old War Scar Revisited. | The journal of the American College of Clinical Wound Specialists | https://doi.org/10.1016/j.jccw.2016.09.001 | Europe PMC
+- 2015 | Vehicle Borne Improvised Explosive Device (VBIED) Characterisation and Estimation of its Effects in Terms of Human Injury | International Journal of Protective Structures | https://doi.org/10.1260/2041-4196.6.4.607 | OpenAlex
+- 2015 | Care Transitions to and from the National Intrepid Center of Excellence (NICoE) for Service Members with Traumatic Brain Injury. | Rand health quarterly | Europe PMC
+- 2015 | Care Transitions to and from the National Intrepid Center of Excellence (NICoE) for Service Members with Traumatic Brain Injury | Rand health quarterly | https://doi.org/10.7249/rhq-05-02-12 | OpenAlex
+- 2016 | Reoperation after in-theater combat spine surgery. | The spine journal : official journal of the North American Spine Society | https://doi.org/10.1016/j.spinee.2015.11.027 | Europe PMC, OpenAlex
+- 2016 | De-facto marine protection from a Navy bombing range: Farallon De Medinilla, Mariana Archipelago, 1997 to 2012. | Marine pollution bulletin | https://doi.org/10.1016/j.marpolbul.2015.07.023 | Europe PMC
+- 2016 | SAPHO syndrome in the differential diagnosis of metastasis. | Reumatologia clinica | https://doi.org/10.1016/j.reuma.2015.08.010 | Europe PMC
+- 2016 | The Big Bang: Facial Trauma Caused by Recreational Fireworks. | Craniomaxillofacial trauma & reconstruction | https://doi.org/10.1055/s-0035-1566164 | Europe PMC
+- 2017 | Event-Related Household Discussions Following the Boston Marathon Bombing and Associated Posttraumatic Stress Among Area Youth. | Journal of clinical child and adolescent psychology : the official journal for the Society of Clinical Child and Adolescent Psychology, American Psychological Association, Division 53 | https://doi.org/10.1080/15374416.2015.1063432 | Europe PMC
+- 2015 | Blast Wave Exposure to the Extremities Causes Endothelial Activation and Damage. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000455 | Europe PMC, OpenAlex
+- 2015 | [COMPLEX OF THE TREATMENT MEASURES IN A SYSTEM OF THE MEDICAL CARE DELIVERY TO WOUNDED PERSONS WITH THE GUN-SHOT AND MINE-EXPLOSIVE INJURIES OF THE FOOT]. | Klinichna khirurhiia | Europe PMC
+- 2015 | [The role of the biological damaging factor in the explosive injury]. | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed201558620-23 | Europe PMC
+- 2015 | Bomb blast injuries: Tertiary care hospital in-patient experience over the last 20 years. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC, OpenAlex
+- 2015 | Deaths due to Intentional Explosions in Selected Governorates of Iraq from 2010 to 2013: Prospective Surveillance. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x15005300 | Europe PMC, OpenAlex
+- 2015 | Discussion on the Undifferentiated Bombing of Hunan From Japanese Invading Army | Canadian social science | https://doi.org/10.3968/7683 | OpenAlex
+- 2016 | Imaging of abdominal and pelvic injuries from the Boston Marathon bombing. | Emergency radiology | https://doi.org/10.1007/s10140-015-1354-1 | Europe PMC, OpenAlex
+- 2015 | Experiences from Afghanistan: Traumatic lower extremity amputation in the combat zone | QUT ePrints (Queensland University of Technology) | OpenAlex
+- 2015 | The Effects of Military Body Armor on Isometric and Isokinetic Knee Behaviors | IIE Transactions on Occupational Ergonomics and Human Factors | https://doi.org/10.1080/21577323.2015.1095255 | OpenAlex
+- 2015 | Causes of combat ocular trauma-related blindness from Operation Iraqi Freedom and Enduring Freedom. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000666 | Europe PMC, OpenAlex
+- 2015 | Ratio-driven resuscitation predicts early fascial closure in the combat wounded. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000741 | Europe PMC, OpenAlex
+- 2015 | Lessons From the Boston Marathon Bombing: An Orthopaedic Perspective on Preparing for High-Volume Trauma in an Urban Academic Center. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000000413 | Europe PMC, OpenAlex
+- 2015 | Injury profile caused by anti-personnel improvised explosive devices | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2015.08.281 | OpenAlex
+- 2016 | Reactions of Oklahoma City bombing survivors to media coverage of the September 11, 2001, attacks. | Comprehensive psychiatry | https://doi.org/10.1016/j.comppsych.2015.09.010 | Europe PMC
+- 2015 | Re: Tourniquet use at the Boston Marathon bombing | The Journal of Trauma: Injury, Infection, and Critical Care | https://doi.org/10.1097/ta.0000000000000803 | OpenAlex
+- 2016 | Injury severity at presentation is not associated with long-term vocational outcome in British Military brain injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2014-000393 | Europe PMC, OpenAlex
+- 2015 | Risk of death among children of atomic bomb survivors after 62 years of follow-up: a cohort study. | The Lancet. Oncology | https://doi.org/10.1016/s1470-2045(15)00209-0 | Europe PMC
+- 2015 | Traumatic brain injury in the US military: epidemiology and key clinical and research programs. | Brain imaging and behavior | https://doi.org/10.1007/s11682-015-9399-z | Europe PMC, OpenAlex
+- 2015 | Description of blast injuries and predictors of admission to hospital in blast victims in an urban civilian setting. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.2015.0213 | Europe PMC
+- 2015 | [Analysis of clinic results and complication associated with Boston I keratoprosthesis]. | [Zhonghua yan ke za zhi] Chinese journal of ophthalmology | Europe PMC
+- 2015 | The view from under the mushroom cloud: The Chugoku Shimbun newspaper and the Hiroshima Peace Media Center | International Review of the Red Cross | https://doi.org/10.1017/s1816383116000126 | OpenAlex
+- 2015 | Countering Improvised Explosive Devices through a multi-point haptic teleoperation system | IEEE International Symposium on Systems Engineering | https://doi.org/10.1109/syseng.2015.7302755 | OpenAlex
+- 2015 | Protection of Occupants Military Vehicles Against Mine Threats and Improvised Explosive Devices (IED) / Ochrona Załogi Pojazdu Wojskowego Przed Wybuchem Min i Improwizowanych Urządzeń Wybuchowych (IED) | Journal of Konbin | https://doi.org/10.1515/jok-2015-0009 | OpenAlex
+- 2015 | Rapid Detection of IED Light Emission Patterns for Activating a Head Protective System | IEEE Sensors Journal | https://doi.org/10.1109/jsen.2015.2474837 | OpenAlex
+- 2015 | HISTORY AND THE TRUE WAR STORY: READING FOR MORAL INJURY IN VIETNAM VETERAN LITERATURES | California State University ScholarWorks (system-wide DSpace) | OpenAlex
+- 2015 | The aftermath of terrorism: posttraumatic stress and functional impairment after the 2011 Oslo bombing. | Frontiers in psychology | https://doi.org/10.3389/fpsyg.2015.01156 | Europe PMC
+- 2015 | Penetrating Trauma to the Parotid Gland. | Facial plastic surgery : FPS | https://doi.org/10.1055/s-0035-1563535 | Europe PMC, OpenAlex
+- 2015 | Intrauterine Fetal Death in Gunshot Injury to the Gravid Uterus: Forensic Perspective. | Journal of clinical and diagnostic research : JCDR | https://doi.org/10.7860/jcdr/2015/13967.6333 | Europe PMC
+- 2015 | Long-term effects of radiation exposure on health. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(15)61167-9 | Europe PMC
+- 2015 | Exposure to Atomic Bomb Radiation and Age-Related Macular Degeneration in Later Life: The Hiroshima-Nagasaki Atomic Bomb Survivor Study. | Investigative ophthalmology & visual science | https://doi.org/10.1167/iovs.15-16680 | Europe PMC
+- 2015 | Nuclear disasters and health: lessons learned, challenges, and proposals. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(15)60994-1 | Europe PMC
+- 2015 | Extremity injuries in soldiers during the conflict in Mali: experience of Togo Level two Hospital. | International orthopaedics | https://doi.org/10.1007/s00264-015-2909-1 | Europe PMC, OpenAlex
+- 2015 | Explosives and Bomb Technology | CRC Press eBooks | https://doi.org/10.1201/b18750-6 | OpenAlex
+- 2015 | [Certain theoretical-methodological problems of forensic medical expertise of the blast injury]. | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed20155844-10 | Europe PMC
+- 2015 | The Use of an Open Field Model to Assess Sound-Induced Fear and Anxiety Associated Behaviors in Labrador Retrievers. | Journal of veterinary behavior : clinical applications and research : official journal of : Australian Veterinary Behaviour Interest Group, International Working Dog Breeding Association | https://doi.org/10.1016/j.jveb.2015.03.007 | Europe PMC
+- 2015 | Project Cerebro: An evaluation of blast gauges in the Australian Defence Force | Journal of military and veterans' health/Journal of military and veterans' health. | OpenAlex
+- 2015 | European Code against Cancer 4th Edition: Ionising and non-ionising radiation and cancer. | Cancer epidemiology | https://doi.org/10.1016/j.canep.2015.03.016 | Europe PMC
+- 2015 | Leadership During the Boston Marathon Bombings: A Qualitative After-Action Review. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2015.42 | Europe PMC, OpenAlex
+- 2015 | Use of a Minimally Invasive Retractor System for Retrieval of Intracranial Fragments in Wartime Trauma. | World neurosurgery | https://doi.org/10.1016/j.wneu.2015.05.067 | Europe PMC, OpenAlex
+- 2015 | Spectrum of Surgically Treated Closed Head Injury in Department of Neurosurgery Lady Reading Hospital Peshawar | Pakistan Journal Of Neurological Surgery | OpenAlex
+- 2015 | School- and Classroom-Based Supports for Children Following the 2013 Boston Marathon Attack and Manhunt. | School mental health | https://doi.org/10.1007/s12310-014-9140-x | Europe PMC
+- 2015 | Retrograde intramedullary fixation of long bone fractures through ipsilateral traumatic amputation sites. | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0000000000000248 | Europe PMC, OpenAlex
+- 2015 | Factors affecting mortality of pediatric trauma patients encountered in Kandahar, Afghanistan. | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.017414 | Europe PMC
+- 2015 | Antemortem radiological imaging findings in a fatal tyre blast injury due to shock wave: a case report | Romanian Journal of Legal Medicine | https://doi.org/10.4323/rjlm.2015.81 | OpenAlex
+- 2015 | Bomb - Blast Victim with Traumatic Ischemic Injury Treated with Hyperbaric Oxygen | Bahrain Medical Bulletin | https://doi.org/10.12816/0014429 | OpenAlex
+- 2015 | The Bombing of Pearl Harbor, Hawaii, December 7, 1941 | Springer Publishing Company eBooks | https://doi.org/10.1891/9780826126733.0006 | OpenAlex
+- 2015 | FRACTURE PATTERNS IN PELVIC BLAST INJURY: A RETROSPECTIVE ANALYSIS AND IMPLICATIONS FOR FUTURE PREVENTATIVE STRATEGIES | Journal of Bone and Joint Surgery - British Volume | OpenAlex
+- 2015 | Characteristic miR-24 Expression in Gastric Cancers among Atomic Bomb Survivors. | Pathobiology : journal of immunopathology, molecular and cellular biology | https://doi.org/10.1159/000398809 | Europe PMC
+- 2015 | Childhood casualties during civil war: Syrian experience. | Journal of forensic and legal medicine | https://doi.org/10.1016/j.jflm.2015.04.021 | Europe PMC, OpenAlex
+- 2016 | Application of vacuum sealing drainage to the treatment of seawater-immersed blast-injury wounds. | International wound journal | https://doi.org/10.1111/iwj.12444 | Europe PMC
+- 2015 | Cardiovascular disease mortality of A-bomb survivors and the healthy survivor selection effect. | Radiation protection dosimetry | https://doi.org/10.1093/rpd/ncv303 | Europe PMC
+- 2015 | Airway compromise in children with anterior neck burns: Beware the scalded child. | Journal of paediatrics and child health | https://doi.org/10.1111/jpc.12912 | Europe PMC
+- 2015 | Psychiatry department response to the Boston Marathon bombings within a level-1 trauma center. | Harvard review of psychiatry | https://doi.org/10.1097/hrp.0000000000000049 | Europe PMC
+- 2015 | Outcomes following Complex Combat-Related Lumbosacral Dissociation Injuries | Global Spine Journal | https://doi.org/10.1055/s-0035-1554131 | OpenAlex
+- 2015 | Portable Traumatic Brain Injury Detection With Near-Infrared Technology: Infrascanner Model 2000 | Military Medicine | https://doi.org/10.7205/milmed-d-14-00670 | OpenAlex
+- 2015 | Cumulative exposure to prior collective trauma and acute stress responses to the Boston marathon bombings. | Psychological science | https://doi.org/10.1177/0956797614561043 | Europe PMC
+- 2015 | Simulation-extrapolation method to address errors in atomic bomb survivor dosimetry on solid cancer and leukaemia mortality risk estimates, 1950-2003. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-015-0594-5 | Europe PMC
+- 2015 | War wound treatment complications due to transfer of an IncN plasmid harboring bla(OXA-181) from Morganella morganii to CTX-M-27-producing sequence type 131 Escherichia coli. | Antimicrobial agents and chemotherapy | https://doi.org/10.1128/aac.04442-14 | Europe PMC
+- 2015 | Multiple Casualty Scenario from a Bomb/Blast Injury | MedEdPORTAL | https://doi.org/10.15766/mep_2374-8265.10065 | OpenAlex
+- 2015 | Airway Management in Severe Combat Maxillofacial Trauma. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599815576916 | Europe PMC, OpenAlex
+- 2015 | Associations between work environment and psychological distress after a workplace terror attack: the importance of role expectations, predictability and leader support. | PloS one | https://doi.org/10.1371/journal.pone.0119492 | Europe PMC
+- 2015 | A retrospective observational study of medical incident command and decision-making in the 2011 Oslo bombing. | International journal of emergency medicine | https://doi.org/10.1186/s12245-015-0052-9 | Europe PMC
+- 2015 | Characteristics of maxillofacial injuries and safety of in-theater facial fracture repair in severe combat trauma. | Military medicine | https://doi.org/10.7205/milmed-d-14-00345 | Europe PMC, OpenAlex
+- 2015 | Cross-sectional analysis of Dutch repatriated service members from southern Afghanistan (2003-2014). | Military medicine | https://doi.org/10.7205/milmed-d-14-00474 | Europe PMC, OpenAlex
+- 2015 | Tourniquet use at the Boston Marathon bombing: Lost in translation. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000561 | Europe PMC, OpenAlex
+- 2015 | Nonoperative management of splenic injury in combat: 2002-2012. | Military medicine | https://doi.org/10.7205/milmed-d-14-00411 | Europe PMC
+- 2015 | [Organization of medical support for troops, defending Leningrad and the people of the blockaded city]. | Voenno-meditsinskii zhurnal | Europe PMC
+- 2015 | Preparing for Euro 2012: developing a hazard risk assessment. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x15000096 | Europe PMC
+- 2015 | The intergenerational impact of war: longitudinal relationships between caregiver and child mental health in postconflict Sierra Leone. | Journal of child psychology and psychiatry, and allied disciplines | https://doi.org/10.1111/jcpp.12389 | Europe PMC
+- 2015 | The effects of the Omagh bomb on adolescent mental health: a school-based study. | BMC psychiatry | https://doi.org/10.1186/s12888-015-0398-9 | Europe PMC
+- 2015 | Operative treatment of new onset radiculopathy secondary to combat injury. | Military medicine | https://doi.org/10.7205/milmed-d-14-00260 | Europe PMC, OpenAlex
+- 2015 | How Can the Experience of a Terrorist Attack Inform Public Health Priorities? Some Lessons from the London 7/7 Bombings | Palgrave Macmillan UK eBooks | https://doi.org/10.1057/9781137347114_7 | OpenAlex
+- 2015 | Outcomes after long-term follow-up of combat-related extremity injuries in a multidisciplinary limb salvage clinic. | Annals of vascular surgery | https://doi.org/10.1016/j.avsg.2014.09.035 | Europe PMC, OpenAlex
+- 2015 | BOMB BLAST: PATTERN AND NATURE OF INJURIES | Journal of Evidence Based Medicine and Healthcare | https://doi.org/10.18410/jebmh/2015/21 | OpenAlex
+- 2015 | Examination of validity in spoken language evaluations: Adult onset stuttering following mild traumatic brain injury. | NeuroRehabilitation | https://doi.org/10.3233/nre-151230 | Europe PMC, OpenAlex
+- 2015 | Traumatic brain injury recorded in the UK Joint Theatre Trauma Registry among the UK Armed Forces. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000000023 | Europe PMC, OpenAlex
+- 2015 | Hearing loss associated with US military combat deployment. | Noise & health | https://doi.org/10.4103/1463-1741.149574 | Europe PMC, OpenAlex
+- 2015 | Bombings specific triage (Bost Tool) tool and its application by healthcare professionals. | World journal of emergency medicine | https://doi.org/10.5847/wjem.j.1920-8642.2015.04.007 | Europe PMC, OpenAlex
+- 2015 | Burden of Posttraumatic Stress Disorder (PTSD) : health, social, and economic impacts of exposure to the London bombings | London School of Economics and Political Science (University of London) | Europe PMC, OpenAlex
+- 2015 | [A woman with a blast injury]. | Nederlands tijdschrift voor geneeskunde | Europe PMC
+- 2015 | Examining suicide: imaging's contributions. | Radiologic technology | Europe PMC
+- 2015 | ["The flames engulfed us from all sides and the air roared" - A systematic diagnostic evaluation of the survivors of the "Hamburg Firestorm" of 1943]. | Zeitschrift fur Psychosomatische Medizin und Psychotherapie | https://doi.org/10.13109/zptm.2015.61.2.173 | Europe PMC
+- 2015 | Role of the Windlass in Improvised Tourniquet Use on a Manikin Hemorrhage Model. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/dtpo-g5og | Europe PMC
+- 2015 | Interference with the reconsolidation of trauma-related memories in adults. | Depression and anxiety | https://doi.org/10.1002/da.22343 | Europe PMC
+- 2015 | Progression of abdominal trauma in primary blast injury | Practical Journal of Medicine & Pharmacy | OpenAlex
+- 2015 | Terrorist Bomb Blasts: Emergency department management of multiple incidents | Trauma International | https://doi.org/10.13107/ti.2015.v01i01.009 | OpenAlex
+- 2015 | Terrorist bomb blasts: emergency department management of multiple incidents | venue not given | OpenAlex
+- 2015 | Arsonist jailed for 15 years in bombing trial | venue not given | OpenAlex
+- 2015 | Prevalence and Association Factors in Posttraumatic Stress Disorder Following a Bombing | Journal of the Psychiatric Association of Thailand | OpenAlex
+- 2015 | Longstanding Multiple Pellets in Head and Neck Following Blast Injury | Journal of Clinical Case Reports | https://doi.org/10.4172/2165-7920.1000568 | OpenAlex
+- 2015 | Written Discourse Performance after Blast Injury | Journal of Collective Bargaining in the Academy | OpenAlex
+- 2015 | Demographic Properties Of Civilian Injured In Blast Injuries In Southeastern Anatolian Region | Turkish Journal of Emergency Medicine | https://doi.org/10.5505/1304.7361.2014.25993 | OpenAlex
+- 2015 | 130 Penetrating Brain Injury | Thieme eBooks | https://doi.org/10.1055/b-0035-122209 | OpenAlex
+- 2015 | Fall control for blast Mitigating seat by electromagnetic support system | The Proceedings of the Symposium on the Motion and Vibration Control | https://doi.org/10.1299/jsmemovic.2015.14.418 | OpenAlex
+- 2015 | Development of blast mitigating seat by electromagnetic support system | The Proceedings of the Materials and Mechanics Conference | https://doi.org/10.1299/jsmemm.2015._os1527-29 | OpenAlex
+- 2015 | Into the Fray | VCU Scholars Compass (Virginia Commonwealth University) | https://doi.org/10.25772/96sv-y833 | OpenAlex
+- 2015 | Urotrauma - The Success of an AUA Legislative Initiative: A Legislative Primer. | Urology practice | https://doi.org/10.1016/j.urpr.2014.09.004 | Europe PMC, OpenAlex
+- 2015 | The Processing of Surgical Specimens With Forensic Evidence: Lessons Learned From the Boston Marathon Bombings. | Archives of pathology & laboratory medicine | https://doi.org/10.5858/arpa.2014-0441-oa | Europe PMC
+- 2015 | The development and assessment of behavioural markers to support counter-IED training. | Applied ergonomics | https://doi.org/10.1016/j.apergo.2014.11.015 | Europe PMC
+- 2014 | BOMB BLAST INJURIES TO THE EAR: THE PESHAWAR EXPERIENCE | Journal of Medical Sciences | OpenAlex
+- 2014 | The initial response to the Boston marathon bombing: lessons learned to prepare for the next disaster. | Annals of surgery | https://doi.org/10.1097/sla.0000000000000914 | Europe PMC, OpenAlex
+- 2014 | Long-term effects of the rain exposure shortly after the atomic bombings in Hiroshima and Nagasaki. | Radiation research | https://doi.org/10.1667/rr13822.1 | Europe PMC
+- 2014 | Preparedness in America's prime danger zone and at the Boston Marathon bombing site. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.2014.0138 | Europe PMC
+- 2014 | PENILE AMPUTATION DUE TO IMPROVISED EXPLOSIVE DEVICE (IED) BLAST INJURY IN A PAKISTANI SOLDIER | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2014 | Experiments on Ballistic Tests for Improving Performance of a Neutralizing Gas Dynamics System | The Annals of “Dunarea de Jos” University of Galati Fascicle IX Metallurgy and Materials Science | OpenAlex
+- 2014 | "Doomed to go in company with miserable pain": surgical recognition and treatment of amputation-related pain on the Western Front during World War 1. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(14)61643-3 | Europe PMC, OpenAlex
+- 2014 | Trauma care at a multinational United Kingdom-led Role 3 combat hospital: resuscitation outcomes from a multidisciplinary approach. | Military medicine | https://doi.org/10.7205/milmed-d-14-00042 | Europe PMC, OpenAlex
+- 2015 | Terrorist bombings: foreign bodies from the Boston Marathon bombing. | Seminars in ultrasound, CT, and MR | https://doi.org/10.1053/j.sult.2014.10.006 | Europe PMC, OpenAlex
+- 2014 | Intraoperative localization and monitoring of migrating foreign body using transesophageal echocardiography. | Annals of cardiac anaesthesia | https://doi.org/10.4103/0971-9784.142076 | Europe PMC
+- 2015 | [Assessment of the perioperative period in civilians injured in the Syrian Civil War]. | Revista brasileira de anestesiologia | https://doi.org/10.1016/j.bjan.2014.03.003 | Europe PMC
+- 2014 | DELAYED REFERRAL OF LOWER LIMB AMPUTEES FOR REHABILITATION; AN AUDIT STUDY | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2014 | DELAYED REFERRAL OF LOWER LIMB AMPUTEES FOR REHABILITATION; AN AUDIT STUDY: An Audit of Rehabilitation | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2014 | Analytic thinking reduces belief in conspiracy theories. | Cognition | https://doi.org/10.1016/j.cognition.2014.08.006 | Europe PMC
+- 2015 | Latent classes of posttraumatic stress and growth. | Anxiety, stress, and coping | https://doi.org/10.1080/10615806.2014.956097 | Europe PMC
+- 2014 | Every wound counts: a case of undiscovered wound in mons pubis resulting in a chronic foreign body granuloma of the abdominal wall. | International wound journal | https://doi.org/10.1111/iwj.12303 | Europe PMC
+- 2014 | Risk of PTSD in service members who were fired upon by the enemy is higher in those who also returned fire. | Military medicine | https://doi.org/10.7205/milmed-d-13-00578 | Europe PMC
+- 2014 | Neuroprotective effects of vagus nerve stimulation on traumatic brain injury. | Neural regeneration research | https://doi.org/10.4103/1673-5374.141783 | Europe PMC
+- 2014 | Burned to the bone. | Science translational medicine | https://doi.org/10.1126/scitranslmed.3010168 | Europe PMC
+- 2014 | Refining an Automated Transcranial Doppler System for the Detection of Vasospasm after Traumatic Brain Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada613647 | OpenAlex
+- 2014 | Airway Management in Severe Combat‐Related Maxillofacial Trauma | Otolaryngology | https://doi.org/10.1177/0194599814541627a26 | OpenAlex
+- 2014 | Ophthalmic combat injuries in the German Sector of Northern Afghanistan 2003 ‐ 2013 | Acta Ophthalmologica | https://doi.org/10.1111/j.1755-3768.2014.3233.x | OpenAlex
+- 2015 | Impact of a predefined hospital mass casualty response plan in a limited resource setting with no pre-hospital care system. | Injury | https://doi.org/10.1016/j.injury.2014.08.029 | Europe PMC
+- 2015 | Posttraumatic growth and centrality of event: A longitudinal study in the aftermath of the 2011 Oslo bombing. | Psychological trauma : theory, research, practice and policy | https://doi.org/10.1037/tra0000006 | Europe PMC
+- 2014 | The combat burst fracture study--results of a cohort analysis of the most prevalent combat specific mechanism of major thoracolumbar spinal injury. | Archives of orthopaedic and trauma surgery | https://doi.org/10.1007/s00402-014-2066-9 | Europe PMC, OpenAlex
+- 2014 | Increased pediatric functional neurological symptom disorders after the Boston marathon bombings: a case series. | Pediatric neurology | https://doi.org/10.1016/j.pediatrneurol.2014.07.011 | Europe PMC
+- 2014 | The potential value of integrated natriuretic peptide and echo-guided heart failure management. | Cardiovascular ultrasound | https://doi.org/10.1186/1476-7120-12-27 | Europe PMC
+- 2014 | The Boston Marathon bombing: after-action review of the Brigham and Women's Hospital emergency radiology response. | Radiology | https://doi.org/10.1148/radiol.14140253 | Europe PMC, OpenAlex
+- 2014 | Coverage of common cancer types in UK national newspapers: a content analysis. | BMJ open | https://doi.org/10.1136/bmjopen-2013-004677 | Europe PMC
+- 2014 | Penetrating cardiac and hepatic ınjury; polytrauma of a child after bombing | Journal of Clinical and Analytical Medicine | https://doi.org/10.4328/jcam.2612 | OpenAlex
+- 2015 | The Boston Marathon Bombings Mass Casualty Incident: One Emergency Department's Information Systems Challenges and Opportunities. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2014.06.009 | Europe PMC
+- 2014 | Media exposure and sympathetic nervous system reactivity predict PTSD symptoms after the Boston marathon bombings. | Depression and anxiety | https://doi.org/10.1002/da.22282 | Europe PMC
+- 2014 | Epidural placement does not result in an increased incidence of venous thromboembolism in combat-wounded patients. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000273 | Europe PMC
+- 2014 | Isolation and stable nitrogen isotope analysis of ammonium ions in ammonium nitrate prills using sodium tetraphenylborate. | Rapid communications in mass spectrometry : RCM | https://doi.org/10.1002/rcm.6929 | Europe PMC
+- 2014 | Penetrating facial injury by a wooden log. | National journal of maxillofacial surgery | https://doi.org/10.4103/0975-5950.154844 | Europe PMC
+- 2014 | Blast injuries and brain trauma: An overview | Monash University Research Portal (Monash University) | OpenAlex
+- 2015 | Home-made explosive found inside injured Afghan. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2014-000270 | Europe PMC, OpenAlex
+- 2014 | Medical aspects of terrorist bombings - a focus on DCS and DCR. | Military Medical Research | https://doi.org/10.1186/2054-9369-1-13 | Europe PMC
+- 2014 | Biomechanics of concussion. | Progress in neurological surgery | https://doi.org/10.1159/000358748 | Europe PMC, OpenAlex
+- 2014 | Adjustment among area youth after the Boston Marathon bombing and subsequent manhunt. | Pediatrics | https://doi.org/10.1542/peds.2013-4115 | Europe PMC
+- 2014 | Caregiver distress, shared traumatic exposure, and child adjustment among area youth following the 2013 Boston Marathon bombing. | Journal of affective disorders | https://doi.org/10.1016/j.jad.2014.05.040 | Europe PMC
+- 2014 | Use of self-expanding covered stent and negative pressure wound therapy to manage late rectal perforation after injury from an improvised explosive device: a case report. | International wound journal | https://doi.org/10.1111/iwj.12287 | Europe PMC, OpenAlex
+- 2014 | Lower Extremity Tissue Defect Caused by Mobile Phone Charger Explosion: A Case Report. | Turkish journal of emergency medicine | https://doi.org/10.5505/1304.7361.2014.45467 | Europe PMC
+- 2014 | Patient-reported outcomes in post-traumatic stress disorder. Part I: focus on psychological treatment. | Dialogues in clinical neuroscience | https://doi.org/10.31887/dcns.2014.16.2/sheke | Europe PMC
+- 2014 | Primary repair or fecal diversion for colorectal injuries after blast: a medical review. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x14000508 | Europe PMC, OpenAlex
+- 2014 | Pharmacy Response to the Boston Marathon Bombings at a Tertiary Academic Medical Center. | The Annals of pharmacotherapy | https://doi.org/10.1177/1060028014536026 | Europe PMC
+- 2014 | Draft Genome Sequence of Elizabethkingia meningoseptica Isolated from a Traumatic Wound. | Genome announcements | https://doi.org/10.1128/genomea.00355-14 | Europe PMC
+- 2014 | Case records of the Massachusetts General Hospital. Case 15-2014. A man in the military who was injured by an improvised explosive device in Afghanistan. | The New England journal of medicine | https://doi.org/10.1056/nejmcpc1310008 | Europe PMC, OpenAlex
+- 2014 | Pitfalls to avoid in the medical management of mass casualty incidents following terrorist bombings: the hospital perspective. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-014-0403-x | Europe PMC, OpenAlex
+- 2014 | [Primary treatment of penetrating injuries. Part 1: blast trauma]. | Der Anaesthesist | https://doi.org/10.1007/s00101-014-2322-y | Europe PMC
+- 2014 | [Effects of continuous sedation with propofol on peripheral blood mononuclear cell and intercellular adhesion molecule in beagles with combined burn-blast injuries]. | Zhonghua yi xue za zhi | Europe PMC
+- 2014 | DYNAMIC RESPONSE INDEX IS NOT A SUITABLE PREDICTOR OF SPINAL INJURY RISK IN UNDERBELLY BLAST | Journal of Bone and Joint Surgery - British Volume | OpenAlex
+- 2015 | Assessment of the perioperative period in civilians injured in the Syrian Civil War. | Brazilian journal of anesthesiology (Elsevier) | https://doi.org/10.1016/j.bjane.2014.03.003 | Europe PMC
+- 2014 | Accumulating atrocities: capital, state killing and the cultural life of the dead | Routledge eBooks | https://doi.org/10.4324/9780203083536-11 | OpenAlex
+- 2014 | [Emotional Profile of a Group of Colombian Military Victims of Landmines or Improvised Explosive Devices]. | Revista colombiana de psiquiatria | https://doi.org/10.1016/j.rcp.2014.02.004 | Europe PMC
+- 2014 | Extended mental health service utilization among survivors of the Oklahoma City bombing. | Psychiatric services (Washington, D.C.) | https://doi.org/10.1176/appi.ps.201200579 | Europe PMC, OpenAlex
+- 2014 | [Time-related expression of IL-6, IL-8 and TNF-alpha following explosive injury to rabbit's chest]. | Fa yi xue za zhi | Europe PMC
+- 2014 | Jung's evolving views of Nazi Germany: from 1936 to the end of World War II. | The Journal of analytical psychology | https://doi.org/10.1111/1468-5922.12072 | Europe PMC
+- 2014 | Blast Injuries Caused by Explosive Materials, 31 Cases, Comparison with Gunshot Injuries Series | Journal of Reconstructive Microsurgery | https://doi.org/10.1055/s-0034-1373924 | OpenAlex
+- 2014 | Microsurgical Management of Blast Injuries. Report of Our Experience on 25 Clinical Cases | Journal of Reconstructive Microsurgery | https://doi.org/10.1055/s-0034-1374018 | OpenAlex
+- 2014 | A sample of crisis management in the emergency departmentand evaluation of patients; Reyhanlı-Hatay-Türkiye experience | Journal of Clinical and Analytical Medicine | https://doi.org/10.4328/jcam.2494 | OpenAlex
+- 2014 | Reconstruction of Multiple Metacarpals Using Free Seratus with Vascularized Ribs in Soldiers Following High Energy Explosive Injuries | Journal of Reconstructive Microsurgery | https://doi.org/10.1055/s-0034-1373980 | OpenAlex
+- 2014 | THE INCIDENCE OF UROTRAUMA IN OPERATION ENDURING FREEDOM: THE RISE IN EXTERNAL GENITALIA TRAUMA | The Journal of Urology | https://doi.org/10.1016/j.juro.2014.02.506 | OpenAlex
+- 2014 | Common femoral vein reconstruction using internal jugular vein after blast injury. | Annals of vascular surgery | https://doi.org/10.1016/j.avsg.2014.02.029 | Europe PMC
+- 2014 | ‘Heroic’ Warfare and the Problem of Mass Armies | Palgrave Macmillan UK eBooks | https://doi.org/10.1057/9781137362537_4 | OpenAlex
+- 2014 | Acute shortening and angulation for limb salvage in a paediatric patient with a high-energy blast injury. | BMJ case reports | https://doi.org/10.1136/bcr-2013-203431 | Europe PMC
+- 2014 | Method for combined biometric and chemical analysis of human fingerprints. | International journal for ion mobility spectrometry : official publication of the International Society for Ion Mobility Spectrometry | https://doi.org/10.1007/s12127-014-0148-6 | Europe PMC
+- 2014 | UK specialist cardiothoracic management of thoracic injuries in military casualties sustained in the wars in Iraq and Afghanistan. | European journal of cardio-thoracic surgery : official journal of the European Association for Cardio-thoracic Surgery | https://doi.org/10.1093/ejcts/ezu076 | Europe PMC, OpenAlex
+- 2014 | Psychiatric advanced practice nurses contributions to supporting survivors and caregivers affected by the Boston marathon bombings. | Clinical nurse specialist CNS | https://doi.org/10.1097/nur.0000000000000030 | Europe PMC, OpenAlex
+- 2014 | Emotional intelligence in the operating room: analysis from the Boston Marathon bombing. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.2014.0144 | Europe PMC, OpenAlex
+- 2014 | Lessons in disaster: the Boston Marathon bombing. | Radiology management | Europe PMC
+- 2014 | Boston bombings: response to disaster. | AORN journal | https://doi.org/10.1016/j.aorn.2013.07.019 | Europe PMC
+- 2014 | Medical activity in the Conventional Hospitalization Unit in Kabul NATO Role 3 Hospital: a 3-month-long experience. | Military medicine | https://doi.org/10.7205/milmed-d-13-00397 | Europe PMC, OpenAlex
+- 2014 | Impact on the Japanese atomic bomb survivors of radiation received from the bombs. | Health physics | https://doi.org/10.1097/hp.0000000000000009 | Europe PMC
+- 2014 | Acute bilateral leg amputation following combat injury in UK servicemen. | Injury | https://doi.org/10.1016/j.injury.2014.01.025 | Europe PMC, OpenAlex
+- 2014 | Comparison of military and civilian popliteal artery trauma outcomes. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2013.12.037 | Europe PMC, OpenAlex
+- 2014 | Urethral and penile war injuries: The experience from civil violence in Iraq. | Arab journal of urology | https://doi.org/10.1016/j.aju.2013.11.002 | Europe PMC, OpenAlex
+- 2014 | Children of terrorism survivors: physiological reactions seven years following a terrorist incident. | Comprehensive psychiatry | https://doi.org/10.1016/j.comppsych.2014.01.002 | Europe PMC
+- 2014 | The psychological effects of improvised explosive devices (IEDs) on UK military personnel in Afghanistan. | Occupational and environmental medicine | https://doi.org/10.1136/oemed-2013-101903 | Europe PMC
+- 2014 | Lower genitourinary trauma in modern warfare: the experience from civil violence in Iraq. | Injury | https://doi.org/10.1016/j.injury.2014.01.005 | Europe PMC, OpenAlex
+- 2014 | Ocular blast injuries in modern warfare | Expert Review of Ophthalmology | https://doi.org/10.1586/17469899.2014.859073 | OpenAlex
+- 2014 | Blast-mediated traumatic amputation: evidence for a revised, multiple injury mechanism theory. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000217 | Europe PMC, OpenAlex
+- 2014 | Ultrasonography survey and thyroid cancer in the Fukushima Prefecture. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-013-0508-3 | Europe PMC
+- 2014 | The incidence of pelvic fractures with traumatic lower limb amputation in modern warfare due to improvised explosive devices. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-100-152 | Europe PMC, OpenAlex
+- 2014 | Analysis of evacuations from areas of operation to the Spanish Role 4 medical treatment facility (2008-2013). | Military medicine | https://doi.org/10.7205/milmed-d-13-00324 | Europe PMC, OpenAlex
+- 2014 | Chapter 4 embedded metal fragments. | Annual review of nursing research | https://doi.org/10.1891/0739-6686.32.63 | Europe PMC, OpenAlex
+- 2014 | Resuscitative endovascular haemorrhage control in wartime injury | University of Glasgow | Europe PMC, OpenAlex
+- 2014 | Venous thromboembolism prophylaxis for patients receiving regional anesthesia following injury in Iraq and Afghanistan. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182a9cc76 | Europe PMC, OpenAlex
+- 2014 | The principles of managing open fractures. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-100-20 | Europe PMC, OpenAlex
+- 2014 | Vitamin D deficiency as a suspected causative factor in the failure of an immediately placed dental implant: a case report. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-100-328 | Europe PMC
+- 2014 | Cholesteatoma behind a normal tympanic membrane after trauma (Blast). | Revue de laryngologie - otologie - rhinologie | Europe PMC
+- 2014 | Public-private partnership from theory to practice: Walgreens and the Boston Public Health Commission supporting each other before and after the Boston bombings. | Journal of business continuity & emergency planning | https://doi.org/10.69554/jsqe8317 | Europe PMC
+- 2014 | Political power and health inequalities in Vieques, Puerto Rico. | Social work in public health | https://doi.org/10.1080/19371918.2013.853017 | Europe PMC
+- 2014 | Membrane characteristics for biological blast overpressure testing using blast simulators. | Biomedical sciences instrumentation | Europe PMC, OpenAlex
+- 2014 | [IMMUNE OR SOFT TARGET? THE BOMBING OF OTTOMAN HOSPITALS]. | Yeni tip tarihi arastirmalari = The new history of medicine studies | Europe PMC
+- 2014 | "Thunderstruck": Penetrating thoracic injury from lightning strike | Surgery and Traumatology | OpenAlex
+- 2014 | Bomb Explosion Death: A Case Report | International Journal of Allied Medical Sciences and Clinical Research | OpenAlex
+- 2014 | The Challenges of Managing Bomb Blasts Victims in Nigeria | Developing Country Studies | OpenAlex
+- 2014 | Mass casualty incidents after terrorist bombings | Balkan Military Medical Review | https://doi.org/10.5455/bmmr.165480 | OpenAlex
+- 2014 | The bomb attack in Oslo and the shootings at Utøya, Norway, 2011 : Experiences of communication and media management | Digitala vetenskapliga arkivet (Diva) (Karlstad University) | OpenAlex
+- 2014 | Numerical FE Modelling of Occupant Injury in Soil-Vehicle Blast Interaction | The Australian Nuclear Science and Technology Organisation Institutional Repository (The Australian Nuclear Science and Technology Organisation) | https://doi.org/10.13140/2.1.2325.0564 | OpenAlex
+- 2014 | Shock-Absorbing Shape of a Seat Subject to Blast Load | The Proceedings of the Materials and Mechanics Conference | https://doi.org/10.1299/jsmemm.2014._os1721-1_ | OpenAlex
+- 2014 | Neuroréanimation pédiatrique: l’expérience afghane | Réanimation | https://doi.org/10.1007/s13546-014-0836-y | OpenAlex
+- 2014 | THE EFFECTS OF BODY ARMOR ON LOWER BACK AND KNEE BIOMECHANICS DURING BASIC AND MILITARY INSPIRED TASKS | UKnowledge (University of Kentucky) | OpenAlex
+- 2014 | Posttraumatic lingual artery pseudoaneurysm treated with ultrasound-guided percutaneous thrombin injection. | Annals of vascular surgery | https://doi.org/10.1016/j.avsg.2013.10.013 | Europe PMC, OpenAlex
+- 2014 | Prospective randomised controlled trial of nanocrystalline silver dressing versus plain gauze as the initial post-debridement management of military wounds on wound microbiology and healing. | Injury | https://doi.org/10.1016/j.injury.2013.12.005 | Europe PMC, OpenAlex
+- 2013 | Counter-Improvised Explosive Device Fusion Cells and the Brigade Combat Team: A Modern Day Imperative | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada606046 | OpenAlex
+- 2014 | Media's role in broadcasting acute stress following the Boston Marathon bombings. | Proceedings of the National Academy of Sciences of the United States of America | https://doi.org/10.1073/pnas.1316265110 | Europe PMC
+- 2014 | From the battlefield to the laboratory: the use of clinical data analysis in developing models of lower limb blast injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000202 | Europe PMC, OpenAlex
+- 2014 | Management of children in the deployed intensive care unit at Camp Bastion, Afghanistan. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000177 | Europe PMC, OpenAlex
+- 2013 | Blast overpressure after tire explosion: a fatal case. | The American journal of forensic medicine and pathology | https://doi.org/10.1097/paf.0000000000000047 | Europe PMC, OpenAlex
+- 2013 | Imaging of blast injuries to the lower extremities sustained in the Boston marathon bombing. | Arthritis care & research | https://doi.org/10.1002/acr.22113 | Europe PMC, OpenAlex
+- 2013 | Delayed onset of suspected malignant hyperthermia during sevoflurane anesthesia in an Afghan trauma patient: a case report. | AANA journal | Europe PMC
+- 2013 | Coping support factors among Australians affected by terrorism: 2002 Bali bombing survivors speak. | The Medical journal of Australia | https://doi.org/10.5694/mja13.10540 | Europe PMC
+- 2013 | Why we are here: early reflections on the role of reconstructive plastic surgery in the 2013 Boston marathon bombings. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e3182a98054 | Europe PMC
+- 2013 | Genitourinary Trauma in the Modern Era of Warfare | Journal of Men s Health | https://doi.org/10.1089/jomh.2013.1504 | OpenAlex
+- 2013 | Severe Trauma Stress Inoculation Training for Combat Medics using High Fidelity Simulation | venue not given | OpenAlex
+- 2014 | [Scapular/parascapular double skin-paddle free flap for transfixing blast injuries of the hand. A case report]. | Annales de chirurgie plastique et esthetique | https://doi.org/10.1016/j.anplas.2013.09.003 | Europe PMC
+- 2013 | Psychological effects of the marathon bombing on Boston-area veterans with posttraumatic stress disorder. | Journal of traumatic stress | https://doi.org/10.1002/jts.21865 | Europe PMC
+- 2013 | Compressed air blast injury with palpebral, orbital, facial, cervical, and mediastinal emphysema through an eyelid laceration: a case report and review of literature. | BMC ophthalmology | https://doi.org/10.1186/1471-2415-13-68 | Europe PMC
+- 2013 | The Boston marathon bombings: the early plastic surgery experience of one Boston hospital. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e3182a5a3d9 | Europe PMC, OpenAlex
+- 2013 | Prevalence of post-traumatic stress disorder among the survivors of two suicide bombings in Iraq. | International psychiatry : bulletin of the Board of International Affairs of the Royal College of Psychiatrists | https://doi.org/10.1192/s1749367600004069 | Europe PMC
+- 2013 | [Explosion injuries - prehospital care and management]. | Anasthesiologie, Intensivmedizin, Notfallmedizin, Schmerztherapie : AINS | https://doi.org/10.1055/s-0033-1361987 | Europe PMC
+- 2013 | Plastic surgeons and the management of trauma: from the JFK assassination to the Boston Marathon bombing. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e3182a7094c | Europe PMC
+- 2013 | FMRI assessment of load based working memory in blast TBI and associated effects in FDG-PET signal | International IEEE/EMBS Conference on Neural Engineering | https://doi.org/10.1109/ner.2013.6696048 | OpenAlex
+- 2013 | Real-time sample entropy predicts life-saving interventions after the Boston Marathon bombing. | Journal of critical care | https://doi.org/10.1016/j.jcrc.2013.08.026 | Europe PMC, OpenAlex
+- 2014 | Current issues with lower extremity amputations in a country at war: experience from the National Military Hospital of Kabul. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-013-0334-y | Europe PMC, OpenAlex
+- 2013 | Posttraumatic growth, posttraumatic stress and psychological adjustment in the aftermath of the 2011 Oslo bombing attack. | Health and quality of life outcomes | https://doi.org/10.1186/1477-7525-11-160 | Europe PMC
+- 2013 | Combat injury coding: a review and reconfiguration. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182a53bc6 | Europe PMC, OpenAlex
+- 2013 | Cytological characteristics of lung washings from children in depleted uranium stroked region. | Journal of biological regulators and homeostatic agents | Europe PMC
+- 2013 | Wound, injury, and restoration: Bollywood’s formations of global terror | Studies in South Asian Film & Media | https://doi.org/10.1386/safm.5.2.147_1 | OpenAlex
+- 2013 | Improvised Explosive Device-Related Pelviperineal Trauma: UK Military Experience, Literature Review and Lessons for Civilian Trauma Teams | Bulletin of The Royal College of Surgeons of England | https://doi.org/10.1308/147363513x13690603819542 | OpenAlex
+- 2013 | A community study of the psychological effects of the Omagh car bomb on adults. | PloS one | https://doi.org/10.1371/journal.pone.0076618 | Europe PMC
+- 2013 | IS PRESENT BODY ARMOUR WORN BY PAKISTANI SOLDIERS SUFFICIENT IN PREVENTING THE TORSO INJURIES DURING COMBAT | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2013 | Faculty Opinions recommendation of Blast-related traumatic brain injury. | Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature | https://doi.org/10.3410/f.718047105.793484373 | OpenAlex
+- 2014 | Incidence and morbidity of concomitant spine fractures in combat-related amputees. | The spine journal : official journal of the North American Spine Society | https://doi.org/10.1016/j.spinee.2013.06.098 | Europe PMC, OpenAlex
+- 2014 | "Thunderstruck": penetrating thoracic injury from lightning strike. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2013.08.021 | Europe PMC, OpenAlex
+- 2013 | Post-traumatic stress disorder in adolescents in Lebanon as wars gained in ferocity: a systematic review. | Journal of public health research | https://doi.org/10.4081/jphr.2013.e17 | Europe PMC
+- 2013 | Identification of microbial populations assimilating nitrogen from RDX in munitions contaminated military training range soils by high sensitivity stable isotope probing. | Environmental science & technology | https://doi.org/10.1021/es401729c | Europe PMC
+- 2013 | Thromboprophylaxis and VTE rates in soldiers wounded in Operation Enduring Freedom and Operation Iraqi Freedom. | Chest | https://doi.org/10.1378/chest.12-2879 | Europe PMC, OpenAlex
+- 2013 | The multiple osteotomized free iliac osteocutaneous flap for reconstructions of complex maxillofacial and oromandibular defects. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0b013e3182a12e25 | Europe PMC
+- 2013 | The psychological and psychiatric effects of terrorism: lessons from London. | The Psychiatric clinics of North America | https://doi.org/10.1016/j.psc.2013.05.008 | Europe PMC
+- 2013 | [Temporary ectopic implantation of amputated fingers and dorsalis pedis flaps for thumb reconstruction and skin defect repair of hands]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2013 | Right Traumatic Transradial Amputation and Left Brachial Plexus Injury in a Dismounted Improvised Explosive Device Blast: A Case Report | PM&R | https://doi.org/10.1016/j.pmrj.2013.08.140 | OpenAlex
+- 2013 | Refining an Automated Transcranial Doppler System for the Detection of Vasospasm after Traumatic Brain Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada597814 | OpenAlex
+- 2013 | Treatment effectiveness of complex casualty amputee patients | Calhoun: The Naval Postgraduate School Institutional Archive (Naval Postgraduate School) | OpenAlex
+- 2013 | Briefing: Blast effects on biological systems | Proceedings of the Institution of Civil Engineers - Engineering and Computational Mechanics | https://doi.org/10.1680/eacm.13.00009 | OpenAlex
+- 2013 | Análisis de las repatriaciones por causas médicas en el contingente español de la ISAF durante los años 2009-2012 y de los fallecimientos ocurridos en Afganistán desde el inicio de la misión hasta Diciembre de 2012 | Sanidad militar: revista de sanidad de las Fuerzas Armadas de España | https://doi.org/10.4321/s1887-85712013000300002 | OpenAlex
+- 2013 | Comparison of rescue and relief activities within 72 hours of the atomic bombings in Hiroshima and Nagasaki. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x13008832 | Europe PMC
+- 2013 | Identifying future 'unexpected' survivors: a retrospective cohort study of fatal injury patterns in victims of improvised explosive devices. | BMJ open | https://doi.org/10.1136/bmjopen-2013-003130 | Europe PMC, OpenAlex
+- 2013 | Use and complications of operative control of arterial inflow in combat casualties with traumatic lower-extremity amputations caused by improvised explosive devices. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318299d99d | Europe PMC, OpenAlex
+- 2013 | Integra™ permits early durable coverage of improvised explosive device (IED) amputation stumps. | Journal of plastic, reconstructive & aesthetic surgery : JPRAS | https://doi.org/10.1016/j.bjps.2013.07.007 | Europe PMC, OpenAlex
+- 2013 | Trauma-related infections due to cluster munitions. | Journal of infection and public health | https://doi.org/10.1016/j.jiph.2013.05.006 | Europe PMC
+- 2013 | Improvised Explosive Devices: Unclear Whether Culvert Denial Systems to Protect Troops are Functioning or Were Ever Installed | venue not given | OpenAlex
+- 2013 | Proximity to terror and post-traumatic stress: a follow-up survey of governmental employees after the 2011 Oslo bombing attack. | BMJ open | https://doi.org/10.1136/bmjopen-2013-002692 | Europe PMC
+- 2014 | A modern combat trauma. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000132 | Europe PMC, OpenAlex
+- 2013 | The use of a computer-assisted rehabilitation environment (CAREN) for enhancing wounded warrior rehabilitation regimens. | The journal of spinal cord medicine | https://doi.org/10.1179/2045772313y.0000000119 | Europe PMC, OpenAlex
+- 2013 | Boston bombings: a surgical view of lessons learned from combat casualty care and the applicability to Boston's terrorist attack. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0b013e31829ff967 | Europe PMC
+- 2013 | The Boston Marathon bombings: a post-event review of the robust emergency response. | ED management : the monthly update on emergency department management | Europe PMC
+- 2013 | Editorial: Boston Marathon Bombings | The Hearing Journal | https://doi.org/10.1097/01.hj.0000432404.08326.ac | OpenAlex
+- 2013 | Concurrent and Co-Located Early Intervention for Concussion and Acute Stress Reaction | Psychiatric Annals | https://doi.org/10.3928/00485713-20130703-05 | OpenAlex
+- 2013 | The changing pattern of amputations. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000103 | Europe PMC
+- 2013 | The Boston Marathon Response: Why Did It Work So Well? | JAMA | https://doi.org/10.1001/jama.2013.5965 | OpenAlex
+- 2013 | Trauma in conflict and postconflict settings: contributions to health systems strengthening. | Minerva chirurgica | Europe PMC, OpenAlex
+- 2013 | [The Testimony. Contributions to the Construction of Historical Memory]. | Revista colombiana de psiquiatria | https://doi.org/10.1016/s0034-7450(13)70010-6 | Europe PMC
+- 2013 | Chapter 34 The Bombing | Amsterdam University Press eBooks | https://doi.org/10.1515/9781898823339-039 | OpenAlex
+- 2013 | Wounded Warrior Care and Reintegration Requires a Public-Private Partnership | venue not given | OpenAlex
+- 2013 | Rising threat of terrorist bomb blasts in Karachi--a 5-year study. | Journal of forensic and legal medicine | https://doi.org/10.1016/j.jflm.2013.04.014 | Europe PMC, OpenAlex
+- 2013 | Traumatic brain injury in modern war | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE | https://doi.org/10.1117/12.2020023 | OpenAlex
+- 2013 | Mole gun injury. | Chirurgie de la main | https://doi.org/10.1016/j.main.2013.04.011 | Europe PMC
+- 2013 | Direct detection of RDX vapor using a conjugated polymer network. | Journal of the American Chemical Society | https://doi.org/10.1021/ja402668e | Europe PMC
+- 2013 | Perievent panic attacks and panic disorder after mass trauma: a 12-month longitudinal study. | Journal of traumatic stress | https://doi.org/10.1002/jts.21810 | Europe PMC
+- 2013 | Boston Bombing Victims Aided by Biologist-Surgeon | Science | https://doi.org/10.1126/science.340.6133.671 | OpenAlex
+- 2013 | [The forensic medical aspects of mechanogenesis of the blast injury]. | Sudebno-meditsinskaia ekspertiza | Europe PMC
+- 2013 | [The current state and prospects of the development of forensic medical expertise of the blast injury]. | Sudebno-meditsinskaia ekspertiza | Europe PMC
+- 2013 | [Investigations into the topical problems of forensic-medical expertise of gunshot and blast injuries in the works of V.L. Popov and his disciples]. | Sudebno-meditsinskaia ekspertiza | Europe PMC
+- 2013 | [Three cases of nasal sinus foreign body caused by debris flow]. | Lin chuang er bi yan hou tou jing wai ke za zhi = Journal of clinical otorhinolaryngology head and neck surgery | Europe PMC
+- 2013 | A pilot study of physiological reactivity in children and maternal figures who lost relatives in a terrorist attack. | Death studies | https://doi.org/10.1080/07481187.2011.649938 | Europe PMC
+- 2013 | Boston Bombing Victims: Temporary Hearing Loss, Unwavering Strength | The Hearing Journal | https://doi.org/10.1097/01.hj.0000430599.01830.f4 | OpenAlex
+- 2013 | Design of a traumatic injury simulator for assessing lower limb response to high loading rates. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-013-0814-6 | Europe PMC, OpenAlex
+- 2013 | Incidence, Etiological Profile, and Treatment of Surgical Site Infections in Patients With Gunshot Injuries and Bomb Blast Injuries in Pakistan | Infectious Diseases in Clinical Practice | https://doi.org/10.1097/ipc.0b013e3182910334 | OpenAlex
+- 2013 | Under the Medical Tent at the Boston Marathon | New England Journal of Medicine | https://doi.org/10.1056/nejmp1305299 | OpenAlex
+- 2013 | Battlefield scrotal trauma: how should it be managed in a deployed military hospital? | Injury | https://doi.org/10.1016/j.injury.2013.02.023 | Europe PMC, OpenAlex
+- 2013 | Development of Cost Effective Footpad to Mitigate Lower Leg Injury During Anti Vehicle IED Blast | SAE technical papers on CD-ROM/SAE technical paper series | https://doi.org/10.4271/2013-01-1246 | OpenAlex
+- 2013 | Temporal changes in combat casualties from afghanistan by nationality: 2006-2010. | Military medicine | https://doi.org/10.7205/milmed-d-12-00403 | Europe PMC
+- 2013 | Preparedness under assault. | Modern healthcare | Europe PMC
+- 2013 | Medical Response to Bombings: The Application of Lessons Learned to a Tragedy | Disaster Medicine and Public Health Preparedness | https://doi.org/10.1017/dmp.2013.51 | OpenAlex
+- 2013 | Combined intrathoracic and intraperitoneal splenosis after splenic injury: case report and review of the literature. | Tuberculosis and respiratory diseases | https://doi.org/10.4046/trd.2013.74.3.134 | Europe PMC
+- 2013 | From IEDs to AIDS? Detection of HIV in human corpses by rapid screening tests after suspected intentional transmission in terrorist attacks. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000048 | Europe PMC
+- 2013 | TESTOSTERONE RECOVERY IN POLY-TRAUMA AND SCROTAL INJURY IN PATIENTS FROM OPERATION ENDURING FREEDOM AND OPERATION IRAQI FREEDOM | The Journal of Urology | https://doi.org/10.1016/j.juro.2013.02.1389 | OpenAlex
+- 2013 | Traumatic Brain Injury Recovery Care: Demand Forecasting, Staffing, and Treatment Planning | venue not given | OpenAlex
+- 2013 | Radiation risk of individual multifactorial diseases in offspring of the atomic-bomb survivors: a clinical health study. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/33/2/281 | Europe PMC
+- 2014 | The ins and outs of terrorist bus explosions: injury profiles of on-board explosions versus explosions occurring adjacent to a bus. | Injury | https://doi.org/10.1016/j.injury.2013.02.004 | Europe PMC, OpenAlex
+- 2013 | Rapid on-site detection of explosives on surfaces by ambient pressure laser desorption and direct inlet single photon ionization or chemical ionization mass spectrometry. | Analytical and bioanalytical chemistry | https://doi.org/10.1007/s00216-013-6839-8 | Europe PMC
+- 2013 | The role of diagnostic CT imaging in the acute assessment of battlefield external genital injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000021 | Europe PMC, OpenAlex
+- 2013 | Comparative outcome of bomb explosion injuries versus high-powered gunshot injuries of the upper extremity in a civilian setting. | The Israel Medical Association journal : IMAJ | Europe PMC, OpenAlex
+- 2013 | The surgical anatomy of the perineum. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000019 | Europe PMC, OpenAlex
+- 2013 | The development and introduction of ballistic protection of the external genitalia and perineum. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000026 | Europe PMC, OpenAlex
+- 2013 | Long-term health and wellbeing of people affected by the 2002 Bali bombing. | The Medical journal of Australia | https://doi.org/10.5694/mja12.11480 | Europe PMC
+- 2013 | Radial forearm flaps as durable soft tissue coverage for local nationals being treated in the field hospital setting. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000010 | Europe PMC, OpenAlex
+- 2013 | The psychological challenge of genital injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000028 | Europe PMC, OpenAlex
+- 2013 | Managing endocrine dysfunction following blast injury to the male external genitalia. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2013-000022 | Europe PMC, OpenAlex
+- 2013 | Characteristics of ballistic and blast injuries. | Atlas of the oral and maxillofacial surgery clinics of North America | https://doi.org/10.1016/j.cxom.2012.12.001 | Europe PMC, OpenAlex
+- 2013 | [Peculiarities of forensic medical reconstruction of the mechanism of injuries in numerous victims of the explosion of a high-capacity blasting device]. | Sudebno-meditsinskaia ekspertiza | Europe PMC, OpenAlex
+- 2013 | Pain After Trauma (Including PTSD) | Oxford University Press eBooks | https://doi.org/10.1093/med/9780199768882.003.0008 | OpenAlex
+- 2013 | The incidence of leukemia, lymphoma and multiple myeloma among atomic bomb survivors: 1950-2001. | Radiation research | https://doi.org/10.1667/rr2892.1 | Europe PMC
+- 2013 | Closed globe macular injuries after blasts in combat. | Retina (Philadelphia, Pa.) | https://doi.org/10.1097/iae.0b013e318261a726 | Europe PMC, OpenAlex
+- 2013 | Ionizing radiation exposure and the development of soft-tissue sarcomas in atomic-bomb survivors. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.l.00546 | Europe PMC
+- 2013 | DESIGN OF A TRAUMATIC INJURY SIMULATOR FOR ASSESSING LOWER LIMB RESPONSE TO HIGH LOADING RATES | Orthopaedic Proceedings | OpenAlex
+- 2013 | Reconstruction of blast injuries of the hand and upper limb. | Injury | https://doi.org/10.1016/j.injury.2013.01.024 | Europe PMC
+- 2013 | Anterior chamber gas bubbles in open globe injury. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-99-53 | Europe PMC, OpenAlex
+- 2013 | In the shadow of terror : an exploration of post traumatic stress disorder, attachment styles and coping strategies : response to the experience of being in a bombing attack among Iraqi people | University of Plymouth | Europe PMC
+- 2013 | Vehicle-mounted high-power microwave systems and health risk communication in a deployed environment. | Military medicine | https://doi.org/10.7205/milmed-d-12-00134 | Europe PMC, OpenAlex
+- 2013 | Craniocerebral injuries in war against terrorism --- a contemporary series from Pakistan. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | Europe PMC, OpenAlex
+- 2013 | Trauma-Focused Early Intensive Cognitive Behavioral Intervention (TF-EICBI) in children and adolescent survivors of suicide bombing attacks (SBAs). A preliminary study. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.2013.0128 | Europe PMC
+- 2013 | The mental health and psychosocial problems of survivors of torture and genocide in Kurdistan, Northern Iraq: a brief qualitative study. | Torture : quarterly journal on rehabilitation of torture victims and prevention of torture | Europe PMC
+- 2013 | Blast injuries to the hand: Pathomechanics, patterns and treatment. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/0974-2700.106322 | Europe PMC
+- 2013 | Blast injury face: An exemplified review of management. | National journal of maxillofacial surgery | https://doi.org/10.4103/0975-5950.117878 | Europe PMC
+- 2013 | Rotatory subluxation of the metacarpophalangeal index finger joint: a case report. | Hand surgery : an international journal devoted to hand and upper limb surgery and related research : journal of the Asia-Pacific Federation of Societies for Surgery of the Hand | https://doi.org/10.1142/s0218810413720064 | Europe PMC
+- 2013 | Depression and ionizing radiation. | Problemy radiatsiinoi medytsyny ta radiobiolohii | Europe PMC
+- 2013 | Future population of atomic bomb survivors in Nagasaki. | Studies in health technology and informatics | https://doi.org/10.3233/978-1-61499-289-9-952 | Europe PMC
+- 2013 | International Reactions to the Boston Marathon Bombings | Digital Repository Service (Northeastern University) | OpenAlex
+- 2013 | Emergency medical and public health responses to the 2005 London bombings | NATO science for peace and security series. Sub-series E, Human and societal dynamics | https://doi.org/10.3233/978-1-61499-311-7-74 | OpenAlex
+- 2013 | Traumatic Vascular Injuries | Jaypee Brothers Medical Publishers (P) Ltd. eBooks | https://doi.org/10.5005/jp/books/11824_18 | OpenAlex
+- 2013 | Family Reintegration Experiences of Soldiers With Combat-Related Mild Traumatic Brain Injury | DukeSpace (Duke University) | OpenAlex
+- 2013 | Brown-Sequard Plus syndrome Produced by Different Traumatic Injuries to the Spinal Cord with a Good Neurologic Recovery: Report of Seven Cases | Rawal Medical Journal | OpenAlex
+- 2013 | Community Reintegration of Veterans with Physical Disabilities | ScholarWorks - GVSU (Grand Valley State University) | OpenAlex
+- 2013 | Head, face, and neck injuries in war and war type situations (2000 – 2010) A systematic review | DiVA (Digitala Vetenskapliga Arkivet) | OpenAlex
+- 2013 | Modulation of Keratin Biomaterial Formulations for Controlled Mechanical Properties, Drug Delivery, and Cell Delivery Applications | OhioLink ETD Center (Ohio Library and Information Network) | OpenAlex
+- 2013 | 456 – New Dimensions in the Evaluation and Treatment of PTSD within the Military | European Psychiatry | https://doi.org/10.1016/s0924-9338(13)75785-7 | OpenAlex
+- 2013 | Amount of usage and involvement in explosions not associated with increased contamination of prehospital vehicles with multi-drug-resistant organisms. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x12001781 | Europe PMC
+- 2012 | The increasing rate of secondary amputation in popliteal arterial injury associated with multi-organ injuries and hypotension. | International cardiovascular research journal | Europe PMC
+- 2013 | Meteorological and intelligence evidence of long-distance transit of chemical weapons fallout from bombing early in the 1991 Persian Gulf War. | Neuroepidemiology | https://doi.org/10.1159/000345123 | Europe PMC
+- 2013 | Epidemiologic evidence of health effects from long-distance transit of chemical weapons fallout from bombing early in the 1991 Persian Gulf War. | Neuroepidemiology | https://doi.org/10.1159/000345124 | Europe PMC
+- 2014 | Defining the need for blood and blood products transfusion following suicide bombing attacks on a civilian population: a level I single-centre experience. | Injury | https://doi.org/10.1016/j.injury.2012.11.011 | Europe PMC
+- 2012 | Application of negative-pressure wound therapy in improvised explosive device-related pelviperineal injuries. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182751bad | Europe PMC, OpenAlex
+- 2012 | Re: Application of negative-pressure wound therapy in improvised explosive device-related pelviperineal injuries. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182751bc9 | Europe PMC, OpenAlex
+- 2012 | No safe place for childbirth: women and midwives bearing witness, Gaza 2008-09. | Reproductive health matters | https://doi.org/10.1016/s0968-8080(12)40648-6 | Europe PMC
+- 2012 | A Study of Pattern of Crush Injury in Medico-Legal Autopsy | Journal of Indian Academy of Forensic Medicine | https://doi.org/10.1177/0971097320120418 | OpenAlex
+- 2012 | PENETRATING PANCREATICO-DUODENAL INJURIES: A 2-YEAR EXPERIENCE AT CMH PESHAWAR | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2012 | LOOK WHAT THE CCATT BROUGHT IN | Critical Care Medicine | https://doi.org/10.1097/01.ccm.0000424291.71070.5a | OpenAlex
+- 2013 | Role of ENT Surgeon in Managing Battle Trauma During Deployment. | Indian journal of otolaryngology and head and neck surgery : official publication of the Association of Otolaryngologists of India | https://doi.org/10.1007/s12070-012-0598-2 | Europe PMC, OpenAlex
+- 2013 | In the shadow of terror: posttraumatic stress and psychiatric co-morbidity following bombing in Iraq: the role of shattered world assumptions and altered self-capacities. | Journal of psychiatric research | https://doi.org/10.1016/j.jpsychires.2012.10.008 | Europe PMC
+- 2012 | Invasive Fungal Infections in Combat-Related Trauma | Journal watch | OpenAlex
+- 2013 | Outcome and status of microsatellite stability in Japanese atomic bomb survivors with early gastric carcinoma. | Annals of surgical oncology | https://doi.org/10.1245/s10434-012-2567-0 | Europe PMC
+- 2012 | Medical costs of war in 2035: long-term care challenges for veterans of Iraq and Afghanistan. | Military medicine | https://doi.org/10.7205/milmed-d-12-00031 | Europe PMC, OpenAlex
+- 2012 | Management of decompressive craniectomy defects: modern military treatment strategies. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0b013e318258ba36 | Europe PMC
+- 2012 | Rapid healing of scar-associated chronic wounds after ablative fractional resurfacing. | Archives of dermatology | https://doi.org/10.1001/2013.jamadermatol.256 | Europe PMC
+- 2012 | Advanced cranial reconstruction using intracranial free flaps and cranial bone grafts: an algorithmic approach developed from the modern battlefield. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e318267d5cb | Europe PMC
+- 2013 | On the use of capillary electrophoresis for the determination of inorganic anions and cations, and carbohydrates in residues collected after a simulated suicide bombing attack. | Talanta | https://doi.org/10.1016/j.talanta.2012.10.048 | Europe PMC
+- 2013 | Relationship between anthropometric factors, radiation exposure, and colon cancer incidence in the Life Span Study cohort of atomic bomb survivors. | Cancer causes & control : CCC | https://doi.org/10.1007/s10552-012-0086-8 | Europe PMC
+- 2012 | The Cost of Treating Post Traumatic Stress Disorder and Mild Traumatic Brain Injuries | venue not given | OpenAlex
+- 2012 | Rearranged anaplastic lymphoma kinase (ALK) gene in adult-onset papillary thyroid cancer amongst atomic bomb survivors. | Thyroid : official journal of the American Thyroid Association | https://doi.org/10.1089/thy.2011.0511 | Europe PMC
+- 2012 | Explosive attack: Lessons learned in Seyed Al Shohada mosque attack, April 2008, Shiraz, Iran. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/0974-2700.102363 | Europe PMC
+- 2012 | Interfacing a Microelectromechanical System (MEMS) Sensor Array for Traumatic Brain Injury Detection with a Microcontroller | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada569540 | OpenAlex
+- 2012 | Mechanical Loading for Peripheral Nerve Stabilization and Regeneration | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada581724 | OpenAlex
+- 2012 | Personality and Major Depression among Directly Exposed Survivors of the Oklahoma City Bombing. | Depression research and treatment | https://doi.org/10.1155/2012/204741 | Europe PMC
+- 2012 | He's home, but he's not the same: a pastoral counseling impression of family care after combat related traumatic brain injury. | The journal of pastoral care & counseling : JPCC | https://doi.org/10.1177/154230501206600403 | Europe PMC, OpenAlex
+- 2012 | [Vacuum assisted closure therapy. Management of a severe blast injury to the lower limb]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-012-2210-3 | Europe PMC
+- 2012 | Challenges Faced by the Intensive Care Unit during a Terrorist Attack: The Riyadh Experience | ISRN Emergency Medicine | https://doi.org/10.5402/2012/859783 | OpenAlex
+- 2012 | Delayed esophageal perforation following lightning strike: a case report and review of the literature. | Journal of medical case reports | https://doi.org/10.1186/1752-1947-6-244 | Europe PMC
+- 2014 | Intra-abdominal injury from extra-peritoneal ballistic trauma. | Injury | https://doi.org/10.1016/j.injury.2012.07.191 | Europe PMC, OpenAlex
+- 2013 | Major incident triage: comparative validation using data from 7th July bombings. | Injury | https://doi.org/10.1016/j.injury.2012.06.026 | Europe PMC
+- 2012 | Improvised explosive device related pelvi-perineal trauma: anatomic injuries and surgical management. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182625f82 | Europe PMC, OpenAlex
+- 2012 | Early hyperbaric oxygen therapy inhibits aquaporin 4 and adrenocorticotropic hormone expression in the pituitary gland of rabbits with blast-induced craniocerebral injury. | Neural regeneration research | https://doi.org/10.3969/j.issn.1673-5374.2012.22.008 | Europe PMC
+- 2012 | Blood and bombs: the demand and use of blood following the London Bombings of 7 July 2005--a retrospective review. | Transfusion medicine (Oxford, England) | https://doi.org/10.1111/j.1365-3148.2012.01173.x | Europe PMC, OpenAlex
+- 2012 | Vascular injuries: trends in management. | Trauma monthly | https://doi.org/10.5812/traumamon.6238 | Europe PMC, OpenAlex
+- 2012 | Accidental inclusions following blast injury in esthetical zones: ablation by a hydrosurgery system. | Eplasty | Europe PMC, OpenAlex
+- 2012 | Life-bombing-injury-life: a qualitative follow-up study of Oklahoma City bombing survivors with TBI. | Brain injury | https://doi.org/10.3109/02699052.2012.700090 | Europe PMC, OpenAlex
+- 2012 | Injuries from combat explosions in Iraq: injury type, location, and severity. | Injury | https://doi.org/10.1016/j.injury.2012.05.027 | Europe PMC
+- 2012 | Pattern and mechanism of traumatic limb amputations after explosive blast: experience from the 07/07/05 London terrorist bombings. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318256dd80 | Europe PMC, OpenAlex
+- 2012 | Combat wounds in Iraq and Afghanistan from 2005 to 2009. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318250bfb4 | Europe PMC
+- 2012 | Associated injuries in casualties with traumatic lower extremity amputations caused by improvised explosive devices (Br J Surg 2012; 99: 362-366). | The British journal of surgery | https://doi.org/10.1002/bjs.8824 | Europe PMC, OpenAlex
+- 2012 | [Gunshot or blast injuries of the hand. Principles of treatment]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-012-2175-2 | Europe PMC
+- 2012 | [Microsurgery for severe flexion contracture of proximal interphalangeal joint]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2012 | THE MODERN DECK-SLAP INJURIES: 3-YEAR OUTCOMES OF CALCANEAL BLAST FRACTURES | Orthopaedic Proceedings | OpenAlex
+- 2012 | THE UNHAPPY TRIAD OF ANKLE INJURY | Orthopaedic Proceedings | OpenAlex
+- 2012 | JRC volume 18 issue 1 Cover and Back matter | Australian Journal of Rehabilitation Counselling | https://doi.org/10.1017/jrc.2012.3 | OpenAlex
+- 2012 | THE CAMP BASTION EXPERIENCE OF TRAUMATIC LIMB AMPUTATION | Orthopaedic Proceedings | OpenAlex
+- 2012 | CHANGES IN SURGICAL WORKLOAD AT THE JF MED GP ROLE 3 HOSPITAL, CAMP BASTION, AFGHANISTAN: 01 NOV 2008 - 01 NOV 2010 | Orthopaedic Proceedings | OpenAlex
+- 2012 | PATTERN OF COMBAT CASUALTIES IN WAR AGAINST TERROR AMONG SOLDIERS WEARING BODY ARMOR AT CMH PESHAWAR: Pattern of Combat Casualties | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2013 | The course of postdisaster psychiatric disorders in directly exposed civilians after the US Embassy bombing in Nairobi, Kenya: a follow-up study. | Social psychiatry and psychiatric epidemiology | https://doi.org/10.1007/s00127-012-0535-4 | Europe PMC, OpenAlex
+- 2012 | Computational Simulations of Ocular Blast Loading and Prediction of Eye Injury Risk | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2012-80792 | OpenAlex
+- 2012 | Effectiveness of Negative Pressure in Promoting Tissue Growth Into Porous Metal Implants | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2012-80884 | OpenAlex
+- 2012 | Rate-Dependent Failure Characteristics of Thoraco-Lumbar Vertebrae: Application to the Military Environment | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2012-80139 | OpenAlex
+- 2012 | 'Lessons learned': A comparative case study analysis of an emergency department response to two burns disasters. | Emergency medicine Australasia : EMA | https://doi.org/10.1111/j.1742-6723.2012.01578.x | Europe PMC
+- 2012 | Does quilting improve the fragment protective performance of body armour? | Textile research journal. | https://doi.org/10.1177/0040517512436827 | Europe PMC
+- 2012 | Spinal fractures in current military deployments. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-158-02-06 | Europe PMC
+- 2012 | IED: ‘improvised explosive device’ or an ‘inspirational and exceptional but disabled’ young soldier? The impact of blast injuries in a combat war zone | Gastrointestinal Nursing | https://doi.org/10.12968/gasn.2012.10.5.16 | OpenAlex
+- 2012 | PATTERN OF COMBAT CASUALTIES IN WAR AGAINST TERROR AMONG SOLDIERS WEARING BODY ARMOR AT CMH PESHAWAR | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2012 | Application of silver sulfadiazine cream with early surgical intervention in patients suffering from combined burn-blast injury facial tattoos. | Trauma monthly | https://doi.org/10.5812/traumamon.3935 | Europe PMC, OpenAlex
+- 2014 | Lower limb injuries caused by improvised explosive devices: proposed 'Bastion classification' and prospective validation. | Injury | https://doi.org/10.1016/j.injury.2012.05.001 | Europe PMC, OpenAlex
+- 2012 | Ubiquitin-based anticancer therapy: carpet bombing with proteasome inhibitors vs surgical strikes with E1, E2, E3, or DUB inhibitors. | Biochimica et biophysica acta | https://doi.org/10.1016/j.bbamcr.2012.05.005 | Europe PMC
+- 2012 | The reality of war: wounded and fallen Norwegian soldiers in Afghanistan. | Tidsskrift for den Norske laegeforening : tidsskrift for praktisk medicin, ny raekke | https://doi.org/10.4045/tidsskr.11.1441 | Europe PMC, OpenAlex
+- 2012 | Mortality pattern of the 26/11 Mumbai terror attacks. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e31824da04f | Europe PMC
+- 2012 | Resilience emotions and acute stress reactions in the population of Dimona and the general population of Israel two days after the first suicide bombing attack in Dimona. | The Israel Medical Association journal : IMAJ | Europe PMC
+- 2012 | High Level Impulse Sounds and Human Hearing: Standards, Physiology, Quantification | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada573840 | OpenAlex
+- 2012 | Using biofeedback while immersed in a stressful videogame increases the effectiveness of stress management skills in soldiers. | PloS one | https://doi.org/10.1371/journal.pone.0036169 | Europe PMC
+- 2012 | The Nexus of Traumatic Brain Injury and Epilepsy in Veterans from Afghanistan and Iraq (IN5-2.002) | Neurology | https://doi.org/10.1212/wnl.78.1_meetingabstracts.in5-2.002 | OpenAlex
+- 2012 | Autonomic reactivity and hypothalamic pituitary adrenal axis dysregulation in spouses of Oklahoma City bombing survivors 7 years after the attack. | Comprehensive psychiatry | https://doi.org/10.1016/j.comppsych.2012.03.009 | Europe PMC
+- 2012 | Implantation of Iakymenko keratoprosthesis in patients with severe ocular injury. | International journal of ophthalmology | https://doi.org/10.3980/j.issn.2222-3959.2012.02.10 | Europe PMC
+- 2012 | Analysis of the causes of medical evacuation of injured and sick soldiers of the Polish Military Contingent in the Islamic State of Afghanistan taking part in International Security Assistance Force operations. | Medical science monitor : international medical journal of experimental and clinical research | https://doi.org/10.12659/msm.882604 | Europe PMC, OpenAlex
+- 2012 | [Conditions for the survival of combat casualties in overseas operations: procedure and experience from the Afghan out-of-hospital theater]. | Bulletin de l'Academie nationale de medecine | https://doi.org/10.1016/s0001-4079(19)31778-9 | Europe PMC
+- 2012 | Advanced upper limb prosthetic devices: implications for upper limb prosthetic rehabilitation. | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2011.11.010 | Europe PMC, OpenAlex
+- 2012 | A survey of national physicians working in an active conflict zone: the challenges of emergency medical care in Iraq. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x12000519 | Europe PMC
+- 2012 | Long-term follow-up of atomic bomb survivors. | Maturitas | https://doi.org/10.1016/j.maturitas.2012.02.009 | Europe PMC
+- 2012 | Gamma-ray thermoluminescence measurements: a record of fallout deposition in Hiroshima? | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-012-0411-3 | Europe PMC
+- 2012 | Indicators of the need for ICU admission following suicide bombing attacks. | Scandinavian journal of trauma, resuscitation and emergency medicine | https://doi.org/10.1186/1757-7241-20-19 | Europe PMC, OpenAlex
+- 2012 | Types of injuries among Polish soldiers and civilian staff in the 7th, 8th, 9th and 10th rotation of the Afghan stabilization mission. | Medical science monitor : international medical journal of experimental and clinical research | https://doi.org/10.12659/msm.882503 | Europe PMC, OpenAlex
+- 2012 | Associated injuries in casualties with traumatic lower extremity amputations caused by improvised explosive devices (Br J Surg 2012; 99: 362-366). | The British journal of surgery | https://doi.org/10.1002/bjs.7768 | Europe PMC, OpenAlex
+- 2012 | The pattern of paediatric trauma on operations. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-158-01-08 | Europe PMC
+- 2012 | Are human made disasters different? | Epidemiology and psychiatric sciences | https://doi.org/10.1017/s2045796011000710 | Europe PMC
+- 2012 | Towards Development of a Field-Deployable Imaging Device for TBI | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada578639 | OpenAlex
+- 2012 | Automation of IED Threat Emplacement for Training Scenarios | venue not given | OpenAlex
+- 2012 | Vestibular Balance Deficits Following Head Injury: Recommendations Concerning Evaluation and Rehabilitation in the Military Setting | venue not given | OpenAlex
+- 2012 | A prospective follow-up study of the association of radiation exposure with fatal and non-fatal stroke among atomic bomb survivors in Hiroshima and Nagasaki (1980-2003). | BMJ open | https://doi.org/10.1136/bmjopen-2011-000654 | Europe PMC
+- 2012 | Multidisciplinary trauma team care in Kandahar, Afghanistan: current injury patterns and care practices. | Injury | https://doi.org/10.1016/j.injury.2012.01.005 | Europe PMC, OpenAlex
+- 2012 | Changes in surgical workload at the JF Med Gp Role 3 Hospital, Camp Bastion, Afghanistan, November 2008-November 2010. | Injury | https://doi.org/10.1016/j.injury.2011.12.017 | Europe PMC, OpenAlex
+- 2012 | Omega-3 Fatty Acid Ingestion as a TBI Prophylactic. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/e1w8-7plc | Europe PMC, OpenAlex
+- 2012 | An analysis of battlefield cricothyrotomy in Iraq and Afghanistan. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/fyqg-8e49 | Europe PMC
+- 2012 | Incident-related television viewing and psychiatric disorders in Oklahoma City bombing survivors. | International journal of emergency mental health | Europe PMC
+- 2012 | [Post-traumatic stress]. | Polski merkuriusz lekarski : organ Polskiego Towarzystwa Lekarskiego | Europe PMC
+- 2012 | Dismounted Complex Blast Injury. | Journal of surgical orthopaedic advances | Europe PMC
+- 2012 | Corneal swapping in a bomb blast victim. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC, OpenAlex
+- 2012 | [The transgenerational transmission of traumatic experiences of the Second World War over three generations--a psychoanalytical perspective]. | Praxis der Kinderpsychologie und Kinderpsychiatrie | https://doi.org/10.13109/prkk.2012.61.8.610 | Europe PMC
+- 2012 | Experimental Study of Overpressure Caused by Counter-Terrorist Door Breaching Explosive | Transactions of Beijing Institute of Technology | OpenAlex
+- 2012 | Bomb blast injuries-an update for forensic pathologist and clinicians | Journal of Forensic Medicine | OpenAlex
+- 2012 | Human Rights and Peace in the Korean War: Focused on the Refugees and Air Bombing Cases | Seoul National University Open Repository (Seoul National University) | OpenAlex
+- 2012 | Peripheral Nerve Injuries Presenting to a Tertiary Care Hospital an Experience with 40 Patients | Pakistan Journal Of Neurological Surgery | OpenAlex
+- 2012 | Combat helmets and blast traumatic brain injury | Journal of military and veterans' health/Journal of military and veterans' health. | OpenAlex
+- 2012 | Cognitive-communication rehabilitation for combat-related mild traumatic brain injury | The Journal of Rehabilitation Research and Development | https://doi.org/10.1682/jrrd.2012.03.0048 | OpenAlex
+- 2012 | Death Rescued Him from Pain – a Report of Complex Therapy of an ISAF Polish Soldier with an Extreme Multi-Organ Injury | NATO science for peace and security series. Sub-series E, Human and societal dynamics | https://doi.org/10.3233/978-1-60750-986-8-131 | OpenAlex
+- 2012 | Modelling of Global Head Kinematics Resulting from Realistic Blast Loading | Biomechanics / 752: Robotics | https://doi.org/10.2316/p.2012.751-038 | OpenAlex
+- 2012 | Lawson Scientist Expands His Field of Research | Scholarship@Western (Western University) | OpenAlex
+- 2012 | Nonlethal Small-Vessel Stopping with High-Power Microwave Technology | venue not given | OpenAlex
+- 2012 | Wartime spine injuries: understanding the improvised explosive device and biophysics of blast trauma. | The spine journal : official journal of the North American Spine Society | https://doi.org/10.1016/j.spinee.2011.11.014 | Europe PMC, OpenAlex
+- 2012 | Associated injuries in casualties with traumatic lower extremity amputations caused by improvised explosive devices. | The British journal of surgery | https://doi.org/10.1002/bjs.7765 | Europe PMC, OpenAlex
+- 2011 | Visual Deficits & Rehabilitation After Acquired Brain Injury | Journal of Vision | https://doi.org/10.1167/11.15.69 | OpenAlex
+- 2011 | Psychiatric lessons learned in Kandahar. | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.023911 | Europe PMC
+- 2011 | The modern "deck-slap" injury--calcaneal blast fractures from vehicle explosions. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318227a999 | Europe PMC, OpenAlex
+- 2011 | Endoscopic evaluation of a complex ballistic injury. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-157-04-11 | Europe PMC, OpenAlex
+- 2011 | A pre-hospital technique for controlling haemorrhage from traumatic perineal and high amputation injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-157-04-17 | Europe PMC, OpenAlex
+- 2011 | Utilization profile of the trauma intensive care unit at the Role 3 Multinational Medical Unit at Kandahar Airfield between May 1 and Oct. 15, 2009. | Canadian journal of surgery. Journal canadien de chirurgie | https://doi.org/10.1503/cjs.006611 | Europe PMC, OpenAlex
+- 2011 | Two Simultaneous Pseudoaneurysms of Superficial Palmar Arch and Ulnar Artery after Explosive Bomb Injury | 臺灣整形外科醫學會雜誌 | https://doi.org/10.7096/tjtsps.201112.0053 | OpenAlex
+- 2011 | Risk, Military Ethics and Irregular Warfare | venue not given | OpenAlex
+- 2011 | Chronic traumatic encephalopathy in an Iraqi war veteran with posttraumatic stress disorder who committed suicide. | Neurosurgical focus | https://doi.org/10.3171/2011.9.focus11178 | Europe PMC, OpenAlex
+- 2011 | Spinal injuries after improvised explosive device incidents: implications for Tactical Combat Casualty Care. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318232e575 | Europe PMC, OpenAlex
+- 2011 | The effect of body armor on performance, thermal stress, and exertion: a critical review. | Military medicine | https://doi.org/10.7205/milmed-d-10-00470 | Europe PMC
+- 2011 | Management of blast ear injuries in mass casualty environments. | Military medicine | https://doi.org/10.7205/milmed-d-10-00318 | Europe PMC
+- 2011 | Functional splinting of upper limb injuries with gauze-based topical negative pressure wound therapy. | The Journal of hand surgery | https://doi.org/10.1016/j.jhsa.2011.08.023 | Europe PMC
+- 2012 | Blast injuries of mandible: a protocol for primary management. | Journal of maxillofacial and oral surgery | https://doi.org/10.1007/s12663-011-0293-y | Europe PMC, OpenAlex
+- 2012 | Are spine injuries sustained in battle truly different? | The spine journal : official journal of the North American Spine Society | https://doi.org/10.1016/j.spinee.2011.09.012 | Europe PMC
+- 2012 | Radiation exposure and disease questionnaires of early entrants after the Hiroshima bombing. | Radiation protection dosimetry | https://doi.org/10.1093/rpd/ncr370 | Europe PMC
+- 2011 | An evaluation of two tourniquet systems for the control of prehospital lower limb hemorrhage. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31820e0e41 | Europe PMC, OpenAlex
+- 2011 | A three-year review of emergency department admissions--Op HERRICK 4 to 9. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-157-03-03 | Europe PMC, OpenAlex
+- 2011 | Consensus statement on decision making in junctional trauma care. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-157-03s-07 | Europe PMC, OpenAlex
+- 2011 | Management of the mangled face by a forward surgical team. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/dnz7-o779 | Europe PMC
+- 2011 | Casualties in civilians and coalition soldiers from suicide bombings in Iraq, 2003-10: a descriptive study. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(11)61023-4 | Europe PMC, OpenAlex
+- 2011 | Neural and Behavioral Sequelae of Blast-Related Traumatic Brain Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada560268 | OpenAlex
+- 2011 | Ocular injuries from improvised explosive devices. | Eye (London, England) | https://doi.org/10.1038/eye.2011.212 | Europe PMC, OpenAlex
+- 2011 | High-velocity penetrating thoracic trauma with suspected cardiac involvement in a combat support hospital. | General thoracic and cardiovascular surgery | https://doi.org/10.1007/s11748-010-0762-0 | Europe PMC, OpenAlex
+- 2011 | [Diagnosis and treatment of injuries to the frontal skull base]. | HNO | https://doi.org/10.1007/s00106-011-2338-4 | Europe PMC, OpenAlex
+- 2011 | Heart rate reactivity and current post-traumatic stress disorder when data are missing. | Psychiatry and clinical neurosciences | https://doi.org/10.1111/j.1440-1819.2011.02233.x | Europe PMC
+- 2012 | Role of helmet in the mechanics of shock wave propagation under blast loading conditions. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2011.597353 | Europe PMC
+- 2011 | [Penetrating injuries in the face and neck region. Diagnosis and treatment]. | HNO | https://doi.org/10.1007/s00106-011-2349-1 | Europe PMC, OpenAlex
+- 2011 | The mRDH bandage provides effective hemostasis in trauma and surgical hemorrhage. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31822555fe | Europe PMC, OpenAlex
+- 2011 | [Treatment of gunpowder tattoo and foreign bodies after blast injuries]. | HNO | https://doi.org/10.1007/s00106-011-2354-4 | Europe PMC
+- 2011 | Physiological reactivity in children of Oklahoma City bombing survivors 7 years postdisaster: a pilot study. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1177/104012371102300307 | Europe PMC
+- 2011 | The face of war: The initial management of modern battlefield ballistic facial injuries | Journal of military and veterans' health/Journal of military and veterans' health. | OpenAlex
+- 2011 | Abdominal trauma in primary blast injury (Br J Surg 2011; 98: 168-179). | The British journal of surgery | https://doi.org/10.1002/bjs.7610 | Europe PMC, OpenAlex
+- 2011 | Pattern of hand injuries in osogbo, South-west Nigeria. | Journal of the West African College of Surgeons | Europe PMC
+- 2011 | Military Uniforms: Issues Related to the Supply of Flame Resistant Fibers for the Production of Military Uniforms | University of North Texas Digital Library (University of North Texas) | OpenAlex
+- 2011 | Methamphetamine laboratory-related burns in Western Australia--why the explosion? | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2011.01.023 | Europe PMC
+- 2012 | Evaluation and management of combat-related spinal injuries: a review based on recent experiences. | The spine journal : official journal of the North American Spine Society | https://doi.org/10.1016/j.spinee.2011.04.028 | Europe PMC, OpenAlex
+- 2011 | Posttraumatic stress disorder in hospitalized terrorist bombing attack victims. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318202edcf | Europe PMC, OpenAlex
+- 2011 | Terrorist bombings: medical response in a developing country. | JPMA. The Journal of the Pakistan Medical Association | Europe PMC, OpenAlex
+- 2011 | Exposure to ionizing radiation and development of bone sarcoma: new insights based on atomic-bomb survivors of Hiroshima and Nagasaki. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.j.00256 | Europe PMC
+- 2011 | Brain Injuries from Blasts | New England Journal of Medicine | https://doi.org/10.1056/nejme1102187 | OpenAlex
+- 2011 | Advancing affective attributes and empowering undergraduate students--lessons learned from the Bali bombing. | Nurse education in practice | https://doi.org/10.1016/j.nepr.2011.03.026 | Europe PMC
+- 2011 | Outcomes following military traumatic cardiorespiratory arrest: A prospective observational study. | Resuscitation | https://doi.org/10.1016/j.resuscitation.2011.04.018 | Europe PMC, OpenAlex
+- 2011 | Massive facial trauma following improvised explosive device blasts in Operation Iraqi Freedom. | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599811400575 | Europe PMC, OpenAlex
+- 2011 | Epidemiology of U.K. military burns. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1097/bcr.0b013e318217fa13 | Europe PMC, OpenAlex
+- 2011 | (A20) Injury Pattern and Disaster Plan for Landmines and Improvised Explosive Device Blast | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x11000331 | OpenAlex
+- 2011 | (A213) Review of the Mass Casualty Incident after a Bomb Explosion in a Crowded Restaurant | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x11002032 | OpenAlex
+- 2011 | (A22) Impact of Karachi Terrorist Bombing on an Emergency Department of a Tertiary Care Hospital | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x11000355 | OpenAlex
+- 2011 | Combination of a free jejunal flap and a Roux-en-Y colojejunostomy for reconstruction of esophageal stricture secondary to a distant blast injury: a case report. | Microsurgery | https://doi.org/10.1002/micr.20873 | Europe PMC
+- 2012 | Personality and posttraumatic stress disorder among directly exposed survivors of the Oklahoma City bombing. | Comprehensive psychiatry | https://doi.org/10.1016/j.comppsych.2011.02.005 | Europe PMC
+- 2011 | Recovery of DNA and fingermarks following deployment of render-safe tools for vehicle-borne improvised explosive devices (VBIED). | Forensic science international | https://doi.org/10.1016/j.forsciint.2011.03.006 | Europe PMC
+- 2011 | Traumatic brain injury in modern war. | Current opinion in anaesthesiology | https://doi.org/10.1097/aco.0b013e32834458da | Europe PMC
+- 2011 | A rare case of orofacial blast injuries caused by explosion of dry cell batteries in a 12-year-old Nigerian. | Nigerian journal of medicine : journal of the National Association of Resident Doctors of Nigeria | Europe PMC
+- 2011 | Psychiatric emergency "surge capacity" following acts of terrorism and mass violence with high media impact: what is required? | General hospital psychiatry | https://doi.org/10.1016/j.genhosppsych.2011.01.015 | Europe PMC
+- 2011 | Can You Hear Me Now: The Leading Army Injury & Disability | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada543846 | OpenAlex
+- 2011 | Vascular trauma historical notes. | Perspectives in vascular surgery and endovascular therapy | https://doi.org/10.1177/1531003511403496 | Europe PMC, OpenAlex
+- 2011 | Warfare-related craniectomy defect reconstruction: early success using custom alloplast implants. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e318205f47c | Europe PMC, OpenAlex
+- 2011 | Long-term radiation-related health effects in a unique human population: lessons learned from the atomic bomb survivors of Hiroshima and Nagasaki. | Disaster medicine and public health preparedness | https://doi.org/10.1001/dmp.2011.21 | Europe PMC
+- 2011 | The Effect of Combat Traumatic Brain Injury on Executive Function | venue not given | OpenAlex
+- 2011 | Análisis del agente lesivo en la baja de combate: Experiencia de la Sanidad Militar española desplegada en Herat (Afganistán) | Sanidad militar: revista de sanidad de las Fuerzas Armadas de España | https://doi.org/10.4321/s1887-85712011000100004 | OpenAlex
+- 2011 | Leveraging Game Consoles for the Delivery of TBI Rehabilitation | NASA Technical Reports Server (NASA) | OpenAlex
+- 2011 | Incidence and causes of maternal death during 20-year period (1986-2005) in Tuzla Canton, Bosnia and Herzegovina. | The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians | https://doi.org/10.3109/14767058.2011.557105 | Europe PMC
+- 2011 | Suicide bombing as an unusual cause of spinal cord injury: a case series from Pakistan. | Spinal cord | https://doi.org/10.1038/sc.2011.3 | Europe PMC, OpenAlex
+- 2011 | STUDY ON THE EFFECT OF DIFFERENT ARRIVAL PATTERNS ON AN EMERGENCY DEPARTMENT’S CAPACITY USING DISCRETE EVENT SIMULATION | International journal of industrial engineering | OpenAlex
+- 2011 | Injuries and deaths due to victim-activated improvised explosive devices, landmines and other explosive remnants of war in Nepal. | Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention | https://doi.org/10.1136/ip.2010.030312 | Europe PMC, OpenAlex
+- 2011 | Lightwand: a useful aid in faciomaxillary trauma. | Journal of anesthesia | https://doi.org/10.1007/s00540-010-1091-2 | Europe PMC
+- 2011 | Resilience among Japanese atomic bomb survivors. | International nursing review | https://doi.org/10.1111/j.1466-7657.2010.00855.x | Europe PMC
+- 2011 | Changes in smoking habits of smokers under bombing by rockets. | Journal of public health (Oxford, England) | https://doi.org/10.1093/pubmed/fdq099 | Europe PMC
+- 2011 | Operation Enduring Freedom: trends in combat casualty care by forward surgical teams deployed to Afghanistan. | Military medicine | https://doi.org/10.7205/milmed-d-10-00109 | Europe PMC, OpenAlex
+- 2011 | In-vehicle extremity injuries from improvised explosive devices: current and future foci. | Philosophical transactions of the Royal Society of London. Series B, Biological sciences | https://doi.org/10.1098/rstb.2010.0219 | Europe PMC, OpenAlex
+- 2011 | Civilian and military trauma: does civilian training prepare surgeons for the battlefield? | The American surgeon | https://doi.org/10.1177/000313481107700112 | Europe PMC, OpenAlex
+- 2011 | The development of a quick-running prediction tool for the assessment of human injury owing to terrorist attack within crowded metropolitan environments. | Philosophical transactions of the Royal Society of London. Series B, Biological sciences | https://doi.org/10.1098/rstb.2010.0261 | Europe PMC, OpenAlex
+- 2011 | Raising awareness about terror medicine. | Clinics in dermatology | https://doi.org/10.1016/j.clindermatol.2010.07.015 | Europe PMC
+- 2011 | Essentials of disaster management: the role of the orthopaedic surgeon. | Instructional course lectures | Europe PMC
+- 2011 | Experimental arrest of cerebral blood flow in human subjects: the red wing studies revisited. | Perspectives in biology and medicine | https://doi.org/10.1353/pbm.2011.0018 | Europe PMC
+- 2011 | Individual and collective determinants of mental health during wartime. A survey of displaced populations amidst the July-August 2006 war in Lebanon. | Global public health | https://doi.org/10.1080/17441692.2010.494163 | Europe PMC
+- 2011 | Bomb blast injuries | Journal of Punjab Academy of Forensic Medicine & Toxicology | OpenAlex
+- 2011 | Bombings and Blast Injuries: A Primer for Physicians | venue not given | OpenAlex
+- 2011 | Smart rehabilitation for the 21st century: The Tampa Smart Home for veterans with traumatic brain injury | The Journal of Rehabilitation Research and Development | https://doi.org/10.1682/jrrd.2011.07.0129 | OpenAlex
+- 2011 | Addressing Psychological Health and Traumatic Brain Injury Among Servicemembers and Their Families: Existing Department of Defense Programs and Options for Improvement | PsycEXTRA Dataset | https://doi.org/10.1037/e524492012-001 | OpenAlex
+- 2011 | Modelling of Global Head Kinematics Resulting from Realistic Blast Loading | Biomechanics / 752: Robotics | https://doi.org/10.2316/p.2011.751-038 | OpenAlex
+- 2011 | TRAUMA TRANSFUSION REQUIREMENT FROM ASYMMETRIC WARFARE IN AFGHANISTAN | Orthopaedic Proceedings | OpenAlex
+- 2011 | Engineering an Undergarment for Flash/Flame Protection | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2011-63888 | OpenAlex
+- 2011 | Treatment of a ballistic wound of the common carotid artery revealed by a spontaneous carotid-jugular fistula. | Annals of vascular surgery | https://doi.org/10.1016/j.avsg.2010.03.039 | Europe PMC
+- 2010 | Esophageal perforation caused by external air-blast injury. | Journal of cardiothoracic surgery | https://doi.org/10.1186/1749-8090-5-130 | Europe PMC
+- 2010 | Outreach and screening following the 2005 London bombings: usage and outcomes. | Psychological medicine | https://doi.org/10.1017/s0033291710000206 | Europe PMC
+- 2010 | Paediatric anaesthesia in Afghanistan: a review of the current experience. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-156-04s-10 | Europe PMC
+- 2010 | [Blood transfusion in emergency settings: French military health service experience]. | Transfusion clinique et biologique : journal de la Societe francaise de transfusion sanguine | https://doi.org/10.1016/j.tracli.2010.09.153 | Europe PMC
+- 2010 | Prehospital care algorithm for blast injuries due to bombing incidents. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00008815 | Europe PMC, OpenAlex
+- 2010 | [Suicide with a manipulated hand grenade]. | Archiv fur Kriminologie | Europe PMC
+- 2010 | Using Telehealth to Treat Combat-Related Traumatic Brain Injury | ASHA Leader | https://doi.org/10.1044/leader.ftr1.15132010.10 | OpenAlex
+- 2012 | Using 'reverse triage' to create hospital surge capacity: Royal Darwin Hospital's response to the Ashmore Reef disaster. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emj.2010.098087 | Europe PMC
+- 2010 | Evidence of children's vulnerability to radiation in the context of radiological/nuclear events and considerations for emergency response. | Radiation protection dosimetry | https://doi.org/10.1093/rpd/ncq272 | Europe PMC
+- 2010 | Arthroscopic removal of improvised explosive device (IED) debris from the wrist: a case report. | Military medicine | https://doi.org/10.7205/milmed-d-10-00025 | Europe PMC, OpenAlex
+- 2010 | Training forward surgical teams: do military-civilian collaborations work? | U.S. Army Medical Department journal | Europe PMC, OpenAlex
+- 2010 | Clinical efficacy of artificial skin combined with vacuum sealing drainage in treating large-area skin defects. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | Europe PMC
+- 2011 | Biomarkers of radiosensitivity in a-bomb survivors pregnant at the time of bombings in hiroshima and nagasaki. | ISRN obstetrics and gynecology | https://doi.org/10.5402/2011/264978 | Europe PMC
+- 2010 | [Role of chest physician in the management of patient with thoracic trauma]. | Revue de pneumologie clinique | https://doi.org/10.1016/j.pneumo.2010.07.012 | Europe PMC
+- 2010 | Non-malignant thyroid diseases after a wide range of radiation exposures. | Radiation research | https://doi.org/10.1667/rr1953.1 | Europe PMC
+- 2010 | Mass casualty incidents – evolution of management plan in a tertiary care hospital using post event analysis | Injury Prevention | https://doi.org/10.1136/ip.2010.029215.713 | OpenAlex
+- 2010 | Sealing Penetrating Eye Injuries With Photoactivated Bonding | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada540409 | OpenAlex
+- 2010 | Neural and Behavioral Sequelae of Blast-Related Traumatic Brain Injury (PT074924P1) | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada549767 | OpenAlex
+- 2010 | NOT ONE OF U.S. Kate Adie's report of the 1986 US bombing of Tripoli and its critical aftermath | Journalism Studies | https://doi.org/10.1080/1461670x.2010.504568 | OpenAlex
+- 2011 | Patterns of maxillofacial injuries caused by terrorist attacks in Iraq: retrospective study. | International journal of oral and maxillofacial surgery | https://doi.org/10.1016/j.ijom.2010.07.005 | Europe PMC, OpenAlex
+- 2010 | Delayed Complications From Exposure to Improvised Explosive Devices | Annals of Internal Medicine | https://doi.org/10.7326/0003-4819-153-4-201008170-00026 | OpenAlex
+- 2010 | Biological correlates of direct exposure to terrorism several years postdisaster. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1177/104012371002200308 | Europe PMC
+- 2010 | A tale of two studies of two disasters: comparing psychosocial responses to disaster among Oklahoma City bombing survivors and Hurricane Katrina evacuees. | Rehabilitation psychology | https://doi.org/10.1037/a0020119 | Europe PMC
+- 2010 | The mental health impact of volunteering in a disaster setting: a review. | The Journal of nervous and mental disease | https://doi.org/10.1097/nmd.0b013e3181ea1fa9 | Europe PMC
+- 2010 | (41)Ca in tooth enamel. Part I: a biological signature of neutron exposure in atomic bomb survivors. | Radiation research | https://doi.org/10.1667/rr2043.1 | Europe PMC
+- 2010 | Collective trauma in the Vanni- a qualitative inquiry into the mental health of the internally displaced due to the civil war in Sri Lanka. | International journal of mental health systems | https://doi.org/10.1186/1752-4458-4-22 | Europe PMC
+- 2010 | An overview of war-related thermal injuries. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0b013e3181e1e802 | Europe PMC, OpenAlex
+- 2010 | Blast injuries from bombings: what craniofacial and maxillofacial surgeons need to know. | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0b013e3181e17b79 | Europe PMC, OpenAlex
+- 2010 | Comparison of abdominal damage control surgery in combat versus civilian trauma. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181e45cef | Europe PMC
+- 2010 | Head Injury as a Predictor of PTSD Among Survivors of the Oklahoma City Bombing: Erratum | The Journal of Trauma: Injury, Infection, and Critical Care | https://doi.org/10.1097/ta.0b013e3181e75275 | OpenAlex
+- 2010 | Newest Developments in the German Explosive Safety Quantitative Risk Analysis Software (ESQRA-GE) | venue not given | OpenAlex
+- 2010 | LIVING OUTSIDE THE WIRE: TOWARD A TRANSPERSONAL RESILIENCE APPROACH FOR OIF/OEF VETERANS TRANSITIONING TO CIVILIAN LIFE | venue not given | OpenAlex
+- 2011 | Psychosocial adjustment of directly exposed survivors 7 years after the Oklahoma City bombing. | Comprehensive psychiatry | https://doi.org/10.1016/j.comppsych.2010.04.003 | Europe PMC
+- 2010 | Timing of menarche and first birth in relation to risk of breast cancer in A-bomb survivors. | Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology | https://doi.org/10.1158/1055-9965.epi-10-0246 | Europe PMC
+- 2010 | Management of a massive stage IV sacral decubitus ulcer with anterior flap hip disarticulation and myocutaneous gastrocnemius fillet flap in-continuity. | Orthopedics | https://doi.org/10.3928/01477447-20100429-35 | Europe PMC, OpenAlex
+- 2010 | Management of devastating ocular trauma--experience of maxillofacial surgeons deployed to a forward field hospital. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-156-02-10 | Europe PMC, OpenAlex
+- 2010 | Training Australian military health care personnel in the primary care of maxillofacial wounds from improvised explosive devices. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-156-02-14 | Europe PMC, OpenAlex
+- 2010 | Imaging utilization during explosive multiple casualty incidents. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181cf7d32 | Europe PMC, OpenAlex
+- 2010 | Diagnostic accuracy of the Trauma Screening Questionnaire after the 2005 London bombings. | Journal of traumatic stress | https://doi.org/10.1002/jts.20529 | Europe PMC
+- 2010 | The documentation of pain management during aeromedical evacuation missions. | The Nursing clinics of North America | https://doi.org/10.1016/j.cnur.2010.02.012 | Europe PMC
+- 2010 | [Meek technique skin graft for treating exceptionally large area burns]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2010 | L’uso di un registro di salute pubblica per condurre la sorveglianza medica: il caso dei frammenti tossici residui nei veterani militari statunitensi | European journal of oncology | OpenAlex
+- 2011 | Pictorial review of radiographic patterns of injury in modern warfare: imaging the conflict in Afghanistan. | Canadian Association of Radiologists journal = Journal l'Association canadienne des radiologistes | https://doi.org/10.1016/j.carj.2010.03.005 | Europe PMC, OpenAlex
+- 2010 | Injury-related mortality among adolescents: findings from a teaching hospital's post mortem data. | BMC research notes | https://doi.org/10.1186/1756-0500-3-124 | Europe PMC
+- 2010 | Improved characterization of combat injury. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181d86a0d | Europe PMC
+- 2010 | [Treatment of multiple fractures in a patient wounded by aircraft bombing]. | Srpski arhiv za celokupno lekarstvo | https://doi.org/10.2298/sarh1006362g | Europe PMC, OpenAlex
+- 2010 | Canine human scent identifications with post-blast debris collected from improvised explosive devices. | Forensic science international | https://doi.org/10.1016/j.forsciint.2010.03.021 | Europe PMC
+- 2010 | Innovative new technologies to identify and treat traumatic brain injuries: crossover technologies and approaches between military and civilian applications. | Telemedicine journal and e-health : the official journal of the American Telemedicine Association | https://doi.org/10.1089/tmj.2010.0009 | Europe PMC, OpenAlex
+- 2010 | Managing traumatic brain injury secondary to explosions. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/0974-2700.62120 | Europe PMC, OpenAlex
+- 2010 | Trauma exposure in childhood impairs the ability to recall specific autobiographical memories in late adolescence. | Journal of traumatic stress | https://doi.org/10.1002/jts.20513 | Europe PMC
+- 2010 | Twenty years experience with post-Chernobyl thyroid cancer | 12th European Congress of Endocrinology | OpenAlex
+- 2010 | Reconstruction of massive midfoot bone and soft tissue loss as a result of blast injury. | The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons | https://doi.org/10.1053/j.jfas.2010.02.011 | Europe PMC
+- 2010 | A modern analysis of a historical pediatric disaster: the 1927 Bath school bombing. | The Journal of surgical research | https://doi.org/10.1016/j.jss.2010.02.031 | Europe PMC, OpenAlex
+- 2010 | Injured civilian survivors of suicide bomb attacks: from partial PTSD to recovery or to traumatisation. Where is the turning point? | The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry | https://doi.org/10.3109/15622970701624579 | Europe PMC, OpenAlex
+- 2010 | [Application of the capillary electrophoresis technique for the study of the products of explosion and combustion of mixed explosives and pyrotechnic compositions in the forensic medical practice]. | Sudebno-meditsinskaia ekspertiza | Europe PMC
+- 2010 | Physical health of members of the public who experienced terrorist bombings in London on 07 july 2005. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00007871 | Europe PMC, OpenAlex
+- 2010 | [Comparative study on the historical evolution of field surgery between China and Russia]. | Zhonghua yi shi za zhi (Beijing, China : 1980) | Europe PMC
+- 2010 | Medical response to a major radiologic emergency: a primer for medical and public health practitioners. | Radiology | https://doi.org/10.1148/radiol.09090330 | Europe PMC
+- 2010 | Intelligent Agents in Extreme Conditions – Modeling and Simulation of Suicide Bombing for Risk Assessment | InTech eBooks | https://doi.org/10.5772/8383 | OpenAlex
+- 2010 | Surgical considerations in the management of combined radiation blast injury casualties caused by a radiological dirty bomb. | Injury | https://doi.org/10.1016/j.injury.2010.01.103 | Europe PMC, OpenAlex
+- 2010 | [The educational program for modern military surgeons]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-009-1733-8 | Europe PMC, OpenAlex
+- 2010 | Use of recombinant factor VIIA for control of combat-related haemorrhage. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emj.2008.060657 | Europe PMC, OpenAlex
+- 2010 | Product Update | Journal of Psychosocial Nursing and Mental Health Services | https://doi.org/10.3928/02793695-20100107-01 | OpenAlex
+- 2010 | CBRNE Trauma: A Unified Approach to Clinical Management | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x00021804 | OpenAlex
+- 2010 | Attitude of Physicians Toward Chemical Warfare Casualty Management | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x00021816 | OpenAlex
+- 2010 | A descriptive analysis of patients admitted to the intensive care unit of the 10th Combat Support Hospital deployed in Ibn Sina, Baghdad, Iraq, from October 19, 2005, to October 19, 2006. | Journal of intensive care medicine | https://doi.org/10.1177/0885066609359588 | Europe PMC
+- 2010 | Traumatic brain injury hospitalizations of U.S. army soldiers deployed to Afghanistan and Iraq. | American journal of preventive medicine | https://doi.org/10.1016/j.amepre.2009.10.006 | Europe PMC, OpenAlex
+- 2010 | Epidemiology of combat wounds in Operation Iraqi Freedom and Operation Enduring Freedom: orthopaedic burden of disease. | Journal of surgical orthopaedic advances | Europe PMC, OpenAlex
+- 2010 | Incidence and epidemiology of combat injuries sustained during "the surge" portion of operation Iraqi Freedom by a U.S. Army brigade combat team. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181bdcf95 | Europe PMC, OpenAlex
+- 2010 | Sixty-four-slice CT angiography to determine the three dimensional relationships of vascular and soft tissue wounds in lower extremity war time injuries. | Military medicine | https://doi.org/10.7205/milmed-d-00-04509 | Europe PMC, OpenAlex
+- 2010 | Terror explosive injuries: a comparison of children, adolescents, and adults. | Annals of surgery | https://doi.org/10.1097/sla.0b013e3181b5d7ab | Europe PMC
+- 2010 | Reverse sural artery flap for reconstruction of blast injuries of the foot and ankle. | Foot & ankle international | https://doi.org/10.3113/fai.2010.0059 | Europe PMC
+- 2010 | Reactions to terror attacks in ultra-orthodox jews: the cost of maintaining strict identity. | Psychiatry | https://doi.org/10.1521/psyc.2010.73.2.190 | Europe PMC
+- 2010 | Blast injuries: mechanics and wounding patterns. | Journal of surgical orthopaedic advances | Europe PMC
+- 2010 | A nursing guide to surviving a radiological dispersal device. | British journal of nursing (Mark Allen Publishing) | https://doi.org/10.12968/bjon.2010.19.1.45907 | Europe PMC
+- 2010 | Terrorism and Capital Markets: The Effects of the Istanbul Bombings | RePEc: Research Papers in Economics | OpenAlex | preprint
+- 2010 | Explosion Injuries | Jaypee Brothers Medical Publishers (P) Ltd. eBooks | https://doi.org/10.5005/jp/books/10737_16 | OpenAlex
+- 2010 | Vocational and community integration for military servicemembers and civilians with traumatic brain injuries at Paintings and Prose: A combined art gallery and bookstore | The Journal of Rehabilitation Research and Development | https://doi.org/10.1682/jrrd.2009.08.0114 | OpenAlex
+- 2010 | Criteria and test methodologies for injury assessment of vehicle occupants threatened by landmines and/or IED; An approach by HFM-148/RTG | venue not given | OpenAlex
+- 2010 | Numerical analysis of a lightarmoured vehicular personnel carrier loaded with a mine oried explosion on a human transported in it | Journal of KONES Powertrain and Transport | OpenAlex
+- 2010 | Thermally Activated Protective Systems: Material Considerations for Improved Flash/Flame Protection | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2010-38958 | OpenAlex
+- 2010 | Evaluating the protection levels of armoured vehicles for KE, mine and IED threats | Repository hosted by TU Delft Library (TU Delft) | OpenAlex
+- 2009 | Spectrum of abdominal organ injury in a primary blast type. | World journal of emergency surgery : WJES | https://doi.org/10.1186/1749-7922-4-46 | Europe PMC, OpenAlex
+- 2009 | Improvised explosive devices: pathophysiology, injury profiles and current medical management. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-155-04-05 | Europe PMC, OpenAlex
+- 2009 | Training tomorrow's military surgeons: lessons from the past and challenges for the future. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-155-04-03 | Europe PMC, OpenAlex
+- 2009 | Third analysis of the National Registry for Radiation Workers : occupational exposure to ionising radiation in relation to mortality and cancer incidence. | Health Protection Agency | Europe PMC
+- 2009 | The long-term outcome of atomic bomb survivors with gastric carcinoma. | Journal of surgical oncology | https://doi.org/10.1002/jso.21399 | Europe PMC
+- 2009 | [Application of new type distal based neurocutaneous flap in repair of limb wound]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2009 | Social marketing and the fight against malaria in Africa: population services international (PSI) and insecticide treated nets (ITNS). | East African journal of public health | Europe PMC
+- 2009 | Contemporary Approaches To Definitive Extremity Reconstruction Of Military Wounds | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-155-04-12 | OpenAlex
+- 2009 | Updated estimates of the proportion of childhood leukaemia incidence in Great Britain that may be caused by natural background ionising radiation. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/29/4/001 | Europe PMC
+- 2009 | Wheelbarrow tire explosion causing trauma to the forearm and hand: a case report. | Journal of medical case reports | https://doi.org/10.1186/1752-1947-3-129 | Europe PMC
+- 2010 | Maxillofacial injuries in military personnel treated at the Royal Centre for Defence Medicine June 2001 to December 2007. | The British journal of oral & maxillofacial surgery | https://doi.org/10.1016/j.bjoms.2009.10.013 | Europe PMC, OpenAlex
+- 2009 | Profiles of referrals to a psychiatric service: a descriptive study of survivors of the Nairobi US Embassy terrorist bomb blast. | African journal of psychiatry | Europe PMC
+- 2009 | Case report: Treatment of mild traumatic brain injury with hyperbaric oxygen. | Undersea & hyperbaric medicine : journal of the Undersea and Hyperbaric Medical Society, Inc | Europe PMC, OpenAlex
+- 2009 | Olanzapine for the treatment of acquired neurogenic stuttering. | Journal of psychiatric practice | https://doi.org/10.1097/01.pra.0000364292.93704.65 | Europe PMC
+- 2009 | A guide for hearing healthcare providers to characteristics of traumatic brain injury | The Hearing Journal | https://doi.org/10.1097/01.hj.0000364271.52471.dd | OpenAlex
+- 2010 | Pool chemical blast injury. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2009.09.004 | Europe PMC
+- 2010 | Cerebellar agenesis revisited. | Brain : a journal of neurology | https://doi.org/10.1093/brain/awp265 | Europe PMC
+- 2009 | Pain following battlefield injury and evacuation: a survey of 110 casualties from the wars in Iraq and Afghanistan. | Pain medicine (Malden, Mass.) | https://doi.org/10.1111/j.1526-4637.2009.00731.x | Europe PMC, OpenAlex
+- 2009 | Penetrating missile injuries during the Iraqi insurgency. | Annals of the Royal College of Surgeons of England | https://doi.org/10.1308/003588409x464720 | Europe PMC, OpenAlex
+- 2009 | Fractures of the thoracolumbar spine sustained by soldiers in vehicles attacked by improvised explosive devices. | Spine | https://doi.org/10.1097/brs.0b013e3181b7e585 | Europe PMC, OpenAlex
+- 2009 | Pediatric wartime admissions to US military combat support hospitals in Afghanistan and Iraq: learning from the first 2,000 admissions. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31818b1e15 | Europe PMC
+- 2009 | Lessons from the modern battlefield: successful upper extremity injury reconstruction in the subacute period. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181808115 | Europe PMC, OpenAlex
+- 2009 | Introduction: Spectral Life and the Rhetoric of Terror | Fordham University Press eBooks | https://doi.org/10.5422/fordham/9780823231232.003.0001 | OpenAlex
+- 2009 | Humane killers, human injury: functional outcome of vole captive bolt injuries. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181823500 | Europe PMC
+- 2009 | The role of the plastic surgeon in disaster relief. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e3181b17a7a | Europe PMC, OpenAlex
+- 2009 | Ionizing radiation and leukemia mortality among Japanese Atomic Bomb Survivors, 1950-2000. | Radiation research | https://doi.org/10.1667/rr1801.1 | Europe PMC
+- 2009 | WOUNDING PATTERNS FROM ROADSIDE IMPROVISED EXPLOSIVE DEVICES IN IRAQ | Orthopaedic Proceedings | OpenAlex
+- 2009 | Material characterization and modeling of head for dynamic simulations | ICCES: International Conference on Computational & Experimental Engineering and Sciences | https://doi.org/10.3970/icces.2010.015.037 | OpenAlex
+- 2009 | Analysis of Spinal Compression and Energy-Absorbing Seats in Blast Environments | SAE technical papers on CD-ROM/SAE technical paper series | https://doi.org/10.4271/2024-01-3120 | OpenAlex
+- 2009 | Clinically significant avoidance of public transport following the London bombings: travel phobia or subthreshold posttraumatic stress disorder? | Journal of anxiety disorders | https://doi.org/10.1016/j.janxdis.2009.07.023 | Europe PMC
+- 2009 | Psychological impact upon London Ambulance Service of the 2005 bombings. | Occupational medicine (Oxford, England) | https://doi.org/10.1093/occmed/kqp100 | Europe PMC
+- 2009 | Learning the lessons from conflict: pre-hospital cervical spine stabilisation following ballistic neck trauma. | Injury | https://doi.org/10.1016/j.injury.2009.06.168 | Europe PMC
+- 2009 | Suicide bombings: process of care of mass casualties in the developing world. | Disasters | https://doi.org/10.1111/j.1467-7717.2009.01110.x | Europe PMC, OpenAlex
+- 2009 | The USS Cole bombing: analysis of pre-existing factors as predictors for development of post-traumatic stress or depressive disorders. | Military medicine | https://doi.org/10.7205/milmed-d-04-3608 | Europe PMC
+- 2009 | Inadequate mass-casualty knowledge base adversely affects treatment decisions by trauma care providers: Survey on hospital response following a terrorist bombing. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x0000707x | Europe PMC, OpenAlex
+- 2009 | BlastSim — Multi agent simulation of suicide bombing | IEEE Symposium on Computational Intelligence for Security and Defense Applications (CISDA) | https://doi.org/10.1109/cisda.2009.5356529 | OpenAlex
+- 2009 | Hiroshima: A Visual Record | Japan focus | https://doi.org/10.1017/s1557466009008420 | OpenAlex
+- 2009 | Modelling physical injury to vehicle inhabitants – blast, fragment and acceleration environments resulting from the detonation of IEDs | WIT transactions on the built environment | https://doi.org/10.2495/safe090321 | OpenAlex
+- 2009 | APPLYING MODERN PORTFOLIO THEORY TO THE ANALYSIS OF TERRORISM. COMPUTING THE SET OF ATTACK METHOD COMBINATIONS FROM WHICH THE RATIONAL TERRORIST GROUP WILL CHOOSE IN ORDER TO MAXIMISE INJURIES AND FATALITIES | Defence and Peace Economics | https://doi.org/10.1080/10242690801923124 | OpenAlex
+- 2009 | Evaluation of microwave sensors for landmine detection | Digest - IEEE Antennas and Propagation Society. International Symposium | https://doi.org/10.1109/aps.2009.5172109 | OpenAlex
+- 2009 | Radiation in the workplace-a review of studies of the risks of occupational exposure to ionising radiation. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/29/2a/s05 | Europe PMC
+- 2009 | Cancer and non-cancer effects in Japanese atomic bomb survivors. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/29/2a/s04 | Europe PMC
+- 2009 | Biokinetic and dosimetric modelling in the estimation of radiation risks from internal emitters. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/29/2a/s06 | Europe PMC
+- 2009 | Medical consequences of suicide bombing mass casualty incidents: the impact of explosion setting on injury patterns. | Injury | https://doi.org/10.1016/j.injury.2008.06.037 | Europe PMC, OpenAlex
+- 2009 | Injuries from explosions: physics, biophysics, pathology, and required research focus. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181a27e7f | Europe PMC, OpenAlex
+- 2009 | The "RTR" medical response system for nuclear and radiological mass-casualty incidents: a functional TRiage-TReatment-TRansport medical response model. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00006774 | Europe PMC
+- 2009 | PENETRATING MISSILE INJURIES DURING THE IRAQI INSURGENCY 2006 | Orthopaedic Proceedings | OpenAlex
+- 2009 | Biomechanical Assessment Of Canadian Military Soft Armor Systems | Medicine & Science in Sports & Exercise | https://doi.org/10.1249/01.mss.0000353675.85872.2e | OpenAlex
+- 2009 | [Postmortem CT examination with 3D reconstruction in gunshot and post explosion injuries]. | Archiwum medycyny sadowej i kryminologii | Europe PMC
+- 2009 | Perioperative blood transfusion in combat casualties: a pilot study. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31819d9561 | Europe PMC, OpenAlex
+- 2009 | Predicting resource needs for multiple and mass casualty events in combat: lessons learned from combat support hospital experience in Operation Iraqi Freedom. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31819d85e7 | Europe PMC
+- 2009 | Paramedics and Terrorism Response: Lessons Learned from 9/11 and the London Bombings | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x00056983 | OpenAlex
+- 2009 | Modeling and Simulation of Explosion Effectiveness as a Function of Blast and Crowd Characteristics | The Journal of Defense Modeling and Simulation Applications Methodology Technology | https://doi.org/10.1177/1548512909347476 | OpenAlex
+- 2009 | Trauma-related impairment in children--a survey in Sri Lankan provinces affected by armed conflict. | Child abuse & neglect | https://doi.org/10.1016/j.chiabu.2008.02.008 | Europe PMC
+- 2009 | Positive associations between ionizing radiation and lymphoma mortality among men. | American journal of epidemiology | https://doi.org/10.1093/aje/kwp018 | Europe PMC
+- 2009 | Protocol for the assessment of potential health effects from embedded metal fragments. | Military medicine | https://doi.org/10.7205/milmed-d-02-2808 | Europe PMC, OpenAlex
+- 2009 | Exposure to ionizing radiation in adulthood and thyroid cancer incidence. | Epidemiology (Cambridge, Mass.) | https://doi.org/10.1097/ede.0b013e318196ac1c | Europe PMC
+- 2009 | Characteristic gene expression in stromal cells of gastric cancers among atomic-bomb survivors. | International journal of cancer | https://doi.org/10.1002/ijc.24060 | Europe PMC
+- 2009 | Random walk in extreme conditions - an agent based simulation of suicide bombing | venue not given | https://doi.org/10.1109/ia.2009.4927508 | OpenAlex
+- 2009 | Virtual Iraq - Simulation of insurgent attacks | venue not given | https://doi.org/10.1109/cive.2009.4926318 | OpenAlex
+- 2009 | Regulatory implications of a linear non-threshold (LNT) dose-based risks. | Applied radiation and isotopes : including data, instrumentation and methods for use in agriculture, industry and medicine | https://doi.org/10.1016/j.apradiso.2009.02.032 | Europe PMC
+- 2009 | Factors associated with injury severity in Oklahoma City bombing survivors. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31815d9b72 | Europe PMC, OpenAlex
+- 2009 | Measures for emergency medical technicians in helping victims at scenes guided by the pattern of injuries and bombing attacks in the three most southern provinces of Thailand. | Journal of the Medical Association of Thailand = Chotmaihet thangphaet | Europe PMC, OpenAlex
+- 2009 | Use of the rectus abdominis muscle flap to fill a retroperitoneal defect following blast injury. | Military medicine | https://doi.org/10.7205/milmed-d-00-7308 | Europe PMC
+- 2009 | [The effects of transplantation of compound keratoprosthesis in clinical practice and managements of complications after operation]. | [Zhonghua yan ke za zhi] Chinese journal of ophthalmology | https://doi.org/10.3760/cma.j.issn.0412-4081.2009.02.003 | Europe PMC
+- 2009 | How reliable are the risk estimates for X-ray examinations in forensic age estimations? A safety update. | International journal of legal medicine | https://doi.org/10.1007/s00414-009-0322-2 | Europe PMC
+- 2009 | The proportion of childhood leukaemia incidence in Great Britain that may be caused by natural background ionizing radiation. | Leukemia | https://doi.org/10.1038/leu.2008.342 | Europe PMC
+- 2009 | Neuropsychiatric diagnosis and management of chronic sequelae of war-related mild to moderate traumatic brain injury. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2008.08.0119 | Europe PMC, OpenAlex
+- 2009 | Emergency battlefield cricothyrotomy complicated by tube occlusion. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/0974-2700.44686 | Europe PMC
+- 2009 | Lessons from operation Iraqi freedom: successful subacute reconstruction of complex lower extremity battle injuries. | Plastic and reconstructive surgery | https://doi.org/10.1097/prs.0b013e3181904da9 | Europe PMC, OpenAlex
+- 2009 | Treating clinically significant avoidance of public transport following the London bombings? | Behavioural and cognitive psychotherapy | https://doi.org/10.1017/s1352465808004943 | Europe PMC
+- 2009 | Pericardial tamponade consequent to a dynamite explosion: blast overpressure injury without penetrating trauma. | Texas Heart Institute journal | Europe PMC, OpenAlex
+- 2009 | The consequences for children of explosive remnants of war: Land mines, unexploded ordnance, improvised explosive devices, and cluster bombs. | Journal of pediatric rehabilitation medicine | https://doi.org/10.3233/prm-2009-0083 | Europe PMC, OpenAlex
+- 2009 | Rethinking suicide bombing. | Crisis | https://doi.org/10.1027/0227-5910.30.2.94 | Europe PMC
+- 2009 | Nuclear energy in postwar Japan and anti-nuclear movements in the 1950s. | Historia scientiarum : international journal of the History of Science Society of Japan | Europe PMC
+- 2009 | The image of the atomic bomb in Japan before Hiroshima. | Historia scientiarum : international journal of the History of Science Society of Japan | Europe PMC
+- 2009 | Analysis of homicidal deaths in district DI Khan: an autopsy study. | Journal of Ayub Medical College, Abbottabad : JAMC | Europe PMC, OpenAlex
+- 2009 | Imaging and laboratory biomarkers in cardiovascular disease. | Current pharmaceutical design | https://doi.org/10.2174/138161209787846937 | Europe PMC
+- 2009 | Gunshot Wounds and Bomb Blast Injuries | Jaypee Brothers Medical Publishers (P) Ltd. eBooks | https://doi.org/10.5005/jp/books/10158_3 | OpenAlex
+- 2009 | Advances in the Use of Neurofeedback with Traumatic Brain Injury | Biofeedback | https://doi.org/10.5298/1081-5937-37.3.83 | OpenAlex
+- 2009 | Development of a Methodology for Evaluating and Anticipating Improvised Explosive Device Threat Activity Using a Fault Tree Based Process | TigerPrints (Clemson University) | OpenAlex
+- 2009 | Mitigation of Acceleration Effects On Vehicle Floorboards Resulting From Buried Explosives | Scholar Commons (University of South Carolina) | OpenAlex
+- 2009 | Traumatic Brain Injury Screening for the Armed Forces | Scholarly Commons (University of the Pacific) | OpenAlex
+- 2009 | Treatment of Chronic Pain with Buprenorphine in a Veteran with Traumatic Brain Injury | European Psychiatry | https://doi.org/10.1016/s0924-9338(09)70757-6 | OpenAlex
+- 2008 | Pneumolabyrinth: Radiologic Evidence of Labyrinthine Injury | Philippine Journal of Otolaryngology Head and Neck Surgery | https://doi.org/10.32412/pjohns.v23i2.749 | OpenAlex
+- 2008 | Bomb blast injury: effect on middle and inner ear. | Indian journal of otolaryngology and head and neck surgery : official publication of the Association of Otolaryngologists of India | https://doi.org/10.1007/s12070-008-0110-1 | Europe PMC, OpenAlex
+- 2008 | BusWorld: an analog pilot test of a virtual environment designed to treat posttraumatic stress disorder originating from a terrorist suicide bomb attack. | Cyberpsychology & behavior : the impact of the Internet, multimedia and virtual reality on behavior and society | https://doi.org/10.1089/cpb.2008.0048 | Europe PMC
+- 2008 | Media coverage and children's reactions to disaster with implications for primary care and public health. | The Journal of the Oklahoma State Medical Association | Europe PMC
+- 2008 | Reconstructive surgery including free flap transfers can be performed in low-resource settings: experiences from a wartime scenario. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318173f803 | Europe PMC
+- 2008 | War surgical care--experience from Franciscan Hospital "dr. fra Mato Nikolić" in Nova Bila during conflict in Central Bosnia (1993-1994). | Collegium antropologicum | Europe PMC
+- 2009 | Dynamic pressure measurement of cartridge operated vole captive bolt devices. | Forensic science international | https://doi.org/10.1016/j.forsciint.2008.10.007 | Europe PMC
+- 2008 | Injury perceptions of bombing survivors--interviews from the Oklahoma City bombing. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00006312 | Europe PMC, OpenAlex
+- 2008 | Do burns increase the severity of terror injuries? | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1097/bcr.0b013e31818b9dc9 | Europe PMC, OpenAlex
+- 2008 | Prediction of injuries caused by explosive events: A case study of a hand grenade incident in South Africa | venue not given | OpenAlex
+- 2008 | Mechanical ventilation in patients with blast, burn and chest trauma injuries | Cambridge University Press eBooks | https://doi.org/10.1017/cbo9780511544606.014 | OpenAlex
+- 2008 | Abstract 2061: High Velocity Penetrating Thoracic Trauma with Suspected Cardiac Involvement in Combat During Operation Iraqi Freedom | Circulation | https://doi.org/10.1161/circ.118.suppl_18.s_665-c | OpenAlex
+- 2008 | [Training program for vitreoretinal surgery in Nairobi, Kenya from 2000 - 2006]. | Klinische Monatsblatter fur Augenheilkunde | https://doi.org/10.1055/s-2008-1027602 | Europe PMC
+- 2009 | Localized hand burns with or without concurrent blast injuries from fireworks. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2008.06.015 | Europe PMC, OpenAlex
+- 2009 | Traumatic Allogenic Bone Implantation. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-008-8110-0 | Europe PMC
+- 2008 | Postexposure interventions to prevent infection with HBV, HCV, or HIV, and tetanus in people wounded during bombings and other mass casualty events--United States, 2008: recommendations of the Centers for Disease Control and Prevention and Disaster Medicine and Public Health Preparedness. | Disaster medicine and public health preparedness | https://doi.org/10.1097/dmp.0b013e318187ac66 | Europe PMC, OpenAlex
+- 2008 | [Burn-blast combined injury]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | Europe PMC
+- 2008 | Overall Asessment of the Response to Terrorist Bombings in Trains, Madrid, 11 March 2004. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-008-8805-2 | Europe PMC, OpenAlex
+- 2008 | Case Report: Implementation of Hand Prosthosis as Part of Rehabilitation Team Effort Secondary to Blast Injury for US Iraq-War Veteran | JPO Journal of Prosthetics and Orthotics | https://doi.org/10.1097/jpo.0b013e3181874f02 | OpenAlex
+- 2008 | [The Main Gate Syndrome: a new format in mass-casualty victim "surge" management?]. | Journal de chirurgie | https://doi.org/10.1016/s0021-7697(08)74656-8 | Europe PMC
+- 2008 | Radiologic diagnosis of explosion casualties. | American journal of disaster medicine | Europe PMC
+- 2008 | Cardiovascular disease risk among atomic bomb survivors exposed in utero, 1978-2003. | Radiation research | https://doi.org/10.1667/rr1434.1 | Europe PMC
+- 2008 | Health investigations of depleted-uranium clean-up workers. | La Medicina del lavoro | Europe PMC
+- 2009 | Patterns in blast injuries to the hand. | Hand (New York, N.Y.) | https://doi.org/10.1007/s11552-008-9125-z | Europe PMC
+- 2008 | Simultaneous revascularization and coverage of a complex volar hand blast injury: case report using a contralateral radial forearm flow-through flap. | Military medicine | https://doi.org/10.7205/milmed.173.8.801 | Europe PMC, OpenAlex
+- 2008 | Abdominal trauma after terrorist bombing attacks exhibits a unique pattern of injury. | Annals of surgery | https://doi.org/10.1097/sla.0b013e318180a3f7 | Europe PMC, OpenAlex
+- 2008 | Differences in psychological effects in hospital doctors with and without post-traumatic stress disorder. | The British journal of psychiatry : the journal of mental science | https://doi.org/10.1192/bjp.bp.108.051532 | Europe PMC
+- 2008 | Recommendations for postexposure interventions to prevent infection with hepatitis B virus, hepatitis C virus, or human immunodeficiency virus, and tetanus in persons wounded during bombings and other mass-casualty events--United States, 2008: recommendations of the Centers for Disease Control and Prevention (CDC). | MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports | Europe PMC, OpenAlex
+- 2008 | Perioperative differences between bone bridging and non-bone bridging transtibial amputations for wartime lower extremity trauma. | Foot & ankle international | https://doi.org/10.3113/fai.2008.0787 | Europe PMC
+- 2008 | Recommendations for postexposure interventions to prevent infection with hepatitis B virus, hepatitis C virus, or human immunodeficiency virus, and tetanus in persons wounded during bombings and other mass-casualty events -- United States, 2008 | venue not given | OpenAlex
+- 2009 | A review of casualties during the Iraqi insurgency 2006--a British field hospital experience. | Injury | https://doi.org/10.1016/j.injury.2008.03.028 | Europe PMC, OpenAlex
+- 2008 | Hiroshima survivors exposed to very low doses of A-bomb primary radiation showed a high risk for cancers. | Environmental health and preventive medicine | https://doi.org/10.1007/s12199-008-0039-8 | Europe PMC
+- 2008 | Close proximity blast injury patterns from improvised explosive devices in Iraq: a report of 18 cases. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000196010.50246.9a | Europe PMC, OpenAlex
+- 2008 | [Post-traumatic inflammation with an intraocular foreign body]. | Der Ophthalmologe : Zeitschrift der Deutschen Ophthalmologischen Gesellschaft | https://doi.org/10.1007/s00347-007-1621-y | Europe PMC
+- 2008 | Invasion vs insurgency: US Navy/Marine Corps forward surgical care during Operation Iraqi Freedom. | Archives of surgery (Chicago, Ill. : 1960) | https://doi.org/10.1001/archsurg.143.6.564 | Europe PMC, OpenAlex
+- 2008 | [The spectrum of war-like injuries in children and teenagers during a post-war wave of violence in Iraq]. | Zentralblatt fur Chirurgie | https://doi.org/10.1055/s-2008-1076827 | Europe PMC
+- 2008 | Hydrogen analysis for granite using proton-proton elastic recoil coincidence spectrometry. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-008-0175-y | Europe PMC
+- 2008 | Skin dose from neutron-activated soil for early entrants following the A-bomb detonation in Hiroshima: contribution from beta and gamma rays. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-008-0172-1 | Europe PMC
+- 2008 | The combined use of a pedicled superficial inferior epigastric artery flap and a groin flap for reconstruction of a dorsal and volar hand blast injury. | Hand (New York, N.Y.) | https://doi.org/10.1007/s11552-008-9105-3 | Europe PMC
+- 2009 | Gravitational retrograde venous perfusion--a technique for limb extremity salvage when microvascular arterial repair is not possible. | Journal of plastic, reconstructive & aesthetic surgery : JPRAS | https://doi.org/10.1016/j.bjps.2007.11.069 | Europe PMC
+- 2008 | DNA reviews: low level DNA profiling. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-008-9044-x | Europe PMC
+- 2008 | Clinical review: the role of the intensive care physician in mass casualty incidents: planning, organisation, and leadership. | Critical care (London, England) | https://doi.org/10.1186/cc6876 | Europe PMC
+- 2008 | Traumatic brain injury during Operation Iraqi Freedom: findings from the United States Navy-Marine Corps Combat Trauma Registry. | Journal of neurosurgery | https://doi.org/10.3171/jns/2008/108/5/0950 | Europe PMC, OpenAlex
+- 2008 | The effect of a blast on the mandible and teeth: transverse fractures and their management. | The British journal of oral & maxillofacial surgery | https://doi.org/10.1016/j.bjoms.2008.03.014 | Europe PMC
+- 2008 | Emergency battlefield cricothyrotomy | Canadian Medical Association Journal | https://doi.org/10.1503/cmaj.080036 | OpenAlex
+- 2008 | Treating the war casualty: case reports of polytrauma. | Journal of hand therapy : official journal of the American Society of Hand Therapists | https://doi.org/10.1197/j.jht.2007.09.002 | Europe PMC
+- 2008 | Cigarette smoking in Serbia. Impact of the 78-day NATO bombing campaign. | Journal of B.U.ON. : official journal of the Balkan Union of Oncology | Europe PMC
+- 2008 | A history of the cancer registration system in Japan. | International journal of clinical oncology | https://doi.org/10.1007/s10147-008-0759-1 | Europe PMC
+- 2008 | Gamma-ray exposure from neutron-induced radionuclides in soil in Hiroshima and Nagasaki based on DS02 calculations. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-008-0164-1 | Europe PMC
+- 2008 | A case of death from the explosion of a 66mm M72 High Explosive Anti-Tank rocket. | Legal medicine (Tokyo, Japan) | https://doi.org/10.1016/j.legalmed.2007.12.008 | Europe PMC
+- 2008 | Safety of multiple, simultaneous continuous peripheral nerve block catheters in a patient receiving therapeutic low-molecular-weight heparin. | Pain medicine (Malden, Mass.) | https://doi.org/10.1111/j.1526-4637.2008.00418.x | Europe PMC, OpenAlex
+- 2008 | Solid cancer incidence in atomic bomb survivors exposed in utero or as young children. | Journal of the National Cancer Institute | https://doi.org/10.1093/jnci/djn045 | Europe PMC
+- 2008 | Penetrating missile injuries during the Iraqi insurgency 2006 | Injury Extra | https://doi.org/10.1016/j.injury.2007.11.295 | OpenAlex
+- 2008 | Blood transfusion and outcome of the polytrauma patient | Injury Extra | https://doi.org/10.1016/j.injury.2007.11.296 | OpenAlex
+- 2008 | Improving identification of traumatic brain injury after nonmilitary bomb blasts. | The Journal of head trauma rehabilitation | https://doi.org/10.1097/01.htr.0000314527.78134.70 | Europe PMC, OpenAlex
+- 2008 | Prevention and management of infections associated with combat-related extremity injuries. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318163cd14 | Europe PMC
+- 2008 | Disaster management following explosion. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.2008.0015 | Europe PMC
+- 2008 | Primary diseases of corneal perforation in Shandong Province, China: a 10-year retrospective study. | American journal of ophthalmology | https://doi.org/10.1016/j.ajo.2007.12.020 | Europe PMC
+- 2008 | Environmental impacts of training activities at an air weapons range. | Journal of environmental quality | https://doi.org/10.2134/jeq2007.0197 | Europe PMC
+- 2008 | Incidence of posttraumatic stress disorder and mild traumatic brain injury in burned service members: preliminary report. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318160ba42 | Europe PMC
+- 2008 | Not another 4th of July report: uncommon blast injuries to the hand. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emj.2007.052316 | Europe PMC
+- 2008 | Promoting mental health following the London bombings: a screen and treat approach. | Journal of traumatic stress | https://doi.org/10.1002/jts.20310 | Europe PMC
+- 2008 | Attitudes toward suicide bombing in Pakistan. | Crisis | https://doi.org/10.1027/0227-5910.29.2.81 | Europe PMC
+- 2008 | Disaster management among pediatric surgeons: preparedness, training and involvement. | American journal of disaster medicine | Europe PMC
+- 2008 | Radiological Terrorism | Biological, Chemical, and Radiological TerrorismEmergency Preparedness and Response for the Primary Care Physician | Europe PMC
+- 2008 | [Post-traumatic stress disorder and coping strategies in psychotraumatized refugees]. | Medicinski pregled | https://doi.org/10.2298/mpns0802011c | Europe PMC
+- 2008 | Long-lasting alterations of the immune system by ionizing radiation exposure: implications for disease development among atomic bomb survivors. | International journal of radiation biology | https://doi.org/10.1080/09553000701616106 | Europe PMC, OpenAlex
+- 2008 | [The teaching of microbiology in the Faculty of Medicine of the University of Rome. Memories of the Institute]. | Annali di igiene : medicina preventiva e di comunita | Europe PMC
+- 2008 | Types and pathophsiology of injuries following to bombing attack in Ankara, May 2007: 45 patients with multiple injuries | Ankara University - AVESIS | OpenAlex
+- 2008 | Acute Brain and Cardi o respiratory Dysfunction after Blast/Blunt Injuries: The Life-Preserving Effects of Hyperbaric Oxygenation | Critical Reviews in Physical and Rehabilitation Medicine | https://doi.org/10.1615/critrevphysrehabilmed.v20.i2.20 | OpenAlex
+- 2008 | Maximising outcomes for maxillofacial injuries from improvised explosive devices by deployed health care personnel | venue not given | OpenAlex
+- 2008 | Anti-fall device for climbing electric power communication pole tower | venue not given | Europe PMC
+- 2007 | Immediate and long-term assistance following the bombing of the US Embassies in Kenya and Tanzania. | Disasters | https://doi.org/10.1111/j.1467-7717.2007.01017.x | Europe PMC
+- 2008 | Incidence of multiple primary cancers in Nagasaki atomic bomb survivors: association with radiation exposure. | Cancer science | https://doi.org/10.1111/j.1349-7006.2007.00657.x | Europe PMC
+- 2007 | Primary intervention for memory structuring and meaning acquisition (PIMSMA): study of a mental health first-aid intervention in the ED with injured survivors of suicide bombing attacks. | American journal of disaster medicine | https://doi.org/10.5055/ajdm.2007.0040 | Europe PMC
+- 2007 | Psychological and perceived health effects of the Chernobyl disaster: a 20-year review. | Health physics | https://doi.org/10.1097/01.hp.0000279635.14108.02 | Europe PMC
+- 2007 | Third annual Warren K. Sinclair keynote address: retrospective analysis of impacts of the Chernobyl accident. | Health physics | https://doi.org/10.1097/01.hp.0000282109.20364.37 | Europe PMC
+- 2007 | Bombing and Sonoran Pronghorn: A Clear and Present Danger? | Journal of Wildlife Management | https://doi.org/10.2193/2007-212 | OpenAlex
+- 2008 | Civil war and male infertility in Lebanon. | Fertility and sterility | https://doi.org/10.1016/j.fertnstert.2007.06.061 | Europe PMC
+- 2007 | Quantitative characterization of animal behavior following blast exposure. | Cognitive neurodynamics | https://doi.org/10.1007/s11571-007-9027-8 | Europe PMC
+- 2007 | Gunshot wound injury of the testis: the use of tunica vaginalis and polytetrafluoroethylene grafts for reconstruction. | The Journal of urology | https://doi.org/10.1016/j.juro.2007.08.021 | Europe PMC, OpenAlex
+- 2007 | Head, face, and neck injuries during Operation Iraqi Freedom II: results from the US Navy-Marine Corps Combat Trauma Registry. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000251453.54663.66 | Europe PMC, OpenAlex
+- 2007 | Pain flashbacks following the July 7th 2005 London bombings. | Pain | https://doi.org/10.1016/j.pain.2007.08.011 | Europe PMC
+- 2007 | Bilateral traumatic hypoglossal nerve transection in a blast injury. | Surgical neurology | https://doi.org/10.1016/j.surneu.2006.10.064 | Europe PMC, OpenAlex
+- 2007 | Management and analysis of out-of-hospital health-related responses to simultaneous railway explosions in Madrid, Spain. | European journal of emergency medicine : official journal of the European Society for Emergency Medicine | https://doi.org/10.1097/mej.0b013e3280bef7c2 | Europe PMC
+- 2007 | Ocular injuries in survivors of improvised explosive devices (IED) in commuter trains. | BMC emergency medicine | https://doi.org/10.1186/1471-227x-7-16 | Europe PMC, OpenAlex
+- 2008 | Ophthalmologists, suicide bombings and getting it right in the emergency department. | Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie | https://doi.org/10.1007/s00417-007-0665-7 | Europe PMC, OpenAlex
+- 2007 | Shaped charges and explosively formed penetrators: background for clinicians. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-153-03-11 | Europe PMC, OpenAlex
+- 2007 | [Free iliac flap grafting for repair of tibia traumatic osteomyelitis complicated with bone-skin defect]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2007 | Infectious complications of open type III tibial fractures among combat casualties. | Clinical infectious diseases : an official publication of the Infectious Diseases Society of America | https://doi.org/10.1086/520029 | Europe PMC
+- 2007 | Bomb and Blast Injuries | venue not given | OpenAlex
+- 2007 | Hand grenade blast injuries: an experience in hospital universiti sains malaysia. | The Malaysian journal of medical sciences : MJMS | Europe PMC, OpenAlex
+- 2007 | Suicide bombing of the Mineralnye Vody Train: case study in using open-source information for open-source health intelligence. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00004866 | Europe PMC
+- 2007 | The Development of an Injury Corridor to Assess Lower Extremity Injuries Resulting From Anti-Vehicular (AV) Landmine/Improvised Explosive Device (IED) Blasts in Military Vehicles | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2007-176666 | OpenAlex
+- 2007 | Integrated anti-terrorism physics-based modelling part 2: understanding injuries caused by terrorist attacks in an urban environment | WIT transactions on the built environment | https://doi.org/10.2495/safe070511 | OpenAlex
+- 2007 | Terrorism, suicide bombing, fear and mental health. | International review of psychiatry (Abingdon, England) | https://doi.org/10.1080/09540260701349506 | Europe PMC
+- 2007 | Exteriorized colon anastomosis for unprepared bowel: an alternative to routine colostomy. | World journal of gastroenterology | https://doi.org/10.3748/wjg.v13.i23.3215 | Europe PMC
+- 2007 | Management of blast and inhalation injury | Breathe | https://doi.org/10.1183/18106838.0304.364 | OpenAlex
+- 2007 | PATTERN OF TOY BOMB INJURIES IN AZAD JAMMU & KASHMIR (A HOSPITAL BASED STUDY) | Pakistan Armed Forces Medical Journal | OpenAlex
+- 2007 | Perspectives from the Front☆ | Wilderness and Environmental Medicine | https://doi.org/10.1580/06-weme-we-066r1.1 | OpenAlex
+- 2007 | Current risk estimates based on the A-bomb survivors data - a discussion in terms of the ICRP recommendations on the neutron weighting factor. | Radiation protection dosimetry | https://doi.org/10.1093/rpd/ncm087 | Europe PMC
+- 2007 | Military fatality rates (by cause) in Afghanistan and Iraq: a measure of hostilities. | International journal of epidemiology | https://doi.org/10.1093/ije/dym103 | Europe PMC
+- 2007 | The Ban on the Bomb – and Bombing: Iran, the U.S., and the International Law of Self-Defense | bepress Legal Repository | OpenAlex
+- 2007 | Traumatic brain injuries after mass-casualty incidents: lessons from the 11 September 2001 World Trade Center attacks. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00004593 | Europe PMC, OpenAlex
+- 2007 | KAMEDO Report 90: terrorist attacks in Madrid, Spain, 2004. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00004775 | Europe PMC
+- 2007 | Managing mild casualties in mass-casualty incidents: lessons learned from an aborted terrorist attack. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00004623 | Europe PMC
+- 2007 | The Bali bombings and the evolving mental health response to disaster in Australia: lessons from Darwin. | Journal of psychiatric and mental health nursing | https://doi.org/10.1111/j.1365-2850.2007.01068.x | Europe PMC
+- 2007 | Trauma-related infections in battlefield casualties from Iraq. | Annals of surgery | https://doi.org/10.1097/01.sla.0000251707.32332.c1 | Europe PMC
+- 2007 | Developing disaster management modules: a collaborative approach. | British journal of nursing (Mark Allen Publishing) | https://doi.org/10.12968/bjon.2007.16.9.23429 | Europe PMC
+- 2007 | Increasing numbers of admissions to the adult burns service at the Royal Adelaide Hospital 2001-2004. | ANZ journal of surgery | https://doi.org/10.1111/j.1445-2197.2007.04060.x | Europe PMC
+- 2007 | Distribution of casualties in a mass-casualty incident with three local hospitals in the periphery of a densely populated area: lessons learned from the medical management of a terrorist attack. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00004635 | Europe PMC
+- 2007 | Blast-Induced Colon Perforation Secondary to Civilian Gunshot Wound. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-006-5146-x | Europe PMC
+- 2007 | Long bone fractures caused by penetrating injuries in terrorists attacks. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000197178.90194.3e | Europe PMC, OpenAlex
+- 2007 | Blast-related injuries from terrorism: an international perspective. | Prehospital emergency care | https://doi.org/10.1080/10903120701204714 | Europe PMC, OpenAlex
+- 2007 | Blood bank protocols for large-scale civilian casualty events: experience from terrorist bombing in Israel. | Transfusion medicine (Oxford, England) | https://doi.org/10.1111/j.1365-3148.2006.00713.x | Europe PMC
+- 2007 | [Clinical application of groin skin and iliac bone composite graft in contracture of first web space and reconstruction of pollicis opponens function]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2007 | Suicide bombing attacks: can external signs predict internal injuries? | Annals of surgery | https://doi.org/10.1097/01.sla.0000256107.84051.23 | Europe PMC, OpenAlex
+- 2007 | Mass casualty incident after the Taba terrorist attack: an organisational and medical challenge. | Disasters | https://doi.org/10.1111/j.1467-7717.2007.00343.x | Europe PMC
+- 2007 | Perforation of the colon from the primary blast effect of an extraperitoneal shotgun injury: case report. | Military medicine | https://doi.org/10.7205/milmed.172.3.327 | Europe PMC, OpenAlex
+- 2007 | The presence of BRAF point mutation in adult papillary thyroid carcinomas from atomic bomb survivors correlates with radiation dose. | Molecular carcinogenesis | https://doi.org/10.1002/mc.20277 | Europe PMC
+- 2007 | Use of Recombinant Factor VIIa for Control of Combat-Related Hemorrhage: Findings From the U.S. Navy-Marine Corps Combat Trauma Registry | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada477224 | OpenAlex
+- 2007 | The 7 July 2005 London suicide bombings: Lessons learnt from University College London Hospitals (UCLH) | Injury Extra | https://doi.org/10.1016/j.injury.2006.12.057 | OpenAlex
+- 2007 | Physiologic reactivity despite emotional resilience several years after direct exposure to terrorism. | The American journal of psychiatry | https://doi.org/10.1176/ajp.2007.164.2.230 | Europe PMC
+- 2007 | Visual function in patients of a polytrauma rehabilitation center: A descriptive study. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2007.01.0003 | Europe PMC
+- 2007 | The radiological management of bomb blast injury. | Clinical radiology | https://doi.org/10.1016/j.crad.2006.09.013 | Europe PMC, OpenAlex
+- 2007 | Pediatric trauma: experience of a combat support hospital in Iraq. | Journal of pediatric surgery | https://doi.org/10.1016/j.jpedsurg.2006.09.020 | Europe PMC, OpenAlex
+- 2007 | Operation Corporate--the Sir Galahad bombings. Woolwich Burns Unit experience. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-153-03s-12 | Europe PMC
+- 2007 | Cover-up of the effects of internal exposure by residual radiation from the atomic bombing of Hiroshima and Nagasaki. | Medicine, conflict, and survival | https://doi.org/10.1080/13623690601084617 | Europe PMC
+- 2007 | Unraveling the fundamental molecular mechanisms of morphological and cognitive defects in the irradiated brain. | Brain research reviews | https://doi.org/10.1016/j.brainresrev.2006.09.004 | Europe PMC
+- 2006 | Management of victims in a mass casualty incident caused by a terrorist bombing: treatment algorithms for stable, unstable, and in extremis victims. | Military medicine | https://doi.org/10.7205/milmed.171.12.1155 | Europe PMC, OpenAlex
+- 2006 | Effects of blast injury on kidneys in abdominal gunshot wounds. | Urology | https://doi.org/10.1016/j.urology.2006.08.1091 | Europe PMC
+- 2006 | Reduction in critical mortality in urban mass casualty incidents: analysis of triage, surge, and resource use after the London bombings on July 7, 2005. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(06)69896-6 | Europe PMC, OpenAlex
+- 2006 | Terror-inflicted thermal injury: A retrospective analysis of burns in the Israeli-Palestinian conflict between the years 1997 and 2003. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000209401.59510.3a | Europe PMC, OpenAlex
+- 2008 | METHOD FOR TREATING PATIENTS FOR POSTTRAUMATIC SENSORINEURAL DEAFNESS IN ACUTE STAGE CAUSED BY MINE EXPLOSION INJURY | venue not given | Europe PMC
+- 2006 | Terrorist bombing. | World journal of emergency surgery : WJES | https://doi.org/10.1186/1749-7922-1-33 | Europe PMC, OpenAlex
+- 2006 | "Higher, always higher": technology, the military and aviation medicine during the age of the two world wars. | Endeavour | https://doi.org/10.1016/j.endeavour.2006.10.001 | Europe PMC
+- 2006 | Mortality in terrorist attacks: a unique modal of temporal death distribution. | World journal of surgery | https://doi.org/10.1007/s00268-006-0048-y | Europe PMC
+- 2006 | [Monitoring and conditioning in plastic and reconstructive ENT-surgery]. | Laryngo- rhino- otologie | https://doi.org/10.1055/s-2006-944840 | Europe PMC
+- 2006 | Preface | Pain Medicine | https://doi.org/10.1111/j.1526-4637.2006.00234_2.x | OpenAlex
+- 2007 | Extracorporeal life support in right ventricular rupture secondary to blast injury. | Interactive cardiovascular and thoracic surgery | https://doi.org/10.1510/icvts.2006.140814 | Europe PMC
+- 2006 | Mandibular reconstruction. | Kathmandu University medical journal (KUMJ) | Europe PMC
+- 2006 | Korean atomic bomb survivors' report on the present status and health of their children: a mail questionnaire survey. | Medicine, conflict, and survival | https://doi.org/10.1080/13623690600945115 | Europe PMC
+- 2006 | Moderatorsʼ Summary: Stabilization of Long Bones | Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00026 | OpenAlex
+- 2006 | Moderatorsʼ Summary: Wound Management (Session II) | Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00016 | OpenAlex
+- 2007 | The boiling liquid expanding vapour explosion (BLEVE): mechanism, consequence assessment, management. | Journal of hazardous materials | https://doi.org/10.1016/j.jhazmat.2006.09.056 | Europe PMC
+- 2008 | Life-saving bomb | venue not given | Europe PMC
+- 2006 | Terrorist homicide bombings: a primer for preparation. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1097/01.bcr.0000235459.60000.a5 | Europe PMC, OpenAlex
+- 2006 | Successful treatment of burn and visceral injury combined with full-thickness loss of the abdominal wall after blast injury. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1097/01.bcr.0000238090.70355.6d | Europe PMC, OpenAlex
+- 2006 | Bacteriology of war wounds at the time of injury. | Military medicine | https://doi.org/10.7205/milmed.171.9.826 | Europe PMC, OpenAlex
+- 2006 | [Care of military and civilian casualties during the war in Croatia]. | Acta medica Croatica : casopis Hravatske akademije medicinskih znanosti | Europe PMC
+- 2006 | Triage accuracy at a multiple casualty incident disaster drill: the Emergency Medical Service, Fire Department of New York City experience. | Journal of burn care & research : official publication of the American Burn Association | https://doi.org/10.1097/01.bcr.0000235450.12988.27 | Europe PMC
+- 2006 | Burns sustained in combat explosions in Operations Iraqi and Enduring Freedom (OIF/OEF explosion burns). | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2006.03.008 | Europe PMC, OpenAlex
+- 2006 | Practical advice for theatre staff treating bomb victims | Nursing Standard | https://doi.org/10.7748/ns.20.47.18.s16 | OpenAlex
+- 2006 | Suicide bombing injuries: the Jerusalem experience of exceptional tissue damage posing a new challenge for the reconstructive surgeon. | Plastic and reconstructive surgery | https://doi.org/10.1097/01.prs.0000227736.91811.c7 | Europe PMC, OpenAlex
+- 2006 | Bronchoscopy in the blast injury patient. | Archives of surgery (Chicago, Ill. : 1960) | https://doi.org/10.1001/archsurg.141.8.806 | Europe PMC
+- 2006 | Successive explosions in Mumbai the economic center of India. | Journal of clinical forensic medicine | https://doi.org/10.1016/j.jcfm.2006.06.020 | Europe PMC
+- 2006 | Forensic findings from the Nairobi U.S. Embassy terrorist bombing. | East African medical journal | https://doi.org/10.4314/eamj.v83i7.9450 | Europe PMC, OpenAlex
+- 2006 | Help for PTSD. | Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association | https://doi.org/10.7748/en.14.4.2.s3 | Europe PMC
+- 2006 | Trauma, grief and depression in Nairobi children after the 1998 bombing of the American Embassy. | Death studies | https://doi.org/10.1080/07481180600742566 | Europe PMC
+- 2006 | Conjunctival squamous cell carcinoma of the orbit 40 years after enucleation. | Ophthalmic plastic and reconstructive surgery | https://doi.org/10.1097/01.iop.0000222521.92518.ee | Europe PMC
+- 2006 | [Emergency procedures for taking care of the victims of bomb attacks: logistical and medical aspects]. | Nederlands tijdschrift voor geneeskunde | Europe PMC, OpenAlex
+- 2006 | First response, rehabilitation, and outcomes of hand and upper limb function: survivors of the bali bombing disaster. A case series report. | Journal of hand therapy : official journal of the American Society of Hand Therapists | https://doi.org/10.1197/j.jht.2006.04.003 | Europe PMC
+- 2006 | Dose estimation for atomic bomb survivor studies: its evolution and present status. | Radiation research | https://doi.org/10.1667/rr3546.1 | Europe PMC
+- 2006 | Should it Happen to you … | Journal of Perioperative Practice | https://doi.org/10.1177/175045890601600704 | OpenAlex
+- 2006 | Prosecutor v. Galic and the War Crime of Terror Bombing | SSRN Electronic Journal | OpenAlex | preprint
+- 2006 | A correction for primary blast injury criteria. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000220015.21948.ec | Europe PMC, OpenAlex
+- 2006 | Relation between both oxidative and metabolic-osmotic cell damages and initial injury severity in bombing casualties. | Vojnosanitetski pregled | https://doi.org/10.2298/vsp0606545v | Europe PMC, OpenAlex
+- 2006 | Impact of coalition and insurgent force levels on civilian deaths and injuries in Iraq, 2003–2005 | WIT transactions on ecology and the environment | https://doi.org/10.2495/risk060321 | OpenAlex
+- 2006 | Medical and psychiatric casualties caused by conventional and radiological (dirty) bombs. | General hospital psychiatry | https://doi.org/10.1016/j.genhosppsych.2006.03.001 | Europe PMC
+- 2006 | Psychometric properties of an African symptoms check list scale: the Ndetei-Othieno-Kathuku scale. | East African medical journal | https://doi.org/10.4314/eamj.v83i5.9434 | Europe PMC
+- 2006 | Blast Pressure Amplification due to Textile Coverings | Textile research journal. | Europe PMC
+- 2006 | BusWorld: designing a virtual environment for post-traumatic stress disorder in Israel: a protocol. | Cyberpsychology & behavior : the impact of the Internet, multimedia and virtual reality on behavior and society | https://doi.org/10.1089/cpb.2006.9.241 | Europe PMC
+- 2006 | Suicide bombing attacks: Can external signs predict internal injuries? | Annals of surgery | https://doi.org/10.1097/01.sla.0000206418.53137.34 | Europe PMC, OpenAlex
+- 2006 | In-hospital resource utilization during multiple casualty incidents. | Annals of surgery | https://doi.org/10.1097/01.sla.0000206417.58432.48 | Europe PMC, OpenAlex
+- 2006 | Lack of association between acute exposure to ionizing radiation and liver cirrhosis. | International journal of radiation biology | https://doi.org/10.1080/09553000600649224 | Europe PMC
+- 2006 | Cardiac risks of breast-cancer radiotherapy: a contemporary view. | Clinical oncology (Royal College of Radiologists (Great Britain)) | https://doi.org/10.1016/j.clon.2005.11.003 | Europe PMC
+- 2006 | Possible selection effects for radiation risk estimates in Japanese A-bomb survivors: reanalysis of acute radiation symptoms data. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-006-0040-9 | Europe PMC, OpenAlex
+- 2006 | Pictorial review of the radiology of bomb blast injury | venue not given | OpenAlex
+- 2006 | Military perspective on the civilian response to the London bombings July 2005. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-152-01-03 | Europe PMC
+- 2006 | Critical care delivery: the experience of a civilian terrorist attack. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-152-01-04 | Europe PMC
+- 2006 | Flapless approach for removal of bone graft fixing screws and placement of dental implants using computerized navigation: a technique and case report. | The International journal of oral & maxillofacial implants | Europe PMC
+- 2006 | Terrorism preparedness: Web-based resource management and the TOPOFF 3 exercise. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000197379.40878.c7 | Europe PMC
+- 2006 | CLINICAL PROBLEMS AND FUNCTIONAL OUTCOME AT ONE YEAR: EXPERIENCE FROM THE MADRID 11TH BOMBINGS | Orthopaedic Proceedings | OpenAlex
+- 2006 | PTSD and depression after the Madrid March 11 train bombings. | Journal of traumatic stress | https://doi.org/10.1002/jts.20091 | Europe PMC
+- 2006 | [Indirect blast rupture of the pancreas with a primary unperforated blast injury of the duodenum]. | Vojnosanitetski pregled | https://doi.org/10.2298/vsp0602177i | Europe PMC, OpenAlex
+- 2006 | Persistent physiological reactivity in a pilot study of partners of firefighters after a terrorist attack. | The Journal of nervous and mental disease | https://doi.org/10.1097/01.nmd.0000199306.13184.c8 | Europe PMC
+- 2006 | Biological foreign body implantation in victims of the London July 7th suicide bombings. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000203715.31280.65 | Europe PMC, OpenAlex
+- 2006 | Infection in acute burn wounds following the Bali bombings: a comparative prospective audit. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2005.09.002 | Europe PMC, OpenAlex
+- 2006 | Head, Face, and Neck Injuries During Operation Iraqi Freedom II: Results From the US Navy and Marine Corps Combat Trauma Registry | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada445195 | OpenAlex
+- 2006 | Treatment of blast injuries of the extremity. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00018 | Europe PMC, OpenAlex
+- 2006 | Suicide bombing: a psychodynamic view. | The journal of the American Academy of Psychoanalysis and Dynamic Psychiatry | https://doi.org/10.1521/jaap.2006.34.3.523 | Europe PMC
+- 2006 | Fatal explosion injuries in Finland: a twenty-year nationwide survey. | Scandinavian journal of surgery : SJS : official organ for the Finnish Surgical Society and the Scandinavian Surgical Society | https://doi.org/10.1177/145749690609500310 | Europe PMC, OpenAlex
+- 2006 | Clinical toxicology and military application. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-92-124 | Europe PMC
+- 2006 | Timing of wound coverage in extremity war injuries. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00013 | Europe PMC, OpenAlex
+- 2006 | Extremity trauma research in the United States Army. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00008 | Europe PMC
+- 2006 | [Present-day battle injury to the eye and principles of delivery of specialized ophthalmological care to victims]. | Vestnik oftalmologii | Europe PMC
+- 2006 | Lessons in posttraumatic stress disorder from the past: Venezuela floods and Nairobi bombing. | The Journal of clinical psychiatry | Europe PMC
+- 2006 | Missile injuries of the limbs: an Iraqi perspective. | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00007 | Europe PMC, OpenAlex
+- 2006 | Suicide to harass others: clues from mythology to understanding suicide bombing attacks. | Crisis | https://doi.org/10.1027/0227-5910.27.1.22 | Europe PMC
+- 2006 | Posterior Interosseous Artery Flap for Hand Defects. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(06)80150-4 | Europe PMC
+- 2006 | Effective treatment of permanent tattoos with combustible particles due to blast injuries with a V-shaped device. | Journal of plastic, reconstructive & aesthetic surgery : JPRAS | https://doi.org/10.1016/j.bjps.2005.09.030 | Europe PMC
+- 2006 | Learning from each other: The social work role as an integrated part of the hospital disaster response. | Social work in health care | https://doi.org/10.1300/j010v43n02_09 | Europe PMC
+- 2006 | Successful management of esophageal perforation diagnosed 3 days after injury caused by an explosion in the workplace: report of a case. | Surgery today | https://doi.org/10.1007/s00595-006-3199-4 | Europe PMC
+- 2006 | Total approach is a must for small and medium enterprises to attain sustainable working conditions and environment, with special reference to Bali, Indonesia. | Industrial health | https://doi.org/10.2486/indhealth.44.22 | Europe PMC
+- 2006 | Assisting older victims of disasters: roles and responsibilities for social workers. | Journal of gerontological social work | https://doi.org/10.1300/j083v47n01_04 | Europe PMC
+- 2006 | Advances in experimental studies of blast-induced primary injury | Journal of Medical Biomechanics | OpenAlex
+- 2006 | Blast-induced injury of air-containing organs | venue not given | OpenAlex
+- 2006 | Triad of injuries produced due to blast effect: A case report | Journal of Forensic Medicine | OpenAlex
+- 2006 | Multipatient Disaster Scenario Design Using Mixed Modality Medical Simulation for the Evaluation of Civilian Prehospital Medical Response: A “Dirty Bomb” Case Study | Simulation in Healthcare The Journal of the Society for Simulation in Healthcare | https://doi.org/10.1097/01.sih.0000244450.35918.5a | OpenAlex
+- 2006 | Uranium weapons 2006 contains two warning letters I wrote to the UK Government during the conflict, plus two reports for UN investigators and others in Lebanon: | venue not given | OpenAlex
+- 2005 | Age-at-exposure effects on risk estimates for non-cancer mortality in the Japanese atomic bomb survivors. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/25/4/003 | Europe PMC
+- 2005 | The United States twenty-year experience with bombing incidents: implications for terrorism preparedness and medical response. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000197853.49084.3c | Europe PMC, OpenAlex
+- 2005 | Intravascular bullet migration: a report of two cases. | Military medicine | https://doi.org/10.7205/milmed.170.12.1044 | Europe PMC
+- 2005 | Terrorism: the reality of blast injuries. | Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association | https://doi.org/10.7748/en2005.12.13.8.22.c1201 | Europe PMC, OpenAlex
+- 2005 | Conventional terrorist bomb incidents and the intensive care unit. | Current opinion in critical care | https://doi.org/10.1097/01.ccx.0000186917.92757.e2 | Europe PMC, OpenAlex
+- 2005 | [Effect of seawater soaking on corneal epidermis injury]. | Yan ke xue bao = Eye science | Europe PMC
+- 2005 | ‘Interminable hell’: Hiroshima's nurses remember the atomic bomb | Nursing Inquiry | https://doi.org/10.1111/j.1440-1800.2005.00294.x | OpenAlex
+- 2005 | Responsibility Beyond 60 Years | Acta medica Nagasakiensia | https://doi.org/10.11343/amn.50.ss57 | OpenAlex
+- 2005 | Nuclear, Biological and Chemical Weapons: What the Surgeon Needs to Know | Scandinavian Journal of Surgery | https://doi.org/10.1177/145749690509400408 | OpenAlex
+- 2006 | Ocular war injuries of the Iraqi Insurgency,January-September 2004. | Ophthalmology | https://doi.org/10.1016/j.ophtha.2005.07.018 | Europe PMC, OpenAlex
+- 2005 | Combat science: the emergence of Operational Research in World War II. | Endeavour | https://doi.org/10.1016/j.endeavour.2005.10.002 | Europe PMC
+- 2005 | A Soldier with Traumatic Brain Injury and Meningitis | Clinical Infectious Diseases | https://doi.org/10.1086/497598 | OpenAlex
+- 2005 | [Tertiary blast injury to the intestines]. | Vojnosanitetski pregled | https://doi.org/10.2298/vsp0511857i | Europe PMC
+- 2005 | Comprehensive head and neck trauma screening: the USS Cole experience. | Military medicine | https://doi.org/10.7205/milmed.170.11.991 | Europe PMC
+- 2005 | Hospital management of mass radiological casualties: reassessing exposures from contaminated victims of an exploded radiological dispersal device. | Health physics | https://doi.org/10.1097/01.hp.0000175444.30788.75 | Europe PMC
+- 2005 | September 11, 2001, revisited: a review of the data. | Archives of surgery (Chicago, Ill. : 1960) | https://doi.org/10.1001/archsurg.140.11.1068 | Europe PMC
+- 2005 | Melanoma and ionizing radiation: is there a causal relationship? | Radiation research | https://doi.org/10.1667/rr3447.1 | Europe PMC
+- 2005 | Prevalence of atherosclerosis in relation to atomic bomb radiation exposure: an RERF Adult Health Study. | International journal of radiation biology | https://doi.org/10.1080/09553000600555504 | Europe PMC
+- 2005 | [Medical aid service by Pierre Deniker]. | Histoire des sciences medicales | Europe PMC
+- 2005 | Injury prevention and terrorism | Injury Prevention | https://doi.org/10.1136/ip.2005.010116 | OpenAlex
+- 2005 | Responsibility Beyond 60 Years | Science | https://doi.org/10.1126/science.1117108 | OpenAlex
+- 2005 | LIMB SALVAGE AND FUNCTIONAL RESTORATION IN BLAST INJURIES TO EXTREMITIES | Orthopaedic Proceedings | OpenAlex
+- 2005 | Terrorist attacks: learning from the past and planning for the future | British Journal of Hospital Medicine | https://doi.org/10.12968/hmed.2005.66.9.19699 | OpenAlex
+- 2005 | Psychological and behavioural reactions to the bombings in London on 7 July 2005: cross sectional survey of a representative sample of Londoners. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj.38583.728484.3a | Europe PMC
+- 2005 | A case study in forensic chemistry: The Bali bombings. | Talanta | https://doi.org/10.1016/j.talanta.2005.03.026 | Europe PMC
+- 2005 | Improvised explosive devices and the oral and maxillofacial surgeon. | Oral and maxillofacial surgery clinics of North America | https://doi.org/10.1016/j.coms.2005.05.002 | Europe PMC, OpenAlex
+- 2005 | Suicidal bus bombing of French Nationals in Pakistan: physical injuries and management of survivors. | European journal of emergency medicine : official journal of the European Society for Emergency Medicine | https://doi.org/10.1097/00063110-200508000-00004 | Europe PMC, OpenAlex
+- 2005 | Distribution of maxillofacial injuries in terrorist attacks. | Oral and maxillofacial surgery clinics of North America | https://doi.org/10.1016/j.coms.2005.04.001 | Europe PMC, OpenAlex
+- 2005 | London bombings July 2005: the immediate pre-hospital medical response. | Resuscitation | https://doi.org/10.1016/j.resuscitation.2005.07.005 | Europe PMC
+- 2005 | Operational effectiveness of suicide-bomber-detector schemes: a best-case analysis. | Proceedings of the National Academy of Sciences of the United States of America | https://doi.org/10.1073/pnas.0500567102 | Europe PMC
+- 2005 | Impact of the terrorist bombings of the Hong Kong Shanghai Bank Corporation headquarters and the British Consulate on two hospitals in Istanbul, Turkey, in November 2003. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000171527.49354.8f | Europe PMC, OpenAlex
+- 2005 | Effect of body armor on simulated landmine blasts to cadaveric legs. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000174512.57137.7e | Europe PMC
+- 2005 | Lessons learned from cross-border medical response to the terrorist bombings in Tabba and Ras-el-Satan, Egypt, on 07 October 2004. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00002624 | Europe PMC
+- 2005 | [Expressions and role of endogenetic matrix metalloproteinases-9 and transforming growth factor-beta during wound healing of blast injury]. | Di 1 jun yi da xue xue bao = Academic journal of the first medical college of PLA | Europe PMC
+- 2005 | Investigation of Federal Bureau of Investigation bomb-related death and injury data in the United States between 1988 and 1997. | Military medicine | https://doi.org/10.7205/milmed.170.7.595 | Europe PMC, OpenAlex
+- 2005 | Comparison of post-disaster psychiatric disorders after terrorist bombings in Nairobi and Oklahoma City. | The British journal of psychiatry : the journal of mental science | https://doi.org/10.1192/bjp.186.6.487 | Europe PMC
+- 2005 | [Gangrene of the right colon after blast injury caused by abdominal gunshot wounds]. | Vojnosanitetski pregled | https://doi.org/10.2298/vsp0506483i | Europe PMC, OpenAlex
+- 2005 | Spectrum of care provided at an echelon II Medical Unit during Operation Iraqi Freedom. | Military medicine | https://doi.org/10.7205/milmed.170.6.516 | Europe PMC, OpenAlex
+- 2005 | Comparative study on effects of burn-blast combined injury and burn-firearm combined injury complicated with seawater immersion on vascular endothelial cells. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | Europe PMC
+- 2005 | Cancer Mortality in Nagasaki Atomic Bomb Survivors with Epilation | Acta medica Nagasakiensia | https://doi.org/10.11343/amn.50.73 | OpenAlex
+- 2005 | Traumatic Brain Injury in the War Zone | New England Journal of Medicine | https://doi.org/10.1056/nejmp058102 | OpenAlex
+- 2005 | Civil and war peripheral arterial trauma: review of risk factors associated with limb loss. | Vascular | https://doi.org/10.1258/rsmvasc.13.3.141 | Europe PMC
+- 2005 | [Adaptation and mental-hygienic characteristics of internally displaced adolescents]. | Srpski arhiv za celokupno lekarstvo | https://doi.org/10.2298/sarh0506266m | Europe PMC
+- 2005 | Very early increase in nitric oxide formation and oxidative cell damage associated with the reduction of tissue oxygenation is a trait of blast casualties. | Vojnosanitetski pregled | https://doi.org/10.2298/vsp0504273z | Europe PMC
+- 2005 | Contemporary management of wartime vascular trauma. | Journal of vascular surgery | https://doi.org/10.1016/j.jvs.2005.01.010 | Europe PMC, OpenAlex
+- 2005 | How does casualty load affect trauma care in urban bombing incidents? A quantitative analysis. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000159243.70507.86 | Europe PMC
+- 2005 | Silent blast in oral cavity: is the car battery innocuous? | Indian journal of pediatrics | https://doi.org/10.1007/bf02724027 | Europe PMC
+- 2005 | The quantitative analysis of uranium isotopes in the urine of the civilian population of eastern Afghanistan after Operation Enduring Freedom. | Military medicine | https://doi.org/10.7205/milmed.170.4.277 | Europe PMC
+- 2005 | Clinical review: communication and logistics in the response to the 1998 terrorist bombing in Omagh, Northern Ireland. | Critical care (London, England) | https://doi.org/10.1186/cc3502 | Europe PMC
+- 2005 | Maintaining physical therapy standards in an emergency situation: solutions after the Bali bombing disaster. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2005.01.018 | Europe PMC
+- 2005 | The Bali burn disaster: implications and lessons learned. | The Journal of burn care & rehabilitation | https://doi.org/10.1097/01.bcr.0000155532.31639.0d | Europe PMC
+- 2005 | [Orthopedic surgery and traumatology]. | Medicina clinica | https://doi.org/10.1157/13072636 | Europe PMC
+- 2005 | The Pope Air Force Base aircraft crash and burn disaster. | The Journal of burn care & rehabilitation | https://doi.org/10.1097/01.bcr.0000155536.98314.d8 | Europe PMC
+- 2005 | Impact of the terrorist bombings of the Neve Shalom and Beth Israel Synagogues on a hospital in Istanbul, Turkey. | Academic emergency medicine : official journal of the Society for Academic Emergency Medicine | https://doi.org/10.1197/j.aem.2004.09.019 | Europe PMC, OpenAlex
+- 2005 | Medical consequences of terrorist bombs containing spherical metal pellets: analysis of a suicide terrorism event. | European journal of emergency medicine : official journal of the European Society for Emergency Medicine | https://doi.org/10.1097/00063110-200502000-00006 | Europe PMC, OpenAlex
+- 2005 | Recognizing imminent danger: characteristics of a suicide bomber. | Emergency medical services | Europe PMC
+- 2005 | Mine Blast Injuries - Our Experience. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(05)80010-3 | Europe PMC
+- 2005 | The Oklahoma City bombing study and methodological issues in longitudinal disaster mental health research. | Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) | https://doi.org/10.1300/j229v06n02_04 | Europe PMC
+- 2005 | A methodology for assessing blast protection in explosive ordnance disposal bomb suits. | International journal of occupational safety and ergonomics : JOSE | https://doi.org/10.1080/10803548.2005.11076655 | Europe PMC, OpenAlex
+- 2005 | Urban bombing: a trauma surgeon's perspective. | Scandinavian journal of surgery : SJS : official organ for the Finnish Surgical Society and the Scandinavian Surgical Society | https://doi.org/10.1177/145749690509400407 | Europe PMC, OpenAlex
+- 2005 | [The role of genetic factors in human radioresistance]. | Genetika | https://doi.org/10.1007/s11177-005-0071-3 | Europe PMC
+- 2005 | Family support and victim identification in mass casualty terrorist attacks: an integrative approach. | International journal of emergency mental health | Europe PMC
+- 2005 | Whether ionizing radiation is a risk factor for schizophrenia spectrum disorders? | The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry | https://doi.org/10.1080/15622970510029876 | Europe PMC
+- 2005 | [External fixation of war injuries of the proximal femur]. | Acta chirurgica Iugoslavica | https://doi.org/10.2298/aci0502101m | Europe PMC
+- 2005 | The experience at St. Vincent's Hospital, Manhattan, on September 11, 2001: preparedness, response, and lessons learned. | Critical care medicine | https://doi.org/10.1097/01.ccm.0000151067.76074.21 | Europe PMC
+- 2005 | Nutritional and mental health status of Afghan refugee children in Peshawar, Pakistan: a descriptive study. | Asia-Pacific journal of public health | https://doi.org/10.1177/101053950501700206 | Europe PMC
+- 2005 | Primary Abdominal Blast Injury to the Right Gastroepiploic Artery | Nihon Kyukyu Igakukai Zasshi Journal of Japanese Association for Acute Medicine | https://doi.org/10.3893/jjaam.16.289 | OpenAlex
+- 2005 | Experimental study on the wound characteristics of high explosive bomb injury to goats | Journal of Traumatic Surgery | OpenAlex
+- 2005 | 2003 terrorist bombings in Istanbul | International Journal of Disaster Medicine | https://doi.org/10.1080/15031430600694053 | OpenAlex
+- 2005 | Experimental study of wounding characteristics caused by one type of bomb | Di-san junyi daxue xuebao | OpenAlex
+- 2004 | The special injury pattern in terrorist bombings. | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2004.09.003 | Europe PMC, OpenAlex
+- 2004 | Deaths due to terrorist bombings in Istanbul (Turkey). | Journal of clinical forensic medicine | https://doi.org/10.1016/j.jcfm.2004.06.002 | Europe PMC
+- 2004 | Functions and principles in the management of bombing mass casualty incidents: lessons learned at the Tel-Aviv Souraski Medical Center. | European journal of emergency medicine : official journal of the European Society for Emergency Medicine | https://doi.org/10.1097/00063110-200412000-00006 | Europe PMC
+- 2004 | Closed multiple tendinous rupture of flexors and extensors of hand: a case report. | Journal of hand surgery (Edinburgh, Scotland) | https://doi.org/10.1016/j.jhsb.2004.07.003 | Europe PMC
+- 2004 | Did the defeat of Saddam Hussein reduce suicide bombing casualties and attacks in Israel? A statistical analysis. | Psychological reports | https://doi.org/10.2466/pr0.95.3.831-834 | Europe PMC
+- 2004 | Otologic blast injuries due to the Kenya embassy bombing. | Military medicine | https://doi.org/10.7205/milmed.169.11.872 | Europe PMC, OpenAlex
+- 2004 | Predicting the effects of blast loading arising from a pressure vessel failure: A review | Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering | https://doi.org/10.1243/0954408042466936 | Crossref
+- 2004 | Post-traumatic stress after terrorist attack: psychological reactions following the US embassy bombing in Nairobi: Naturalistic study. | The British journal of psychiatry : the journal of mental science | https://doi.org/10.1192/bjp.185.4.328 | Europe PMC, OpenAlex
+- 2004 | The course of posttraumatic stress disorder in a follow-up study of survivors of the Oklahoma City bombing. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1080/10401230490522034 | Europe PMC
+- 2004 | [Treatment of blast injuries of the hand]. | Chirurgie de la main | https://doi.org/10.1016/j.main.2004.08.009 | Europe PMC, Crossref
+- 2004 | Effects of nuclear weapons on the gastrointestinal system. | Journal of the Royal Army Medical Corps | Europe PMC
+- 2004 | Hospital preparedness for possible nonconventional casualties: an Israeli experience. | General hospital psychiatry | https://doi.org/10.1016/j.genhosppsych.2004.05.003 | Europe PMC
+- 2004 | The psychological impact of terrorism: an epidemiologic study of posttraumatic stress disorder and associated factors in victims of the 1995-1996 bombings in France. | The American journal of psychiatry | https://doi.org/10.1176/appi.ajp.161.8.1384 | Europe PMC, OpenAlex
+- 2004 | Fatal and non-fatal injuries among U.S. Air Force personnel resulting from the terrorist bombing of the Khobar Towers. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000142672.99660.80 | Europe PMC, OpenAlex
+- 2004 | The cancer epidemiology of radiation. | Oncogene | https://doi.org/10.1038/sj.onc.1207896 | Europe PMC
+- 2004 | Free scapular flap for reconstruction of upper extremity defects. | Journal of the College of Physicians and Surgeons--Pakistan : JCPSP | Europe PMC
+- 2004 | War-related psychological sequelae among emergency department patients in the former Republic of Yugoslavia. | BMC medicine | https://doi.org/10.1186/1741-7015-2-22 | Europe PMC
+- 2004 | Homicidal Death and Injuries by Bomb Blasts in Dera Ismail Khan | Gomal Journal of Medical Sciences | OpenAlex
+- 2004 | Treatment of the mangled lower extremity after a terrorist blast injury. | Clinical orthopaedics and related research | https://doi.org/10.1097/01.blo.0000129558.38803.c2 | Europe PMC, Crossref, OpenAlex
+- 2004 | Planning for mass civilian casualties overseas: IMSuRT-International Medical/Surgical Response Teams. | Clinical orthopaedics and related research | https://doi.org/10.1097/01.blo.0000131203.66160.b4 | Europe PMC
+- 2004 | Mass casualties in the Oklahoma City bombing. | Clinical orthopaedics and related research | https://doi.org/10.1097/01.blo.0000131201.20418.82 | Europe PMC, OpenAlex
+- 2004 | Terrorism and blast phenomena: lessons learned from the attack on the USS Cole (DDG67). | Clinical orthopaedics and related research | https://doi.org/10.1097/01.blo.0000128293.43913.ca | Europe PMC, Crossref, OpenAlex
+- 2004 | Cataract in atomic bomb survivors. | International journal of radiation biology | https://doi.org/10.1080/09553000410001680332 | Europe PMC
+- 2004 | Mass-casualty terrorist bombings in Istanbul, Turkey, November 2003: report of the events and the prehospital emergency response. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00001643 | Europe PMC, OpenAlex
+- 2004 | Suicide Bombing: Professional Eyewitness Report | Anesthesiology | https://doi.org/10.1097/00000542-200404000-00054 | OpenAlex
+- 2004 | Suicide bombing attacks: update and modifications to the protocol. | Annals of surgery | https://doi.org/10.1097/01.sla.0000114014.63423.55 | Europe PMC, OpenAlex
+- 2004 | Gunshot and explosion injuries: characteristics, outcomes, and implications for care of terror-related injuries in Israel. | Annals of surgery | https://doi.org/10.1097/01.sla.0000114012.84732.be | Europe PMC
+- 2004 | Injuries to the colon from blast effect of penetrating extra-peritoneal thoraco-abdominal trauma. | Injury | https://doi.org/10.1016/s0020-1383(03)00102-5 | Europe PMC, Crossref
+- 2004 | Blast injury caused by a booby-trapped cellular phone. | Injury | https://doi.org/10.1016/s0020-1383(03)00021-4 | Europe PMC, Crossref, OpenAlex
+- 2004 | [External fixation war injuries of the proximal humerus]. | Srpski arhiv za celokupno lekarstvo | https://doi.org/10.2298/sarh0404092m | Europe PMC
+- 2004 | Testicular dislocation: an uncommon and easily overlooked complication of blunt abdominal trauma. | Annals of emergency medicine | https://doi.org/10.1016/s0196064403007492 | Europe PMC
+- 2004 | Mass casualty terrorist bombings: a comparison of outcomes by bombing type. | Annals of emergency medicine | https://doi.org/10.1016/s0196-0644(03)00723-6 | Europe PMC, OpenAlex
+- 2004 | Emergency assistance provided abroad to insured travellers from Australia following the Bali bombing. | Travel medicine and infectious disease | https://doi.org/10.1016/j.tmaid.2004.02.002 | Europe PMC, OpenAlex
+- 2004 | Mental health status among ethnic Albanians seeking medical care in an emergency department two years after the war in Kosovo: a pilot project. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2003.09.012 | Europe PMC
 - 2004 | Trauma from tire and rim explosions: A retrospective analysis. | Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons | https://doi.org/10.1016/j.joms.2003.08.007 | Europe PMC
-- 2004 | Primary study on fragments and blast wave combined injuries caused by explosive weapons | Journal of Traumatic Surgery | OpenAlex
-- 2003 | Distribution and care of shipboard blast injuries (USS Cole DDG-67). | The Journal of trauma | https://doi.org/10.1097/01.ta.0000100837.38530.d1 | Europe PMC, Crossref
-- 2003 | Traumatic pulmonary arteriovenous malformation presenting with massive hemoptysis 30 years after penetrating chest injury. | The Annals of thoracic surgery | https://doi.org/10.1016/s0003-4975(03)00527-7 | Europe PMC
-- 2003 | Children and war. | Journal of paediatrics and child health | https://doi.org/10.1046/j.1440-1754.2003.00124.x | Europe PMC
-- 2003 | Terrorism in Croatia. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000819 | Europe PMC
-- 2003 | Pathologic features of suicidal deaths caused by explosives. | The American journal of forensic medicine and pathology | https://doi.org/10.1097/01.paf.0000052752.18930.44 | Europe PMC
-- 2003 | Study on the pathomorpholoical changes of blast injury in rabbits | Medical Journal of National Defending Forces in Southwest China | Europe PMC
-- 2003 | [Primary prevention as the method of choice in the prevention and decrease of substance dependence diseases]. | Medicinski arhiv | Europe PMC
-- 2003 | Study on the pathomorphological changes of blast injury in rabbits | Xinan goufang yiyao | OpenAlex
-- 2002 | A simple conceptual model of primary pulmonary blast injury. | Medical hypotheses | https://doi.org/10.1016/s0306-9877(02)00153-6 | Europe PMC, Crossref, OpenAlex
-- 2002 | Maxillofacial injuries caused by terrorist bomb attack in Nairobi, Kenya. | International journal of oral and maxillofacial surgery | https://doi.org/10.1054/ijom.2001.0199 | Europe PMC
-- 2002 | Expression and function of an even-skipped homolog in the leech Helobdella robusta. | Development (Cambridge, England) | https://doi.org/10.1242/dev.129.15.3681 | Europe PMC
-- 2002 | Blast injury of the ear in a confined space explosion: auditory and vestibular evaluation. | The Israel Medical Association journal : IMAJ | Europe PMC
-- 2002 | Long-distance air evacuation of blast-injured sailors from the U.S.S. Cole. | Aviation, space, and environmental medicine | Europe PMC
-- 2002 | Evidence for infanticide in bottlenose dolphins of the western North Atlantic. | Journal of wildlife diseases | https://doi.org/10.7589/0090-3558-38.3.505 | Europe PMC
-- 2002 | The "floating ankle": a pattern of violent injury. Treatment with thin-pin external fixation. | Military medicine | https://doi.org/10.1093/milmed/167.6.454 | Europe PMC
-- 2002 | Spinal injuries. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-148-02-11 | Europe PMC
-- 2002 | [Acute respiratory insufficiency in burn patients from smoke inhalation]. | Pathologie-biologie | https://doi.org/10.1016/s0369-8114(01)00275-9 | Europe PMC
-- 2002 | Hindfoot injuries due to landmine blast accidents. | Injury | https://doi.org/10.1016/s0020-1383(01)00092-4 | Europe PMC, Crossref
-- 2002 | The interaction and pharmacological modulation of the cardiorespiratory responses to primary thoracic blast injury, haemorrhage and resuscitation | Durham University | Europe PMC, OpenAlex
-- 2002 | Changes of lipid peroxidation in plasma and superoxide anions released by PMNs after blast, shell-fragment and blast-fragment combined injuries in dogs | Journal of Traumatic Surgery | OpenAlex
-- 2002 | Experimental study of chest prefabricated fragment explosive injury in rabbits | Chinese Journal of Critical Care Medicine | OpenAlex
-- 2001 | Vasodilator and vitamins in therapy of sensorineural hearing loss following war-related blast injury: retrospective study. | Croatian medical journal | Europe PMC
-- 2001 | Tympanoplasty after war blast lesions of the eardrum: retrospective study. | Croatian medical journal | Europe PMC
-- 2001 | Transient vestibular balance dysfunction after primary blast injury. | Military medicine | https://doi.org/10.1093/milmed/166.10.918 | Europe PMC, OpenAlex
-- 2001 | Homicide by improvised explosive device made out of firecrackers. | Medicine, science, and the law | https://doi.org/10.1177/002580240104100414 | Europe PMC
-- 2001 | Observation of wounding characteristics in dogs wounded by super velocity projectile. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | Europe PMC
-- 2001 | Behind armour blunt trauma--an emerging problem. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-147-01-09 | Europe PMC
-- 2001 | Amelanotic corneal melanoma after a blast injury. | American journal of ophthalmology | https://doi.org/10.1016/s0002-9394(00)00780-7 | Europe PMC, Crossref
-- 2001 | [The Stenger Test--its use and variations]. | Medicinski pregled | Europe PMC
-- 2000 | [The role of tracheotomy in saving the patients suffered from lung blast injury]. | Lin chuang er bi yan hou ke za zhi = Journal of clinical otorhinolaryngology | Europe PMC
-- 2000 | Trauma and identification of victims of suicidal terrorism in Israel. | Military medicine | https://doi.org/10.1093/milmed/165.11.889 | Europe PMC
-- 2000 | Mine blast injuries: ocular and social aspects. | The British journal of ophthalmology | https://doi.org/10.1136/bjo.84.6.626 | Europe PMC, Crossref
-- 2000 | A review of orthopedic injuries in three recent U.S. military conflicts. | Military medicine | https://doi.org/10.1093/milmed/165.6.463 | Europe PMC
-- 2000 | The Effectiveness of Different Personal Protective Ensembles in Preventing Injury to the Thorax from Blast-Type Anti-Personnel Mines | JMU Scholoraly Commons (James Madison University) | OpenAlex
-- 2000 | Field hospital treatment of blast wounds of the musculoskeletal system during the Yugoslav civil war. | Journal of orthopaedic trauma | https://doi.org/10.1097/00005131-200005000-00010 | Europe PMC, Crossref
-- 2000 | Pulmonary blast injury increases nitric oxide production, disturbs arginine metabolism, and alters the plasma free amino acid pool in rabbits during the early posttraumatic period. | Nitric oxide : biology and chemistry | https://doi.org/10.1006/niox.2000.0276 | Europe PMC, Crossref
-- 2000 | Primary blast injury: pathophysiology and implications for treatment. Part III: Injury to the central nervous system and the limbs. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-86-27 | Europe PMC, OpenAlex
-- 2000 | Characterization of plasma magnesium concentration and oxidative stress following graded traumatic brain injury in humans. | Journal of neurotrauma | https://doi.org/10.1089/neu.2000.17.53 | Europe PMC
-- 2000 | Pathological examination of blast injuries caused by muzzle shock wave in goats | Di 3 jun yi da xue xue bao = Disanjunyidaxue xuebao = Acta Acadiemiae [i.e. Academiae] Medicinae Militaris Tertiae | Europe PMC
+- 2004 | The ethics of self-sacrifice: what's wrong with suicide bombing? | Archives of suicide research : official journal of the International Academy for Suicide Research | https://doi.org/10.1080/13811110490243750 | Europe PMC
+- 2004 | Treatment of Casualties in a Forward Hospital of Indian Army : Nine year Experience. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(04)80151-5 | Europe PMC, OpenAlex
+- 2004 | Terror bombing-mechanisms, consequences and implications. | Scandinavian journal of surgery : SJS : official organ for the Finnish Surgical Society and the Scandinavian Surgical Society | https://doi.org/10.1177/145749690409300103 | Europe PMC, OpenAlex
+- 2004 | [Health service of the "Kraków" Army in the 1939 campaign]. | Archiwum historii i filozofii medycyny | Europe PMC
+- 2004 | [Trauma due to blank cartridges and fireworks. Early and correct treatment prevents tattooing and scarring]. | Der Unfallchirurg | https://doi.org/10.1007/s00113-003-0712-8 | Europe PMC
+- 2004 | Surviving Hiroshima and Nagasaki--experiences and psychosocial meanings. | Psychiatry | https://doi.org/10.1521/psyc.67.1.43.31249 | Europe PMC
+- 2004 | [Fasciocutaneous flaps in the treatment of soft tissue defects of the lower leg caused by explosive war injuries]. | Vojnosanitetski pregled | https://doi.org/10.2298/vsp0401077p | Europe PMC
+- 2003 | Long-term effects of the Dresden bombing: relationships to control beliefs, religious belief, and personal growth. | Journal of traumatic stress | https://doi.org/10.1023/b:jots.0000004083.41502.2d | Europe PMC
+- 2003 | Psychiatric admissions for psychosis in Malmö during the NATO bombing of Kosovo. | The Journal of nervous and mental disease | https://doi.org/10.1097/01.nmd.0000100926.46390.4c | Europe PMC
+- 2003 | The dirty bomb: management of victims of radiological weapons. | Medsurg nursing : official journal of the Academy of Medical-Surgical Nurses | Europe PMC, OpenAlex
+- 2003 | The children of atomic bomb survivors: a synopsis. | Journal of radiological protection : official journal of the Society for Radiological Protection | https://doi.org/10.1088/0952-4746/23/4/r302 | Europe PMC
+- 2003 | Explosives | Humana Press eBooks | https://doi.org/10.1007/978-1-59259-663-8_25 | OpenAlex
+- 2003 | The London nail bombings: the St. Thomas' Hospital experience. | Injury | https://doi.org/10.1016/s0020-1383(02)00417-5 | Europe PMC, OpenAlex
+- 2003 | Radiation-related mortality among offspring of atomic bomb survivors: a half-century of follow-up. | International journal of cancer | https://doi.org/10.1002/ijc.11400 | Europe PMC
+- 2003 | Repair and reconstruction of massively damaged burn wounds. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/s0305-4179(03)00157-8 | Europe PMC
+- 2003 | Disaster and mass casualty management: a commentary on the American College of Surgeons position statement | Journal of the American College of Surgeons | https://doi.org/10.1016/s1072-7515(03)00809-3 | OpenAlex
+- 2003 | The Bali bombing: civilian aeromedical evacuation. | The Medical journal of Australia | https://doi.org/10.5694/j.1326-5377.2003.tb05592.x | Europe PMC
+- 2003 | Missile Injuries of Brain - an Experience in Northern Sector. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(03)80137-5 | Europe PMC, OpenAlex
+- 2003 | Forensic dental and medical response to the Bali bombing. A personal perspective. | The Medical journal of Australia | https://doi.org/10.5694/j.1326-5377.2003.tb05594.x | Europe PMC
+- 2003 | The Bali bombing: the Royal Darwin Hospital response. | The Medical journal of Australia | https://doi.org/10.5694/j.1326-5377.2003.tb05593.x | Europe PMC
+- 2003 | [Clinical application of keratoprosthesis for corneal opacity unsuitable for keratoplasty]. | [Zhonghua yan ke za zhi] Chinese journal of ophthalmology | Europe PMC
+- 2003 | Undiagnosed illnesses and radioactive warfare. | Croatian medical journal | Europe PMC
+- 2003 | Potential health hazards of cluster bombing in the Shomali Valley, Afghanistan in October-November 2001. | Military medicine | https://doi.org/10.1093/milmed/168.9.756 | Europe PMC
+- 2003 | Study on retinal ganglion cell apoptosis after explosive injury of eyeballs in rabbits. | Yan ke xue bao = Eye science | Europe PMC
+- 2003 | Bali 12 months on.... Providing for continuing care and recovery. | Australian family physician | Europe PMC
+- 2003 | Long-lasting changes in the T-cell receptor V beta repertoires of CD4 memory T-cell populations in the peripheral blood of radiation-exposed people. | British journal of haematology | https://doi.org/10.1046/j.1365-2141.2003.04520.x | Europe PMC
+- 2003 | Mass-casualty, terrorist bombings: epidemiological outcomes, resource utilization, and time course of emergency needs (Part I). | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00001096 | Europe PMC, OpenAlex
+- 2003 | Mass-casualty, terrorist bombings: implications for emergency department and hospital emergency response (Part II). | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00001102 | Europe PMC, OpenAlex
+- 2003 | Orthopaedic injuries among survivors of USS COLE attack. | Journal of orthopaedic trauma | https://doi.org/10.1097/00005131-200307000-00008 | Europe PMC, OpenAlex
+- 2003 | Terrorism and the adolescent: a review. | International journal of adolescent medicine and health | https://doi.org/10.1515/ijamh.2003.15.3.201 | Europe PMC
+- 2003 | Orbital osteoma arising adjacent to a foreign body. | Ophthalmic plastic and reconstructive surgery | https://doi.org/10.1097/01.iop.0000075021.85888.6e | Europe PMC
+- 2003 | Tracking the errant cell after the atomic bombings: what went wrong? | Health physics | https://doi.org/10.1097/00004032-200307000-00014 | Europe PMC
+- 2003 | Missile injuries of the brain: results of less aggressive surgery. | Neurology India | Europe PMC, OpenAlex
+- 2003 | A review of the Royal Perth Hospital Bali experience: an infection control perspective. | Australian infection control : official journal of the Australian Infection Control Association Inc | https://doi.org/10.1071/hi03043 | Europe PMC
+- 2003 | Children's response to terrorism: a critical review of the literature. | Current psychiatry reports | https://doi.org/10.1007/s11920-003-0025-1 | Europe PMC
+- 2003 | Operation Bali assist--the Royal Darwin Hospital Intensive Care Unit. | Anaesthesia and intensive care | https://doi.org/10.1177/0310057x0303100311 | Europe PMC
+- 2003 | Risk coefficients for childhood cancer after intrauterine irradiation: a review. | International journal of radiation biology | https://doi.org/10.1080/0955300031000114729 | Europe PMC
+- 2003 | Case finding and mental health services for children in the aftermath of the Oklahoma City bombing. | The journal of behavioral health services & research | https://doi.org/10.1007/bf02289809 | Europe PMC
+- 2003 | Terrorism in Indonesia. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000832 | Europe PMC
+- 2003 | Terrorism in Turkey. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000923 | Europe PMC
+- 2003 | Posttraumatic stress and functional impairment in Kenyan children following the 1998 American Embassy bombing. | The American journal of orthopsychiatry | https://doi.org/10.1037/0002-9432.73.2.133 | Europe PMC
+- 2003 | Terrorism in France. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000820 | Europe PMC, OpenAlex
+- 2003 | Terrorism in Taiwan, Republic of China. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000881 | Europe PMC
+- 2003 | Terrorism in Spain: emergency medical aspects. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000911 | Europe PMC, OpenAlex
+- 2003 | Terrorism in Colombia. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000807 | Europe PMC
+- 2003 | Terrorism in Japan. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000844 | Europe PMC
+- 2003 | Terrorism in Argentina. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000765 | Europe PMC
+- 2003 | Bomb explosions in acts of terrorism--detonation, wound ballistics, triage and medical concerns. | PubMed | OpenAlex
+- 2003 | Terrorist bombing at the USA Embassy in Nairobi: the media response. | East African medical journal | https://doi.org/10.4314/eamj.v80i3.8686 | Europe PMC
+- 2003 | Impact of Injury on Posttraumatic Stress in Survivors Seeking Counseling After the 1995 Bombing in Oklahoma City | Journal of Trauma Practice | https://doi.org/10.1300/j189v02n02_01 | OpenAlex
+- 2003 | Terrorism, et al. | Prehospital and Disaster Medicine | https://doi.org/10.1017/s1049023x00058167 | OpenAlex
+- 2003 | The Bali bombings of 12 October, 2002: lessons in disaster management for physicians | Internal Medicine Journal | https://doi.org/10.1046/j.1445-5994.2003.00371.x | OpenAlex
+- 2003 | Hepatocellular carcinoma among atomic bomb survivors: significant interaction of radiation with hepatitis C virus infections. | International journal of cancer | https://doi.org/10.1002/ijc.10862 | Europe PMC
+- 2003 | Too tired to care? The psychological effects of working with trauma. | Journal of psychiatric and mental health nursing | https://doi.org/10.1046/j.1365-2850.2003.00526.x | Europe PMC
+- 2003 | Tracking levels of psychiatric distress associated with the terrorist events of September 11, 2001: a review of the literature. | Journal of insurance medicine (New York, N.Y.) | Europe PMC
+- 2003 | Studies on the Hiroshima and Nagasaki survivors, and their use in estimating radiation risks. | Radiation protection dosimetry | https://doi.org/10.1093/oxfordjournals.rpd.a006196 | Europe PMC
+- 2003 | Unusual primary and secondary facial blast injuries. | American journal of otolaryngology | https://doi.org/10.1053/ajot.2003.4 | Europe PMC, Crossref, OpenAlex
+- 2003 | A Health Hazard Assessment for Blast Overpressure Exposures | PsycEXTRA Dataset | https://doi.org/10.1037/e452132006-001 | OpenAlex
+- 2003 | The Bali bombings – the Royal Perth Hospital Intensive Care Unit Physiotherapy experiences | ResearchOnline@ND (The University of Notre Dame) | OpenAlex
+- 2003 | Beyond the Bali Bombings – the Royal Perth Hospital Intensive Care Unit Physiotherapy 2002 burns experiences | ResearchOnline@ND (The University of Notre Dame) | OpenAlex
+- 2002 | Effects of prior trauma and age on posttraumatic stress symptoms in Asian and Middle Eastern immigrants after terrorism in the community. | Community mental health journal | https://doi.org/10.1023/a:1020828117698 | Europe PMC
+- 2002 | Operation Bali assist. | The Medical journal of Australia | https://doi.org/10.5694/j.1326-5377.2002.tb04986.x | Europe PMC
+- 2002 | Mental health conditions among atomic bomb survivors in Nagasaki. | Psychiatry and clinical neurosciences | https://doi.org/10.1046/j.1440-1819.2002.01057.x | Europe PMC
+- 2002 | Mass-casualty victim "surge" management. Preparing for bombings and blast-related injuries with possibility of hazardous materials exposure. | North Carolina medical journal | https://doi.org/10.18043/ncm.63.5.242 | Europe PMC, OpenAlex
+- 2002 | The impact of the 1995 Oklahoma City bombing on the partners of firefighters. | Journal of urban health : bulletin of the New York Academy of Medicine | https://doi.org/10.1093/jurban/79.3.364 | Europe PMC, Crossref
+- 2002 | Psychiatric sequelae in atomic bomb survivors in Hiroshima and Nagasaki two decades after the explosions. | Social psychiatry and psychiatric epidemiology | https://doi.org/10.1007/s00127-002-0572-5 | Europe PMC
+- 2002 | If we had known then what we know now: a review of local and national surveys following September 11, 2001. | CNS spectrums | https://doi.org/10.1017/s1092852900022124 | Europe PMC
+- 2002 | Exposure and peritraumatic response as predictors of posttraumatic stress in children following the 1995 Oklahoma City bombing. | Journal of urban health : bulletin of the New York Academy of Medicine | https://doi.org/10.1093/jurban/79.3.354 | Europe PMC, Crossref
+- 2002 | Effect of radiation dose on the height of atomic bomb survivors: a longitudinal study. | Radiation research | https://doi.org/10.1667/0033-7587(2002)158[0346:eordot]2.0.co;2 | Europe PMC
+- 2002 | Disaster mental health services following the 1995 Oklahoma City bombing: modifying approaches to address terrorism. | CNS spectrums | https://doi.org/10.1017/s1092852900018174 | Europe PMC
+- 2002 | Medical management of disasters and mass casualties from terrorist bombings: how can we cope? | The Journal of trauma | https://doi.org/10.1097/00005373-200208000-00001 | Europe PMC, OpenAlex
+- 2002 | Ethical and methodological issues in academic mental health research in populations affected by disasters: the Oklahoma City experience relevant to September 11, 2001. | CNS spectrums | https://doi.org/10.1017/s1092852900018186 | Europe PMC
+- 2002 | Multiple sequential posttraumatic pseudoaneurysms following high-energy injuries: case report and review of the literature. | Journal of orthopaedic trauma | https://doi.org/10.1097/00005131-200208000-00012 | Europe PMC
+- 2002 | Blast and fragment injuries of the musculoskeletal system. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/00004623-200207000-00022 | Europe PMC
+- 2002 | The role of radiology in terror injuries. | The Israel Medical Association journal : IMAJ | Europe PMC, OpenAlex
+- 2002 | Rectal penetrating injuries from blast trauma. | PubMed | OpenAlex
+- 2002 | Protecting the health of United States military forces in Afghanistan: applying lessons learned since the Gulf War. | Clinical infectious diseases : an official publication of the Infectious Diseases Society of America | https://doi.org/10.1086/340705 | Europe PMC
+- 2002 | Coping, functioning, and adjustment of rescue workers after the Oklahoma City bombing. | Journal of traumatic stress | https://doi.org/10.1023/a:1015286909111 | Europe PMC
+- 2002 | The effect of loss and trauma on substance use behavior in individuals seeking support services after the 1995 Oklahoma City bombing. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1023/a:1016802920870 | Europe PMC
+- 2002 | Bilateral multiple cervical root avulsions without skeletal or ligamentous damage resulting from blast injury: case report. | Neurosurgery | https://doi.org/10.1097/00006123-200206000-00032 | Europe PMC, Crossref
+- 2002 | The Effect of Loss and Trauma on Substance Use Behavior in Individuals Seeking Support Services After the 1995 Oklahoma City Bombing | Annals of Clinical Psychiatry | https://doi.org/10.3109/10401230209149095 | OpenAlex
+- 2002 | Psychiatric disorders in rescue workers after the Oklahoma City bombing. | The American journal of psychiatry | https://doi.org/10.1176/appi.ajp.159.5.857 | Europe PMC, Crossref, OpenAlex
+- 2002 | [High-pressure air-blast injury of the esophagus]. | Magyar sebeszet | Europe PMC
+- 2002 | Emergency health and risk management in sub-saharan Africa: a lesson from the embassy bombings in Tanzania and Kenya. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00000194 | Europe PMC, OpenAlex
+- 2002 | Mass casualties and triage at a sporting event. | British journal of sports medicine | https://doi.org/10.1136/bjsm.36.2.85 | Europe PMC
+- 2002 | Effect of seawater soaking on explosive cornea injury. | Yan ke xue bao = Eye science | Europe PMC
+- 2002 | [The development of methicillin-resistant Staphylococcus aureus sepsis in a patient with herpes zoster during treatment with continuous epidural infusion]. | Masui. The Japanese journal of anesthesiology | Europe PMC
+- 2002 | A Health Hazard Assessment for Blast Overpressure Exposure | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada413062 | OpenAlex
+- 2002 | After the Omagh bomb: posttraumatic stress disorder in health service staff. | Journal of traumatic stress | https://doi.org/10.1023/a:1014327110402 | Europe PMC
+- 2002 | Child and parent response to the 1993 World Trade Center bombing. | Journal of traumatic stress | https://doi.org/10.1023/a:1014339513128 | Europe PMC
+- 2002 | Vascular trauma in high-velocity gunshot wounds and shrapnel-blast injuries in Israel. | The Surgical clinics of North America | https://doi.org/10.1016/s0039-6109(03)00152-x | Europe PMC, Crossref
+- 2002 | Pelvifemoral external fixation for the treatment of open fractures of the proximal femur caused by firearms. | Acta orthopaedica Belgica | Europe PMC
+- 2002 | Effects of the Omagh bombing on medical staff working in the local NHS trust: a longitudinal survey. | Hospital medicine (London, England : 1998) | https://doi.org/10.12968/hosp.2002.63.1.1726 | Europe PMC
+- 2002 | Perspectives fulfilled: the work and thought of J. V. Neel (1915-2000). | Perspectives in biology and medicine | https://doi.org/10.1353/pbm.2002.0020 | Europe PMC
+- 2002 | Terrorist bomb explosion in Nairobi Kenya 7th August 1998. an analysis of soft tissue and other injuries sustained and their management | University of Nairobi Research Archive (University of Nairobi) | OpenAlex
+- 2001 | The course of post-traumatic stress disorder after the Oklahoma City bombing. | Military medicine | https://doi.org/10.1093/milmed/166.suppl_2.51 | Europe PMC
+- 2001 | Can models of post-traumatic stress disorder contribute to the application of cognitive therapy by nurse therapists when dealing with individuals affected by the Omagh bombing? An overview. | Journal of psychiatric and mental health nursing | https://doi.org/10.1046/j.1365-2850.2001.00358.x | Europe PMC, Crossref
+- 2001 | Humanitarian war: a new consensus? | Disasters | https://doi.org/10.1111/1467-7717.00182 | Europe PMC
+- 2001 | The impact of the Oklahoma City bombing on children in the community. | Military medicine | https://doi.org/10.1093/milmed/166.suppl_2.49 | Europe PMC
+- 2001 | [Local and regional in-hospital trauma care following fireworks depot explosion in Enschede]. | Nederlands tijdschrift voor geneeskunde | Europe PMC
+- 2001 | An Army dentist in the combat zone during WWII. | Journal of the history of dentistry | Europe PMC
+- 2001 | Conjunctival dysplasia in soldiers exposed to mustard gas during the Iraq-Iran war: scrape cytology. | Acta cytologica | https://doi.org/10.1159/000328362 | Europe PMC
+- 2001 | Vicarious stress: patterns of disturbance and use of mental health services by those indirectly affected by the Oklahoma City bombing. | Psychological reports | https://doi.org/10.2466/pr0.2001.89.2.331 | Europe PMC
+- 2001 | Primary one-stage reconstruction of cheek defect after a shotgun blast to the face: use of the latissimus dorsi musculocutaneous free flap for soft-tissue repair and facial reanimation. | Annals of plastic surgery | https://doi.org/10.1097/00000637-200110000-00014 | Europe PMC, Crossref, OpenAlex
+- 2001 | US strikes stir up painful memories. | Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association | https://doi.org/10.7748/en.9.6.3.s3 | Europe PMC
+- 2001 | Emotional trauma associated with renal disease and natural disasters. | Nephrology nursing journal : journal of the American Nephrology Nurses' Association | Europe PMC
+- 2001 | [Clinical and statistical patterns of the hearing system lesions caused by explosive mine trauma]. | Voenno-meditsinskii zhurnal | Europe PMC
+- 2001 | [Prospective study of post-traumatic stress in victims of terrorist attacks]. | L'Encephale | Europe PMC
+- 2001 | Blast injuries: a case report. | Air medical journal | https://doi.org/10.1016/s1067-991x(01)70060-0 | Europe PMC, OpenAlex
+- 2001 | Dehiscence of radial keratotomy wounds without globe rupture following explosion injury. | Journal of refractive surgery (Thorofare, N.J. : 1995) | https://doi.org/10.3928/1081-597x-20010901-11 | Europe PMC
+- 2001 | [Repair and reconstruction of massively damaged wounds]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2001 | Blast injury ear in a low intensity conflict. | Indian journal of otolaryngology and head and neck surgery : official publication of the Association of Otolaryngologists of India | https://doi.org/10.1007/bf03028559 | Europe PMC
+- 2001 | Multifocal corneal argyrosis after an explosion injury. | Cornea | https://doi.org/10.1097/00003226-200107000-00026 | Europe PMC
+- 2001 | [Reconstruction of heel by reversed island fibular musculocutaneous flap]. | Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery | Europe PMC
+- 2001 | Explosions and blast injuries. | Annals of emergency medicine | https://doi.org/10.1067/mem.2001.114906 | Europe PMC, Crossref
+- 2001 | 100 years of observation on British radiologists: mortality from cancer and other causes 1897-1997. | The British journal of radiology | https://doi.org/10.1259/bjr.74.882.740507 | Europe PMC
+- 2001 | Physical medicine and rehabilitation in the military: the Bosnian mass casualty experience. | Military medicine | https://doi.org/10.1093/milmed/166.4.335 | Europe PMC, OpenAlex
+- 2001 | [Study of the changes and effect of VEGF and bFGF in early stage of maxillofacial blast injury in rabbits]. | Hua xi kou qiang yi xue za zhi = Huaxi kouqiang yixue zazhi = West China journal of stomatology | Europe PMC
+- 2001 | Children war casualties during the 1991-1995 wars in Croatia and Bosnia and Herzegovina. | Croatian medical journal | Europe PMC
+- 2001 | CHARACTERISTICS OF THE INJURIES INFLICTED DURING THE NATO BOMBING OF THE CIVILIAN OBJECT IN SURDULICA | Acta Medica Medianae | OpenAlex
+- 2001 | Saddam's revenge: a post-Gulf War casualty. | The American journal of forensic medicine and pathology | https://doi.org/10.1097/00000433-200103000-00007 | Europe PMC
+- 2001 | Traumatic grief in a convenience sample of victims seeking support services after a terrorist incident. | Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists | https://doi.org/10.1023/a:1009008614219 | Europe PMC
+- 2001 | Traumatic Grief in a Convenience Sample of Victims Seeking Support Services After a Terrorist Incident | Annals of Clinical Psychiatry | https://doi.org/10.3109/10401230109147125 | OpenAlex
+- 2001 | The emotional impact of injury following an international terrorist incident. | Public health reviews | Europe PMC, OpenAlex
+- 2001 | Increased alcohol use in a treatment sample of Oklahoma City bombing victims. | Psychiatry | https://doi.org/10.1521/psyc.64.4.296.18598 | Europe PMC, OpenAlex
+- 2001 | Nairobi terrorist bombing: the personal experience of a mental health adviser. | International journal of emergency mental health | Europe PMC
+- 2001 | Disaster Medicine: Conventional Terrorist Bombings | PsycEXTRA Dataset | https://doi.org/10.1037/e453362006-001 | OpenAlex
+- 2000 | [Ocular injuries and triage after the bombing attack on the United States embassy in Nairobi (Kenya)]. | Klinische Monatsblatter fur Augenheilkunde | https://doi.org/10.1055/s-2000-9568 | Europe PMC
+- 2000 | Expression of vascular endothelial growth factor during the early stage of maxillofacial blast injury. | The Chinese journal of dental research | Europe PMC
+- 2000 | [Hand injuries caused by self-made bombs. Observations and reconstructoin techniques. Report of 7 cases]. | Annales de chirurgie plastique et esthetique | Europe PMC, OpenAlex
+- 2000 | Predictors of post-traumatic stress symptoms in Oklahoma City: exposure, social support, peri-traumatic responses. | The journal of behavioral health services & research | https://doi.org/10.1007/bf02287822 | Europe PMC
+- 2000 | The relationship between traumatic tympanic membrane perforations and pneumatization of the mastoid. | ORL; journal for oto-rhino-laryngology and its related specialties | https://doi.org/10.1159/000027775 | Europe PMC
+- 2000 | Missile injuries of face and neck : our experience. | Indian journal of otolaryngology and head and neck surgery : official publication of the Association of Otolaryngologists of India | https://doi.org/10.1007/bf02991472 | Europe PMC, OpenAlex
+- 2000 | Brain abscess related to metal fragments 47 years after head injury. Case report. | Journal of neurosurgery | https://doi.org/10.3171/jns.2000.93.3.0477 | Europe PMC
+- 2000 | Japanese atomic bomb survivors | Journal of Radiological Protection | https://doi.org/10.1088/0952-4746/20/3/604 | OpenAlex
+- 2000 | A-bomb survivors: factors that may lead to a re-assessment of the radiation hazard. | International journal of epidemiology | https://doi.org/10.1093/ije/29.4.708 | Europe PMC, OpenAlex
+- 2000 | The impact on civilians of the bombing of Kosovo and Serbia. | Medicine, conflict, and survival | https://doi.org/10.1080/13623690008409524 | Europe PMC
+- 2000 | Longevity of atomic-bomb survivors. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(00)02506-x | Europe PMC
+- 2000 | [Vitrectomy combined with intraocular lens implantation for 103 selected cases of complicated ocular trauma]. | Yan ke xue bao = Eye science | Europe PMC
+- 2000 | Eye injuries in a terrorist bombing: Dhahran, Saudi Arabia, June 25, 1996. | Ophthalmology | https://doi.org/10.1016/s0161-6420(00)00029-4 | Europe PMC, Crossref, OpenAlex
+- 2000 | Ocular injuries sustained by survivors of the Oklahoma City bombing. | Ophthalmology | https://doi.org/10.1016/s0161-6420(00)00030-0 | Europe PMC, Crossref, OpenAlex
+- 2000 | Memory conformity: exploring misinformation effects when presented by another person. | British journal of psychology (London, England : 1953) | https://doi.org/10.1348/000712600161781 | Europe PMC
+- 2000 | Posttraumatic stress among young children after the death of a friend or acquaintance in a terrorist bombing. | Psychiatric services (Washington, D.C.) | https://doi.org/10.1176/appi.ps.51.3.386 | Europe PMC, Crossref
+- 2000 | Radiation Jigsaw: A Different Picture Emerges | Energy & Environment | https://doi.org/10.1260/0958305001499971 | OpenAlex
+- 2000 | Psychological effect of the Nagasaki atomic bombing on survivors after half a century. | Psychiatry and clinical neurosciences | https://doi.org/10.1046/j.1440-1819.2000.00643.x | Europe PMC, OpenAlex
+- 2000 | The Omagh bombing--a medical perspective. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-146-01-04 | Europe PMC
+- 2000 | [Chromosome 1 abnormalities at band 1p32 in two atomic bomb survivors with myelodysplastic syndrome]. | [Rinsho ketsueki] The Japanese journal of clinical hematology | Europe PMC
+- 2000 | Posttraumatic stress two years after the Oklahoma City bombing in youths geographically distant from the explosion. | Psychiatry | https://doi.org/10.1080/00332747.2000.11024929 | Europe PMC
+- 2000 | A disturbed child's use of a public event: Cotard's syndrome in a ten-year-old. | Psychiatry | https://doi.org/10.1080/00332747.2000.11024912 | Europe PMC
+- 2000 | Expect 2 waves of patients after terrorist attack. | ED management : the monthly update on emergency department management | Europe PMC
+- 2000 | [Use of pedicled cutaneous groin flaps in distal reconstruction of the upper extremity]. | Chirurgia narzadow ruchu i ortopedia polska | Europe PMC
+- 2000 | Walking the Ridge of the Whorl | venue not given | https://doi.org/10.15760/etd.7010 | OpenAlex
 
 ## Added this run, unclassified (no abstract)
 
-- 2026 | &lt;i&gt;Letter:&lt;/i&gt; Observation of Beaded Astrocyte Dysmorphology at Tissue Interfaces in Brains of Blast-Exposed Military Service Members. | Journal of neurotrauma | https://doi.org/10.1177/08977151261474836 | Europe PMC
-- 2026 | Advances in Pharmacological Treatment of Mental Disorders Associated with Blast-Induced Traumatic Brain Injury | Advances in Clinical Medicine | https://doi.org/10.12677/acm.2026.163812 | OpenAlex
-- 2025 | Sleep and adaptation disorders in military personnel with blast injury. | BMJ military health | https://doi.org/10.1136/military-2024-002793 | Europe PMC
-- 2025 | Influence of temperature on shock-induced cavitation: consequences for blast-induced traumatic brain injury modeling | Shock Waves | https://doi.org/10.1007/s00193-025-01238-0 | OpenAlex
-- 2025 | A Heterogeneous Bronchopulmonary Computational Physiology Model for Multiphysics Analysis of Primary Blast Lung Injury | SSRN Electronic Journal | https://doi.org/10.2139/ssrn.5337027 | OpenAlex | preprint
-- 2024 | Numerical and experimental study of underwash effect and its role in blast-induced traumatic brain injury | Shock Waves | https://doi.org/10.1007/s00193-024-01183-4 | OpenAlex
-- 2024 | Alcohol augmentation of acrolein-mediated brain injury in blast-induced TBI. | Neuroscience | https://doi.org/10.1016/j.neuroscience.2024.10.036 | Europe PMC, OpenAlex
-- 2024 | Longitudinal Functional and Pathological Assessment of Pulmonary Changes Associated With Low-level Repeated Blast Exposure | American Journal of Respiratory and Critical Care Medicine | https://doi.org/10.1164/ajrccm-conference.2024.209.1_meetingabstracts.a6438 | OpenAlex
-- 2024 | Ocular Blast Injuries in Military and Civilian Mass-casualty Settings. | International ophthalmology clinics | https://doi.org/10.1097/iio.0000000000000504 | Europe PMC
-- 2024 | Repetitive Blast Injury and CSF Alzheimer Disease Biomarkers: Navigating a Complex Narrative. | Neurology | https://doi.org/10.1212/wnl.0000000000209294 | Europe PMC
-- 2023 | Blast-Induced Traumatic Brain Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_21 | OpenAlex
-- 2022 | Blast Injury, Blast Lung, and Pulmonary Aspiration | Springer eBooks | https://doi.org/10.1007/978-3-031-06959-8_29 | OpenAlex
-- 2022 | Primary Blast Lung Injury | Springer eBooks | https://doi.org/10.1007/978-3-031-10355-1_18 | OpenAlex
-- 2021 | Incidence of ocular blast injuries in modern conflict. | Eye (London, England) | https://doi.org/10.1038/s41433-020-01359-z | Europe PMC, OpenAlex
-- 2020 | Supplemental Material for Examining Posttraumatic Stress Disorder as a Key Postinjury Risk Factor in OIF/OEF Veterans With Blast-Induced Mild Traumatic Brain Injury | Neuropsychology | https://doi.org/10.1037/neu0000678.supp | OpenAlex
-- 2020 | Blast-Induced Brain Injury | Springer eBooks | https://doi.org/10.1007/978-3-030-39383-0_16 | OpenAlex
-- 2020 | Primary Blast Lung Injury | Springer eBooks | https://doi.org/10.1007/978-981-15-7056-8_2 | OpenAlex
-- 2019 | Blast-Related Concussion | Springer eBooks | https://doi.org/10.1007/978-3-030-22436-3_6 | OpenAlex
-- 2019 | Military Blast-Related Traumatic Brain Injury | Current Physical Medicine and Rehabilitation Reports | https://doi.org/10.1007/s40141-019-00241-8 | OpenAlex
-- 2019 | Abstract # 3078 Contributions of astrocytic IL-1R1 signaling in blast-induced traumatic brain injury | Brain Behavior and Immunity | https://doi.org/10.1016/j.bbi.2018.11.207 | OpenAlex
-- 2019 | Abstract # 2065 Markers of peripheral immune cells are increased in regions of blood-brain barrier disruption after repetitive blast injury | Brain Behavior and Immunity | https://doi.org/10.1016/j.bbi.2018.11.193 | OpenAlex
-- 2019 | Pressure versus impulse graph for blast-induced traumatic brain injury and correlation to observable blast injuries | venue not given | OpenAlex
-- 2018 | Experimental Study of the Mechanics of Blast-Induced Traumatic Brain Injury | Conference proceedings of the Society for Experimental Mechanics | https://doi.org/10.1007/978-3-319-95062-4_16 | OpenAlex
-- 2018 | RE: "IMPACT OF BLAST INJURY ON HEARING IN A SCREENED MALE MILITARY POPULATION". | American journal of epidemiology | https://doi.org/10.1093/aje/kwx371 | Europe PMC
-- 2018 | Experimental models and investigations of blast-induced traumatic brain injury | Shock Waves | https://doi.org/10.1007/s00193-017-0794-9 | OpenAlex
-- 2017 | Primary blast-induced traumatic brain injury: lessons from lithotripsy | Shock Waves | https://doi.org/10.1007/s00193-017-0753-5 | OpenAlex
-- 2017 | Brain Banks and Tissue Repositories for Blast-Related Chronic Traumatic Encephalopathy Research. | Journal of neurotrauma | https://doi.org/10.1089/neu.2017.29014.bb | Europe PMC
-- 2016 | Acute ocular edema in survivable primary blast induced ocular injury in rabbits | Investigative Ophthalmology & Visual Science | OpenAlex
-- 2016 | Erratum to: Exacerbation of blast-induced ocular trauma by an immune response. | Journal of neuroinflammation | https://doi.org/10.1186/s12974-016-0704-6 | Europe PMC
-- 2016 | Chronic Effects of Blast-Related TBI on Subcortical Functional Connectivity in Veterans - Erratum. | Journal of the International Neuropsychological Society : JINS | https://doi.org/10.1017/s135561771600062x | Europe PMC
-- 2016 | Dismounted Complex Blast Injuries: A Comprehensive Review of the Modern Combat Experience. | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2016.07.009 | Europe PMC
-- 2016 | Modelling the Presence of Diffuse Axonal Injury in Primary Phase Blast-Induced Traumatic Brain Injury | Springer eBooks | https://doi.org/10.1007/978-3-319-28329-6_18 | OpenAlex
-- 2016 | Blast-related lung injuries | Current Pulmonology Reports | https://doi.org/10.1007/s13665-016-0144-x | OpenAlex
-- 2016 | Primary Blast Lung Injury | Springer eBooks | https://doi.org/10.1007/978-3-319-21867-0_26 | OpenAlex
-- 2016 | The biomechanical mechanism of primary blast brain injury | Chuangshang Waike Zazhi | OpenAlex
-- 2016 | Understanding the Brain Injury Mechanisms of Primary Blast Exposure | venue not given | OpenAlex
-- 2016 | Modeling the Diffuse Axonal Injury in Primary Phase Blast-Induced Brain Injury | venue not given | OpenAlex
-- 2015 | MULTIMODAL NEUROIMAGING IN BLAST INDUCED TRAUMATIC BRAIN INJURY | venue not given | OpenAlex
-- 2015 | Changes in cerebral metabolism in a preclinical model of blast-induced traumatic brain injury | Journal of the Neurological Sciences | https://doi.org/10.1016/j.jns.2015.08.681 | OpenAlex
-- 2015 | Primary Blast Lung Injury. | American journal of respiratory and critical care medicine | https://doi.org/10.1164/rccm.201501-0063im | Europe PMC, OpenAlex
-- 2015 | Translational Research for Blast-Induced Traumatic Brain Injury: Injury Mechanism to Development of Medical Instruments | Springer eBooks | https://doi.org/10.1007/978-3-319-16838-8_13 | OpenAlex
-- 2015 | Special feature: Lung injury Research Characterization of the response to primary blast injury | venue not given | OpenAlex
-- 2014 | Hyperbaric Oxygen Therapy in the Treatment of Chronic Mild-Moderate Blast-Induced Traumatic Brain Injury PCS and PTSD | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada611613 | OpenAlex
-- 2014 | Energy dissipation of nanocomposite based helmets for blast-induced traumatic brain injury mitigation | Composite Structures | https://doi.org/10.1016/j.compstruct.2014.08.028 | OpenAlex
-- 2014 | IOM addresses ongoing effects of blast injury on soldiers. | JAMA | https://doi.org/10.1001/jama.2014.1993 | Europe PMC
-- 2014 | 1A33 Study on the mechanism of Blast-induced Traumatic Brain Injury by using the simulated biomedical materials | Baioenjiniaringu Koenkai koen ronbunshu/Baioenjiniaringu Kouenkai kouen rombunshuu/Ippan Shadan Hojin Nihon Kikai Gakkai Baioenjiniaringu Koenkai | https://doi.org/10.1299/jsmebio.2014.26.33 | OpenAlex
-- 2013 | Correlation of Simulation with Clinical Assessments of Blast-Induced Traumatic Brain Injury. | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) | OpenAlex
-- 2013 | Hyperbaric Oxygen Therapy in the Treatment of Chronic Mild-Moderate Blast-Induced Traumatic Brain Injury PCS and PTSD | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada605018 | OpenAlex
-- 2013 | Caveats for using shock tube in blast-induced traumatic brain injury research. | Frontiers in neurology | https://doi.org/10.3389/fneur.2013.00117 | Europe PMC, OpenAlex
-- 2013 | The Differences between Blast-Induced and Sports-Related Brain Injuries. | Frontiers in neurology | https://doi.org/10.3389/fneur.2013.00119 | Europe PMC
-- 2013 | Role of Frontal Sinus on Primary Blast-Induced Traumatic Brain Injury | Journal of Medical Devices | https://doi.org/10.1115/1.4024492 | OpenAlex
-- 2013 | Phenomenology of blast-induced traumatic brain injury in military personnel | venue not given | OpenAlex
-- 2012 | Response to the letter to the editor by Armistead-jehle and Lee on Harch et Al., "A phase I study of low-pressure hyperbaric oxygen therapy for blast-induced post-concussion syndrome and post-traumatic stress disorder". | Journal of neurotrauma | https://doi.org/10.1089/neu.2012.2608 | Europe PMC
-- 2012 | Faculty of 1000 evaluation for Visual dysfunctions and symptoms during the subacute stage of blast-induced mild traumatic brain injury. | F1000 - Post-publication peer review of the biomedical literature | https://doi.org/10.3410/f.717954436.793460351 | OpenAlex
-- 2012 | Response to the Harch Group's "A phase I study of low-pressure hyperbaric oxygen therapy for blast-induced post-concussion syndrome and post-traumatic stress disorder". | Journal of neurotrauma | https://doi.org/10.1089/neu.2012.2400 | Europe PMC
-- 2012 | A phase I study of low-pressure hyperbaric oxygen therapy for blast-induced post-concussion syndrome and post-traumatic stress disorder: a neuropsychiatric perspective. | Journal of neurotrauma | https://doi.org/10.1089/neu.2012.2426 | Europe PMC
-- 2012 | Blast-Related Concussion | Springer eBooks | https://doi.org/10.1007/978-0-387-87887-4_6 | OpenAlex
-- 2012 | Neuropathology. Blast injuries linked to neurodegeneration in veterans. | Science (New York, N.Y.) | https://doi.org/10.1126/science.336.6083.790 | Europe PMC
-- 2012 | The influence of heterogeneous meninges on the brain mechanics under primary blast loading | Composites Part B Engineering | https://doi.org/10.1016/j.compositesb.2012.04.014 | OpenAlex
-- 2012 | War-related PTSD, blast injury, and anosognosia. | Neuropsychology review | https://doi.org/10.1007/s11065-012-9188-z | Europe PMC, OpenAlex
-- 2012 | Editorial: combat orthopaedics for the civilian provider, with special emphasis on the dismounted complex blast injury. | Journal of surgical orthopaedic advances | Europe PMC
-- 2012 | Simulation of Blast-Induced Early-Time Intracranial Wave Physics leading to Traumatic Brain Injury and its Mitigation by Various Helmet Designs. | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) | OpenAlex
-- 2011 | Hyperbaric Oxygen Therapy in the Treatment of Chronic Mild-Moderate Blast-Induced Traumatic Brain Injury PCS and PTSD | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada594179 | OpenAlex
-- 2011 | Blast-related traumatic brain injury in U.S. military personnel. | The New England journal of medicine | https://doi.org/10.1056/nejmc1107891 | Europe PMC
-- 2011 | Correction for Nyein et al., Reply to Moss et al.: Military and medically relevant models of blast-induced traumatic brain injury vs. ellipsoidal heads and helmets | Proceedings of the National Academy of Sciences of the United States of America | Europe PMC
-- 2011 | Saccadic Function in Subjects with Blast-induced Traumatic Brain Injury | Investigative Ophthalmology & Visual Science | OpenAlex
-- 2011 | 1. blast-induced traumatic brain injury(bTBI)と外傷性脳損傷のトランスレーショナルリサーチ(PS1-2 頭部外傷update,プレナリーセッション,脳神経外科医のProfessional SpiritとResearch Mind,第31回日本脳神経外科コングレス総会) | Japanese Journal of Neurosurgery | OpenAlex
-- 2011 | Opening Editorial, International State of the Science Meeting on Non-Impact Blast-Induced Mild Traumatic Brain Injury | NeuroImage | https://doi.org/10.1016/s1053-8119(10)01668-x | OpenAlex
-- 2010 | blast-induced traumatic brain injury (bTBI) : multidisciplinary team による病態解明から機器開発まで | 神経外傷 | OpenAlex
-- 2010 | Simulation & correlation of blast-induced, early-time intracranial wave physics with traumatic brain injury. | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) | OpenAlex
-- 2010 | Shock Tube Simulation of Primary Ocular Blast Injury in Rabbit | Investigative Ophthalmology & Visual Science | OpenAlex
-- 2010 | Military blast injury in Iraq and Afghanistan: the Veterans Health Administration's polytrauma system of care. | Medicine and health, Rhode Island | Europe PMC
-- 2010 | Primary blast lung injury | Chin J Lung Dis(Electronic Edition) | OpenAlex
-- 2009 | Radiology corner. Case 41. Arcuate fasciculus damage seen on DTI in a blast-exposed soldier with mild traumatic brain injury (mTBI) with associated conduction aphasia. | Military medicine | Europe PMC
-- 2009 | Poster 70: Using Prazosin to Improve Sleep as the Initial Treatment of Operations Iraqi or Enduring Freedom Veterans With Blast-induced Mild TBI | Archives of Physical Medicine and Rehabilitation | https://doi.org/10.1016/j.apmr.2009.08.103 | OpenAlex
-- 2009 | Ocular and Adnexal Damage in Veterans With Combat Blast-Induced Traumatic Brain Injury | Investigative Ophthalmology & Visual Science | OpenAlex
-- 2009 | Morphological Changes of Corneal Endothelial Cells in Patients With Blast-Induced Traumatic Brain Injury | Investigative Ophthalmology & Visual Science | OpenAlex
-- 2008 | [Clinical treatment for acetic anhydride blast injury combined with inhalation lung injury]. | Zhonghua lao dong wei sheng zhi ye bing za zhi = Zhonghua laodong weisheng zhiyebing zazhi = Chinese journal of industrial hygiene and occupational diseases | https://doi.org/10.3760/cma.j.issn.1001-9391.2008.10.018 | Europe PMC
-- 2008 | Standardized model is needed to study the neurological effects of primary blast wave exposure. | Military medicine | Europe PMC
-- 2008 | Primary blast injury of the eye. | PubMed | OpenAlex
-- 2007 | An unusual primary blast injury Traumatic brain injury due to primary blast injury. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2006.04.014 | Europe PMC, OpenAlex
-- 2006 | Blast-related traumatic brain injury: what is known? | The Journal of neuropsychiatry and clinical neurosciences | https://doi.org/10.1176/jnp.2006.18.2.141 | Europe PMC
-- 2005 | Rehabilitation needs of an increasing population of patients: Traumatic brain injury, polytrauma, and blast-related injuries. | Journal of rehabilitation research and development | Europe PMC
-- 2002 | Primary Pulmonary Blast Injury | Springer eBooks | https://doi.org/10.1007/978-1-4615-1127-4_17 | OpenAlex
+- 2026 | ASSESSING HEAD INJURY RISK AND BLAST-INDUCED OVERPRESSURE THROUGH FLEXIBLE, SELF-POWERED FERRO-ELECTRET NANO-GENERATOR SENSORS | Michigan State University Libraries | https://doi.org/10.25335/tmre-8r22 | OpenAlex
+- 2026 | Drone-Induced Midfacial Blast Injuries: Early Definitive Reconstruction and 5-Year Outcomes from a Single-Center Cohort | Journal of clinical medicine | Europe PMC
+- 2026 | Venous air embolism following blast injury: not always imaging the worst. | Intensive care medicine | https://doi.org/10.1007/s00134-026-08417-2 | Europe PMC
+- 2026 | [Forensic Identification of a Fatality from Confined Container Deflagration Complicated by Tertiary Blast Injury： A Case Report]. | Fa yi xue za zhi | https://doi.org/10.12116/j.issn.1004-5619.2023.431102 | Europe PMC
+- 2026 | Preserving Vision Postblast: The Role of Point-of-care Ultrasound and Lateral Canthotomy in Tire Explosion-related Ocular Trauma. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/jets.jets_100_25 | Europe PMC
+- 2026 | C-752-07. Rapid Enzymatic Debridement for Conflict Area Burn and Blast Injuries | Journal of burn care & research : official publication of the American Burn Association | Europe PMC
+- 2026 | 1019. Case Study. Grain Silo Explosion Burn and Blast Injuries: A Five-patient Case Series | Journal of burn care & research : official publication of the American Burn Association | Europe PMC
+- 2025 | Influence of blast waves on the characteristics of injuries at different altitudes | Shock Waves | https://doi.org/10.1007/s00193-025-01247-z | OpenAlex
+- 2025 | Daily briefing: Reflections from a survivor of the Hiroshima bombing. | Nature | https://doi.org/10.1038/d41586-025-02551-5 | Europe PMC
+- 2025 | 'The Sun had fallen to Earth' - a survivor's recollection of the Hiroshima bombing. | Nature | https://doi.org/10.1038/d41586-025-02460-7 | Europe PMC
+- 2026 | [Blast injuries - mechanisms and management]. | Medizinische Klinik, Intensivmedizin und Notfallmedizin | https://doi.org/10.1007/s00063-025-01298-1 | Europe PMC
+- 2025 | CORR Insights®: How Do Gunshot and Explosive Injuries to the Lower Extremities Differ in Severity and Treatment? A Comparative Study From the Israel-Gaza Conflict. | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000003552 | Europe PMC
+- 2025 | "Pager trauma" as a new and destructive type of blast injuries: Retraction. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004595 | Europe PMC
+- 2024 | "Pager's trauma" as a new and destructive type of blast injuries [RETRACTED]. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000004520 | Europe PMC
+- 2024 | 体内液态塑料和液态金属异物烧冲复合伤患者的比较研究 Comparative study on patients with combined burn-blast injuries caused by liquid plastic and liquid metal foreign objects in the body | Zhonghua shao shang yu chuang mian xiu fu za zhi | Europe PMC
+- 2024 | Cavitation Bubble Dynamics Using a Shock Tube Model for Blast Injury Research | Journal of Dynamic Behavior of Materials | https://doi.org/10.1007/s40870-024-00446-6 | OpenAlex
+- 2024 | Vape grenade: a patient with maxillofacial injuries with C1-C2 fracture secondary to electronic cigarette blast injury. | Trauma surgery & acute care open | https://doi.org/10.1136/tsaco-2024-001652 | Europe PMC
+- 2024 | Forensic Radiological Appearance of Explosion Injuries | Springer eBooks | https://doi.org/10.1007/978-3-031-48381-3_10 | OpenAlex
+- 2024 | Blast injury model estimates from multiple overpressure measurement locations on a single person-borne device | Shock Waves | https://doi.org/10.1007/s00193-024-01166-5 | OpenAlex
+- 2023 | Gaza hospitals: military siege and bombings. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(23)02566-7 | Europe PMC
+- 2023 | Physiology of acoustic blast injury | Elsevier eBooks | https://doi.org/10.1016/b978-0-323-87482-3.00001-6 | OpenAlex
+- 2023 | Gaza: "Unprecedented" bombing of hospital leaves hundreds dead and injured. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj.p2423 | Europe PMC
+- 2023 | Research focus: the Centre for Paediatric Blast Injury Studies. | Lancet (London, England) | https://doi.org/10.1016/s0140-6736(23)01114-5 | Europe PMC
+- 2023 | Biodynamics of Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-031-28613-1_2 | OpenAlex
+- 2023 | Diagnosis of Blast Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_8 | OpenAlex
+- 2023 | Abdominal Blast Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_24 | OpenAlex
+- 2023 | Heart Blast Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_23 | OpenAlex
+- 2023 | Plateau Blast Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_29 | OpenAlex
+- 2023 | Cabin Blast Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_31 | OpenAlex
+- 2023 | Terrorist Blast Injuries | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_37 | OpenAlex
+- 2023 | Nuclear Blast Injury | Springer eBooks | https://doi.org/10.1007/978-981-19-2856-7_32 | OpenAlex
+- 2023 | Scattered intracorneal pieces of shrapnel after a blast injury with 2,4,6-Trinitrotoluene shell explosion. | Journal francais d'ophtalmologie | https://doi.org/10.1016/j.jfo.2022.12.003 | Europe PMC
+- 2023 | 712 Added Effect, Injuries, And Complications Of Blast Injuries Among Burn Patients On Resuscitation And Outcomes | Journal of burn care & research : official publication of the American Burn Association | Europe PMC
+- 2022 | Ballistics and Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-030-83628-3_38 | OpenAlex
+- 2022 | Post Mortem Human Tissue for Primary, Secondary and Tertiary Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-031-10355-1_33 | OpenAlex
+- 2022 | Blast Injury Mechanism | Springer eBooks | https://doi.org/10.1007/978-3-031-10355-1_9 | OpenAlex
+- 2021 | Lessons learnt in ethical publishing from mass casualty events: the Manchester bombing experience. | Emergency medicine journal : EMJ | https://doi.org/10.1136/emermed-2021-211661 | Europe PMC
+- 2021 | Endoscopic tympanoplasty for the repair of total tympanic membrane perforation following blast injury (with Video). | European annals of otorhinolaryngology, head and neck diseases | https://doi.org/10.1016/j.anorl.2021.05.019 | Europe PMC, OpenAlex
+- 2021 | Pain management in paediatric blast injury. | The Lancet. Child & adolescent health | https://doi.org/10.1016/s2352-4642(20)30364-3 | Europe PMC
+- 2020 | At the 75th anniversary of the bombings of Hiroshima and Nagasaki, the Radiation Effects Research Foundation continues studies of the atomic bomb survivors and their children. | Carcinogenesis | https://doi.org/10.1093/carcin/bgaa104 | Europe PMC
+- 2020 | Delayed exploration and repair to manage pediatric anterior urethral blast injury. | World journal of pediatric surgery | https://doi.org/10.1136/wjps-2020-000167 | Europe PMC
+- 2020 | State of the Science: Blast Injury Pathophysiology | Springer eBooks | https://doi.org/10.1007/978-3-030-40655-4_3 | OpenAlex
+- 2020 | Case Study: Primary Blast Injury in a Field Setting | Springer eBooks | https://doi.org/10.1007/978-3-030-40655-4_17 | OpenAlex
+- 2020 | Management of Thoracoabdominal Blast Injuries | Springer eBooks | https://doi.org/10.1007/978-3-030-40655-4_32 | OpenAlex
+- 2020 | Overview of Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-030-40655-4_1 | OpenAlex
+- 2020 | Case Study from Afghanistan: Dismounted Complex Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-030-40655-4_41 | OpenAlex
+- 2020 | Blast Injury of the Scrotum. | Journal of emergencies, trauma, and shock | https://doi.org/10.4103/jets.jets_59_20 | Europe PMC
+- 2020 | Differences in animal holder configuration used in primary blast injury studies affect functional outcomes | Investigative Ophthalmology & Visual Science | OpenAlex
+- 2020 | Use of Subtraction PET to Identify the Source of Recurrent Sepsis After Bomb Blast Injury. Case Report | SN Comprehensive Clinical Medicine | https://doi.org/10.1007/s42399-020-00295-z | OpenAlex
+- 2019 | Children’s Mental Health After 9/11 and the Boston Marathon Bombing | Integrating psychiatry and primary care | https://doi.org/10.1007/978-3-030-15872-9_5 | OpenAlex
+- 2019 | To Assess the Prevalence of Various Traumatic Brain Injuries (TBI) By Using CT as Imaging Tool a Research on Improvised Explosive Devices (IED) and Mines Blast Patients on Pakistan-Afghanistan Border a Retrospective Cohort Study | venue not given | OpenAlex
+- 2019 | Biological Effect of Shock Waves: Mechanism of Blast-Induced Traumatic Injury to Medical Application | Springer eBooks | https://doi.org/10.1007/978-3-319-91017-8_53 | OpenAlex
+- 2019 | RE: "POPULATION DENSITY IN HIROSHIMA AND NAGASAKI BEFORE THE BOMBINGS IN 1945: ITS MEASUREMENT AND IMPACT ON RADIATION RISK ESTIMATES IN THE LIFE SPAN STUDY OF ATOMIC BOMB SURVIVORS". | American journal of epidemiology | https://doi.org/10.1093/aje/kwy217 | Europe PMC
+- 2019 | Dispatches from the editor: blast injury is everyone's problem. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-001081 | Europe PMC
+- 2018 | Blast Injuries in a Civilian Population Clinical experiences from Manchester Bombing | British Journal of Oral and Maxillofacial Surgery | https://doi.org/10.1016/j.bjoms.2018.10.194 | OpenAlex
+- 2018 | Blast injuries in children: five minutes with . . . Malik Nedam Al Deen. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj.k3305 | Europe PMC
+- 2018 | Visual function after acoustic blast overpressure (ABO) injury: Effects of antioxidants and blast frequency | Investigative Ophthalmology & Visual Science | OpenAlex
+- 2018 | Accurately identifying blast injuries in civilian burn practice. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2018.01.005 | Europe PMC
+- 2019 | Improving survivability from blast injury: 'shifting the goalposts' and the need for interdisciplinary research. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000968 | Europe PMC
+- 2018 | Paediatric blast injury: challenges and priorities. | The Lancet. Child & adolescent health | https://doi.org/10.1016/s2352-4642(18)30073-7 | Europe PMC, OpenAlex
+- 2018 | Orbital Cellulitis from an Orbital Compressed Air and Diesel Explosion Injury. | Korean journal of ophthalmology : KJO | https://doi.org/10.3341/kjo.2017.0135 | Europe PMC
+- 2018 | Commentary on "Tympanoplasty following Blast Injury". | Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery | https://doi.org/10.1177/0194599817728921 | Europe PMC
+- 2017 | The Pediatric Blast Injury: Out-of-Hospital and Emergency Department Resuscitation and Resource Utilization in Iraq and Afghanistan | Annals of Emergency Medicine | https://doi.org/10.1016/j.annemergmed.2017.07.444 | OpenAlex
+- 2017 | International State-of-the-Science Meeting Exploring the Potential Relationship between Blast-Related Trauma and the Development of Chronic Traumatic Encephalopathy. | Journal of neurotrauma | https://doi.org/10.1089/neu.2017.29013.introduction | Europe PMC
+- 2017 | Biodynamics of Blast Injuries | Springer eBooks | https://doi.org/10.1007/978-3-319-56887-4_2 | OpenAlex
+- 2017 | Dismounted Complex Blast Injury Management | Springer eBooks | https://doi.org/10.1007/978-3-319-56780-8_13 | OpenAlex
+- 2017 | Pathophysiology of Primary Blast Injury. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2017.02.021 | Europe PMC, OpenAlex
+- 2017 | Acute Shortening and Angulation for Limb Salvage in Pediatric Patient After High-Energy Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-319-53339-1_16 | OpenAlex
+- 2017 | Staged Treatment Protocol for Salvage After Hindfoot Blast Injury | Springer eBooks | https://doi.org/10.1007/978-3-319-53339-1_20 | OpenAlex
+- 2017 | Binaural Tympanic-Membrane Perforations after Blast Injury. | The New England journal of medicine | https://doi.org/10.1056/nejmicm1612629 | Europe PMC
+- 2017 | Blast Physics and Pathophysiology of Explosive Injuries. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2016.09.005 | Europe PMC, OpenAlex
+- 2016 | BOMBING INJURY PATTERNS AND CARE | Hacettepe University - AVESIS | OpenAlex
+- 2016 | Explosion Injuries from E-Cigarettes. | The New England journal of medicine | https://doi.org/10.1056/nejmc1608478 | Europe PMC
+- 2016 | Management of Mangled Extremity from Shotgun Blast Injury. | The American surgeon | https://doi.org/10.1177/000313481608200810 | Europe PMC
+- 2016 | Ultrasound-guided forearm nerve blocks for hand blast injuries: case series and multidisciplinary protocol. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2016.06.111 | Europe PMC
+- 2016 | Terrorist Bombing in Ankara Patterns of Injuries | Ankara University - AVESIS | OpenAlex
+- 2016 | US military investigation of hospital bombing insufficient, says MSF. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj.i2502 | Europe PMC
+- 2016 | Electronic cigarette explosion injuries. | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2016.04.010 | Europe PMC, OpenAlex
+- 2016 | Foot and Ankle Blast Injuries | Springer eBooks | https://doi.org/10.1007/978-3-319-21867-0_20 | OpenAlex
+- 2015 | Polytrauma with Sexual Dysfunction in a Female Soldier Following IED Blast Exposure | Springer eBooks | https://doi.org/10.1007/978-3-319-22985-0_20 | OpenAlex
+- 2015 | Treatment principles of blast injuries | Surgery (Oxford) | https://doi.org/10.1016/j.mpsur.2015.07.004 | OpenAlex
+- 2015 | Conservative management of esophageal perforation due to external air-blast injury: a case report and literature review. | Therapeutic advances in gastroenterology | https://doi.org/10.1177/1756283x15576661 | Europe PMC
+- 2015 | [The report about the scientific and practical conference "The topical problems of forensic medical expertise of the explosion injury". St. Petersburg, 9-10 October 2014]. | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed201558267-68 | Europe PMC
+- 2015 | Parotid injury due to penetrating and blast injury. | European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery | https://doi.org/10.1007/s00405-015-3497-9 | Europe PMC
+- 2015 | Primary blast injury on thorax: a critical review of the studies and their outcomes | HAL | OpenAlex
+- 2014 | Reconstruction of an elbow joint after blast injury by arthroplasty with a custom-made modified total elbow prosthesis: a case report. | Journal of shoulder and elbow surgery | https://doi.org/10.1016/j.jse.2014.01.013 | Europe PMC, OpenAlex
+- 2014 | Metacomposites Protection System against Primary Blast Injury | venue not given | OpenAlex
+- 2014 | Evaluation of Injuries Due to a Terrorist Bombing in Ankara, 20 September 2011 | Hacettepe University - AVESIS | OpenAlex
+- 2013 | Clinician-performed ultrasonography during the Boston marathon bombing mass casualty incident. | Annals of emergency medicine | https://doi.org/10.1016/j.annemergmed.2013.05.014 | Europe PMC
+- 2013 | Blast injuries & burn care. | EMS world | Europe PMC
+- 2013 | 2013 Boston Marathon bombings: overview of an emergency department response to a mass casualty incident. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2013.53 | Europe PMC
+- 2012 | Treatment of an improvised explosive device blast injury. | Dentistry today | Europe PMC, OpenAlex
+- 2012 | Use of the Vertical Rectus Abdominis Muscle Flap for an Open Pelvic Fracture Secondary to a Blast Injury: A Case Report. | JBJS case connector | https://doi.org/10.2106/jbjs.cc.k.00126 | Europe PMC
+- 2012 | Authors' reply: Associated injuries in casualties with traumatic lower extremity amputations caused by improvised explosive devices (Br J Surg 2012; 99: 362–366) | British journal of surgery | https://doi.org/10.1002/bjs.8825 | OpenAlex
+- 2012 | Corneal chalcosis following blast injury. | The British journal of ophthalmology | https://doi.org/10.1136/bjophthalmol-2011-300794 | Europe PMC
+- 2012 | Secondary amputations of blast-induced limb injuries: what's happened in the first hours? | Journal of orthopaedic trauma | https://doi.org/10.1097/bot.0b013e31823e25f0 | Europe PMC
+- 2012 | Spinal Injuries After Improvised Explosive Device Incidents: Implications for Tactical Combat Casualty Care | Yearbook of Orthopedics | https://doi.org/10.1016/j.yort.2012.05.048 | OpenAlex
+- 2012 | Blast injury: a case study. | International emergency nursing | https://doi.org/10.1016/j.ienj.2011.09.001 | Europe PMC, OpenAlex
+- 2012 | Early management of proximal traumatic lower extremity amputation and pelvic injury caused by improvised explosive devices (IEDs). | Injury | https://doi.org/10.1016/j.injury.2011.08.027 | Europe PMC, OpenAlex
+- 2011 | Specific patterns around the mangled extremity severity score in blast-related limb injuries. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31822ad95f | Europe PMC
+- 2011 | Characterization and Management of Cervical Vascular Injuries Resulting from Improvised Explosive Devices (IEDs) and Rocket Propelled Grenades (RPGs) | Journal of Vascular Surgery | https://doi.org/10.1016/j.jvs.2011.03.024 | OpenAlex
+- 2011 | Firearm Injuries and Bomb Blast Injuries | Jaypee Brothers Medical Publishers (P) Ltd. eBooks | https://doi.org/10.5005/jp/books/11334_10 | OpenAlex
+- 2011 | Abdominal Trauma After Terrorist Bombing Attacks Exhibits a Unique Pattern of Injury | Yearbook of Critical Care Medicine | https://doi.org/10.1016/s0734-3299(10)79426-0 | OpenAlex
+- 2011 | Surgical considerations in the management of combined radiation blast injury casualties caused by a radiological dirty bomb | Yearbook of Critical Care Medicine | https://doi.org/10.1016/j.yccm.2011.01.001 | OpenAlex
+- 2010 | Editorial comments--Prehospital care algorithm for blast injuries due to bombing incidents. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x00008827 | Europe PMC, OpenAlex
+- 2010 | Thromboaspiration leading to complete coronary artery stripping in acute myocardial infarction after blast injury. | Circulation. Cardiovascular interventions | https://doi.org/10.1161/circinterventions.110.957159 | Europe PMC
+- 2010 | Lethal detonation: responding to scenes involving blast injuries. | JEMS : a journal of emergency medical services | https://doi.org/10.1016/s0197-2510(10)70209-6 | Europe PMC
+- 2010 | Bioterrorism preparedness: post-exposure prophylaxis recommendations in bombings and mass casualty events. | Journal of the South Carolina Medical Association (1975) | Europe PMC
+- 2010 | The hazards of war: blast injury headache. | The journal of pain | https://doi.org/10.1016/j.jpain.2009.12.001 | Europe PMC, OpenAlex
+- 2009 | Explosions and blast injuries II. | Orthopedics | https://doi.org/10.3928/01477447-20091020-02 | Europe PMC
+- 2009 | Epiglottic and esophageal sequelaes of thermal blast injuries. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e31817de464 | Europe PMC
+- 2009 | [Tympanic blast injury]. | Acta otorrinolaringologica espanola | https://doi.org/10.1016/j.otorri.2009.02.005 | Europe PMC
+- 2009 | Controversial case in endourology. A 27-year-old man suffered a blast injury while serving in Iraq. A right perinephric hematoma and shrapnel near the hilum of the right kidney were noted on CT. | Journal of endourology | https://doi.org/10.1089/end.2009.0331 | Europe PMC
+- 2009 | Isolated orbital wall blowout fractures due to primary blast injury. | Journal of the Royal Army Medical Corps | Europe PMC, OpenAlex
+- 2009 | Answer to last month's radiology case and image: Facial blast injury resulting in sand aspiration. | Military medicine | Europe PMC
+- 2008 | Explosions and Blast Injury | Springer eBooks | https://doi.org/10.1007/978-0-387-09412-0_11 | OpenAlex
+- 2008 | Medical image. Fatal tyre blast injuries including bowel evisceration and forearm amputation. | The New Zealand medical journal | Europe PMC
+- 2008 | Self-inflicted shotgun blast injuries to the chest. | Journal of emergency nursing | https://doi.org/10.1016/j.jen.2008.04.015 | Europe PMC
+- 2008 | Blowout fracture of the orbit as a result of blast injury: case report of a unique entity. | Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons | https://doi.org/10.1016/j.joms.2007.12.015 | Europe PMC, OpenAlex
+- 2008 | [Injury patterns in bombings]. | MMW Fortschritte der Medizin | https://doi.org/10.1007/bf03370170 | Europe PMC
+- 2007 | Pathobiology of Blast Injury | Springer eBooks | https://doi.org/10.1007/978-0-387-49518-7_92 | OpenAlex
+- 2007 | The role of vacuum-assisted wound closure in blast injury. | Plastic and reconstructive surgery | https://doi.org/10.1097/01.prs.0000259773.52889.68 | Europe PMC
+- 2007 | Blast injury-associated optic disc pit maculopathy. | The British journal of ophthalmology | https://doi.org/10.1136/bjo.2006.103457 | Europe PMC
+- 2007 | Blast injuries in civilian practice. | Medicine and health, Rhode Island | Europe PMC
+- 2007 | NUMERICAL SIMULATION OF PRIMARY BLAST INJURY AMPLIFICATION BY FABRICS | Journal of Biomechanics | https://doi.org/10.1016/s0021-9290(07)70047-7 | OpenAlex
+- 2007 | Suicide Bombing Injuries: The Jerusalem Experience of Exceptional Tissue Damage Posing a New Challenge for the Reconstructive Surgeon | Yearbook of Surgery | https://doi.org/10.1016/s0090-3671(08)70049-1 | OpenAlex
+- 2007 | Suicide Bombing Attacks: Can External Signs Predict Internal Injuries? | Yearbook of Surgery | https://doi.org/10.1016/s0090-3671(08)70029-6 | OpenAlex
+- 2007 | Pathobiology of Blast Injury | Yearbook of intensive care and emergency medicine | https://doi.org/10.1007/978-3-540-49433-1_92 | OpenAlex
+- 2006 | Terrorist bombings: Motives, methods and patterns of injuries | Australasian Emergency Nursing Journal | https://doi.org/10.1016/j.aenj.2006.07.001 | OpenAlex
+- 2006 | [Radiation studies in the diagnosis of changes in the stump of the hip and shin after amputation for mine explosion injury]. | Vestnik rentgenologii i radiologii | Europe PMC
+- 2006 | The surgeon and acts of civilian terrorism: blast injuries. | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2006.07.028 | Europe PMC
+- 2006 | A terrorist suicide bombing at a nightclub in Tel Aviv: Analyzing response to a nighttime, weekend, multi-casualty incident. | Journal of emergency nursing | https://doi.org/10.1016/j.jen.2006.03.018 | Europe PMC
+- 2006 | Suicide bombing attacks: Can external signs predict internal injuries? | Journal of Emergency Medicine | https://doi.org/10.1016/j.jemermed.2006.05.017 | OpenAlex
+- 2006 | Anesthesia implications of blast injury. | Journal of cardiothoracic and vascular anesthesia | https://doi.org/10.1053/j.jvca.2006.01.020 | Europe PMC, OpenAlex
+- 2006 | Blast injuries resulting from terrorist attacks. | The Journal of the Michigan Dental Association | Europe PMC
+- 2005 | Blast injury to the tympanic membrane. | Ear, nose, & throat journal | https://doi.org/10.1177/014556130508401102 | Europe PMC
+- 2005 | THORACIC MANIFESTATIONS OF BLAST INJURY: A WALTER REED EXPERIENCE | CHEST Journal | https://doi.org/10.1378/chest.128.5.3507 | OpenAlex
+- 2005 | Blast injury in enclosed spaces. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj.331.7509.119 | Europe PMC
+- 2005 | POSTER BOARD 65: CRANIAL BLAST INJURY: REVIEW OF TWO CASE STUDIEs | American Journal of Physical Medicine &amp; Rehabilitation | https://doi.org/10.1097/00002060-200503000-00097 | Crossref
+- 2005 | A broken bone without a fracture: traumatic foreign bone implantation resulting from a mass casualty bombing. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000152534.80952.2f | Europe PMC
+- 2005 | The response to peripheral crush injury, its interaction with the response to primary thoracic blast injury and blood loss, and fluid resuscitation strategies | venue not given | OpenAlex
+- 2004 | Beyond primary blast injury. | JEMS : a journal of emergency medical services | Europe PMC, OpenAlex
+- 2004 | Primary blast injury: an EMS guide to pathophysiology, assessment & management. | JEMS : a journal of emergency medical services | Europe PMC, OpenAlex
+- 2003 | Traumatic perforation: blast injury. | Ear, nose, & throat journal | https://doi.org/10.1177/014556130308200902 | Europe PMC
+- 2003 | Bilateral multiple cervical root avulsions without skeletal or ligamentous damage resulting from blast injury: case report. | Neurosurgery | https://doi.org/10.1227/01.neu.0000309195.36386.ae | Europe PMC
+- 2003 | Bilateral Multiple Cervical Root Avulsions without Skeletal or Ligamentous Damage Resulting from Blast Injury: Case Report | Neurosurgery | https://doi.org/10.1227/01.neu.0000045984.56852.28 | Crossref
+- 2003 | Chapter-12 Mechanical, Thermal, and Bomb Explosion Injuries in Brief | Jaypee Brothers Medical Publishers (P) Ltd. eBooks | https://doi.org/10.5005/jp/books/10468_12 | OpenAlex
+- 2002 | Clinical Features and Management of Blast Injuries. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(02)80091-0 | Europe PMC
+- 2002 | Penile reconstruction with prosthesis and free skin graft in a patient with land mine blast injury. | The Journal of urology | https://doi.org/10.1016/s0022-5347(05)65107-5 | Europe PMC
+- 2002 | Penile Reconstruction With Prosthesis and Free Skin Graft in a Patient With Land Mine Blast Injury | The Journal of Urology | https://doi.org/10.1097/00005392-200205000-00050 | Crossref
+- 2002 | Bombing of Yugoslavia: stress, personality and traumatic reactions | European Psychiatry | https://doi.org/10.1016/s0924-9338(02)80856-2 | Crossref
+- 2002 | Aerial bombing of Yugoslavia: coping styles and traumatic reactions | European Psychiatry | https://doi.org/10.1016/s0924-9338(02)80858-6 | Crossref
+- 2001 | Acute Radiation Injuries and Hematological Parameters Measured 25 Years After the Bombing in AtomicBomb Survivors | Journal of Radiation Research | OpenAlex
+- 2001 | Blast injuries: A case report | AirMed | https://doi.org/10.1067/mmj.2001.118328 | Crossref
+- 2001 | Conservative management of an uncommon renal foreign body secondary to explosion injury. | The Journal of trauma | https://doi.org/10.1097/00005373-200109000-00034 | Europe PMC
+- 2001 | What about us? The psychological implications of dealing with trauma following the Omagh bombing. | Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association | https://doi.org/10.7748/en.8.10.9.s13 | Europe PMC
+- 2001 | Blast injuries: biophysics, pathophysiology and management principles. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-147-01-03 | Europe PMC
+- 2000 | Closure to “Glass‐Related Injuries in Oklahoma City Bombing” by H. Scott Norville | Journal of Performance of Constructed Facilities | https://doi.org/10.1061/(asce)0887-3828(2000)14:4(167.x) | OpenAlex
+- 2000 | Glass-Related Injuries in Oklahoma City Bombing | Journal of Performance of Constructed Facilities | https://doi.org/10.1061/(asce)0887-3828(2000)14:4(167) | Crossref, OpenAlex
+- 2000 | Roadside vulcanizing and welding can cause blast injuries. | Tropical doctor | https://doi.org/10.1177/004947550003000328 | Europe PMC
+- 2000 | Post-traumatic stress disorder in doctors involved in the Omagh bombing. | BMJ (Clinical research ed.) | https://doi.org/10.1136/bmj.320.7244.1276 | Europe PMC, Crossref
+- 2000 | [Blast injury of the ear]. | Harefuah | Europe PMC
 
 ## Added this run, preclinical
 
-- 2026 | Targeting mitochondrial dysfunction with HSP70 modulators for neuroprotection in experimental traumatic brain injury combined with acoustic barotrauma. | Frontiers in neuroscience | https://doi.org/10.3389/fnins.2026.2017536 | Europe PMC, OpenAlex
-- 2026 | Rosmarinic acid alleviates blast wave-induced lung injury by promoting macrophage polarization and efferocytosis. | Journal of molecular histology | https://doi.org/10.1007/s10735-026-11050-4 | Europe PMC
-- 2026 | Influence of Blast Directionality, Intensity, and Combat Helmet Use on Head Surface Pressure Responses | SAE International Journal of Transportation Safety | https://doi.org/10.4271/09-14-03-0017 | OpenAlex
-- 2026 | Blast injury simulation in pigs using an air-driven shock wave generator: effects of shock waves of lateral shock wave exposure. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03348-5 | Europe PMC, OpenAlex
-- 2026 | Alterations in cerebral energy metabolism following combined blast-induced traumatic brain injury and hypothermia | Problems of Cryobiology and Cryomedicine | https://doi.org/10.15407/cryo36.03.181 | OpenAlex
-- 2026 | Blast Traumatic Brain Injury and Neurological Consequences: Tau Pathology in a Human Tau Transgenic Mouse Model and Acrolein Mediated Psychosocial Impairment in Rats | Purdue | https://doi.org/10.25394/pgs.33071945 | OpenAlex
-- 2026 | ВПЛИВ ЛЕГКОЇ ВИБУХОВОЇ ЗАКРИТОЇ ЧЕРЕПНО-МОЗКОВОЇ ТРАВМИ НА КОГНІТИВНІ ФУНКЦІЇ ТА НЕРВОВО-М’ЯЗОВІ Й РЕФЛЕКТОРНІ ПОКАЗНИКИ У МИШЕЙ | Art of Medicine | https://doi.org/10.21802/artm.2026.2.38.68 | OpenAlex
-- 2026 | IL-17 A inhibition attenuates pulmonary inflammation following blast lung injury. | Scientific reports | https://doi.org/10.1038/s41598-026-58947-4 | Europe PMC
-- 2026 | Survival, physical condition and neurological status of mice after mild blast-induced traumatic brain injury | Psychiatry Neurology and Medical Psychology | https://doi.org/10.26565/2312-5675-2026-34-04 | OpenAlex
-- 2026 | THE INFLUENCE OF MILD BLAST-CONTUSION INJURY ON ANXIETY INDICATORS IN MICE | Clinical & experimental pathology | https://doi.org/10.24061/1727-4338.xxv.1.95.2026.12 | OpenAlex
-- 2026 | Transparent head surrogate for full-field in situ visualization of mechanical pathways of blast-induced brain injury. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2026.107443 | Europe PMC, OpenAlex
-- 2026 | Surface enhanced Raman spectroscopy-based biosensor using nano-sculptured thin film to detect glial fibrillary acidic protein (GFAP) in blast-exposed moderately injured rat serum. | Biosensors & bioelectronics | https://doi.org/10.1016/j.bios.2026.118677 | Europe PMC
-- 2026 | Data-driven optimal design of foam-padded vests for female protection against air blast. | Proceedings of the Institution of Mechanical Engineers. Part H, Journal of engineering in medicine | https://doi.org/10.1177/09544119261432726 | Europe PMC
-- 2026 | Development and Characterization of a Rat Model of Blast Polytrauma and Hemorrhagic Shock for Evaluating Innate Immunotherapies During Prolonged Damage Control Resuscitation. | Cells | https://doi.org/10.3390/cells15030250 | Europe PMC
-- 2026 | Multi-targeted ROS-responsive self-immolative nanoparticles for releasing hydrogen sulfide and in situ binding of Cell-Free DNA in blast-induced acute lung injury. | Acta biomaterialia | https://doi.org/10.1016/j.actbio.2026.01.021 | Europe PMC
-- 2026 | Repetitive mild traumatic brain injury with the closed-head impact model of engineered rotational acceleration (CHIMERA) promotes tau pathology in tau transgenic mice and its propagation in brains injected with tau fibrils. | Acta neuropathologica communications | https://doi.org/10.1186/s40478-025-02177-8 | Europe PMC, OpenAlex
-- 2026 | 3D Computational Modeling of Blast Wave Transmission from External Ear to Cochlear Hair Cells. | Advances in experimental medicine and biology | https://doi.org/10.1007/978-3-032-22285-5_19 | Europe PMC
-- 2025 | Modulation of post-traumatic brain changes in blast-induced traumatic brain injury using umbilical cord blood serum | Medicine Today and Tomorrow | https://doi.org/10.35339/msz.2025.94.4.sdo | OpenAlex
-- 2025 | Anxiolitic effect of cryopreserved placentar blood serum in a model of mild blast brain injury | Experimental and Clinical Medicine | https://doi.org/10.35339/ekm.2025.94.4.sap | OpenAlex
-- 2025 | Primary changes in the rat’s hippocampus after exposure to an air blast wave | Pathologia | https://doi.org/10.14739/2310-1237.2025.3.340916 | OpenAlex
-- 2025 | Explosive shock wave exposure leads to age-accelerated motor and sensory decline in C. elegans | bioRxiv | https://doi.org/10.64898/2025.12.19.695190 | Europe PMC | preprint
-- 2026 | Evaluation of Azithromycin-Bicarbonate against Multidrug-Resistant Pathogens in Topical Murine Models of Infection. | ACS infectious diseases | https://doi.org/10.1021/acsinfecdis.5c00582 | Europe PMC
-- 2026 | Pentraxin-related protein PTX3 alleviates blast-induced acute lung injury by promoting efferocytosis to eliminate ferroptotic alveolar epithelial cells in vitro. | The FEBS journal | https://doi.org/10.1111/febs.70346 | Europe PMC, OpenAlex
-- 2025 | PP2A methylesterase, PME-1, and PP2A methyltransferase, LCMT-1, control sensitivity to impairments caused by injury-related oligomeric tau. | Alzheimer's & dementia : the journal of the Alzheimer's Association | https://doi.org/10.1002/alz.70947 | Europe PMC, OpenAlex
-- 2025 | The Essential Role of Immunomodulatory Tregs in Visual Deficits After Military-Relevant Trauma. | Military medicine | https://doi.org/10.1093/milmed/usaf254 | Europe PMC
-- 2025 | Macrophage-Derived Exosomal BMPR2 Mediates Alveolar Epithelial Repair and Cellular Crosstalk in Acute Lung Injury. | Journal of inflammation research | https://doi.org/10.2147/jir.s547454 | Europe PMC
-- 2025 | Biomechanically optimized 3D-Printed titanium prostheses with stiffener arrangement for critical femoral diaphyseal defects: early weight-bearing capacity and combat readiness validated through integrated biomechanical-FEA approach. | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2025.1642787 | Europe PMC
-- 2025 | BIOCHEMICAL AND SPECTROSCOPIC ANALYSIS OF MICE BRAIN AFTER BLAST TRAUMATIC BRAIN INJURY | Journal of medical & health sciences review. | https://doi.org/10.62019/kyj0ae30 | OpenAlex
-- 2025 | Agomir-223 treatment after lung blast injury reduces the inflammatory response by regulating the NLRP3 inflammasome to inhibit M1 macrophage function. | Biochemical pharmacology | https://doi.org/10.1016/j.bcp.2025.117220 | Europe PMC
-- 2025 | Experimental analysis of blast shock wave-induced injuries in rats: Neurobehavioral and tissue damage assessments. | Experimental neurology | https://doi.org/10.1016/j.expneurol.2025.115427 | Europe PMC
-- 2025 | Sodium thiosulfate does not affect energy metabolism or organ (dys)function during resuscitation from murine trauma-and-hemorrhage. | Intensive care medicine experimental | https://doi.org/10.1186/s40635-025-00778-0 | Europe PMC
-- 2025 | Neutrophil extracellular traps mediate inflammation and coagulation dysregulation in primary blast lung injury. | Biochemical pharmacology | https://doi.org/10.1016/j.bcp.2025.117149 | Europe PMC, OpenAlex
-- 2025 | Assessment model of blast injury: A narrative review. | iScience | https://doi.org/10.1016/j.isci.2025.112830 | Europe PMC, OpenAlex
-- 2025 | PP2A methylesterase, PME-1, and PP2A methyltransferase, LCMT-1, control sensitivity to impairments caused by injury-related oligomeric tau | bioRxiv | https://doi.org/10.1101/2025.06.05.657660 | Europe PMC | preprint
-- 2025 | Advance on Blast-Induced Traumatic Brain Injury. | World neurosurgery | https://doi.org/10.1016/j.wneu.2025.124115 | Europe PMC, OpenAlex
-- 2025 | Oral Supplementation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Can Prevent TBI-Induced Visual, Motor, and Emotional Deficits in Mice. | Molecular neurobiology | https://doi.org/10.1007/s12035-025-05019-9 | Europe PMC
-- 2025 | Alterations of retinal autophagy after a blast simulated microgravity in rats. | Experimental eye research | https://doi.org/10.1016/j.exer.2025.110366 | Europe PMC
-- 2025 | Notch 2 from bone marrow mesenchymal stem cells alleviates smoke inhalation-induced lung injury by mediating alveolar cell differentiation. | Journal of molecular histology | https://doi.org/10.1007/s10735-025-10393-8 | Europe PMC
-- 2025 | Nebulized M2 macrophage-derived nanovesicles for the treatment of explosion-induced acute lung injury. | Journal of colloid and interface science | https://doi.org/10.1016/j.jcis.2025.137381 | Europe PMC
-- 2025 | Evaluating the effectiveness of handheld ultrasound in primary blast lung injury: a comprehensive study. | Scientific reports | https://doi.org/10.1038/s41598-025-86928-6 | Europe PMC, OpenAlex
-- 2025 | Resveratrol alleviates blast lung injury by modulating the epithelial sodium channel (ENaC) via the PI3K/AKT pathway. | International immunopharmacology | https://doi.org/10.1016/j.intimp.2024.113995 | Europe PMC
-- 2025 | Single-Nucleus RNA Sequencing Reveals That Gabra6+ Neurons in Prefrontal Cortex Promote the Progression of PTSD After Shockwave-Induced TBI. | Advanced science (Weinheim, Baden-Wurttemberg, Germany) | https://doi.org/10.1002/advs.202407000 | Europe PMC
-- 2024 | The Protective Capability of Helmet Against Blast Wave to Prevent Traumatic Brain Injury | Journal of Physics Conference Series | https://doi.org/10.1088/1742-6596/2891/6/062022 | OpenAlex
-- 2024 | 铁死亡在大鼠烧冲复合伤合并急性肺损伤中的作用及其机制 Role and mechanism of ferroptosis in combined burn-blast injury with acute lung injury in rats | Zhonghua shao shang yu chuang mian xiu fu za zhi | Europe PMC
-- 2024 | A Finite Element Framework for Studying Mechanical Aspects of Blast Load Induced Traumatic Brain Injury in Humans | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2024-145450 | OpenAlex
-- 2024 | Diffusive secondary injuries in neuronal networks following a blast impact: A morphological and electrophysiological study using a TBI-on-a-Chip model | Brain Multiphysics | https://doi.org/10.1016/j.brain.2024.100104 | OpenAlex
-- 2024 | Shock wave damage from the ventral side in primary blast injury: An experimental study in pigs. | Injury | https://doi.org/10.1016/j.injury.2024.111982 | Europe PMC, OpenAlex
-- 2025 | Can Repetition-based Training in a High-fidelity Model Enhance Critical Trauma Surgical Skills Among Trainees and Attending Surgeons Equally? | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000003225 | Europe PMC
-- 2024 | In Silico Investigation of Biomechanical Response of a Human Brain Subjected to Primary Blast. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4064968 | Europe PMC, OpenAlex
-- 2024 | Therapeutic Function of Liraglutide for Mitigation of Blast-Induced Hearing Damage: An Initial Investigation in Animal Model of Chinchilla. | Military medicine | https://doi.org/10.1093/milmed/usae142 | Europe PMC
-- 2024 | The Injury Progression in Acute Blast-Induced Mild Traumatic Brain Injury in Rats Reflected by Diffusion Tensor Imaging and Immunohistochemical Examination. | Journal of neurotrauma | https://doi.org/10.1089/neu.2023.0435 | Europe PMC, OpenAlex
-- 2024 | Blast Lung Injury in Rats: Consequences on Alveolar Macrophage Function | Journal of Biomedical Research & Environmental Sciences | https://doi.org/10.37871/jbres1950 | OpenAlex
-- 2024 | Meningeal Damage and Interface Astroglial Scarring in the Rat Brain Exposed to a Laser-Induced Shock Wave(s). | Journal of neurotrauma | https://doi.org/10.1089/neu.2023.0572 | Europe PMC, OpenAlex
-- 2024 | Region specific anisotropy and rate dependence of Göttingen minipig brain tissue. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-024-01852-4 | Europe PMC
-- 2024 | A Retrospective Analysis of Liraglutide (GLP-1 Agonist) Use in a Chinchilla (Chinchilla lanigera) Model of Auditory Blast Injury. | Comparative medicine | https://doi.org/10.30802/aalas-cm-23-000077 | Europe PMC, OpenAlex
-- 2024 | Influence of trace elements changes in the cerebellum on the rat’s behavior in elevated plus maze in the early period of mild blast-induced traumatic brain injury | Pathologia | https://doi.org/10.14739/2310-1237.2024.1.296887 | OpenAlex
-- 2024 | An overview of preclinical models of traumatic brain injury (TBI): relevance to pathophysiological mechanisms. | Frontiers in cellular neuroscience | https://doi.org/10.3389/fncel.2024.1371213 | Europe PMC
-- 2024 | Effectiveness of Body Armor Against Shock Waves: Preventing Blast Injury in a Confined Space. | Cureus | https://doi.org/10.7759/cureus.57568 | Europe PMC
-- 2024 | Traumatic Brain Injury and Conversion Disorder in a Veteran’s Atypical Presentation | European Psychiatry | https://doi.org/10.1192/j.eurpsy.2024.323 | OpenAlex
-- 2024 | LOCOMOTOR ACTIVITY OF RATS WITH BLAST-INDUCED TRAUMATIC BRAIN INJURY IN A COMPLEX MAZE | Bukovinian Medical Herald | https://doi.org/10.24061/2413-0737.28.1.109.2024.6 | OpenAlex
-- 2024 | EXPLORATORY ACTIVITY OF RATS IN THE ACUTE PERIOD OF MILD BLAST-INDUCED TRAUMATIC BRAIN INJURY | Актуальні проблеми сучасної медицини Вісник Української медичної стоматологічної академії | https://doi.org/10.31718/2077-1096.24.1.89 | OpenAlex
-- 2024 | Investigating neuropathological changes and underlying neurobiological mechanisms in the early stages of primary blast-induced traumatic brain injury: Insights from a rat model. | Experimental neurology | https://doi.org/10.1016/j.expneurol.2024.114731 | Europe PMC, OpenAlex
-- 2024 | The state of antioxidant system and emotional status in rats with mild blast-induced traumatic brain injury | Zaporozhye Medical Journal | https://doi.org/10.14739/2310-1210.2024.1.291777 | OpenAlex
-- 2025 | An inverse analysis procedure for characterizing the homogeneous skull model used for predicting blast-induced brain response. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2024.2304286 | Europe PMC
-- 2024 | Delivering Traumatic Brain Injury to Larval Zebrafish. | Methods in molecular biology (Clifton, N.J.) | https://doi.org/10.1007/978-1-0716-3401-1_1 | Europe PMC, OpenAlex
-- 2024 | Weight-Drop Method for Inducing Closed Head Diffuse Traumatic Brain Injury. | Methods in molecular biology (Clifton, N.J.) | https://doi.org/10.1007/978-1-0716-3662-6_38 | Europe PMC, OpenAlex
-- 2024 | Therapeutic Assessment of Crystalloid Fluid Resuscitation in Experimental Military Injury. | Current pharmaceutical biotechnology | https://doi.org/10.2174/1389201024666230330100423 | Europe PMC
-- 2023 | Mild blast TBI raises gamma connectivity, EEG power, and reduces GABA interneuron density | bioRxiv | https://doi.org/10.1101/2023.12.01.569541 | Europe PMC | preprint
-- 2023 | Impact of Blast Overpressure on the Pharmacokinetics of Various Antibiotics in Sprague Dawley Rats. | Military medicine | https://doi.org/10.1093/milmed/usad107 | Europe PMC, OpenAlex
-- 2023 | Identification of potentially functional circRNAs and prediction of the circRNA-miRNA-hub gene network in mice with primary blast lung injury. | BMC pulmonary medicine | https://doi.org/10.1186/s12890-023-02717-9 | Europe PMC, OpenAlex
-- 2023 | Brain-wide electrophysiological signatures of blast-induced traumatic brain injury | venue not given | https://doi.org/10.25560/130482 | OpenAlex
-- 2023 | Author Correction: Single-nucleus profiling of adult mice sub-ventricular zone after blast-related traumatic brain injury. | Scientific data | https://doi.org/10.1038/s41597-023-02563-8 | Europe PMC
-- 2023 | Single-nucleus transcriptomic mapping of blast-induced traumatic brain injury in mice hippocampus. | Scientific data | https://doi.org/10.1038/s41597-023-02552-x | Europe PMC, OpenAlex
-- 2023 | Activation of autophagy after blast-induced traumatic brain injury in mice. | Neuroreport | https://doi.org/10.1097/wnr.0000000000001951 | Europe PMC, OpenAlex
-- 2023 | Development of an experimental method for well-controlled blast induced traumatic limb fracture in rats | Defence Technology | https://doi.org/10.1016/j.dt.2023.08.003 | OpenAlex
-- 2023 | A critical review of experimental analyses performed on animals, post-mortem human subjects, and substitutes to explore primary blast-induced Traumatic Brain Injuries | Frontiers in Mechanical Engineering | https://doi.org/10.3389/fmech.2023.1185231 | OpenAlex
-- 2023 | Trace elements changes in the forebrain and their influence on the rats behavior in elevated plus maze in acute period of mild blast-induced traumatic brain injury | Medicni perspektivi | https://doi.org/10.26641/2307-0404.2023.2.283151 | OpenAlex
-- 2023 | Visceral hypersensitivity induced by mild traumatic brain injury via the corticotropin-releasing hormone receptor: An animal model. | Neurogastroenterology and motility | https://doi.org/10.1111/nmo.14634 | Europe PMC, OpenAlex
-- 2024 | Quantifying acute changes in neurometabolism following blast-induced traumatic brain injury. | Neuroscience research | https://doi.org/10.1016/j.neures.2023.06.008 | Europe PMC, OpenAlex
-- 2023 | Rate- and Region-Dependent Mechanical Properties of Göttingen Minipig Brain Tissue in Simple Shear and Unconfined Compression. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4056480 | Europe PMC
-- 2023 | Сhanges of trace elements in the cerebellum and their influence on the rats behavior in elevated plus maze in the acute period of mild blast-induced brain injury. | Journal of trace elements in medicine and biology : organ of the Society for Minerals and Trace Elements (GMS) | https://doi.org/10.1016/j.jtemb.2023.127189 | Europe PMC, OpenAlex
-- 2023 | EFFECT OF EXOSOMES DERIVED FROM BONE MARROW MESENCHYMAL STEM CELLS ON PROGRAMMED CELL DEATH IN BLAST-INDUCED LUNG INJURY IN RATS. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000002128 | Europe PMC
-- 2023 | Learning ability and spatial memory status in rats during the acute period of mild blast-induced traumatic brain injury | Experimental and Clinical Medicine | https://doi.org/10.35339/ekm.2023.92.1.ktz | OpenAlex
-- 2023 | Characteristics of inflammatory response and repair after experimental blast lung injury in rats. | PloS one | https://doi.org/10.1371/journal.pone.0281446 | Europe PMC
-- 2023 | In vivo imaging of nitric oxide in the male rat brain exposed to a shock wave. | Journal of neuroscience research | https://doi.org/10.1002/jnr.25172 | Europe PMC, OpenAlex
-- 2023 | Comparative observations of the hemostatic effects of bio-zeolite gauze and QuickClot Combat Gauze on massive hemorrhage with coagulopathy | Research Square | https://doi.org/10.21203/rs.3.rs-2434504/v1 | Europe PMC | preprint
-- 2023 | Abstract 2273: Sex and genotype affect mouse hippocampal gene expression in response to mild blast-induced traumatic brain injury | Journal of Biological Chemistry | https://doi.org/10.1016/j.jbc.2023.103404 | OpenAlex
-- 2023 | Impact of REBOA on coagulation and secondary brain injury following severe blast polytrauma of hemorrhagic shock, tissue injury, and traumatic brain injury | venue not given | https://doi.org/10.25677/e4eq-pk15 | OpenAlex
-- 2022 | Establishment and evaluation of an in vitro blast lung injury model using alveolar epithelial cells. | Frontiers in public health | https://doi.org/10.3389/fpubh.2022.994670 | Europe PMC, OpenAlex
-- 2022 | The detection of early rat blast-induced traumatic brain injury based on high wavenumber Raman spectroscopy | Infrared, Millimeter-Wave, and Terahertz Technologies | https://doi.org/10.1117/12.2643858 | OpenAlex
-- 2022 | Ex Vivo Pulmonary Oedema after In Vivo Blast-Induced Rat Lung Injury: Time Dependency, Blast Intensity and Beta-2 Adrenergic Receptor Role. | Biomedicines | https://doi.org/10.3390/biomedicines10112930 | Europe PMC
-- 2023 | Immunopathology of terminal complement activation and complement C5 blockade creating a pro-survival and organ-protective phenotype in trauma. | British journal of pharmacology | https://doi.org/10.1111/bph.15970 | Europe PMC
-- 2022 | Proteomic global proteins analysis in blast lung injury reveals the altered characteristics of crucial proteins in response to oxidative stress, oxidation-reduction process and lipid metabolic process. | Experimental lung research | https://doi.org/10.1080/01902148.2022.2143596 | Europe PMC
-- 2022 | Effect of driver gas composition on production of scaled Friedlander waveforms in an open-ended shock tube model. | Biomedical physics & engineering express | https://doi.org/10.1088/2057-1976/ac9abc | Europe PMC
-- 2022 | Dexmedetomidine-mediated sleep phase modulation ameliorates motor and cognitive performance in a chronic blast-injured mouse model. | Frontiers in neurology | https://doi.org/10.3389/fneur.2022.1040975 | Europe PMC
-- 2022 | Learning About Blast Injuries from Brain Organoids: A New Frontier. | Journal of neurotrauma | https://doi.org/10.1089/neu.2022.29132.editorial | Europe PMC
-- 2022 | Experimental Model Development Using an Animal Brain Phantom to Study Neural Damage From Traumatic Brain Injury | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2022-95989 | OpenAlex
-- 2022 | Immune responses in mice after blast-mediated traumatic brain injury TBI autonomously contribute to retinal ganglion cell dysfunction and death. | Experimental eye research | https://doi.org/10.1016/j.exer.2022.109272 | Europe PMC
-- 2022 | A Long-Term Safety and Efficacy Report on Intravitreal Delivery of Adipose Stem Cells and Secretome on Visual Deficits After Traumatic Brain Injury. | Translational vision science & technology | https://doi.org/10.1167/tvst.11.10.1 | Europe PMC
-- 2022 | [Study on injury parameters of severe blast injury in mice at plain and plateau based on equivalent trauma]. | Zhonghua wei zhong bing ji jiu yi xue | https://doi.org/10.3760/cma.j.cn121430-20220907-00826 | Europe PMC
-- 2022 | State of spatial memory and antioxidant system activity of rats in the dynamics of development of blast-induced traumatic brain injury | Medicni perspektivi | https://doi.org/10.26641/2307-0404.2022.3.265769 | OpenAlex
-- 2022 | Single and Multiplex Immunohistochemistry to Detect Platelets and Neutrophils in Rat and Porcine Tissues. | Methods and protocols | https://doi.org/10.3390/mps5050071 | Europe PMC
-- 2022 | INTESTINAL DAMAGE AND IMMUNE RESPONSE AFTER EXPERIMENTAL BLUNT ABDOMINAL TRAUMA. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000001986 | Europe PMC
-- 2022 | Mild traumatic brain injury elicits time- and region-specific reductions in serotonin transporter protein expression and uptake capacity. | Neuroreport | https://doi.org/10.1097/wnr.0000000000001822 | Europe PMC, OpenAlex
-- 2022 | Delayed-Onset Neuropathological Complications From a Foramen Magnum and Occipital Crest-Focused Traumatic Brain Injury of the Vietnam War and Other Conflicts: Part II, Research Analysis. | Military medicine | https://doi.org/10.1093/milmed/usab372 | Europe PMC
-- 2022 | Lower Limb Response to Anti-personnel Landmine Blast Explosions: Injury Assessment and Mitigation Strategies | Research Square | https://doi.org/10.21203/rs.3.rs-1765590/v1 | Europe PMC | preprint
-- 2022 | The cause of acute lethality of mice exposed to a laser-induced shock wave to the brainstem. | Scientific reports | https://doi.org/10.1038/s41598-022-13826-6 | Europe PMC
-- 2022 | Excitability of the Nociceptive System in Rats after Blast-Induced Traumatic Brain Injury | Neurophysiology | https://doi.org/10.1007/s11062-024-09945-7 | OpenAlex
-- 2022 | Closed Head Traumatic Brain Injury Drives Protracted Inflammation and Remodeling of Serotonergic Architecture in the Dorsal Raphe Nucleus | The FASEB Journal | https://doi.org/10.1096/fasebj.2022.36.s1.r4884 | OpenAlex
-- 2022 | Effects of Sodium Thiosulfate During Resuscitation From Trauma-and-Hemorrhage in Cystathionine-γ-Lyase Knockout Mice With Diabetes Type 1. | Frontiers in medicine | https://doi.org/10.3389/fmed.2022.878823 | Europe PMC
-- 2022 | Blast Waves Cause Immune System Dysfunction and Transient Bone Marrow Failure in a Mouse Model. | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2022.821169 | Europe PMC
-- 2022 | Mechanism of the traumatic brain injury induced by blast wave using the energy assessment method. | Medical engineering & physics | https://doi.org/10.1016/j.medengphy.2022.103767 | Europe PMC, OpenAlex
-- 2022 | Immunopathology of Terminal Complement Activation and Complement C5 Blockade Creating a Prosurvival and Organ-protective Phenotype in Trauma | Authorea Preprints | https://doi.org/10.22541/au.164423459.98723938/v1 | Europe PMC | preprint
-- 2022 | Raloxifene, a cannabinoid type-2 receptor inverse agonist, mitigates visual deficits and pathology and modulates microglia after ocular blast. | Experimental eye research | https://doi.org/10.1016/j.exer.2022.108966 | Europe PMC
-- 2021 | Blast-Induced Mild Traumatic Brain Injury Alterations of Corticotropin-Releasing Factor Neuronal Activity in the Mouse Hypothalamic Paraventricular Nucleus. | Frontiers in synaptic neuroscience | https://doi.org/10.3389/fnsyn.2021.804898 | Europe PMC, OpenAlex
-- 2022 | Effects of Sodium Thiosulfate During Resuscitation From Trauma-and-Hemorrhage in Cystathionine Gamma Lyase (CSE) Knockout Mice. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000001828 | Europe PMC
-- 2022 | Pre-hospital continuous positive airway pressure after blast lung injury and hypovolaemic shock: a modelling study. | British journal of anaesthesia | https://doi.org/10.1016/j.bja.2021.10.012 | Europe PMC, OpenAlex
-- 2021 | Temporal-spatial organ response after blast-induced experimental blunt abdominal trauma. | FASEB journal : official publication of the Federation of American Societies for Experimental Biology | https://doi.org/10.1096/fj.202100995r | Europe PMC
-- 2021 | [Changes of arterial blood gas indexes of free-field primary blast lung injury of pigs and its application value]. | Zhonghua wei zhong bing ji jiu yi xue | https://doi.org/10.3760/cma.j.cn121430-20210809-01154 | Europe PMC, OpenAlex
-- 2021 | Blast-induced mild traumatic brain injury alterations of corticotropin-releasing factor neuronal activity in the mouse hypothalamic paraventricular nucleus | bioRxiv | https://doi.org/10.1101/2021.10.29.466475 | Europe PMC | preprint
-- 2021 | Determining the Differences in Acute Phase of Astrocytic Activation Between Male and Female Rats – A Research Protocol | Undergraduate Research in Natural and Clinical Science and Technology (URNCST) Journal | https://doi.org/10.26685/urncst.268 | OpenAlex
-- 2021 | Creation of a New Explosive Injury Equipment to Induce a Rabbit Animal Model of Closed Globe Blast Injury via Gas Shock. | Frontiers in medicine | https://doi.org/10.3389/fmed.2021.749351 | Europe PMC
-- 2021 | In silico investigation of biomechanical response of a human subjected to primary blast | bioRxiv | https://doi.org/10.1101/2021.09.16.460591 | Europe PMC | preprint
-- 2021 | Evaluation of the Kinematic Biofidelity and Inter-Test Repeatability of Global Accelerations and Brain Parenchyma Pressure for a Head-Brain Physical Model. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4050752 | Europe PMC
-- 2021 | Red Blood Cells Elicit Platelet-Dependent Neutrophil Recruitment Into Lung Airspaces. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000001705 | Europe PMC
-- 2021 | QS5: Cryopreserved Adipose for Hypodermal Augmentation After Full-thickness Burns | Plastic and reconstructive surgery. Global open | Europe PMC
-- 2021 | Deformation of an airfoil-shaped brain surrogate under shock wave loading. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2021.104513 | Europe PMC
-- 2021 | Animal Orientation Affects Brain Biomechanical Responses to Blast-Wave Exposure. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4049889 | Europe PMC
-- 2021 | Proteomic Analysis Revealed the Characteristics of Key Proteins Involved in the Regulation of Inflammatory Response, Leukocyte Transendothelial Migration, Phagocytosis, and Immune Process during Early Lung Blast Injury. | Oxidative medicine and cellular longevity | https://doi.org/10.1155/2021/8899274 | Europe PMC
-- 2021 | Efficacy of Body Armor in Protection Against Blast Injuries Using a Swine Model in a Confined Space with a Blast Tube. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-021-02750-x | Europe PMC
-- 2021 | Behavior of Rats in the Open Field within the Early Period after Light-Degree Blast-Induced Neurotrauma | Neurophysiology | https://doi.org/10.1007/s11062-022-09921-z | OpenAlex
-- 2021 | Different Responses to Identical Trauma Between BALB/C and C57BL/6 Mice. | Medical science monitor : international medical journal of experimental and clinical research | https://doi.org/10.12659/msm.928676 | Europe PMC
-- 2021 | Visual deficits after traumatic brain injury. | Histology and histopathology | https://doi.org/10.14670/hh-18-315 | Europe PMC, OpenAlex
-- 2021 | Axonal damage and behavioral deficits in rats with repetitive exposure of the brain to laser-induced shock waves: Effects of inter-exposure time. | Neuroscience letters | https://doi.org/10.1016/j.neulet.2021.135722 | Europe PMC, OpenAlex
-- 2021 | Effects of Selective Serotonin Reuptake Inhibitors on Depression-Like Behavior in a Laser-Induced Shock Wave Model. | Frontiers in neurology | https://doi.org/10.3389/fneur.2021.602038 | Europe PMC
-- 2021 | Pelvic Protection Limiting Lower Limb Flail Reduces Mortality. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4048078 | Europe PMC
-- 2021 | Original experimental rat model of blast-induced mild traumatic brain injury: a pilot study. | Brain injury | https://doi.org/10.1080/02699052.2020.1861653 | Europe PMC, OpenAlex
-- 2021 | Assessment of Compression Driven Shock Tube Designs in Replicating Free-Field Blast Conditions for Traumatic Brain Injury Studies. | Journal of neurotrauma | https://doi.org/10.1089/neu.2020.7394 | Europe PMC, OpenAlex
-- 2021 | Helmet chinstrap protective role in maxillofacial blast injury. | Technology and health care : official journal of the European Society for Engineering and Medicine | https://doi.org/10.3233/thc-202406 | Europe PMC
-- 2020 | Neurogenesis and Oligodendrogenesis in a Mouse Model of Blast-Induced Traumatic Brain Injury | Neurology and Neurobiology | https://doi.org/10.31487/j.nnb.2020.03.07 | OpenAlex
-- 2020 | Pre-clinical models for Traumatic Brain Injury: A Short Review | Journal of Emerging Technologies and Innovative Research | OpenAlex
-- 2020 | Low-intensity Blast Wave Model for Preclinical Assessment of Closed-head Mild Traumatic Brain Injury in Rodents. | Journal of visualized experiments : JoVE | https://doi.org/10.3791/61244 | Europe PMC, OpenAlex
-- 2020 | Dead muscle tissue promotes dystrophic calcification by lowering circulating TGF-β1 level. | Bone & joint research | https://doi.org/10.1302/2046-3758.911.bjr-2020-0148.r2 | Europe PMC
-- 2020 | Diagnosis of blast-induced traumatic brain injury in rat based on terahertz spectroscopy of serum | Infrared, Millimeter-Wave, and Terahertz Technologies | https://doi.org/10.1117/12.2575630 | OpenAlex
-- 2020 | Astrocyte Reactivity Following Blast Induced Traumatic Brain Injury | Undergraduate Scholarly Showcase | OpenAlex
-- 2020 | Effect of Early Normobaric Hyperoxia on Blast-Induced Traumatic Brain Injury in Rats. | Neurochemical research | https://doi.org/10.1007/s11064-020-03123-x | Europe PMC, OpenAlex
-- 2022 | Blast polytrauma with hemodynamic shock, hypothermia, hypoventilation and systemic inflammatory response: description of a new porcine model. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-020-01476-0 | Europe PMC
-- 2020 | Quantitative analysis of the global proteome in lung from mice with blast injury. | Experimental lung research | https://doi.org/10.1080/01902148.2020.1801896 | Europe PMC, OpenAlex
-- 2020 | Improvement in cognitive dysfunction following blast induced traumatic brain injury by thymosin α1 in rats: Involvement of inhibition of tau phosphorylation at the Thr205 epitope. | Brain research | https://doi.org/10.1016/j.brainres.2020.147038 | Europe PMC, OpenAlex
-- 2020 | Damage to the rat cerebrum under in vitro sinusoidal translational shear deformation. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2020.103969 | Europe PMC
-- 2020 | Proteomic characterization of a trauma-based rat model of heterotopic ossification identifies interactive signaling networks as potential therapeutic targets. | Journal of proteomics | https://doi.org/10.1016/j.jprot.2020.103907 | Europe PMC
-- 2020 | Quantitative proteomic analysis and identification of differentially expressed proteins involved in blast exposure-induced inflammatory response | Research Square | https://doi.org/10.21203/rs.3.rs-40702/v1 | Europe PMC | preprint
-- 2020 | Small molecule inhibition of non-canonical (TAK1-mediated) BMP signaling results in reduced chondrogenic ossification and heterotopic ossification in a rat model of blast-associated combat-related lower limb trauma. | Bone | https://doi.org/10.1016/j.bone.2020.115517 | Europe PMC
-- 2020 | Multifactorial and closed head impact traumatic brain injuries cause distinct tactile hypersensitivity profiles | bioRxiv | https://doi.org/10.1101/2020.06.01.127944 | Europe PMC | preprint
-- 2020 | Local injection of a hexametaphosphate formulation reduces heterotopic ossification in vivo. | Materials today. Bio | https://doi.org/10.1016/j.mtbio.2020.100059 | Europe PMC
-- 2020 | Conditioned Contextual Freezing is A Neurobehavioral Biomarker of Axonal Injury Indicated by Reduced Fractional Anisotropy in A Mouse Model of Blast-Induced Mild Traumatic Brain Injury. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000001424 | Europe PMC, OpenAlex
-- 2020 | A numerical simulation method of natural fragment formation and injury to human thorax. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2020.05.002 | Europe PMC
-- 2020 | Induction of Diffuse Axonal Brain Injury in Rats Based on Rotational Acceleration. | Journal of visualized experiments : JoVE | https://doi.org/10.3791/61198 | Europe PMC
-- 2020 | Effects of Blast Wave-induced Biomechanical Changes on Lung Injury in Rats. | Biomedical and environmental sciences : BES | https://doi.org/10.3967/bes2020.046 | Europe PMC
-- 2020 | Efficacy of Body Armor in Protection against Blast Injuries using a Swine Model in a Confined Space with a Blast Tube | Research Square | https://doi.org/10.21203/rs.3.rs-22604/v1 | Europe PMC | preprint
-- 2020 | Quantitative analysis of the global proteome in lung from mice with blast injury | Research Square | https://doi.org/10.21203/rs.3.rs-18202/v1 | Europe PMC | preprint
-- 2020 | Oxidative stress contributes to cerebral metabolomic profile changes in animal model of blast-induced traumatic brain injury. | Metabolomics : Official journal of the Metabolomic Society | https://doi.org/10.1007/s11306-020-1649-4 | Europe PMC, OpenAlex
-- 2021 | Progressive long-term spatial memory loss following repeat concussive and subconcussive brain injury in mice, associated with dorsal hippocampal neuron loss, microglial phenotype shift, and vascular abnormalities. | The European journal of neuroscience | https://doi.org/10.1111/ejn.14711 | Europe PMC
-- 2020 | Tanshinone IIA alleviates blast-induced inflammation, oxidative stress and apoptosis in mice partly by inhibiting the PI3K/Akt/FoxO1 signaling pathway. | Free radical biology & medicine | https://doi.org/10.1016/j.freeradbiomed.2020.02.032 | Europe PMC
-- 2020 | Initial Biphasic Fractional Anisotropy Response to Blast-Induced Mild Traumatic Brain Injury in a Mouse Model. | Military medicine | https://doi.org/10.1093/milmed/usz307 | Europe PMC, OpenAlex
-- 2020 | Materials Characterization of Cranial Simulants for Blast-Induced Traumatic Brain Injury. | Military medicine | https://doi.org/10.1093/milmed/usz228 | Europe PMC, OpenAlex
-- 2020 | Effect of pre-hospital blood products on acute traumatic coagulopathy in a model of severe military trauma | Durham University | Europe PMC
-- 2020 | Early Peritoneal Dialysis Ameliorates Blast Lung Injury by Alleviating Pulmonary Edema and Inflammation. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000001325 | Europe PMC
-- 2020 | Mechanics of blast-induced traumatic brain injury in porcine brain tissue | Iowa State University Digital Repository (Iowa State University) | https://doi.org/10.31274/etd-20200624-158 | OpenAlex
-- 2019 | Blast Overpressure Effects of PE4 on a Simplified Rigid Torso | International Symposium on Ballistics (ISB) | https://doi.org/10.12783/ballistics2019/33277 | OpenAlex
-- 2020 | Galantamine protects against synaptic, axonal, and vision deficits in experimental neurotrauma. | Neurobiology of disease | https://doi.org/10.1016/j.nbd.2019.104695 | Europe PMC
-- 2020 | Investigation of wave propagation through head layers with focus on understanding blast wave transmission. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-019-01256-9 | Europe PMC, OpenAlex
-- 2019 | TSG-6 in conditioned media from adipose mesenchymal stem cells protects against visual deficits in mild traumatic brain injury model through neurovascular modulation. | Stem cell research & therapy | https://doi.org/10.1186/s13287-019-1436-1 | Europe PMC, OpenAlex
-- 2020 | Vaporized perfluorocarbon inhalation attenuates primary blast lung injury in canines by inhibiting mitogen-activated protein kinase/nuclear factor-κB activation and inducing nuclear factor, erythroid 2 like 2 pathway. | Toxicology letters | https://doi.org/10.1016/j.toxlet.2019.10.019 | Europe PMC, OpenAlex
-- 2019 | Blast-induced tinnitus: Animal models. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.5132551 | Europe PMC, OpenAlex
-- 2019 | Longitudinal Functional Assessment of Brain Injury Induced by High-Intensity Ultrasound Pulse Sequences. | Scientific reports | https://doi.org/10.1038/s41598-019-51876-5 | Europe PMC
-- 2019 | CD28 Deficiency Ameliorates Blast Exposure-Induced Lung Inflammation, Oxidative Stress, Apoptosis, and T Cell Accumulation in the Lungs via the PI3K/Akt/FoxO1 Signaling Pathway. | Oxidative medicine and cellular longevity | https://doi.org/10.1155/2019/4848560 | Europe PMC
-- 2019 | New Perspectives on Traumatic Auditory Injury | The Hearing Journal | https://doi.org/10.1097/01.hj.0000582428.19700.50 | OpenAlex
-- 2019 | Response to Blast-like Shear Stresses Associated with Mild Blast-Induced Brain Injury. | Biophysical journal | https://doi.org/10.1016/j.bpj.2019.07.052 | Europe PMC, OpenAlex
-- 2019 | Viscoelastic properties of shock wave exposed brain tissue subjected to unconfined compression experiments. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2019.103380 | Europe PMC
-- 2019 | The Mitochondria-Targeted H2S-Donor AP39 in a Murine Model of Combined Hemorrhagic Shock and Blunt Chest Trauma. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000001210 | Europe PMC
-- 2019 | Efficacy of continuous positive airway pressure in casualties suffering from primary blast lung injury: A modeling study. | Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference | https://doi.org/10.1109/embc.2019.8857613 | Europe PMC, OpenAlex
-- 2019 | Comparison of porcine brain mechanical properties to potential tissue simulant materials in quasi-static and sinusoidal compression. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2019.05.033 | Europe PMC
-- 2019 | Increased Interleukin-1 Signaling and Reactive Astrogliosis Following Blast-induced Traumatic Brain Injury | Undergraduate Scholarly Showcase | OpenAlex
-- 2019 | Intrawound Antibiotic Powder Decreases Frequency of Deep Infection and Severity of Heterotopic Ossification in Combat Lower Extremity Amputations. | Clinical orthopaedics and related research | https://doi.org/10.1007/s11999.0000000000000090 | Europe PMC
-- 2019 | Chronic Variable Stress Worsens Effects of Mild Blast Traumatic Brain Injury on the Stress Response | Journal of the Endocrine Society | https://doi.org/10.1210/js.2019-sun-477 | OpenAlex
-- 2019 | Amelioration of visual deficits and visual system pathology after mild TBI with the cannabinoid type-2 receptor inverse agonist SMM-189. | Experimental eye research | https://doi.org/10.1016/j.exer.2019.03.013 | Europe PMC
-- 2019 | Computational Modeling of Primary Blast Lung Injury: Implications for Ventilator Management. | Military medicine | https://doi.org/10.1093/milmed/usy305 | Europe PMC, OpenAlex
-- 2019 | Study on the cellular and molecular responses to a shock wave in the rat brain | Neural Imaging and Sensing | https://doi.org/10.1117/12.2509235 | OpenAlex
-- 2019 | System Setup to Deliver Air Impact Forces to a Sheep Limb: Preparation for Model Development of Blast-Related Heterotopic Ossification. | JMIR research protocols | https://doi.org/10.2196/12107 | Europe PMC
-- 2019 | Activation of the Nrf2-ARE signal pathway after blast induced traumatic brain injury in mice. | The International journal of neuroscience | https://doi.org/10.1080/00207454.2019.1569652 | Europe PMC, OpenAlex
-- 2019 | Mild blast-related TBI in a mouse model alters amygdalar neurostructure and circuitry. | Experimental neurology | https://doi.org/10.1016/j.expneurol.2019.01.020 | Europe PMC, OpenAlex
-- 2019 | Astrocyte Viability and Functionality in Spatially Confined Microcavitation Zone. | ACS applied materials & interfaces | https://doi.org/10.1021/acsami.8b21410 | Europe PMC
-- 2019 | Indirect traumatic optic neuropathy: modeling optic nerve injury in the context of closed head trauma | Neural Regeneration Research | https://doi.org/10.4103/1673-5374.247463 | OpenAlex
-- 2019 | Animal Models of Traumatic Brain Injury and Assessment of Injury Severity. | Molecular neurobiology | https://doi.org/10.1007/s12035-018-1454-5 | Europe PMC, OpenAlex
-- 2019 | Brain mechanics at loading rates relevant to blast | Imperial College London | https://doi.org/10.25560/75554 | Europe PMC
-- 2019 | Effect of Tissue Material Properties in Blast Loading: Coupled Experimentation and Finite Element Simulation. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-018-02178-w | Europe PMC, OpenAlex
-- 2019 | Neuroprotective Efficacy of a Sigma 2 Receptor/TMEM97 Modulator (DKR-1677) after Traumatic Brain Injury. | ACS chemical neuroscience | https://doi.org/10.1021/acschemneuro.8b00543 | Europe PMC, OpenAlex
-- 2018 | Blast Traumatic Brain Injury Mechanisms | Oxford University Press eBooks | https://doi.org/10.1093/med/9780190279431.003.0010 | OpenAlex
-- 2019 | Lower Limb Posture Affects the Mechanism of Injury in Under-Body Blast. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-018-02138-4 | Europe PMC
-- 2018 | Sex-Dependent Effects of Mild Blast-induced Traumatic Brain Injury on Corticotropin-releasing Factor Receptor Gene Expression: Potential Link to Anxiety-like Behaviors. | Neuroscience | https://doi.org/10.1016/j.neuroscience.2018.09.014 | Europe PMC, OpenAlex
-- 2018 | Applications of Proteomics in Traumatic Brain Injury: Current Status and Potential Prospects | Chinese Medical Journal | https://doi.org/10.4103/0366-6999.240794 | OpenAlex
-- 2018 | Molecular Hydrogen Prevents Social Deficits and Depression-Like Behaviors Induced by Low-Intensity Blast in Mice. | Journal of neuropathology and experimental neurology | https://doi.org/10.1093/jnen/nly060 | Europe PMC, OpenAlex
-- 2018 | Combat Injury of the Sciatic Nerve - An Institutional Experience. | Military medicine | https://doi.org/10.1093/milmed/usy030 | Europe PMC
-- 2018 | AN ANATOMICALLY-RELEVANT COMPUTATIONAL MODEL FOR PRIMARY BLAST EFFECTS ON THE HUMAN LOWER EXTREMITY | Journal of Mechanics in Medicine and Biology | https://doi.org/10.1142/s0219519418500574 | OpenAlex
-- 2018 | Brain Tissue Constitutive Material Models and the Finite Element Analysis of Blast-Induced Traumatic Brain Injury | Scientia Iranica | https://doi.org/10.24200/sci.2018.20888 | OpenAlex
-- 2018 | Shock waves increase pulmonary vascular leakage, inflammation, oxidative stress, and apoptosis in a mouse model. | Experimental biology and medicine (Maywood, N.J.) | https://doi.org/10.1177/1535370218784539 | Europe PMC
-- 2018 | Material Properties of Rat Middle Cerebral Arteries at High Strain Rates. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4039625 | Europe PMC
-- 2018 | Effects of Keratin Biomaterial Therapeutics on Cellular and Inflammatory Mechanisms in Injury and Disease Models | VTechWorks (Virginia Tech) | OpenAlex
-- 2018 | Differential Responses of the HPA Axis to Mild Blast Traumatic Brain Injury in Male and Female Mice. | Endocrinology | https://doi.org/10.1210/en.2018-00203 | Europe PMC, OpenAlex
-- 2018 | Effects of Prior Psychosocial Trauma on Subsequent Immune Response After Experimental Thorax Trauma. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000973 | Europe PMC
-- 2018 | Platform development for primary blast injury studies | Trauma | https://doi.org/10.1177/1460408618776035 | OpenAlex
-- 2018 | Effects of nitric oxide on cortical hemodynamic responses in the rat brain exposed to a shock wave | Biomedical Imaging and Sensing Conference (BISC) | https://doi.org/10.1117/12.2319359 | OpenAlex
-- 2018 | Computational Modeling of Blast Wave Transmission Through Human Ear. | Military medicine | https://doi.org/10.1093/milmed/usx226 | Europe PMC
-- 2018 | Computational modeling of blast induced whole-body injury: a review. | Journal of medical engineering & technology | https://doi.org/10.1080/03091902.2018.1432711 | Europe PMC, OpenAlex
-- 2018 | Usage of density analysis based on micro-CT for studying lung injury associated with burn-blast combined injury. | Burns : journal of the International Society for Burn Injuries | https://doi.org/10.1016/j.burns.2017.12.010 | Europe PMC, OpenAlex
-- 2018 | Chitosan oligosaccharide ameliorates acute lung injury induced by blast injury through the DDAH1/ADMA pathway. | PloS one | https://doi.org/10.1371/journal.pone.0192135 | Europe PMC
-- 2018 | [Influences of ulinastatin on acute lung injury and time phase changes of coagulation parameters in rats with burn-blast combined injuries]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | https://doi.org/10.3760/cma.j.issn.1009-2587.2018.01.007 | Europe PMC
-- 2018 | Recovery of long‐term potentiation in rat brain organotypic hippocampal slice cultures following repeated blast‐induced traumatic brain injury | venue not given | OpenAlex
-- 2017 | Microstructural Consequences of Blast Lung Injury Characterized with Digital Volume Correlation | Frontiers in Materials | https://doi.org/10.3389/fmats.2017.00041 | OpenAlex
-- 2017 | Administration of Protocatechuic Acid Reduces Traumatic Brain Injury-Induced Neuronal Death. | International journal of molecular sciences | https://doi.org/10.3390/ijms18122510 | Europe PMC, OpenAlex
-- 2018 | Sphingolipids and microRNA Changes in Blood following Blast Traumatic Brain Injury: An Exploratory Study. | Journal of neurotrauma | https://doi.org/10.1089/neu.2017.5009 | Europe PMC
-- 2018 | Palovarotene inhibits connective tissue progenitor cell proliferation in a rat model of combat-related heterotopic ossification. | Journal of orthopaedic research : official publication of the Orthopaedic Research Society | https://doi.org/10.1002/jor.23747 | Europe PMC
-- 2018 | Forces associated with launch into space do not impact bone fracture healing. | Life sciences in space research | https://doi.org/10.1016/j.lssr.2017.11.002 | Europe PMC
-- 2017 | Experimental blunt chest trauma-induced myocardial inflammation and alteration of gap-junction protein connexin 43. | PloS one | https://doi.org/10.1371/journal.pone.0187270 | Europe PMC
-- 2017 | Validation of a Full Porcine Finite Element Model for Blast Induced TBI Using a Coupled Eulerian-Lagrangian Approach | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2017-70611 | OpenAlex
-- 2017 | In silico investigation of blast-induced intracranial fluid cavitation as it potentially leads to traumatic brain injury | Shock Waves | https://doi.org/10.1007/s00193-017-0765-1 | OpenAlex
-- 2017 | Reduction in Temporary and Permanent Audiological Injury Through Internal Jugular Vein Compression in a Rodent Blast Injury Model. | Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology | https://doi.org/10.1097/mao.0000000000001500 | Europe PMC
-- 2017 | Towards Model Order Reduction for Uncertainty Propagation in Blast-Induced Traumatic Brain Injury | ASME International Computers in Engineering Conference and Engineering Database Symposium | https://doi.org/10.1115/detc2017-67556 | OpenAlex
-- 2017 | Biomechanical Evaluations of Ocular Injury Risk for Blast Loading. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4037072 | Europe PMC, OpenAlex
-- 2017 | Repeated Mild Traumatic Brain Injury: Potential Mechanisms of Damage. | Cell transplantation | https://doi.org/10.1177/0963689717714092 | Europe PMC, OpenAlex
-- 2017 | Exendin-4 attenuates blast traumatic brain injury induced cognitive impairments, losses of synaptophysin and in vitro TBI-induced hippocampal cellular degeneration. | Scientific reports | https://doi.org/10.1038/s41598-017-03792-9 | Europe PMC, OpenAlex
-- 2017 | Mangiferin attenuates blast-induced traumatic brain injury via inhibiting NLRP3 inflammasome. | Chemico-biological interactions | https://doi.org/10.1016/j.cbi.2017.04.021 | Europe PMC, OpenAlex
-- 2017 | Early local delivery of vancomycin suppresses ectopic bone formation in a rat model of trauma-induced heterotopic ossification. | Journal of orthopaedic research : official publication of the Orthopaedic Research Society | https://doi.org/10.1002/jor.23544 | Europe PMC
-- 2017 | Central Nervous System Changes Induced by Underbody Blast-Induced Hyperacceleration: An in Vivo Diffusion Tensor Imaging and Magnetic Resonance Spectroscopy Study. | Journal of neurotrauma | https://doi.org/10.1089/neu.2016.4650 | Europe PMC, OpenAlex
-- 2017 | Perfluorocarbon reduces cell damage from blast injury by inhibiting signal paths of NF-κB, MAPK and Bcl-2/Bax signaling pathway in A549 cells. | PloS one | https://doi.org/10.1371/journal.pone.0173884 | Europe PMC
-- 2017 | Validation of Laboratory Animal and Surrogate Human Models in Primary Blast Injury Studies. | Military medicine | https://doi.org/10.7205/milmed-d-16-00144 | Europe PMC, OpenAlex
-- 2017 | Blast Wave Dynamics at the Cornea as a Function of Eye Protection Form and Fit. | Military medicine | https://doi.org/10.7205/milmed-d-16-00042 | Europe PMC, OpenAlex
-- 2017 | Role of the Purinergic Receptor P2XR4 After Blunt Chest Trauma in Cigarette Smoke-Exposed Mice. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000726 | Europe PMC
-- 2017 | Experimental Investigation of Cavitation as a Possible Damage Mechanism in Blast-Induced Traumatic Brain Injury in Post-Mortem Human Subject Heads. | Journal of neurotrauma | https://doi.org/10.1089/neu.2016.4600 | Europe PMC, OpenAlex
-- 2017 | Blast-Induced Traumatic Brain Injury and Subsequent Susceptibility to Parkinson's Disease | Purdue e-Pubs (Purdue University System) | OpenAlex
-- 2017 | Computational Modeling of Blast Induced Human Injury Biomechanics and Traumatic Brain Injury | Journal of Trauma & Treatment | https://doi.org/10.4172/2167-1222.1000399 | OpenAlex
-- 2016 | Biomechanical assessment of brain dynamic responses due to blast-induced wave propagation | Journal of Vibroengineering | https://doi.org/10.21595/jve.2016.17477 | OpenAlex
-- 2016 | Propofol Inhibits NLRP3 Inflammasome and Attenuates Blast-Induced Traumatic Brain Injury in Rats. | Inflammation | https://doi.org/10.1007/s10753-016-0446-8 | Europe PMC, OpenAlex
-- 2017 | Modelling primary blast lung injury: current capability and future direction. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2016-000678 | Europe PMC, OpenAlex
-- 2016 | Mechanical Response of the Brain Under Blast: The Effect of Blast Direction and the Head Protection | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2016-67513 | OpenAlex
-- 2016 | Rapid acquisition of multi-channel biomechanical data due to open field blasts | IEEE International Conference on Digital Signal Processing (DSP) | https://doi.org/10.1109/icdsp.2016.7868564 | OpenAlex
-- 2016 | TBI-Induced Formation of Toxic Tau and Its Biochemical Similarities to Tau in AD Brains | venue not given | OpenAlex
-- 2017 | Injury risk prediction from computational simulations of ocular blast loading. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-016-0830-1 | Europe PMC
-- 2016 | CD43Lo classical monocytes participate in the cellular immune response to isolated primary blast lung injury. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001116 | Europe PMC, OpenAlex
-- 2016 | Primary Blast Injury Criteria for Animal/Human TBI Models using Field Validated Shock Tubes | venue not given | OpenAlex
-- 2016 | Investigation of Microcavitation-Induced Effects using in Vitro Models for Traumatic Brain Injury | venue not given | OpenAlex
-- 2016 | A critical literature review on primary blast thorax injury and their outcomes. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000001076 | Europe PMC, OpenAlex
-- 2016 | [Comparative proteomics study on lung tissue in early stage of burn-blast combined injury in rats]. | Zhonghua yi xue za zhi | https://doi.org/10.3760/cma.j.issn.0376-2491.2016.16.014 | Europe PMC
-- 2016 | Multi-watt near-infrared light therapy as a neuroregenerative treatment for traumatic brain injury | Neural Regeneration Research | https://doi.org/10.4103/1673-5374.180737 | OpenAlex
-- 2016 | Expression of galanin and its receptors are perturbed in a rodent model of mild, blast-induced traumatic brain injury. | Experimental neurology | https://doi.org/10.1016/j.expneurol.2016.02.019 | Europe PMC, OpenAlex
-- 2017 | Impacts of Blast-Induced Traumatic Brain Injury on Expressions of Hepatic Cytochrome P450 1A2, 2B1, 2D1, and 3A2 in Rats. | Cellular and molecular neurobiology | https://doi.org/10.1007/s10571-016-0351-6 | Europe PMC, OpenAlex
-- 2016 | A validated numerical model of a lower limb surrogate to investigate injuries caused by under-vehicle explosions. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2016.02.007 | Europe PMC
-- 2016 | Prolonged but not short-duration blast waves elicit acute inflammation in a rodent model of primary blast limb trauma. | Injury | https://doi.org/10.1016/j.injury.2016.01.017 | Europe PMC, OpenAlex
-- 2016 | Synaptic Mechanisms of Blast-Induced Brain Injury. | Frontiers in neurology | https://doi.org/10.3389/fneur.2016.00002 | Europe PMC, OpenAlex
-- 2016 | An investigation into lower limb injuries caused by improvised explosive devices | Imperial College London | https://doi.org/10.25560/51511 | Europe PMC, OpenAlex
-- 2015 | Noradrenalin effectively rescues mice from blast lung injury caused by laser-induced shock waves. | Intensive care medicine experimental | https://doi.org/10.1186/s40635-015-0069-7 | Europe PMC, OpenAlex
-- 2015 | Blast-induced mild traumatic brain injury through ear canal: A finite element study | Biomedical Engineering Letters | https://doi.org/10.1007/s13534-015-0204-0 | OpenAlex
-- 2015 | Animal model of repetitive mild traumatic brain injury for human traumatic axonal injury and chronic traumatic encephalopathy | Neural Regeneration Research | https://doi.org/10.4103/1673-5374.165319 | OpenAlex
-- 2015 | Sub-lethal Ocular Trauma (SLOT): Establishing a Standardized Blast Threshold to Facilitate Diagnostic, Early Treatment, and Recovery Studies for Blast Injuries to the Eye and Optic Nerve | venue not given | OpenAlex
-- 2015 | Transcriptome networks in the mouse retina: An exon level BXD RI database. | Molecular vision | Europe PMC
-- 2016 | Parametric analysis of the biomechanical response of head subjected to the primary blast loading--a data mining approach. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2015.1091887 | Europe PMC, OpenAlex
-- 2016 | A modified beam-walking apparatus for assessment of anxiety in a rodent model of blast traumatic brain injury. | Behavioural brain research | https://doi.org/10.1016/j.bbr.2015.09.015 | Europe PMC, OpenAlex
-- 2016 | Evaluation of Skull Cortical Thickness Changes With Age and Sex From Computed Tomography Scans. | Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research | https://doi.org/10.1002/jbmr.2613 | Europe PMC
-- 2015 | Early Characterization of Blast-related Heterotopic Ossification in a Rat Model. | Clinical orthopaedics and related research | https://doi.org/10.1007/s11999-015-4240-y | Europe PMC
-- 2015 | Simulations of Porcine Eye Exposure to Primary Blast Insult. | Translational vision science & technology | https://doi.org/10.1167/tvst.4.4.8 | Europe PMC, OpenAlex
-- 2015 | Blunt Chest Trauma in Mice after Cigarette Smoke-Exposure: Effects of Mechanical Ventilation with 100% O2. | PloS one | https://doi.org/10.1371/journal.pone.0132810 | Europe PMC
-- 2015 | Multi-echo susceptibility-weighted imaging and histology of open-field blast-induced traumatic brain injury in a rat model. | NMR in biomedicine | https://doi.org/10.1002/nbm.3351 | Europe PMC, OpenAlex
-- 2015 | A Framework for Multiscale Modeling of Warfighter Blast Injury Protection | International Conference on Computational Methods (ICCM) | OpenAlex
-- 2015 | Simulations of Porcine Eye Exposure to Primary Blast Insult | Carolina Digital Repository (University of North Carolina at Chapel Hill) | OpenAlex
-- 2015 | Comprehensive evaluation of coagulation in swine subjected to isolated primary blast injury. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000346 | Europe PMC, OpenAlex
-- 2015 | Neuroprotective strategies for traumatic brain injury | venue not given | https://doi.org/10.17077/etd.c8l4gi2h | OpenAlex
-- 2015 | The development of a rat model to investigate the formation of blast-related post-traumatic heterotopic ossification. | The bone & joint journal | https://doi.org/10.1302/0301-620x.97b4.34866 | Europe PMC, OpenAlex
-- 2015 | Effectiveness of eye armor during blast loading. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-015-0667-z | Europe PMC, OpenAlex
-- 2015 | Steroid-Loaded Hemostatic Nanoparticles Combat Lung Injury after Blast Trauma. | ACS macro letters | https://doi.org/10.1021/acsmacrolett.5b00061 | Europe PMC, OpenAlex
-- 2015 | Multichannel fiber-based diffuse reflectance spectroscopy for the rat brain exposed to a laser-induced shock wave: comparison between ipsi- and contralateral hemispheres | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE | https://doi.org/10.1117/12.2078553 | OpenAlex
-- 2015 | Finite element modeling of blast lung injury in sheep. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4029181 | Europe PMC, OpenAlex
-- 2015 | Modeling the Neurobehavioral Consequences of Blast-Induced Traumatic Brain Injury Spectrum Disorder and Identifying Related Biomarkers | CRC Press eBooks | https://doi.org/10.1201/b18126-30 | OpenAlex
-- 2015 | Physiological and immune-biological characterization of a long-term murine model of blunt chest trauma. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0000000000000277 | Europe PMC
-- 2015 | Modeling the Neurobehavioral Consequences of Blast-Induced Traumatic Brain Injury Spectrum Disorder and Identifying Related Biomarkers | CRC Press/Taylor & Francis, Boca Raton (FL) | Europe PMC, OpenAlex
-- 2015 | Pathophysiology of Mild TBI: Implications for Altered Signaling Pathways | CRC Press/Taylor & Francis, Boca Raton (FL) | https://doi.org/10.1201/b18126-6 | Europe PMC
-- 2015 | Two and Three-Dimensional in Vitro Models of Blast-Induced Neurotrauma. | Biomedical sciences instrumentation | Europe PMC
-- 2015 | Shock tubes and blast injury modeling. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2015.04.005 | Europe PMC
-- 2015 | [Effects of exogenous pulmonary surfactant on acute lung injury in rats with severe burn-blast combined injury]. | Zhonghua yi xue za zhi | Europe PMC
-- 2015 | Techniques and Methods of Animal Brain Surgery: Perfusion, Brain Removal, and Histological Techniques | CRC Press/Taylor & Francis, Boca Raton (FL) | Europe PMC
-- 2015 | Effects of Filtering on Experimental Blast Overpressure Measurements. | PubMed | OpenAlex
-- 2015 | Simulations of Porcine Eye Exposure to Primary Blast Insult | UNC Libraries | https://doi.org/10.17615/xm56-s108 | OpenAlex
-- 2015 | Brain Tissue Mechanical Characterization and Determination of Brain Response under Confined Blasts Explosions | NDSU Repository (North Dakota State University) | OpenAlex
-- 2014 | Delayed Vision Loss and Therapeutic Intervention After Blast Injury | Investigative Ophthalmology & Visual Science | https://doi.org/10.1167/iovs.14-16135 | OpenAlex
-- 2014 | Characteristics of laser-induced shock wave injury to the inner ear of rats. | Journal of biomedical optics | https://doi.org/10.1117/1.jbo.19.12.125001 | Europe PMC
-- 2015 | Examination of the protective roles of helmet/faceshield and directionality for human head under blast waves. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2014.977878 | Europe PMC
-- 2015 | A rodent model of mild traumatic brain blast injury. | Journal of neuroscience research | https://doi.org/10.1002/jnr.23513 | Europe PMC
-- 2014 | Quantitative analysis of brain microstructure following mild blunt and blast trauma. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2014.09.026 | Europe PMC, OpenAlex
-- 2014 | Blast-Induced Acceleration in a Shock Tube: Distinguishing Primary and Tertiary Blast Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada613618 | OpenAlex
-- 2014 | Effect of catecholamine immediately after blast lung injury caused by laser-induced shock wave in a mouse model | Intensive Care Medicine Experimental | https://doi.org/10.1186/2197-425x-2-s1-o27 | OpenAlex
-- 2015 | Computational simulation of the mechanical response of brain tissue under blast loading. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-014-0616-2 | Europe PMC
-- 2014 | Regional traumatic limb hypothermia attenuates distant hepatic and renal injury following blast limb trauma in rats. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0000000000000396 | Europe PMC
-- 2014 | Insulin-like growth factor-1 binding protein 3 (IGFBP-3) promotes recovery from trauma-induced expression of inflammatory and apoptotic factors in retina. | Cytokine | https://doi.org/10.1016/j.cyto.2014.07.004 | Europe PMC
-- 2014 | Emodin inhibits inducible nitric oxide synthase in a rat model of craniocerebral explosive injury. | Neurochemical research | https://doi.org/10.1007/s11064-014-1395-y | Europe PMC, OpenAlex
-- 2014 | Scaling in neurotrauma: how do we apply animal experiments to people? | Experimental neurology | https://doi.org/10.1016/j.expneurol.2014.07.002 | Europe PMC
-- 2014 | Molecular changes and vision loss in a mouse model of closed-globe blast trauma. | Investigative ophthalmology & visual science | https://doi.org/10.1167/iovs.14-14353 | Europe PMC
-- 2014 | Understanding the Effects of Blast Wave on the Intracranial Pressure and Traumatic Brain Injury in Rodents and Humans Using Experimental Shock Tube and Numerical Simulations | Lincoln (University of Nebraska) | OpenAlex
-- 2014 | O1‐08‐06: TAU OLIGOMERS DERIVED FROM TRAUMATIC BRAIN INJURY CAUSE TOXICITY AND COGNITIVE IMPAIRMENT IN HTAU MICE | Alzheimer s & Dementia | https://doi.org/10.1016/j.jalz.2014.04.103 | OpenAlex
-- 2014 | Dual vulnerability of TDP-43 to calpain and caspase-3 proteolysis after neurotoxic conditions and traumatic brain injury. | Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism | https://doi.org/10.1038/jcbfm.2014.105 | Europe PMC, OpenAlex
-- 2014 | Inter- and Intracellular Effects of Traumatic Axonal Injury | Digital Access to Scholarship at Harvard (DASH) (Harvard University) | OpenAlex
-- 2014 | Endothelial activation and chemoattractant expression are early processes in isolated blast brain injury. | Neuromolecular medicine | https://doi.org/10.1007/s12017-014-8313-y | Europe PMC, OpenAlex
-- 2014 | Time-dependent changes in spontaneous and light-evoked retinal ganglion cell activity in a mouse model of blast-induced traumatic brain injury | Investigative Ophthalmology & Visual Science | OpenAlex
-- 2014 | Efficacy of N-acetyl cysteine in traumatic brain injury. | PloS one | https://doi.org/10.1371/journal.pone.0090617 | Europe PMC, OpenAlex
-- 2014 | Optoacoustic detection of intra- and extracranial hematomas in rats after blast injury. | Photoacoustics | https://doi.org/10.1016/j.pacs.2014.04.001 | Europe PMC
-- 2015 | Prediction of globe rupture caused by primary blast: a finite element analysis. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2013.869317 | Europe PMC, OpenAlex
-- 2014 | Optical monitoring of shock wave-induced spreading depolarization and concomitant hypoxemia in rat brain | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE | https://doi.org/10.1117/12.2040899 | OpenAlex
-- 2014 | Optoacoustic detection and monitoring of blast-induced intracranial hematomas in rats | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE | https://doi.org/10.1117/12.2045357 | OpenAlex
-- 2014 | Anatomical manifestations of primary blast ocular trauma observed in a postmortem porcine model. | Investigative ophthalmology & visual science | https://doi.org/10.1167/iovs.13-13295 | Europe PMC, OpenAlex
-- 2014 | Modelling the blast environment and relating this to clinical injury: experience from the 7/7 inquest. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2014-000245 | Europe PMC
-- 2014 | A computational study on brain tissue under blast: primary and tertiary blast injuries. | International journal for numerical methods in biomedical engineering | https://doi.org/10.1002/cnm.2629 | Europe PMC, OpenAlex
-- 2014 | Role of alveolar macrophages in the regulation of local and systemic inflammation after lung contusion. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182aaa499 | Europe PMC
-- 2014 | Application of high-intensity focused ultrasound to the study of mild traumatic brain injury. | Ultrasound in medicine & biology | https://doi.org/10.1016/j.ultrasmedbio.2013.11.023 | Europe PMC, OpenAlex
-- 2014 | Real-time optical diagnosis of the rat brain exposed to a laser-induced shock wave: observation of spreading depolarization, vasoconstriction and hypoxemia-oligemia. | PloS one | https://doi.org/10.1371/journal.pone.0082891 | Europe PMC, OpenAlex
-- 2014 | An objective index to estimate the survival rate of primary blast lung injury. | Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference | https://doi.org/10.1109/embc.2014.6943813 | Europe PMC, OpenAlex
-- 2014 | Changes of serum Tau, GFAP, TNF-α and malonaldehyde after blast-related traumatic brain injury. | Chinese journal of traumatology = Zhonghua chuang shang za zhi | Europe PMC
-- 2014 | Preliminary investigation of acute recovery and the influence of anesthetics following blast induced traumatic brain injury in C57BL/6 mice | OpenBU (Boston University) | OpenAlex
-- 2014 | STUDY OF BLAST-INDUCED MILD TRAUMATIC BRAIN INJURY: LABORATORY SIMULATION OF BLAST SHOCK WAVES | MacSphere (McMaster University) | https://doi.org/10.71548/9386 | OpenAlex
-- 2014 | Investigation of Blast Wave Propagation: Correlating External Pressures to Brain Injury Predictors | University Libraries (University of Maryland) | OpenAlex
-- 2014 | Susceptibility of parkinson's disease following mild blast traumatic brain injury | Purdue e-Pubs (Purdue University System) | OpenAlex
-- 2014 | Tools for Neuroscience: Developing Devices to Study Brain Injury and Disease | ResearchSpace (University of Auckland) | OpenAlex
-- 2014 | Primary blast injury erases long term potentiation in rat brain organotypic hippocampal slices | venue not given | OpenAlex
-- 2013 | Validations of Virtual Animal Model for Investigation of Shock/Blast Wave TBI | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2013-64587 | OpenAlex
-- 2013 | Modeling of Human Brain Tissues and Head Injuries Induced by Blast and Ballistic Impact | OakTrust (Texas A&M University Libraries) | OpenAlex
-- 2013 | A critical review of anaesthetised animal models and alternatives for military research, testing and training, with a focus on blast damage, haemorrhage and resuscitation. | Alternatives to laboratory animals : ATLA | https://doi.org/10.1177/026119291304100508 | Europe PMC
-- 2013 | [Analysis of chronergy for treatment of spinal cord injury with the allogeneic bone mesenchymal stem cells (BMscs) transplantation in rats]. | Zhongguo gu shang = China journal of orthopaedics and traumatology | Europe PMC
-- 2013 | Evaluation of Eye Injury Risk from Consumer Fireworks | VTechWorks (Virginia Tech) | OpenAlex
-- 2014 | Computational modeling of human head under blast in confined and open spaces: primary blast injury. | International journal for numerical methods in biomedical engineering | https://doi.org/10.1002/cnm.2590 | Europe PMC, OpenAlex
-- 2013 | Methodology and evaluation of intracranial pressure response in rats exposed to complex shock waves. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-013-0850-2 | Europe PMC
-- 2013 | Compound 49b protects against blast-induced retinal injury. | Journal of neuroinflammation | https://doi.org/10.1186/1742-2094-10-96 | Europe PMC
-- 2013 | SOME CONSIDERATIONS ON THE THRESHOLD AND INTER-SPECIES SCALING LAW FOR PRIMARY BLAST-INDUCED TRAUMATIC BRAIN INJURY: A SEMI-ANALYTICAL APPROACH | Journal of Mechanics in Medicine and Biology | https://doi.org/10.1142/s0219519413500656 | OpenAlex
-- 2013 | Establishment of Blast-induced Traumatic Brain Injury Animal Model | Taipei Medical University Repository | OpenAlex
-- 2013 | Manifestations of Primary Blast-Induced Ocular Trauma | Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions | https://doi.org/10.1115/sbc2013-14546 | OpenAlex
-- 2014 | A computational model of blast loading on the human eye. | Biomechanics and modeling in mechanobiology | https://doi.org/10.1007/s10237-013-0490-3 | Europe PMC, OpenAlex
-- 2015 | Modelling human eye under blast loading. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2013.779684 | Europe PMC, OpenAlex
-- 2013 | Mild traumatic brain injury in translation. | Journal of neurotrauma | https://doi.org/10.1089/neu.2012.2394 | Europe PMC
-- 2013 | Treatment of infected soft tissue blast injury in swine by regulated negative pressure wound therapy. | Annals of surgery | https://doi.org/10.1097/sla.0b013e318269d1ca | Europe PMC
-- 2013 | Mechanical ventilation increases the inflammatory response induced by lung contusion. | The Journal of surgical research | https://doi.org/10.1016/j.jss.2012.12.042 | Europe PMC
-- 2013 | A better mild traumatic brain injury model in the rat. | Acta neurochirurgica. Supplement | https://doi.org/10.1007/978-3-7091-1434-6_17 | Europe PMC, OpenAlex
-- 2013 | Adjuncts to pre-hospital resuscitation strategies for haemorrhagic shock and blast injury : supplemental oxygen and recombinant activated factor VII | University of Newcastle upon Tyne | Europe PMC
-- 2013 | Response of thoracolumbar vertebral bodies to high rate compressive loading - biomed 2013. | Biomedical sciences instrumentation | Europe PMC
-- 2013 | Quantifying human cadaver eye response to firework overpressure | venue not given | OpenAlex
-- 2013 | Parallel Human and Animal Models of Blast- and Concussion-Induced Tinnitus and Related Traumatic Brain Injury (TBI) | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada577405 | OpenAlex
-- 2013 | The impact of mild traumatic brain injury on neuronal networks and neurobehavior | ScholarlyCommons (University of Pennsylvania) | OpenAlex
-- 2013 | Mechanics of blast loading on post-mortem human and surrogate heads in the study of traumatic brain injury (TBI) using experimental and computational approaches | Lincoln (University of Nebraska) | OpenAlex
-- 2013 | Interval‐specific, blood‐brain barrier disruption in vitro after repetitive primary blast injury | venue not given | OpenAlex
-- 2012 | Primary blast injury to the eye and orbit: finite element modeling. | Investigative ophthalmology & visual science | https://doi.org/10.1167/iovs.12-10591 | Europe PMC, OpenAlex
-- 2012 | A Computational Model of the Eye for Primary and Secondary Blast Injury | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada602497 | OpenAlex
-- 2012 | Molecular Signatures and Diagnostic Biomarkers of Cumulative, Blast-Graded Mild TBI | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada582352 | OpenAlex
-- 2012 | Human head-neck computational model for assessing blast injury. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2012.07.027 | Europe PMC, OpenAlex
-- 2012 | Traumatic brain injury in humans and animal models | Uppsala University Publications (Uppsala University) | OpenAlex
-- 2012 | Lower limb blast injuries from under vehicle explosions | venue not given | https://doi.org/10.25560/39482 | OpenAlex
-- 2012 | Nanoprodrug Accumulates in Experimental Traumatic Brain Injury | Neurosurgery | https://doi.org/10.1227/01.neu.0000417739.47418.84 | OpenAlex
-- 2012 | Role of activated neutrophils in chest trauma-induced septic acute lung injury. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0b013e318254be6a | Europe PMC
-- 2012 | Blast-induced moderate neurotrauma (BINT) elicits early complement activation and tumor necrosis factor α (TNFα) release in a rat brain. | Journal of the neurological sciences | https://doi.org/10.1016/j.jns.2012.02.002 | Europe PMC, OpenAlex
-- 2012 | NEROPATHOLOGICAL APPROACH FOR BLAST-WAVE INDUCED MILD BRAIN INJURY | IU Indianapolis ScholarWorks | OpenAlex
-- 2012 | On Sources of Error in Finite Element Simulations of Blast Effects in the Human Brain | Journal of Computational and Nonlinear Dynamics | https://doi.org/10.1115/1.4006143 | OpenAlex
-- 2012 | Injury Biomechanics of the Human Eye During Blunt and Blast Loading | VTechWorks (Virginia Tech) | OpenAlex
-- 2012 | Inhaled hydrogen sulfide induces suspended animation, but does not alter the inflammatory response after blunt chest trauma. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0b013e31823f19a0 | Europe PMC
-- 2012 | Preliminary studies on differential expression of auditory functional genes in the brain after repeated blast exposures. | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2011.09.0182 | Europe PMC
-- 2012 | Inhaled recombinant activated factor VII (rFVIIa) in the management of blast lung injury | University of Newcastle upon Tyne | Europe PMC, OpenAlex
-- 2012 | Development and validation of a 3D FE model of advanced combat helmet and biomechanical analysis of human head and helmet response to primary blast insult | Human Biology | OpenAlex
-- 2011 | Cardiopulmonary, histologic, and inflammatory effects of intravenous Na2S after blunt chest trauma-induced lung contusion in mice. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318228842e | Europe PMC
-- 2012 | High-strain-rate brain injury model using submerged acute rat brain tissue slices. | Journal of neurotrauma | https://doi.org/10.1089/neu.2011.1772 | Europe PMC, OpenAlex
-- 2012 | Mild neurotrauma indicates a range-specific pressure response to low level shock wave exposure. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-011-0420-4 | Europe PMC, OpenAlex
-- 2011 | Impulsive pressurization of neuronal cells for traumatic brain injury study. | Journal of visualized experiments : JoVE | https://doi.org/10.3791/2723 | Europe PMC, OpenAlex
-- 2011 | Impulsive Pressurization of Neuronal Cells for Traumatic Brain Injury Study | Journal of Visualized Experiments | https://doi.org/10.3791/2723-v | OpenAlex
-- 2011 | Physics of IED Blast Shock Tube Simulations for mTBI Research. | Frontiers in neurology | https://doi.org/10.3389/fneur.2011.00058 | Europe PMC, OpenAlex
-- 2011 | Effects of bilateral adrenalectomy on the innate immune responses following trauma in rats. | Injury | https://doi.org/10.1016/j.injury.2010.02.035 | Europe PMC
-- 2011 | Blast-induced phenotypic switching in cerebral vasospasm. | Proceedings of the National Academy of Sciences of the United States of America | https://doi.org/10.1073/pnas.1105860108 | Europe PMC, OpenAlex
-- 2011 | Skull flexure as a contributing factor in the mechanism of injury in the rat when exposed to a shock wave. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-011-0343-0 | Europe PMC
-- 2011 | Mechanisms of primary blast-induced traumatic brain injury: insights from shock-wave research. | Journal of neurotrauma | https://doi.org/10.1089/neu.2010.1442 | Europe PMC, OpenAlex
-- 2011 | Does beta blockade postinjury prevent bone marrow suppression? | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3182169326 | Europe PMC
-- 2011 | Investigation of head response to blast loading. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181de3f4b | Europe PMC
-- 2011 | Primary blast injury: an intact tympanic membrane does not indicate the lack of a pulmonary blast injury. | Military medicine | https://doi.org/10.7205/milmed-d-10-00300 | Europe PMC, OpenAlex
-- 2011 | Computational Study on the Bridging Vein Rupture of Blast-Induced Traumatic Brain Injury Using a Numerical Human Head Model | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2011-65733 | OpenAlex
-- 2011 | Modeling Articulated Human Body Dynamics Under a Representative Blast Loading | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2011-64331 | OpenAlex
-- 2010 | A computational model to detect and quantify a primary blast lung injury using near‐infrared optical tomography | International Journal for Numerical Methods in Biomedical Engineering | https://doi.org/10.1002/cnm.1406 | OpenAlex
--  | Changes of TNF-#alpha# and IL-8 in blood plasma after blast injury combined with nypoxia in rats | venue not given | Europe PMC
-- 2010 | Blunt chest trauma induces mediator-dependent monocyte migration to the lung. | Critical care medicine | https://doi.org/10.1097/ccm.0b013e3181e8ad10 | Europe PMC
-- 2010 | Preclinical advantages of intramuscularly administered peptide A3-APO over existing therapies in Acinetobacter baumannii wound infections. | The Journal of antimicrobial chemotherapy | https://doi.org/10.1093/jac/dkq337 | Europe PMC
-- 2010 | Effect of Human and Sheep Lung Orientation on Primary Blast Injury Induced by Single Blast | venue not given | OpenAlex
-- 2010 | [Early changes in serum neutrophil elastase in rats with burn, blast injury or combined burn-blast injury and its significance]. | Zhonghua yi xue za zhi | Europe PMC
-- 2010 | Prolonged Permissive Hypotensive Resuscitation Is Associated With Poor Outcome in Primary Blast Injury With Controlled Hemorrhage | Annals of Surgery | https://doi.org/10.1097/sla.0b013e3181e00fcb | OpenAlex
-- 2010 | Developing a quantitative measurement system for assessing heterotopic ossification and monitoring the bioelectric metrics from electrically induced osseointegration in the residual limb of service members. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-010-0050-2 | Europe PMC
-- 2010 | Animal models for the study of military-related, blast-induced traumatic brain injury | Biomedical Sciences and Engineering Conference (BSEC) | https://doi.org/10.1109/bsec.2010.5510803 | OpenAlex
-- 2010 | 8.6: Presentation session: BRAiN measurement and imaging technologies, brain injuries and neuro-regeneration panel, and making a difference: Identifying and closing the knowledge gaps discussion/forum: “Animal models for the study of military-related, blast-induced traumatic brain injury” | Biomedical Sciences and Engineering Conference (BSEC) | https://doi.org/10.1109/bsec.2010.5510804 | OpenAlex
-- 2010 | Investigation of Blast Load Characteristics On Lung Injury | UWSpace (University of Waterloo) | OpenAlex
-- 2011 | Modeling blast induced neurotrauma in isolated spinal cord white matter. | Journal of medical systems | https://doi.org/10.1007/s10916-010-9464-5 | Europe PMC
-- 2010 | Numerical simulation of mechanisms of blast-induced traumatic brain injury. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.3383972 | OpenAlex
-- 2010 | Influence of skull microstructure on blast-induced pressures in the brain. | The Journal of the Acoustical Society of America | https://doi.org/10.1121/1.3383973 | OpenAlex
-- 2010 | Numerical simulation of mechanisms of blast-induced traumatic brain injury | Proceedings of meetings on acoustics | https://doi.org/10.1121/1.3492797 | OpenAlex
-- 2010 | Facial protective devices for blast-induced traumatic brain injury mitigation | DSpace@MIT (Massachusetts Institute of Technology) | OpenAlex
-- 2010 | Computational modeling of non-impact, blast induced mild traumatic brain injury | Frontiers in Neurology | https://doi.org/10.3389/conf.fneur.2010.56.00015 | OpenAlex
-- 2010 | MRI-Based Three Dimensional Modeling of Blast Traumatic Brain Injury (bTBI) | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2010-39428 | OpenAlex
-- 2010 | Rotational TBI - Experimental Diffuse Axon Injury | Frontiers in Neurology | https://doi.org/10.3389/conf.fneur.2010.56.00005 | OpenAlex
-- 2009 | Soft Materials under Air Blast Loading and Their Effect on Primary Blast Injury | UWSpace (University of Waterloo) | OpenAlex
-- 2009 | Numerical Study of Primary Blast Injury to Human and Sheep Lung Induced by Simple and Complex Blast Loadings | venue not given | OpenAlex
-- 2009 | A Blast Model of Traumatic Brain Injury in Swine | venue not given | OpenAlex
-- 2009 | Development of a large animal model for investigating resuscitation after blast and hemorrhage. | World journal of surgery | https://doi.org/10.1007/s00268-009-0105-4 | Europe PMC, OpenAlex
-- 2009 | Attenuation of pulmonary inflammation after exposure to blast overpressure by N-acetylcysteine amide. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0b013e31819c38f1 | Europe PMC, OpenAlex
-- 2009 | Mechanism of Primary Blast Injury: Insight from Microexplosive Generated Shock Wave-Induced Brain Injury Animal Model and Engineering Experiments 939 | Neurosurgery | https://doi.org/10.1227/01.neu.0000358710.57067.81 | OpenAlex
-- 2009 | Computation of Blast-Induced Traumatic Brain Injury | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2009-204882 | OpenAlex
-- 2009 | An introductory characterization of a combat-casualty-care relevant swine model of closed head injury resulting from exposure to explosive blast. | Journal of neurotrauma | https://doi.org/10.1089/neu.2008.0898 | Europe PMC
-- 2009 | Hemorrhagic shock after experimental traumatic brain injury in mice: effect on neuronal death. | Journal of neurotrauma | https://doi.org/10.1089/neu.2008.0512 | Europe PMC
-- 2009 | Protection Against Pulmonary Injury after Exposure to Blast by N‐Acetylcysteine Amide | The FASEB Journal | https://doi.org/10.1096/fasebj.23.1_supplement.753.4 | OpenAlex
-- 2009 | Computational biology - modeling of primary blast effects on the central nervous system. | NeuroImage | https://doi.org/10.1016/j.neuroimage.2009.02.019 | Europe PMC, OpenAlex
-- 2009 | Modeling Primary Blast Injury in Isolated Spinal Cord White Matter | International Conference on Biomedical Engineering and Informatics (BMEI) | https://doi.org/10.1109/bmei.2009.5305363 | OpenAlex
-- 2008 | Modeling Blast-Related Brain Injury | ORBi (University of Liège) | OpenAlex
-- 2008 | Protection against blast-induced mortality in rats by hemin. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e3181870a8c | Europe PMC, OpenAlex
-- 2008 | Pulmonary contusion induces alveolar type 2 epithelial cell apoptosis: role of alveolar macrophages and neutrophils. | Shock (Augusta, Ga.) | https://doi.org/10.1097/shk.0b013e31816a394b | Europe PMC
-- 2008 | A Multi-Scale Finite Element Model for Shock Wave-Induced Axonal Brain Injury | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2008-192342 | OpenAlex
-- 2007 | Hematopoietic progenitor cells mobilize to the site of injury after trauma and hemorrhagic shock in rats. | The Journal of trauma | https://doi.org/10.1097/ta.0b013e318142d231 | Europe PMC
-- 2007 | An Assessment of Primary Blast Injury in Human Brains: A Numerical Simulation | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2007-176155 | OpenAlex
-- 2007 | Cerebrovascular resuscitation after polytrauma and fluid restriction. | Journal of the American College of Surgeons | https://doi.org/10.1016/j.jamcollsurg.2006.11.014 | Europe PMC
-- 2007 | Numerical Modeling for the Prediction of Primary Blast Injury to the Lung | UWSpace (University of Waterloo) | OpenAlex
-- 2007 | Modeling Head Motion During Explosive Events to Assess Brain Injury Severity in a Battlefield Environment | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2007-43391 | OpenAlex
-- 2007 | Measurement of blast wave by a miniature fiber optic pressure transducer in the rat brain. | Journal of neuroscience methods | https://doi.org/10.1016/j.jneumeth.2006.07.018 | Europe PMC
-- 2006 | The pulmonary and hepatic immune microenvironment and its contribution to the early systemic inflammation following blunt chest trauma. | Critical care medicine | https://doi.org/10.1097/01.ccm.0000207343.53990.a8 | Europe PMC
-- 2005 | [Comparative study on physical parameters and biological effects of blast wave on plateau and on plain]. | Zhongguo wei zhong bing ji jiu yi xue = Chinese critical care medicine = Zhongguo weizhongbing jijiuyixue | Europe PMC
-- 2004 | Blunt chest trauma induces delayed splenic immunosuppression. | Shock (Augusta, Ga.) | https://doi.org/10.1097/01.shk.0000127684.64611.5c | Europe PMC
-- 2004 | Blast injury research: modeling injury effects of landmines, bullets, and bombs. | Clinical orthopaedics and related research | Europe PMC
-- 2004 | Blast Injury Research | Clinical Orthopaedics and Related Research | https://doi.org/10.1097/01.blo.0000128295.28666.ee | Crossref, OpenAlex
-- 2004 | Assessment of inflammatory response and sequestration of blood iron transferrin complexes in a rat model of lung injury resulting from exposure to low-frequency shock waves. | Critical care medicine | https://doi.org/10.1097/01.ccm.0000120051.79520.b6 | Europe PMC
-- 2003 | Induction of apoptosis following blunt chest trauma. | Shock (Augusta, Ga.) | https://doi.org/10.1097/01.shk.0000095057.62263.fb | Europe PMC
-- 2003 | Electron paramagnetic resonance analysis of transferrin-bound iron in animal models of blunt trauma. | The Journal of trauma | https://doi.org/10.1097/01.ta.0000043922.40376.38 | Europe PMC
-- 2003 | Study on characteristics of blast lnjury at high altitude | Xinan goufang yiyao | OpenAlex
-- 2002 | MODULATION OF PRIMARY PULMONARY BLAST INJURY BY A NEW BODY ARMOUR | Orthopaedic Proceedings | OpenAlex
-- 2001 | Lightning injury as a blast injury of skull, brain, and visceral lesions: clinical and experimental evidences. | The Keio journal of medicine | https://doi.org/10.2302/kjm.50.257 | Europe PMC
-- 2001 | Utrastructural alterationv of hippocampus and brain stem and their relationship with injury severity after blast injupr in rats | Jie fang jun yi xue za zhi | Europe PMC
-- 2000 | Effects of blast exposure on exercise performance in sheep. | The Journal of trauma | https://doi.org/10.1097/00005373-200006000-00019 | Europe PMC, Crossref
+- 2026 | Blast protection for headforms: a review of experimental studies | Shock Waves | https://doi.org/10.1007/s00193-026-01281-5 | OpenAlex
+- 2026 | Preparation and Antibacterial Hemostatic Properties of a Photothermal-Responsive Hydrogel Loaded with Natural Quercetin. | Gels (Basel, Switzerland) | https://doi.org/10.3390/gels12110950 | Europe PMC
+- 2026 | Saving the Limb-Tissue Collectors, Growth Factors, and Antibiotics in a War Injury. | Zeitschrift fur Orthopadie und Unfallchirurgie | https://doi.org/10.1055/a-2972-3247 | Europe PMC
+- 2026 | Remote intestinal changes following blast-induced thoracic trauma with transient hemorrhagic shock and hind-limb ischemia. | Intensive care medicine experimental | https://doi.org/10.1186/s40635-026-00970-w | Europe PMC
+- 2026 | Blast and fragmentation injuries associated with cluster munitions in modern warfare: a narrative review. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-026-01316-4 | Europe PMC
+- 2026 | Selective Non-Operative Management After Abdominal Gunshot and Blast Injuries in A Porcine Model. | Journal of visualized experiments : JoVE | https://doi.org/10.3791/70830 | Europe PMC, OpenAlex
+- 2026 | Hybrid III lumbar spinal column injury risk curves from vertical impact. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2026.107521 | Europe PMC, OpenAlex
+- 2026 | Radiation and thermal heat combined exposure invokes early and aggravated multi-organ damage in mice. | International journal of radiation biology | https://doi.org/10.1080/09553002.2026.2666060 | Europe PMC
+- 2026 | Hemodynamic rescue after blast injury: intravenous administration outperforms intramuscular vasopressin in a swine model. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03155-y | Europe PMC, OpenAlex
+- 2026 | Multifaceted intestinal defense following experimental blunt abdominal trauma. | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-026-03145-0 | Europe PMC
+- 2025 | Pathological point of view on the atomic bomb-related solid cancers. | Carcinogenesis | https://doi.org/10.1093/carcin/bgaf072 | Europe PMC
+- 2025 | Finite element modeling framework for evaluating the efficacy of protective plates in minimizing organ and tissue damage resulting from a blast wave impact. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2025.107070 | Europe PMC
+- 2025 | Gene Expression Changes in the Spleen, Lungs, and Liver of Wistar Rats Exposed to β-Emitted &lt;sup&gt;31&lt;/sup&gt;SiO&lt;sub&gt;2&lt;/sub&gt; Particles. | International journal of molecular sciences | https://doi.org/10.3390/ijms26062693 | Europe PMC
+- 2025 | Multi-faceted approach for identifying biomarkers for radiation injury and regulatory approval of radiation medical countermeasures | The European Physical Journal Special Topics | https://doi.org/10.1140/epjs/s11734-025-01475-5 | OpenAlex
+- 2024 | Internal radiation dose estimates in organs of Wistar rats exposed to sprayed neutron-activated 31SiO2 microparticles: first results of international multicenter study. | Journal of radiation research | https://doi.org/10.1093/jrr/rrae063 | Europe PMC
+- 2024 | Porcine blast injury model achieves prolonged elevation of intra-compartmental pressures without exogenous pressure manipulation. | Journal of orthopaedic surgery and research | https://doi.org/10.1186/s13018-024-05131-x | Europe PMC
+- 2024 | Gastrointestinal Acute Radiation Syndrome: Mechanisms, Models, Markers, and Medical Countermeasures. | Radiation research | https://doi.org/10.1667/rade-23-00196.1 | Europe PMC
+- 2024 | Pharmacokinetics of Tranexamic Acid (TXA) Delivered by Expeditious Routes in a Swine Model of Polytrauma and Hemorrhagic Shock. | Prehospital emergency care | https://doi.org/10.1080/10903127.2024.2342025 | Europe PMC
+- 2024 | Increasing the number and intensity of shock tube generated blast waves leads to earlier retinal ganglion cell dysfunction and regional cell death. | Experimental eye research | https://doi.org/10.1016/j.exer.2023.109754 | Europe PMC
+- 2024 | A comparison of fracture response in female and male lumbar spine in simulated under body blast component tests. | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2023.106303 | Europe PMC
+- 2023 | Characteristics and mechanism of lower limb injury induced by landmine blast: A research in a rabbit model. | Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES | https://doi.org/10.14744/tjtes.2023.39560 | Europe PMC, OpenAlex
+- 2023 | Injury modelling for strategic planning in protecting the national infrastructure from terrorist explosive events. | BMJ military health | https://doi.org/10.1136/bmjmilitary-2021-002052 | Europe PMC, OpenAlex
+- 2023 | Pelvis-Sacrum-Lumbar Spine Injury Characteristics From Underbody Blast Loading. | Military medicine | https://doi.org/10.1093/milmed/usad168 | Europe PMC, OpenAlex
+- 2023 | Propagation characteristics of metro blast wave and prediction of casualty area | Research Square | https://doi.org/10.21203/rs.3.rs-3326585/v1 | Europe PMC | preprint
+- 2023 | Radiation makes cells select the form of death dependent on external or internal exposure: apoptosis or pyroptosis. | Scientific reports | https://doi.org/10.1038/s41598-023-38789-0 | Europe PMC
+- 2023 | Local Effect of Ballistic Fragments Embedded Along the Carotid Sheath of a Porcine Animal Model. | Military medicine | https://doi.org/10.1093/milmed/usac276 | Europe PMC
+- 2023 | Effects of Internal Exposure of Radioactive 56MnO2 Particles on the Lung in C57BL Mice. | Current issues in molecular biology | https://doi.org/10.3390/cimb45040209 | Europe PMC
+- 2023 | 2 Developing a new model to investigate the mechanobiology of primary blast in soft tissue | BMJ Military Health | https://doi.org/10.1136/military-2022-ukdsr.2 | OpenAlex
+- 2023 | Predicting blast injury to the torso | venue not given | https://doi.org/10.25560/126478 | OpenAlex
+- 2023 | High-energy open-fracture model with initial experience of fluorescence-guided bone perfusion assessment. | Journal of orthopaedic research : official publication of the Orthopaedic Research Society | https://doi.org/10.1002/jor.25443 | Europe PMC
+- 2023 | Surface wave analysis of the skin for penetrating and non-penetrating projectile impact in porcine legs. | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-022-00521-1 | Europe PMC
+- 2022 | Pathological observation of the effects of exposure to radioactive microparticles on experimental animals. | Journal of radiation research | https://doi.org/10.1093/jrr/rrac045 | Europe PMC
+- 2022 | Oxidative damage in metal fragment-embedded Sprague-Dawley rat gastrocnemius muscle. | Current research in toxicology | https://doi.org/10.1016/j.crtox.2022.100083 | Europe PMC
+- 2022 | Key early proinflammatory signaling molecules encapsulated within circulating exosomes following traumatic injury. | Journal of inflammation (London, England) | https://doi.org/10.1186/s12950-022-00303-0 | Europe PMC
+- 2022 | Serum Indicators of Oxidative Damage from Embedded Metal Fragments in a Rat Model. | Oxidative medicine and cellular longevity | https://doi.org/10.1155/2022/5394303 | Europe PMC, OpenAlex
+- 2021 | Effects of Personal Protective Equipment on Spinal Column Loads From Underbody Blast Loading | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2021-73664 | OpenAlex
+- 2021 | Designing and Analyzing an Underbody Plate for an Armored Vehicle Subjected to Blast | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2021-71832 | OpenAlex
+- 2021 | Developing a combat-relevant translatable large animal model of heterotopic ossification. | Bone reports | https://doi.org/10.1016/j.bonr.2021.101127 | Europe PMC, OpenAlex
+- 2021 | Use of a Shock Tube Platform in the Replication of Blast Lung Injury | EPJ Web of Conferences | https://doi.org/10.1051/epjconf/202125001024 | OpenAlex
+- 2021 | Semimechanistic Modeling of the Effects of Blast Overpressure Exposure on Cefazolin Pharmacokinetics in Mice. | The Journal of pharmacology and experimental therapeutics | https://doi.org/10.1124/jpet.121.000797 | Europe PMC, OpenAlex
+- 2021 | Regional Gene Therapy with Transduced Human Cells: The Influence of "Cell Dose" on Bone Repair. | Tissue engineering. Part A | https://doi.org/10.1089/ten.tea.2020.0382 | Europe PMC
+- 2021 | Human Thoracolumbar Spine Tolerance to Injury and Mechanisms From Caudo-Cephalad Impacts | venue not given | https://doi.org/10.1115/1.0004620v | OpenAlex
+- 2021 | Melatonin pretreatment alleviates blast-induced oxidative stress in the hypothalamic-pituitary-gonadal axis by activating the Nrf2/HO-1 signaling pathway. | Life sciences | https://doi.org/10.1016/j.lfs.2021.119722 | Europe PMC, OpenAlex
+- 2021 | Biological impacts on the lungs in rats internally exposed to radioactive 56MnO2 particle. | Scientific reports | https://doi.org/10.1038/s41598-021-90443-9 | Europe PMC
+- 2021 | Development of a rodent high-energy blast injury model for investigating conditions associated with traumatic amputations. | Bone & joint research | https://doi.org/10.1302/2046-3758.103.bjr-2020-0367.r1 | Europe PMC
+- 2020 | An Open-Globe Porcine Injury Platform for Assessing Therapeutics and Characterizing Biological Effects. | Current protocols in toxicology | https://doi.org/10.1002/cptx.98 | Europe PMC
+- 2020 | Human Thoracolumbar Spine Tolerance to Injury and Mechanisms From Caudo-Cephalad Impacts | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2020-23828 | OpenAlex
+- 2020 | Internal doses in experimental mice and rats following exposure to neutron-activated 56MnO2 powder: results of an international, multicenter study. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-020-00870-x | Europe PMC
+- 2020 | Experimental induction of blunt chest trauma in mice: A modified approach with evaluation in dummies and cadavers. | Experimental and therapeutic medicine | https://doi.org/10.3892/etm.2020.9156 | Europe PMC
+- 2020 | A New Understanding of the Mechanism of Injury to the Pelvis and Lower Limbs in Blast. | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2020.00960 | Europe PMC
+- 2020 | Replicating landmine blast loading in cellular in vitro models. | Physical biology | https://doi.org/10.1088/1478-3975/ab7d1c | Europe PMC
+- 2020 | A Drug-Loaded, Flexible Microelectrode Array to Improve Functional Recovery Following Traumatic Amputation and Peripheral Nerve Injuries | Digital Access to Scholarship at Harvard (DASH) (Harvard University) | OpenAlex
+- 2020 | Impact of Local High Doses of Radiation by Neutron Activated Mn Dioxide Powder in Rat Lungs: Protracted Pathologic Damage Initiated by Internal Exposure. | Biomedicines | https://doi.org/10.3390/biomedicines8060171 | Europe PMC
+- 2020 | A survey of computational models for blast induced human injuries for security and defence applications | Joint Research Centre (European Commission) | https://doi.org/10.2760/685 | OpenAlex
+- 2020 | Identifying primary, secondary and tertiary blast force skeletal trauma patterns for forensic recovery applications | OpenBU (Boston University) | OpenAlex
+- 2019 | CORR Insights®: Do Battlefield Injury-acquired Indwelling Metal Fragments Induce Metal Immunogenicity? | Clinical Orthopaedics and Related Research | https://doi.org/10.1097/corr.0000000000001065 | OpenAlex
+- 2019 | In Situ Crosslinking Bionanocomposite Hydrogels with Potential for Wound Healing Applications. | Journal of functional biomaterials | https://doi.org/10.3390/jfb10040050 | Europe PMC
+- 2019 | Insight Into the Design of Blast-Mitigating Floor Mats Using Design of Experiments | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2019-10598 | OpenAlex
+- 2019 | A Shoulder Injury Criterion for the EuroSID-2re Applicable in a Large Loading Condition Spectrum of the Military Domain. | Stapp car crash journal | https://doi.org/10.4271/2019-22-0006 | Europe PMC, OpenAlex
+- 2019 | Surface Motion Changes of Tympanic Membrane Damaged by Blast Waves. | Journal of biomechanical engineering | https://doi.org/10.1115/1.4044052 | Europe PMC, OpenAlex
+- 2019 | In vivo model of human post-traumatic heterotopic ossification demonstrates early fibroproliferative signature. | Journal of translational medicine | https://doi.org/10.1186/s12967-019-1996-y | Europe PMC
+- 2019 | Necroptosis in a murine repeated primary blast injury model | Investigative Ophthalmology & Visual Science | OpenAlex
+- 2019 | Restricting Lower Limb Flail is Key to Preventing Fatal Pelvic Blast Injury. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-019-02296-z | Europe PMC
+- 2020 | CD28 deficiency attenuates primary blast-induced renal injury in mice via the PI3K/Akt signalling pathway. | BMJ military health | https://doi.org/10.1136/jramc-2019-001181 | Europe PMC, OpenAlex
+- 2019 | Using Simulation to Address a Training Gap in Battlefield Ocular Trauma: A Lateral Canthotomy and Cantholysis (LCC) Prototype Training System. | Military medicine | https://doi.org/10.1093/milmed/usy285 | Europe PMC, OpenAlex
+- 2019 | Failure of Indomethacin and Radiation to Prevent Blast-induced Heterotopic Ossification in a Sprague-Dawley Rat Model. | Clinical orthopaedics and related research | https://doi.org/10.1097/corr.0000000000000594 | Europe PMC
+- 2019 | Influence of energy absorbers on Malgaigne fracture mechanism in lumbar-pelvic system under vertical impact load. | Computer methods in biomechanics and biomedical engineering | https://doi.org/10.1080/10255842.2018.1553238 | Europe PMC, OpenAlex
+- 2018 | Lower Extremity Biomechanical Response of Female and Male Post-Mortem Human Surrogates to High-Rate Vertical Loading During Simulated Under-Body Blast Events | VTechWorks (Virginia Tech) | OpenAlex
+- 2018 | Interaction of the hydrogen sulfide system with the oxytocin system in the injured mouse heart. | Intensive care medicine experimental | https://doi.org/10.1186/s40635-018-0207-0 | Europe PMC
+- 2018 | An electrochemically deposited collagen wound matrix combined with adipose-derived stem cells improves cutaneous wound healing in a mouse model of type 2 diabetes. | Journal of biomaterials applications | https://doi.org/10.1177/0885328218803754 | Europe PMC
+- 2018 | A finite element model of an anthropomorphic test device lower limb to assess risk of injuries during vertical accelerative loading. | Journal of biomechanics | https://doi.org/10.1016/j.jbiomech.2018.09.020 | Europe PMC, OpenAlex
+- 2018 | Demethylation of ITGAV accelerates osteogenic differentiation in a blast-induced heterotopic ossification in vitro cell culture model. | Bone | https://doi.org/10.1016/j.bone.2018.09.008 | Europe PMC
+- 2018 | Electrophysiological Correlates of Blast-Wave Induced Cerebellar Injury. | Scientific reports | https://doi.org/10.1038/s41598-018-31728-4 | Europe PMC
+- 2018 | Controlled Delivery of a Focal Adhesion Kinase Inhibitor Results in Accelerated Wound Closure with Decreased Scar Formation. | The Journal of investigative dermatology | https://doi.org/10.1016/j.jid.2018.04.034 | Europe PMC
+- 2019 | Guidelines for using animal models in blast injury research. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2018-000956 | Europe PMC, OpenAlex
+- 2018 | Hypoxia-selective allosteric destabilization of activin receptor-like kinases: A potential therapeutic avenue for prophylaxis of heterotopic ossification. | Bone | https://doi.org/10.1016/j.bone.2018.03.027 | Europe PMC
+- 2018 | Cohousing Male Mice with and without Segmental Bone Defects. | Comparative medicine | Europe PMC
+- 2018 | Biomechanical Measurement and Modeling of Human Eardrum Injury in Relation to Blast Wave Direction. | Military medicine | https://doi.org/10.1093/milmed/usx149 | Europe PMC, OpenAlex
+- 2018 | Smoke Inhalation Injury: Etiopathogenesis, Diagnosis, and Management | Indian Journal of Critical Care Medicine | https://doi.org/10.4103/ijccm.ijccm_460_17 | OpenAlex
+- 2018 | Tissue perfusion and organ dysfunction following traumatic injury | King's College London (University of London) | Europe PMC
+- 2018 | MECHANICAL PROPERTIES OF HUMAN INCUDOSTAPEDIAL JOINT AND TYMPANIC MEMBRANE IN NORMAL AND BLAST-DAMAGED EARS | SHAREOK (University of Oklahoma; University of Central Oklahoma) | OpenAlex
+- 2018 | Response of the biped head physical model to low level shock waves | TNO Repository | OpenAlex
+- 2017 | Cerebral impact of prenatal irradiation by 131I: an experimental model of clinical neuroradioembryological effects. | Problemy radiatsiinoi medytsyny ta radiobiolohii | https://doi.org/10.33145/2304-8336-2017-22-238-269 | Europe PMC
+- 2017 | Development of the CAVEMAN Human Body Model: Validation of Lower Extremity Sub-Injurious Response to Vertical Accelerative Loading. | Stapp car crash journal | https://doi.org/10.4271/2017-22-0007 | Europe PMC, OpenAlex
+- 2017 | Pulsatile Lavage of Musculoskeletal Wounds Causes Muscle Necrosis and Dystrophic Calcification in a Rat Model. | The Journal of bone and joint surgery. American volume | https://doi.org/10.2106/jbjs.17.00330 | Europe PMC
+- 2017 | Development and Validation of a Finite Element Dummy Lower Limb Model for Under-body blast Applications | VTechWorks (Virginia Tech) | OpenAlex
+- 2017 | Dynamic Properties of Human Tympanic Membrane After Exposure to Blast Waves. | Annals of biomedical engineering | https://doi.org/10.1007/s10439-017-1870-0 | Europe PMC, OpenAlex
+- 2017 | Modelling spinal injury due to high-rate axial loading | venue not given | https://doi.org/10.25560/74961 | OpenAlex
+- 2017 | Recovery From Fatigue and Injury in Rat Muscle Imbedded With Heavy Metals | The FASEB Journal | https://doi.org/10.1096/fasebj.31.1_supplement.lb787 | OpenAlex
+- 2017 | Internal exposure to neutron-activated 56Mn dioxide powder in Wistar rats: part 1: dosimetry. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-016-0678-x | Europe PMC
+- 2017 | Internal exposure to neutron-activated 56Mn dioxide powder in Wistar rats-Part 2: pathological effects. | Radiation and environmental biophysics | https://doi.org/10.1007/s00411-016-0676-z | Europe PMC
+- 2017 | Effect of vacuum sealing drainage on the expression of VEGF and miRNA-17-5p in seawater-immersed blast-injury wounds. | Experimental and therapeutic medicine | https://doi.org/10.3892/etm.2017.4057 | Europe PMC
+- 2017 | Traumatized muscle-derived multipotent progenitor cells recruit endothelial cells through vascular endothelial growth factor-A action. | Journal of tissue engineering and regenerative medicine | https://doi.org/10.1002/term.2205 | Europe PMC
+- 2017 | Blast Injury Outcome Study in Armed forces Personnel (BIOSAP) and Blast Injury In Pigs study (BIIPs) | University College London (University of London) | Europe PMC
+- 2017 | Combat Vascular Trauma: From Characterization to Innovation | TSpace (University of Toronto) | OpenAlex
+- 2017 | Combat Vascular Trauma_ From Characterization to Innovation.pdf | Scholarship@Western (Western University) | OpenAlex
+- 2016 | The Influence of the CTIP Polymorphism, Q418P, on Homologous Recombination and Predisposition to Radiation-Induced Tumorigenesis (mainly rAML) in Mice. | Radiation research | https://doi.org/10.1667/rr14495.1 | Europe PMC
+- 2016 | Biomechanical Response of the Human Pelvis: a High-Rate Vertical Loading Pilot Study | venue not given | https://doi.org/10.18130/v3fx0n | OpenAlex
+- 2016 | Regarding a rodent model of primary blast limb trauma. | Injury | https://doi.org/10.1016/j.injury.2016.03.036 | Europe PMC, OpenAlex
+- 2016 | Full-thickness porcine burns infected with Staphylococcus aureus or Pseudomonas aeruginosa can be effectively treated with topical antibiotics. | Wound repair and regeneration : official publication of the Wound Healing Society [and] the European Tissue Repair Society | https://doi.org/10.1111/wrr.12409 | Europe PMC
+- 2015 | A shock to the system | Rail professional | OpenAlex
+- 2015 | Finite Element Analysis Of Large Deformation Of Articular Cartilage In Upper Ankle Joint Of Occupant In Military Vehicles During Explosion | Archives of Metallurgy and Materials | https://doi.org/10.1515/amm-2015-0356 | OpenAlex
+- 2016 | Polyvinyl alcohol nanofiber formulation of the designer antimicrobial peptide APO sterilizes Acinetobacter baumannii-infected skin wounds in mice. | Amino acids | https://doi.org/10.1007/s00726-015-2080-4 | Europe PMC
+- 2015 | Modelling the effects of blast loads in rail vehicles | White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York) | OpenAlex
+- 2015 | Influence of radiation quality on mouse chromosome 2 deletions in radiation-induced acute myeloid leukaemia. | Mutation research. Genetic toxicology and environmental mutagenesis | https://doi.org/10.1016/j.mrgentox.2015.07.012 | Europe PMC
+- 2015 | Description of blast injuries: literature review, case report and proposal for a new classification | Case reports | OpenAlex
+- 2015 | Assessment of temporal and spatial alterations in spinal glial reactivity and the extent of cervical spinal axonal injury in the rat after blast overpressure exposure | venue not given | OpenAlex
+- 2014 | Dynamic Responses of Intact Post Mortem Human Surrogates from Inferior-to-Superior Loading at the Pelvis. | Stapp car crash journal | https://doi.org/10.4271/2014-22-0005 | Europe PMC, OpenAlex
+- 2014 | A review of the evolution of intraosseous access in tactical settings and a feasibility study of a human cadaver model for a humeral head approach. | Military medicine | https://doi.org/10.7205/milmed-d-13-00484 | Europe PMC
+- 2015 | Development of an Animal Model for Burn-Blast Combined Injury and Cardiopulmonary System Changes in the Early Shock Stage. | The Indian journal of surgery | https://doi.org/10.1007/s12262-014-1095-5 | Europe PMC
+- 2014 | [Vacuum sealing drainage promotes experimental pig explosive abdomen wound healing]. | Xi bao yu fen zi mian yi xue za zhi = Chinese journal of cellular and molecular immunology | Europe PMC
+- 2014 | Imaging comparison of pelvic ring disruption and injury reduction with use of the junctional emergency treatment tool for preinjury and postinjury pelvic dimensions: a cadaveric study with computed tomography. | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | https://doi.org/10.55460/wdi0-7q18 | Europe PMC, OpenAlex
+- 2013 | Using augmented reality as a clinical support tool to assist combat medics in the treatment of tension pneumothoraces. | Military medicine | https://doi.org/10.7205/milmed-d-13-00074 | Europe PMC
+- 2013 | Development of Finite Element Rat Head Model to Study the Effect of Incident Pressure and Skull Rigidity Under Blast-Induced Biomechanical Loading | Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions | https://doi.org/10.1115/sbc2013-14797 | OpenAlex
+- 2013 | Foot and ankle blast injury and its mitigation | venue not given | https://doi.org/10.25560/25576 | OpenAlex
+- 2013 | Numerical simulations of the occupant head response in an infantry vehicle under blunt impact and blast loading conditions. | Proceedings of the Institution of Mechanical Engineers. Part H, Journal of engineering in medicine | https://doi.org/10.1177/0954411913483430 | Europe PMC
+- 2013 | Using multimodal imaging techniques to monitor limb ischemia: a rapid noninvasive method for assessing extremity wounds | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE | https://doi.org/10.1117/12.2000467 | OpenAlex
+- 2013 | In vitro primary blast injury induces cell death in the hippocampus | venue not given | OpenAlex
+- 2013 | Computational modeling of trabecular bone in lower extremity injuries due to impact | DSpace@MIT (Massachusetts Institute of Technology) | OpenAlex
+- 2013 | NUMERICAL ANALYSIS OF THE INFLUENCE OF BLAST WAVE ON HUMAN BODY | venue not given | OpenAlex
+- 2013 | Study of the Shoulder Response to a High Speed - Short Displacement Lateral Impact using Post Mortem Human Subjects and ES-2re dummy. | venue not given | OpenAlex
+- 2012 | Nonlinear FEA Simulation of Thorax Dynamic Response Under Blast Load | ASME International Mechanical Engineering Congress and Exposition (IMECE) | https://doi.org/10.1115/imece2012-88748 | OpenAlex
+- 2012 | Simulation-based design of vehicles exposed to blast threats for improved occupant survivability | WIT transactions on state-of-the-art in science and engineering | https://doi.org/10.2495/978-1-84564-750-6/16 | OpenAlex
+- 2012 | Military 'live tissue trauma training' using animals in the U.S. - its purpose, importance and commentary on military medical research and the debate on use of animals in military training | Journal of military and veterans' health/Journal of military and veterans' health. | OpenAlex
+- 2012 | New swine model of infected soft tissue blast injury. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318253b592 | Europe PMC
+- 2012 | Development of a finite element model for blast injuries to the pig mandible and a preliminary biomechanical analysis. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e3182515cb1 | Europe PMC
+- 2012 | Blast injuries to the human mandible: development of a finite element model and a preliminary finite element analysis. | Injury | https://doi.org/10.1016/j.injury.2012.07.187 | Europe PMC
+- 2012 | Targeted resuscitation improves coagulation and outcome. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e318248347b | Europe PMC
+- 2012 | Assessment of Neurogenesis by BrdU Labeling After Traumatic Brain Injury | Springer protocols handbooks/Springer protocols | https://doi.org/10.1007/978-1-61779-782-8_29 | OpenAlex
+- 2012 | Nanowired drug delivery of antioxidant compound H-290/51 enhances neuroprotection in hyperthermia-induced neurotoxicity. | CNS & neurological disorders drug targets | https://doi.org/10.2174/187152712799960736 | Europe PMC
+- 2012 | Development of a ballistic model of combat groin injury. | The journal of trauma and acute care surgery | https://doi.org/10.1097/ta.0b013e31821bf65a | Europe PMC, OpenAlex
+- 2012 | Researches on simulation of primary blast injury:an overview | Acta Laboratorium Animalis Scientia Sinica | OpenAlex
+- 2012 | Shock Tube Design and the Kinematics of the Hybrid III Dummy Head under Shock Waves of Blast | NDSU Repository (North Dakota State University) | OpenAlex
+- 2012 | Primary and secondary skeletal blast trauma. | Journal of forensic sciences | https://doi.org/10.1111/j.1556-4029.2011.01938.x | Europe PMC, OpenAlex
+- 2011 | [Experimental studies on the early treatment of soft tissue explosion injury by vacuum-assisted closure]. | Zhongguo gu shang = China journal of orthopaedics and traumatology | Europe PMC
+- 2011 | Evaluation of Lower Limb Injury Mitigation Techniques for High Velocity Impacts With the Mil-LX | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2011-53269 | OpenAlex
+- 2011 | Authors' reply: abdominal trauma in primary blast injury (Br J Surg 2011; 98: 168–179) | British journal of surgery | https://doi.org/10.1002/bjs.7611 | OpenAlex
+- 2011 | The effect of both a thoracic trauma and a soft-tissue trauma on fracture healing in a rat model. | Acta orthopaedica | https://doi.org/10.3109/17453674.2011.570677 | Europe PMC
+- 2011 | Multi-drug resistant Bacteroides fragilis recovered from blood and severe leg wounds caused by an improvised explosive device (IED) in Afghanistan. | Anaerobe | https://doi.org/10.1016/j.anaerobe.2011.02.007 | Europe PMC
+- 2011 | Effects of hypothalamus destruction on the level of plasma corticosterone after blast injury and its relation to interleukin-6 in rats. | Cytokine | https://doi.org/10.1016/j.cyto.2010.12.011 | Europe PMC
+-  | Controlled hypothermia relieves secondary lung damage after explosive injury of limb in rats | venue not given | Europe PMC
+- 2011 | Differential genetic responses to ionizing irradiation in individual families of Japanese medaka, Oryzias latipes. | Mutation research | https://doi.org/10.1016/j.mrgentox.2010.11.001 | Europe PMC
+- 2010 | Treatment of Traumatic Brain Injury by Localized Application of Subatmospheric Pressure to the Site of Cortical Impact | Defense Technical Information Center (DTIC) | https://doi.org/10.21236/ada542618 | OpenAlex
+- 2010 | Radiation combined injury: overview of NIAID research. | Health physics | https://doi.org/10.1097/hp.0b013e3181a6ee32 | Europe PMC, OpenAlex
+- 2010 | Differential alteration of heat shock protein 90 in mice modifies glucocorticoid receptor function and susceptibility to trauma. | Journal of neurotrauma | https://doi.org/10.1089/neu.2009.0926 | Europe PMC
+- 2010 | Assessment of explosion effects in railway stations | Joint Research Centre (European Commission) | OpenAlex
+- 2010 | Development Of Lower Extremity Injury Criteria And Biomechanical Surrogate To Evaluate Military Vehicle Occupant Injury During An Explosive Blast Event | Human Biology | OpenAlex
+- 2010 | Mechanical Tissue Resuscitation Treatment Reduces Brain Tissue Volume and Intracerebral Hemorrhage and Increases Blood Perfusion in a Traumatic Brain Injury Model in Swine | venue not given | OpenAlex
+- 2010 | MATERIAL MODELING AND ANALYSIS FOR THE DEVELOPMENT OF A REALISTIC BLAST HEADFORM | Lincoln (University of Nebraska) | OpenAlex
+- 2009 | Faculty Opinions recommendation of Blast overpressure in rats: recreating a battlefield injury in the laboratory. | Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature | https://doi.org/10.3410/f.1166990.629101 | OpenAlex
+- 2009 | Lower extremity injury criteria for evaluating military vehicle occupant injury in underbelly blast events. | Stapp car crash journal | https://doi.org/10.4271/2009-22-0009 | Europe PMC, OpenAlex
+- 2009 | Computational Assessment of Occupant Injury Caused by Mine Blasts underneath Infantry Vehicles | International Journal of Vehicle Structures and Systems | https://doi.org/10.4273/ijvss.1.1-3.07 | OpenAlex
+- 2009 | Simulation-based design of vehicles exposed to blast threats for improved occupant survivability | WIT transactions on the built environment | https://doi.org/10.2495/safe090431 | OpenAlex
+- 2009 | Mechanical Response of Rat Cortical Neurons: AFM Indentations and Preliminary Modeling | ASME Summer Bioengineering Conference (SBC) | https://doi.org/10.1115/sbc2009-206207 | OpenAlex
+- 2009 | Exposure of swine to nonpenetrating blast results in reactive astrogliosis, fiber degeneration, and upregulation of inflammatory markers | The FASEB Journal | https://doi.org/10.1096/fasebj.23.1_supplement.926.1 | OpenAlex
+- 2009 | MSCT findings in a controlled bus bombing using a pig model:Injury types, patterns and severity in a mass fatality | Research at the University of Copenhagen (University of Copenhagen) | OpenAlex
+- 2009 | The use of established skeletal muscle cell lines to assess potential toxicity from embedded metal fragments. | Toxicology in vitro : an international journal published in association with BIBRA | https://doi.org/10.1016/j.tiv.2008.12.008 | Europe PMC
+- 2008 | Application of Mathematical Modeling in Potentially Survivable Blast Threats in Military Vehicles | venue not given | OpenAlex
+- 2008 | Medical countermeasures for radiation combined injury: radiation with burn, blast, trauma and/or sepsis. report of an NIAID Workshop, March 26-27, 2007. | Radiation research | https://doi.org/10.1667/rr1295.1 | Europe PMC, OpenAlex
+- 2008 | Skeletal Trauma: Identification of Injuries Resulting from Human Rights Abuse and Armed Conflict | Thammasat University Digital Collections | OpenAlex
+- 2008 | [Therapeutic effect of vacuum-assisted closure technology on infected explosion wound of pig]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | Europe PMC
+- 2008 | Analysis of traumatic condition on abdominal injury of rats caused by explosion in enclosed spaces | Journal of Traumatic Surgery | OpenAlex
+- 2007 | Managing burn victims of suicide bombing attacks: outcomes, lessons learnt, and changes made from three attacks in Indonesia. | Critical care (London, England) | https://doi.org/10.1186/cc5681 | Europe PMC, OpenAlex
+- 2006 | Multi-Scale Visual Analysis of Trauma Injury | Information Visualization | https://doi.org/10.1057/palgrave.ivs.9500137 | OpenAlex
+- 2006 | Extremity War Injuries: State of the Art and Future Directions. Prioritized Future Research Objectives | Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/00124635-200600001-00045 | OpenAlex
+- 2006 | Changes of hemodynamics after blast,fragment and blast-fragment injury in pigs at high altitude | Journal of Traumatic Surgery | OpenAlex
+- 2006 | Assessment of Explosion Strength of Condensed Explosives Based on Animals’ Primary Blast Injuries | Initiators & Pyrotechnics | OpenAlex
+- 2005 | Experimental study on ocular trauma of animals inside the tank | Di-san junyi daxue xuebao | OpenAlex
+- 2003 | A new model of blast injury from a spherical explosive and its special wound in the maxillofacial region. | Military medicine | https://doi.org/10.1093/milmed/168.4.330 | Europe PMC
+- 2002 | The effects of primary thoracic blast injury and morphine on the response to haemorrhage in the anaesthetised rat. | Experimental physiology | https://doi.org/10.1113/eph8702432 | Europe PMC, Crossref, OpenAlex
+- 2001 | Possible role of natural killer cells in negative selection of mutant lymphocytes that fail to express the human leukocyte antigen-A2 allele. | Mutation research | https://doi.org/10.1016/s0027-5107(01)00106-3 | Europe PMC
+- 2001 | The mammalian safety of Bacillus thuringiensis-based insecticides. | Journal of invertebrate pathology | https://doi.org/10.1006/jipa.2000.5000 | Europe PMC
+- 2001 | Study on Thoracic Explosive Injury from Explosive Device | Zhongguo xiong-xin xueguan waike linchuang zazhi | OpenAlex
+- 2000 | Doxapram attenuates the apnoea induced by primary thoracic blast injury in the anaesthetised rat. | Durham Research Online (Durham University) | OpenAlex
+- 2000 | Hypertonic saline–dextran is ineffective for resuscitation after thoracic blast and haemorrhage | Journal of British Surgery | https://doi.org/10.1046/j.1365-2168.2000.01544-73.x | Crossref
+- 2000 | Effects of primary thoracic blast injury on the response to haemorrhage in the anaesthetised rat. | venue not given | OpenAlex
+- 2000 | Electrocardiographic changes following primary blast injury to the thorax. | Journal of the Royal Naval Medical Service | https://doi.org/10.1136/jrnms-86-125 | Europe PMC, OpenAlex
+- 2000 | Effects of morphine on the response to haemorrhage after primary thoracic blast injury in the anaesthetised rat. | Durham Research Online (Durham University) | OpenAlex
 
