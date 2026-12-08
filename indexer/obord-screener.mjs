@@ -16,7 +16,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
-//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|every   return earlier model decisions to the queue first ("excluded" = model exclusions and holds; "every" = all model decisions)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every   return earlier model decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -68,7 +68,9 @@ HOW TO APPLY THE RULES:
 - Preclinical studies never fail the population criterion. An animal, cadaver, cell, tissue, or computational study of blast overpressure with a biological, injury, or protective outcome is included with preclinical=true.
 - Reviews (narrative, scoping, systematic, meta-analyses) and clinical guidance on the effects of blast overpressure in military or other occupational groups are included. They need no comparator and need not report new data.
 - Civilian victims of bombings, terrorist attacks, explosive weapons, or industrial or accidental explosions are included, adults and children alike; set setting to "Civilian, non-occupational". Civilians injured by explosions at work are "Civilian occupational".
-- Studies of people who survived, witnessed, or responded to a bombing, explosive attack, or explosion are included when they measure any health outcome, physical or psychological (for example PTSD, depression, anxiety, or posttraumatic growth), even though blast overpressure itself was not measured. Exposure in these studies is "High-level blast".
+- Civilians (setting "Civilian, non-occupational") are included only when they were physically exposed to the blast and the study measures a physical, neurological, auditory, vestibular, or visual outcome, a blast injury, or the treatment and outcome of a blast injury.
+- Mental-health studies of survivors, witnesses, or responders of a bombing or explosion (for example PTSD, depression, anxiety, or posttraumatic growth) are excluded unless the study establishes physical blast exposure and measures it as the exposure. The psychological trauma of an attack is not blast overpressure exposure.
+- For every population, exclude studies of care delivery, triage, logistics, transfusion or resuscitation protocols, hospital or system response, staffing, training, preparedness, public health planning, or media coverage, where blast is only the cause of injury and the study does not examine what blast did to the people exposed.
 - Studies of people defined by their occupational blast exposure or blast-related injury (for example service members, veterans, breachers, or operators with blast-related TBI) meet the population and exposure criteria even when exposure was not measured directly; this includes treatment and rehabilitation studies in those groups.
 - Engineering, materials, vehicle, and test studies are included only when they concern protecting people from blast overpressure (helmets, eyewear, body armor, hearing protection, occupant overpressure in vehicles or shelters). Structural, vessel, or materials work with no stated link to protecting people is excluded.
 - Your decision must agree with your reason. If your reason says a required criterion is not met, the decision is "exclude"; if it says the criteria are met, the decision is "include".
@@ -234,6 +236,7 @@ for (const i of queue.items) {
 // --rescreen returns earlier model decisions to the queue: "organ" for exclusions
 // that cited organ scope, "included" for model-included works (to refresh tags).
 const RS = process.argv.includes("--rescreen") ? process.argv[process.argv.indexOf("--rescreen") + 1] : "";
+const preclinicalNos = new Set(screened.records.filter(r => r.preclinical).map(r => r.no));
 const ORGAN_REASON = /organ|lung|pulmon|thora|abdom|gastro|bowel|extremit|amput|limb|burn|skin|ocular|eye|retin|vision|cardi|heart|vascular|musculo|orthop/i;
 if (RS) for (const i of queue.items) {
   const byModel = i.screenedBy && !["rules", "mock", "curator"].includes(i.screenedBy);
@@ -242,6 +245,7 @@ if (RS) for (const i of queue.items) {
   if ((RS === "included" || RS === "all") && i.screening === "included" && i.recordNo) i.screening = "pending";
   if (RS === "every" && ["included", "excluded", "held"].includes(i.screening)) i.screening = "pending";
   if (RS === "excluded" && ["excluded", "held"].includes(i.screening)) i.screening = "pending";
+  if (RS === "human" && i.screening === "included" && i.recordNo && !preclinicalNos.has(i.recordNo)) i.screening = "pending";
 }
 const todo = queue.items.filter(i => i.screening === "pending").slice(0, MAX);
 const now = today();
