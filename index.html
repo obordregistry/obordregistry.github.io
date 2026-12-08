@@ -8,6 +8,8 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/privacy.js"></script>
 <meta name="description" content="Occupational Blast Overpressure Research Database: a searchable, link-out registry of blast overpressure research across military, civilian, and law-enforcement settings.">
 <style>
   :root{
@@ -274,7 +276,7 @@
 
         <section class="live" aria-labelledby="live-h">
           <h2 id="live-h">Latest research</h2>
-          <p class="note">This section pulls live from three open sources, Europe PMC (which indexes PubMed and MEDLINE plus PMC and preprints), Crossref, and OpenAlex, merged and de-duplicated by DOI, so it refreshes on its own each time the page loads. Items here are not yet appraised. If the services cannot be reached in this preview, the feed loads when the page is served from a host or opened directly in a browser.</p>
+          <p class="note">This section shows the newest matching studies from Europe PMC (which includes PubMed and MEDLINE, PubMed Central, and preprints), Crossref, and OpenAlex, drawn directly from those services each time the page loads. These items have not been screened or tagged. A study that meets OBORD's inclusion rules is added to the registry above, with its tags, after the next screening run, which takes place twice a week.</p>
           <p class="live-status" id="live-status" role="status">Loading the latest research.</p>
           <ul id="live-list"></ul>
         </section>
@@ -286,10 +288,19 @@
 
 <footer class="site">
   <div class="wrap">
-    <h2>About this registry</h2>
-    <p>OBORD is a standalone research registry for occupational blast overpressure. Military occupational blast is the core, with a civilian-occupations section that takes in law enforcement. It points to primary sources and does not host full text.</p>
-    <p>Method: inclusion follows a PECO frame, every screening decision is logged publicly, and every record's DOI is checked against its registration before publication. Condition tiers follow the OBORD research and architecture memo and move as records are added.</p>
-    <p>Accessibility: semantic structure, labeled controls, and keyboard operation, built toward WCAG 2.1 AA.</p>
+    <h2>About OBORD</h2>
+    <p>OBORD, the Occupational Blast Overpressure Research Database, is a free index of published research on blast overpressure and blast injury among people exposed at work and civilians exposed to explosions. It links to each study's primary source and does not host full text. It is operated by Timothy J. Grossman.</p>
+    <ul class="footlinks">
+      <li><a href="methods.html">Methods and AI Disclosure</a></li>
+      <li><a href="disclaimer.html">Disclaimer</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="privacy.html">Privacy Notice</a></li>
+      <li><a href="accessibility.html">Accessibility</a></li>
+      <li><a href="corrections.html">Corrections and Contact</a></li>
+      <li><a href="embed.html">Embed OBORD</a></li>
+      <li><button type="button" data-privacy-settings>Privacy settings</button></li>
+    </ul>
+    <p>Data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Software released under the <a href="https://github.com/obordregistry/obordregistry.github.io/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:info@obordregistry.org">info@obordregistry.org</a>.</p>
     <p><button type="button" class="btn" id="theme">Switch light or dark</button></p>
   </div>
 </footer>
@@ -605,7 +616,9 @@ function obordStart(){
   // Same phrase rules as the indexer: "blast" counts only inside these phrases.
   var EXPOSURE_RE=/\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching|improvised explosive devices?|VBIEDs?|explosively formed (penetrators?|projectiles?)|bombings?|explosion[- ](injur(y|ies)|related)|explosive injur(y|ies))\b/i;
   var OFFTOPIC_RE=/\b(furnaces?|ironmaking|steelmaking|smelt\w*|slag|supernova\w*|astrophys\w*|blast crisis|myeloblast\w*|blastoma\w*|sand ?blast\w*|abrasive blast\w*|rock fragmentation|quarr(y|ies)|tunnel\w*|concrete|masonry|glazing)\b/i;
-  function topical(s){ s=s||""; return EXPOSURE_RE.test(s) && !OFFTOPIC_RE.test(s); }
+  // A title must also name a health, human, or protective subject, so blast physics, mining, and materials papers stay out.
+  var SUBJECT_RE=/\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|auditory|hearing|tinnitus|vestibul\w*|ocular|eyes?|retin\w*|psychiatr\w*|ptsd|mental|military|veterans?|soldiers?|service members?|warfighters?|combat|police|law enforcement|occupational|helmets?|dosimet\w*|biomarkers?|pulmonary|lungs?|injur(y|ies|ed)|trauma\w*|casualt\w*|survivors?|workers?|miners?|humans?|personnel|patients?|protect\w*|armou?r|headforms?|rats?|mice|mouse|swine|porcine|ferrets?|health|clinical|medical|symptoms?)\b/i;
+  function topical(s){ s=s||""; return EXPOSURE_RE.test(s) && SUBJECT_RE.test(s) && !OFFTOPIC_RE.test(s); }
   function pad2(n){ n=parseInt(n,10)||1; return (n<10?"0":"")+n; }
   function fromEuropePMC(){
     var B=["blast overpressure","blast over-pressure","blast exposure","blast exposures","blast-exposed","blast exposed","blast-induced","blast induced","blast injury","blast injuries","primary blast","blast-related","blast related","blast wave","blast waves","low-level blast","low level blast","repetitive blast","repeated blast","subconcussive blast","overpressure exposure","explosive breaching","breacher","breachers","flash bang","flashbang","improvised explosive device","improvised explosive devices","VBIED","explosively formed penetrator","explosively formed projectile","bombing","bombings","explosion injury","explosion injuries","explosion-related","explosive injury","explosive injuries"];
@@ -643,6 +656,7 @@ function obordStart(){
   }
   function loadLive(){
     var status=$("live-status"), list=$("live-list");
+    if(window.OBORDPrivacy && !OBORDPrivacy.feedAllowed()){ status.innerHTML='The live research feed is turned off. <button type="button" class="btn" data-privacy-settings>Privacy settings</button>'; status.querySelector("button").addEventListener("click",OBORDPrivacy.open); return; }
     if(!window.fetch||!window.Promise){ status.textContent="The live feed needs a current browser."; return; }
     Promise.all([fromEuropePMC(),fromCrossref(),fromOpenAlex()]).then(function(sets){
       var merged=[]; sets.forEach(function(a){ merged=merged.concat(a); });
@@ -654,7 +668,7 @@ function obordStart(){
         if(seen[key]) return; seen[key]=1; out.push(it);
       });
       out=out.slice(0,10);
-      if(!out.length){ status.textContent="The live feed could not load here. It will load when the page is served from a host or opened directly in a browser."; return; }
+      if(!out.length){ status.textContent="The live research feed could not be reached just now. Reload the page to try again."; return; }
       status.textContent=""; list.innerHTML="";
       out.forEach(function(it){
         var head=it.url?('<a class="t" href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a>'):('<span class="t">'+esc(it.title)+'</span>');
@@ -662,15 +676,14 @@ function obordStart(){
         li.innerHTML=head+'<span class="s">'+esc([it.authors,it.journal,it.year,it.src].filter(Boolean).join(" · "))+'</span>';
         list.appendChild(li);
       });
-    }).catch(function(){ status.textContent="The live feed could not load here. It will load when the page is served from a host or opened directly in a browser."; });
+    }).catch(function(){ status.textContent="The live research feed could not be reached just now. Reload the page to try again."; });
   }
 
   var root=document.documentElement;
-  try{ var saved=localStorage.getItem("obord-theme"); if(saved) root.setAttribute("data-theme",saved); }catch(e){}
   $("theme").addEventListener("click",function(){
     var next=(root.getAttribute("data-theme")==="dark")?"light":"dark";
     root.setAttribute("data-theme",next);
-    try{ localStorage.setItem("obord-theme",next); }catch(e){}
+    if(window.OBORDPrivacy) OBORDPrivacy.rememberTheme(next);
   });
 
   // Catalog totals. Counts come from the data, so they rise as the indexer adds records.

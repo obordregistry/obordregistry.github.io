@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods and AI Disclosure | OBORD</title>
+<meta name="description" content="How OBORD finds, screens, and tags studies, and how an AI model is used.">
+<link rel="icon" href="assets/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/privacy.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="page-head">
+  <div class="wrap">
+    <a class="home" href="./"><img class="logo-l" src="assets/obord-logo-horizontal.svg" alt="OBORD home"><img class="logo-d" src="assets/obord-logo-horizontal-reverse.svg" alt="OBORD home"></a>
+    <nav aria-label="Site"><a href="./">Search the registry</a></nav>
+  </div>
+</header>
+<main id="content">
+  <div class="wrap">
+    <article class="policy">
+      <h1>Methods and AI Disclosure</h1>
+      <p class="updated">Last updated December 7, 2026</p>
+      <h2>Scope</h2>
+      <p>OBORD indexes research on blast overpressure and blast injury among people exposed at work, in military, law-enforcement, and civilian occupational settings, and among civilians exposed to explosions, including victims of bombings and terrorist attacks, of explosive weapons in war, and of industrial or accidental explosions. Eligibility follows a PECO framework (population, exposure, comparator, outcome), the frame developed for questions about exposures. Four evidence streams are covered: exposure and outcome, diagnostic accuracy, mitigation, and epidemiology.</p>
+      <h2>Finding studies</h2>
+      <p>Twice a week, on Mondays and Thursdays, an automated search queries three open sources:</p>
+      <ul>
+        <li><strong>Europe PMC</strong>, which includes PubMed and MEDLINE records, PubMed Central, and preprints.</li>
+        <li><strong>Crossref</strong>, the registry of DOIs.</li>
+        <li><strong>OpenAlex</strong>, an open index of scholarly works.</li>
+      </ul>
+      <p>The search counts the word "blast" only within defined phrases, such as "blast overpressure," "blast-induced," "primary blast," and "low-level blast," or one of a set of explosion terms, such as "improvised explosive device," "explosively formed penetrator," and "bombing," and it requires a health, occupational, or protective term alongside. Each search looks back two weeks from the previous run so that late-indexed works are not missed, and the initial collection reached back to 2000. Results from the three sources are merged by DOI, and works already in the registry are set aside. Keyword rules then remove clear mismatches, such as blast furnaces, rice blast, and astrophysics. Everything that remains enters a public screening queue.</p>
+      <h2>Screening</h2>
+      <p>Each work in the queue passes through four steps:</p>
+      <ol>
+        <li>The DOI must resolve to the cited work. A work without a DOI that resolves is held for the operator and is not published.</li>
+        <li>Bibliographic details are taken from the work's Crossref registration.</li>
+        <li>The abstract is retrieved from Europe PMC, OpenAlex, or Crossref. Abstracts are read for screening only and are never stored or published by OBORD.</li>
+        <li>An AI language model, Anthropic's Claude Haiku 5.5, reads the title and abstract and applies OBORD's published inclusion rules. It decides whether to include, exclude, or hold the work, and gives a one-sentence reason.</li>
+      </ol>
+      <p>For included works, the model assigns tags for setting, exposure type, evidence stream, topic, study design, organ systems examined, and conditions measured. It can only choose from the fixed vocabulary set out below. It is instructed to mark a point "Not stated in abstract" rather than infer it, and to tag a condition only when the study measured it as an outcome.</p>
+      <h2>What is included and excluded</h2>
+      <p>High-level blast events, such as improvised explosive devices (IEDs), vehicle-borne IEDs (VBIEDs), explosively formed penetrators (EFPs), mines, bombs, and industrial or accidental explosions, are included, as is repetitive low-level exposure from weapons fire, breaching, demolition, and training. Blast injury to any organ system is included, and each record is tagged by the organ systems it examined. Animal, cadaver, cell, and computational studies are included in a separate preclinical group, hidden from search by default. Excluded are works that are not about blast overpressure or blast injury, and editorials, commentary, and news.</p>
+      <h2>Record status</h2>
+      <ul>
+        <li>An <em>appraised</em> record has been reviewed by the operator against the study's abstract.</li>
+        <li>A <em>machine-screened</em> record carries the model's tags, which a person has not yet verified.</li>
+        <li>An <em>indexed</em> record has been identified and awaits appraisal.</li>
+      </ul>
+      <h2>Condition vocabulary</h2>
+      <p>Conditions are held in tiers according to the state of the evidence:</p>
+      <ul>
+        <li><em>Tier 1, supported for both high-level and low-level exposure:</em> traumatic brain injury; cognitive problems and memory loss; headache; tinnitus; hearing loss; sleep disturbance; PTSD; adjustment disorder.</li>
+        <li><em>Tier 2, supported for high-level blast and mixed or absent for low-level exposure:</em> depressive disorders; anxiety disorders; bipolar disorder; migraine; dizziness, vertigo, and balance; post-concussive syndrome; delirium and dementia; vision problems; syncope; fatigue.</li>
+      </ul>
+      <p>Terms without a supporting record are held out of the vocabulary until one is found.</p>
+      <h2>Auditing and limits</h2>
+      <p>Every screening decision, with its reason, is logged in OBORD's public repository at <a href="https://github.com/obordregistry/obordregistry.github.io">github.com/obordregistry/obordregistry.github.io</a>. Each run also produces a report listing a random sample of decisions for human review. The operator can exclude a study by its DOI with a stated reason, and the automated screening never reverses that decision. The model works from titles and abstracts alone and can misclassify a study or mistag it. Records can be corrected at any time, and the <a href="corrections.html">Corrections page</a> explains how to report an error.</p>
+    </article>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <h2>About OBORD</h2>
+    <p>OBORD, the Occupational Blast Overpressure Research Database, is a free index of published research on blast overpressure and blast injury among people exposed at work and civilians exposed to explosions. It links to each study's primary source and does not host full text. It is operated by Timothy J. Grossman.</p>
+    <ul class="footlinks">
+      <li><a href="methods.html">Methods and AI Disclosure</a></li>
+      <li><a href="disclaimer.html">Disclaimer</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="privacy.html">Privacy Notice</a></li>
+      <li><a href="accessibility.html">Accessibility</a></li>
+      <li><a href="corrections.html">Corrections and Contact</a></li>
+      <li><a href="embed.html">Embed OBORD</a></li>
+      <li><button type="button" data-privacy-settings>Privacy settings</button></li>
+    </ul>
+    <p>Data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Software released under the <a href="https://github.com/obordregistry/obordregistry.github.io/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:info@obordregistry.org">info@obordregistry.org</a>.</p>
+    <p><button type="button" class="btn" data-theme-toggle>Switch light or dark</button></p>
+  </div>
+</footer>
+
+</body>
+</html>

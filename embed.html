@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embed OBORD | OBORD</title>
+<meta name="description" content="Place a compact OBORD search on your own website.">
+<link rel="icon" href="assets/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/privacy.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="page-head">
+  <div class="wrap">
+    <a class="home" href="./"><img class="logo-l" src="assets/obord-logo-horizontal.svg" alt="OBORD home"><img class="logo-d" src="assets/obord-logo-horizontal-reverse.svg" alt="OBORD home"></a>
+    <nav aria-label="Site"><a href="./">Search the registry</a></nav>
+  </div>
+</header>
+<main id="content">
+  <div class="wrap">
+    <article class="policy">
+      <h1>Embed OBORD</h1>
+      <p class="updated">Last updated December 7, 2026</p>
+      <p>You can place a compact OBORD search, with its newest studies, on your own website at no charge. Choose the options below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block.</p>
+      <h2>Build your embed</h2>
+      <form class="embed-form" id="eb" onsubmit="return false">
+        <div><label for="eb-q">Search term</label><input id="eb-q" type="text" placeholder="Optional, for example breacher"></div>
+        <div><label for="eb-cond">Condition</label><select id="eb-cond"><option value="">Any condition</option><option value="Traumatic brain injury">Traumatic brain injury</option><option value="Cognitive problems and memory loss">Cognitive problems and memory loss</option><option value="Headache">Headache</option><option value="Tinnitus">Tinnitus</option><option value="Hearing loss">Hearing loss</option><option value="Sleep disturbance">Sleep disturbance</option><option value="PTSD">PTSD</option><option value="Adjustment disorder">Adjustment disorder</option><option value="Depressive disorders">Depressive disorders</option><option value="Anxiety disorders">Anxiety disorders</option><option value="Bipolar disorder">Bipolar disorder</option><option value="Migraine">Migraine</option><option value="Dizziness, vertigo, and balance">Dizziness, vertigo, and balance</option><option value="Post-concussive syndrome">Post-concussive syndrome</option><option value="Delirium and dementia">Delirium and dementia</option><option value="Vision problems">Vision problems</option><option value="Syncope">Syncope</option><option value="Fatigue">Fatigue</option></select></div>
+        <div><label for="eb-set">Population</label><select id="eb-set"><option value="">All populations</option><option value="mil">Military</option><option value="mle">Military and law enforcement</option><option value="le">Law enforcement</option><option value="civ">Civilian</option></select></div>
+        <div><label for="eb-n">Number of studies</label><select id="eb-n"><option>5</option><option selected>10</option><option>20</option></select></div>
+        <div><label for="eb-theme">Colors</label><select id="eb-theme"><option value="">Match the visitor's setting</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
+        <div><label for="eb-search">Search box</label><select id="eb-search"><option value="1">Show</option><option value="0">Hide</option></select></div>
+      </form>
+      <h2>Your code</h2>
+      <pre class="embed-code" id="eb-code" tabindex="0"></pre>
+      <p><button type="button" class="btn" id="eb-copy">Copy code</button> <span id="eb-status" role="status" style="font-size:.86rem;color:var(--muted)"></span></p>
+      <h2>Preview</h2>
+      <iframe class="embed-preview" id="eb-preview" title="Preview of the OBORD embed"></iframe>
+      <h2>Terms for embedding</h2>
+      <p>Embedding is free. Leave the embedded content unaltered, keep the link back to OBORD in place, and do not present the embed in a way that suggests OBORD endorses your site or its views. The full terms are in the <a href="terms.html">Terms of Use</a>.</p>
+      <h2>Privacy</h2>
+      <p>The embed loads OBORD's data files from obordregistry.org. It does not use the live research feed and stores nothing in the visitor's browser. GitHub, which hosts OBORD, logs visitors' IP addresses as described in the <a href="privacy.html">Privacy Notice</a>.</p>
+      <h2>For developers</h2>
+      <p>OBORD's records are published as open data files: <a href="data/records.json">data/records.json</a> for appraised records and <a href="data/screened.json">data/screened.json</a> for machine-screened records. They are licensed under CC BY 4.0, and any site may read them directly. Please give credit as the <a href="terms.html">Terms of Use</a> describe.</p>
+    </article>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <h2>About OBORD</h2>
+    <p>OBORD, the Occupational Blast Overpressure Research Database, is a free index of published research on blast overpressure and blast injury among people exposed at work and civilians exposed to explosions. It links to each study's primary source and does not host full text. It is operated by Timothy J. Grossman.</p>
+    <ul class="footlinks">
+      <li><a href="methods.html">Methods and AI Disclosure</a></li>
+      <li><a href="disclaimer.html">Disclaimer</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="privacy.html">Privacy Notice</a></li>
+      <li><a href="accessibility.html">Accessibility</a></li>
+      <li><a href="corrections.html">Corrections and Contact</a></li>
+      <li><a href="embed.html">Embed OBORD</a></li>
+      <li><button type="button" data-privacy-settings>Privacy settings</button></li>
+    </ul>
+    <p>Data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Software released under the <a href="https://github.com/obordregistry/obordregistry.github.io/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:info@obordregistry.org">info@obordregistry.org</a>.</p>
+    <p><button type="button" class="btn" data-theme-toggle>Switch light or dark</button></p>
+  </div>
+</footer>
+<script>
+(function(){
+  var BASE="https://obordregistry.org/widget.html";
+  var ids=["eb-q","eb-cond","eb-set","eb-n","eb-theme","eb-search"];
+  function v(id){ return document.getElementById(id).value; }
+  function params(){
+    var p=new URLSearchParams();
+    if(v("eb-q").trim()) p.set("q",v("eb-q").trim());
+    if(v("eb-cond")) p.set("cond",v("eb-cond"));
+    if(v("eb-set")) p.set("setting",v("eb-set"));
+    p.set("limit",v("eb-n"));
+    if(v("eb-theme")) p.set("theme",v("eb-theme"));
+    if(v("eb-search")==="0") p.set("search","0");
+    return p.toString();
+  }
+  function update(){
+    var qs=params();
+    var h=Math.round(150+parseInt(v("eb-n"),10)*94);
+    document.getElementById("eb-code").textContent='<iframe src="'+BASE+'?'+qs+'" title="OBORD research index" width="100%" height="'+h+'" style="border:1px solid #dde2e9;border-radius:10px" loading="lazy"></iframe>';
+    document.getElementById("eb-preview").src="widget.html?"+qs;
+    document.getElementById("eb-preview").style.height=h+"px";
+  }
+  ids.forEach(function(id){ var e=document.getElementById(id); e.addEventListener("input",update); e.addEventListener("change",update); });
+  document.getElementById("eb-copy").addEventListener("click",function(){
+    var t=document.getElementById("eb-code").textContent, s=document.getElementById("eb-status");
+    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(function(){ s.textContent="Copied."; },function(){ s.textContent="Select the code and copy it."; }); }
+    else s.textContent="Select the code and copy it.";
+  });
+  update();
+})();
+</script>
+</body>
+</html>

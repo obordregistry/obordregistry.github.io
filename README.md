@@ -14,7 +14,9 @@ The method (schema, condition taxonomy, inclusion rules, and civilian regulatory
 
 ## Licence
 
-The registry data in `data/` are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The registry data in `data/` are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The software is released under the MIT License; see `LICENSE`.
 
 ## Contact
 

@@ -30,6 +30,10 @@ const MODEL = process.env.OBORD_MODEL || "claude-haiku-5-5";
 const MAX = +(process.env.SCREEN_MAX || 2500);
 const CONCURRENCY = +(process.env.SCREEN_CONCURRENCY || 6);
 const MOCK = process.argv.includes("--mock");
+// Stop taking new works after this many minutes so results are always saved;
+// whatever is left stays pending for the next run.
+const BUDGET_MS = +(process.env.SCREEN_BUDGET_MIN || 170) * 60000;
+const STARTED = Date.now();
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const strip = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const today = () => new Date().toISOString().slice(0, 10);
@@ -64,6 +68,7 @@ HOW TO APPLY THE RULES:
 - Preclinical studies never fail the population criterion. An animal, cadaver, cell, tissue, or computational study of blast overpressure with a biological, injury, or protective outcome is included with preclinical=true.
 - Reviews (narrative, scoping, systematic, meta-analyses) and clinical guidance on the effects of blast overpressure in military or other occupational groups are included. They need no comparator and need not report new data.
 - Civilian victims of bombings, terrorist attacks, explosive weapons, or industrial or accidental explosions are included, adults and children alike; set setting to "Civilian, non-occupational". Civilians injured by explosions at work are "Civilian occupational".
+- Studies of people who survived, witnessed, or responded to a bombing, explosive attack, or explosion are included when they measure any health outcome, physical or psychological (for example PTSD, depression, anxiety, or posttraumatic growth), even though blast overpressure itself was not measured. Exposure in these studies is "High-level blast".
 - Studies of people defined by their occupational blast exposure or blast-related injury (for example service members, veterans, breachers, or operators with blast-related TBI) meet the population and exposure criteria even when exposure was not measured directly; this includes treatment and rehabilitation studies in those groups.
 - Engineering, materials, vehicle, and test studies are included only when they concern protecting people from blast overpressure (helmets, eyewear, body armor, hearing protection, occupant overpressure in vehicles or shelters). Structural, vessel, or materials work with no stated link to protecting people is excluded.
 - Your decision must agree with your reason. If your reason says a required criterion is not met, the decision is "exclude"; if it says the criteria are met, the decision is "include".
@@ -276,9 +281,12 @@ async function screenOne(c) {
 }
 
 // Run with limited concurrency.
-let idx = 0;
+let idx = 0, outOfTime = false;
 await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
-  while (idx < todo.length && !fatal) { const c = todo[idx++]; await screenOne(c); }
+  while (idx < todo.length && !fatal) {
+    if (Date.now() - STARTED > BUDGET_MS) { outOfTime = true; break; }
+    const c = todo[idx++]; await screenOne(c);
+  }
 }));
 
 screened.updated = now;
@@ -294,7 +302,7 @@ const status = existsSync(statusPath) ? JSON.parse(readFileSync(statusPath, "utf
 status.pending = queue.items.filter(i => i.screening === "pending").length;
 status.held = queue.items.filter(i => i.screening === "held").length;
 status.screened = screened.records.length;
-status.lastScreen = { at: new Date().toISOString(), model: MOCK ? "mock" : MODEL, ...tally, tokens: usage, error: fatal || undefined };
+status.lastScreen = { at: new Date().toISOString(), model: MOCK ? "mock" : MODEL, ...tally, tokens: usage, outOfTime: outOfTime || undefined, error: fatal || undefined };
 writeFileSync(statusPath, JSON.stringify(status, null, 1) + "\n");
 
 // Audit report with a random sample of this run's decisions
@@ -313,6 +321,7 @@ const md = [
   `- Excluded: ${tally.excluded}`,
   `- Held for a person: ${tally.held + tally.noDoi + tally.doiUnresolved} (model hold ${tally.held}, no DOI ${tally.noDoi}, DOI did not resolve ${tally.doiUnresolved})`,
   `- Errors: ${tally.errors}${fatal ? " (run stopped: " + fatal + ")" : ""}`,
+  ...(outOfTime ? [`- Time budget reached; the remaining works stay pending for the next run.`] : []),
   `- Still pending: ${status.pending}`,
   `- Tokens: ${usage.input} in, ${usage.output} out`, ``,
   `## Audit sample, included`, ``, `Check each against its abstract. Correct a record by editing data/screened.json or moving it to data/records.json.`, ``, ...sample(inc, 0.1).map(L), ``,

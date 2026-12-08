@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBORD research index</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#ffffff;--surface:#f6f8fa;--ink:#17202c;--muted:#55606f;--line:#dde2e9;--accent:#1f6f8b;--accent-ink:#0e3a49;--pill:#e6eff3;--pill-ink:#0e3a49}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f141b;--surface:#161d27;--ink:#e8edf4;--muted:#9aa7b8;--line:#2a3545;--accent:#55b7cc;--accent-ink:#bfe6ef;--pill:#15303a;--pill-ink:#bfe6ef}}
+  :root[data-theme="dark"]{--bg:#0f141b;--surface:#161d27;--ink:#e8edf4;--muted:#9aa7b8;--line:#2a3545;--accent:#55b7cc;--accent-ink:#bfe6ef;--pill:#15303a;--pill-ink:#bfe6ef}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45}
+  a{color:var(--accent-ink)}
+  a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .w{padding:14px 16px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px}
+  .top h1{font-size:1rem;margin:0}
+  .top h1 a{text-decoration:none;color:var(--ink)}
+  .sb{display:flex;gap:8px;margin:0 0 10px}
+  .sb input{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+  .sb button{padding:8px 12px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);border-radius:8px;font:inherit;cursor:pointer}
+  .n{font-size:.82rem;color:var(--muted);margin:0 0 8px}
+  ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  li{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;background:var(--surface);padding:9px 12px}
+  li a.t{font-weight:600;color:var(--ink);text-decoration:none}
+  li a.t:hover{text-decoration:underline}
+  .s{display:block;font-size:.8rem;color:var(--muted);margin-top:2px}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+  .tags span{font-size:.7rem;padding:2px 8px;border-radius:999px;background:var(--pill);color:var(--pill-ink);font-weight:600}
+  .foot{font-size:.8rem;color:var(--muted);margin:12px 0 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="top"><h1><a href="https://obordregistry.org/" target="_blank" rel="noopener">OBORD research index</a></h1></div>
+  <form class="sb" id="f" role="search" hidden><label class="sr" for="q">Search OBORD</label><input type="search" id="q" placeholder="Search titles, authors, conditions"><button type="submit">Search</button></form>
+  <p class="n" id="n" aria-live="polite">Loading studies.</p>
+  <ol id="list" aria-label="OBORD studies"></ol>
+  <p class="foot"><span>Powered by <a href="https://obordregistry.org/" target="_blank" rel="noopener">OBORD</a>, the Occupational Blast Overpressure Research Database</span><span>Data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></p>
+</div>
+<script>
+(function(){
+  "use strict";
+  var P=new URLSearchParams(location.search);
+  var theme=P.get("theme"); if(theme==="light"||theme==="dark") document.documentElement.setAttribute("data-theme",theme);
+  var limit=Math.max(1,Math.min(50,parseInt(P.get("limit")||"10",10)||10));
+  var cond=P.get("cond")||"", setting=P.get("setting")||"", pre=P.get("preclinical")==="1";
+  var q=document.getElementById("q"), form=document.getElementById("f");
+  q.value=P.get("q")||""; if(P.get("search")!=="0") form.hidden=false;
+  var SET={mil:["Military"],mle:["Military and law enforcement"],le:["Law enforcement"],civ:["Civilian occupational","Civilian, non-occupational"]};
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
+  function get(u){ return fetch(u,{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
+  var DATA=[];
+  function hay(d){ return [d.title,(d.authors||[]).map(function(a){return a.join(" ");}).join(" "),d.journal,(d.cond||[]).join(" "),d.setting,d.exposure].join(" ").toLowerCase(); }
+  function draw(){
+    var term=q.value.trim().toLowerCase();
+    var rows=DATA.filter(function(d){
+      if(!pre && d.preclinical) return false;
+      if(cond && (d.cond||[]).indexOf(cond)===-1) return false;
+      if(setting && SET[setting] && SET[setting].indexOf(d.setting)===-1) return false;
+      if(term && hay(d).indexOf(term)===-1) return false;
+      return true;
+    }).sort(function(a,b){ return (b.year||0)-(a.year||0) || (b.no||0)-(a.no||0); });
+    var list=document.getElementById("list"); list.innerHTML="";
+    document.getElementById("n").textContent=rows.length?("Showing "+Math.min(limit,rows.length)+" of "+rows.length+" studies, newest first."):"No studies match.";
+    rows.slice(0,limit).forEach(function(d){
+      var url=d.doi?("https://doi.org/"+d.doi):(d.url||"https://obordregistry.org/");
+      var by=(d.authors||[]).slice(0,3).map(function(a){return a[0];}).join(", ")+((d.authors||[]).length>3?" and others":"");
+      var tags=[d.setting,d.exposure].filter(function(v){return v&&v!=="Not stated in abstract";}).concat((d.cond||[]).slice(0,3));
+      var li=document.createElement("li");
+      li.innerHTML='<a class="t" href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(d.title)+'</a>'+
+        '<span class="s">'+esc([by,d.journal,d.year].filter(Boolean).join(" · "))+'</span>'+
+        (tags.length?'<div class="tags">'+tags.map(function(t){return '<span>'+esc(t)+'</span>';}).join("")+'</div>':'');
+      list.appendChild(li);
+    });
+  }
+  form.addEventListener("submit",function(e){ e.preventDefault(); draw(); });
+  Promise.all([get("data/records.json"),get("data/screened.json").catch(function(){return {records:[]};})]).then(function(v){
+    DATA=(v[0].records||[]).concat(v[1].records||[]); draw();
+  }).catch(function(){ document.getElementById("n").textContent="The studies could not be loaded. Visit obordregistry.org."; });
+})();
+</script>
+</body>
+</html>
