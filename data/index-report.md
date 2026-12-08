@@ -1,6 +1,6 @@
 # OBORD indexing report
 
-Run 2026-12-08T04:05:55.256Z. Window: works published from 2026-11-24.
+Run 2026-12-08T04:14:25.492Z. Window: works published from 2026-11-24.
 
 ## Totals
 
@@ -9,9 +9,9 @@ Run 2026-12-08T04:05:55.256Z. Window: works published from 2026-11-24.
 - OpenAlex: 665 returned
 - Unique after merging sources: 7090
 - Already in the registry: 0
-- Already in the screening queue: 51
+- Already in the screening queue: 57
 - Set aside as off topic: 7033
-- Added to the queue this run: 6 (human 6, preclinical 0, unclassified 0)
+- Added to the queue this run: 0 (human 0, preclinical 0, unclassified 0)
 - Pending screening in total: 744
 
 ## Added this run, human studies
