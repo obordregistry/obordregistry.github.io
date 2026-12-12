@@ -29,6 +29,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | OBORD</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="https://obordregistry.org/{fname}">
 <link rel="icon" href="assets/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -185,7 +186,7 @@ def footer(): return FOOTER.replace("THEMEATTR", "data-theme-toggle")
 # Pages revised after the common date carry their own.
 DATES = {"methods.html": "December 12, 2026", "corrections.html": "December 12, 2026"}
 for fname, (title, desc, body) in PAGES.items():
-    out = HEAD.format(title=html.escape(title), desc=html.escape(desc), updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
+    out = HEAD.format(title=html.escape(title), desc=html.escape(desc), fname=fname, updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
     (ROOT / fname).write_text(out, encoding="utf-8")
     print("wrote", fname, len(out))
 
@@ -276,5 +277,5 @@ embed_script = """<script>
   update();
 })();
 </script>"""
-out = HEAD.format(title="Embed OBORD", desc="Place an OBORD search on your own website.", updated=EMBED_UPDATED, body=embed_body, footer=footer(), extra=embed_script)
+out = HEAD.format(title="Embed OBORD", fname="embed.html", desc="Place an OBORD search on your own website.", updated=EMBED_UPDATED, body=embed_body, footer=footer(), extra=embed_script)
 (ROOT / "embed.html").write_text(out, encoding="utf-8"); print("wrote embed.html", len(out))
