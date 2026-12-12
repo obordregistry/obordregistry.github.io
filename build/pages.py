@@ -41,7 +41,7 @@ HEAD = """<!DOCTYPE html>
 <a class="skip" href="#content">Skip to content</a>
 <header class="page-head">
   <div class="wrap">
-    <a class="home" href="./"><img class="logo-l" src="assets/obord-logo-horizontal.svg" alt="OBORD home"><img class="logo-d" src="assets/obord-logo-horizontal-reverse.svg" alt="OBORD home"></a>
+    <a class="home" href="./" aria-label="OBORD home"><img class="logo-l" src="assets/obord-lockup.svg" alt=""><img class="logo-d" src="assets/obord-lockup-reverse.svg" alt=""><span class="home-name" aria-hidden="true">Occupational Blast Overpressure<br>Research Database</span></a>
     <nav aria-label="Site"><a href="./">Search the registry</a></nav>
   </div>
 </header>

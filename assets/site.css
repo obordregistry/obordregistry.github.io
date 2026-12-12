@@ -162,7 +162,10 @@
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .page-head{border-bottom:1px solid var(--line);background:var(--surface)}
 .page-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
-.page-head .home img{width:390px;max-width:100%;height:auto;display:block}
+.page-head .home{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;text-decoration:none}
+.page-head .home img{height:76px;width:auto;display:block}
+.home-name{border-left:2px solid #c9a24a;padding-left:14px;font-size:15px;font-weight:600;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:520px){.page-head .home img{height:60px}.home-name{font-size:13px;border-left:0;padding-left:0;border-top:2px solid #c9a24a;padding-top:6px}}
 .page-head .home .logo-d{display:none}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .page-head .home .logo-l{display:none} :root:not([data-theme="light"]) .page-head .home .logo-d{display:block} }
 :root[data-theme="dark"] .page-head .home .logo-l{display:none} :root[data-theme="dark"] .page-head .home .logo-d{display:block}
