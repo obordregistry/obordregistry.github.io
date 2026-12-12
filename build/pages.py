@@ -18,6 +18,7 @@ FOOTER = """<footer class="site">
       <li><button type="button" data-privacy-settings>Privacy settings</button></li>
     </ul>
     <p>Data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Software released under the <a href="https://github.com/obordregistry/obordregistry.github.io/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:info@obordregistry.org">info@obordregistry.org</a>.</p>
+    <p>Cite OBORD as: Grossman, T. J. (2026). <i>OBORD: Occupational Blast Overpressure Research Database</i> [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25135939">https://doi.org/10.5281/zenodo.25135939</a></p>
     <p><button type="button" class="btn" THEMEATTR>Switch light or dark</button></p>
   </div>
 </footer>"""
@@ -152,6 +153,7 @@ PAGES["methods.html"] = ("Methods and AI Disclosure", "How OBORD finds, screens,
       </ul>
       <p>Terms without a supporting record are held out of the vocabulary until one is found.</p>""",
   S("Auditing and limits", "Every screening decision, with its reason, is logged in OBORD's public repository at <a href=\"https://github.com/obordregistry/obordregistry.github.io\">github.com/obordregistry/obordregistry.github.io</a>. Each run also produces a report listing a random sample of decisions for human review. The operator can exclude a study by its DOI with a stated reason, and the automated screening never reverses that decision. The model works from titles and abstracts alone and can misclassify a study or mistag it. Records can be corrected at any time, and the <a href=\"corrections.html\">Corrections page</a> explains how to report an error."),
+  S("Citing OBORD", "OBORD is archived on Zenodo with a dated snapshot each quarter. Cite it as: Grossman, T. J. (2026). <i>OBORD: Occupational Blast Overpressure Research Database</i> [Data set]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.25135939\">https://doi.org/10.5281/zenodo.25135939</a>. This DOI always resolves to the newest snapshot; each snapshot also has its own DOI, listed on the Zenodo record, for citing the exact version used."),
 ]))
 
 PAGES["accessibility.html"] = ("Accessibility Statement", "OBORD's accessibility standard, current features, known limits, and how to report a barrier.", "\n".join([
