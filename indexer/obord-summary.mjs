@@ -2,7 +2,7 @@
 //
 // Writes data/summary.json: the catalog headings shown on obordregistry.org
 // (studies indexed, high-level blast, low-level blast, mixed exposure, civilian,
-// preclinical) and the population counts, computed from data/records.json and
+// reports, preclinical) and the population counts, computed from data/records.json and
 // data/screened.json the same way the site computes them. Other sites, such as
 // cowac.org, can read this one small file to show OBORD's numbers.
 //
@@ -43,6 +43,7 @@ const summary = {
   mixed: n(r => EXPG.mixed.includes(r.exposure)),
   civilian: n(r => r.setting === "Civilian occupational" || r.setting === "Civilian, non-occupational"),
   preclinical: all.length - human.length,
+  reports: n(r => r.report),
   military: n(r => r.setting === "Military"),
   militaryAndLawEnforcement: n(r => r.setting === "Military and law enforcement"),
   lawEnforcement: n(r => r.setting === "Law enforcement"),

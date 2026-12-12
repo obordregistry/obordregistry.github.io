@@ -324,7 +324,7 @@ function obordStart(){
   });
 
   var byNo={}; DATA.forEach(function(d){ byNo[d.no]=d; });
-  var condState="", pclOnly=false, setState="", expState="";
+  var condState="", pclOnly=false, repOnly=false, setState="", expState="";
   // Exposure groups for the catalog headings. An occupational proxy stands for low-level exposure.
   var EXPG={
     hlb:["High-level blast"],
@@ -418,6 +418,7 @@ function obordStart(){
     if(!incRep.checked && d.report) return false;
     if(!incPcl.checked && d.preclinical) return false;
     if(pclOnly && !d.preclinical) return false;
+    if(repOnly && !d.report) return false;
     if(!inSet(d,setState)) return false;
     if(!inExp(d,expState)) return false;
     return true;
@@ -594,12 +595,13 @@ function obordStart(){
   $("pg-next").addEventListener("click",function(){ turn(1); });
   [$("f-status"),fSetting,fExp,fStream,fTopic,fType,fOrgan,incPre,incRep].forEach(function(el){ el.addEventListener("change",render); });
   incPcl.addEventListener("change",function(){ if(!incPcl.checked) pclOnly=false; render(); });
+  incRep.addEventListener("change",function(){ if(!incRep.checked) repOnly=false; render(); });
   document.querySelectorAll('input[name="time"],input[name="sort"]').forEach(function(el){ el.addEventListener("change",render); });
   $("yr-apply").addEventListener("click",function(){ $("t-custom").checked=true; render(); });
   [yrFrom,yrTo].forEach(function(el){ el.addEventListener("input",function(){ if(timeVal()==="custom") render(); }); });
   $("clear").addEventListener("click",function(){
     q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType,fOrgan].forEach(function(s){ s.value=""; });
-    incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; setState=""; expState=""; setButtons(); yrFrom.value=""; yrTo.value="";
+    incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; repOnly=false; setState=""; expState=""; setButtons(); yrFrom.value=""; yrTo.value="";
     $("t-any").checked=true; $("s-rel").checked=true; $("alert-note").textContent="";
     condState=""; allChips().forEach(function(ch){ ch.setAttribute("aria-pressed","false"); });
     render(); q.focus();
@@ -694,6 +696,7 @@ function obordStart(){
   function showStatus(v){
     $("clear").click();
     if(v==="preclinical"){ incPcl.checked=true; pclOnly=true; }
+    else if(v==="rep"){ incRep.checked=true; repOnly=true; }
     else if(v==="civ"){ setState="civ"; setButtons(); }
     else if(EXPG[v]){ expState=v; }
     else if(v){ $("f-status").value=v; }
@@ -711,6 +714,7 @@ function obordStart(){
       '<button type="button" class="stat" data-v="llb"><b>'+nExp("llb")+'</b>low-level blast</button>'+
       '<button type="button" class="stat" data-v="mix"><b>'+nExp("mix")+'</b>mixed exposure</button>'+
       '<button type="button" class="stat" data-v="civ"><b>'+civ+'</b>civilian</button>'+
+      '<button type="button" class="stat" data-v="rep"><b>'+HUM.filter(function(d){ return d.report; }).length+'</b>reports</button>'+
       '<button type="button" class="stat" data-v="preclinical"><b>'+pcl+'</b>preclinical</button>'+
       '<span class="asof">Catalog as of '+CATALOG_AS_OF+(STATUS.lastRun?'. Last checked for new studies '+fmtDate(STATUS.lastRun)+(STATUS.pending!=null?', '+STATUS.pending+' in the screening queue':''):'')+'.</span>';
     Array.prototype.forEach.call(host.querySelectorAll(".stat"),function(b){ b.addEventListener("click",function(){ showStatus(b.dataset.v); }); });
