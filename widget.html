@@ -261,6 +261,15 @@
   }
   if("ResizeObserver" in window) new ResizeObserver(sendHeight).observe(document.body);
 
+  // Counts embed loads with Cloudflare Web Analytics (no cookies). Never loads when
+  // the browser sends Global Privacy Control or Do Not Track. See the Privacy Notice.
+  if(!(navigator.globalPrivacyControl===true||navigator.doNotTrack==="1"||window.doNotTrack==="1")){
+    var cf=document.createElement("script"); cf.type="module"; cf.defer=true;
+    cf.src="https://static.cloudflareinsights.com/beacon.min.js?token=9e3003b010624316afc08406bc409684";
+    cf.setAttribute("data-cf-beacon",'{"token": "9e3003b010624316afc08406bc409684"}');
+    document.head.appendChild(cf);
+  }
+
   Promise.all([get("data/records.json"),get("data/screened.json").catch(function(){return {records:[]};})]).then(function(v){
     DATA=(v[0].records||[]).concat(v[1].records||[]);
     function ent(t){ return String(t||"").replace(/&(amp|lt|gt|quot|#39|apos);/g,function(m,k){ return {amp:"&",lt:"<",gt:">",quot:"\"","#39":"'",apos:"'"}[k]; }); }
