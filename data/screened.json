@@ -166468,51 +166468,6 @@
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
-   "no": 2957,
-   "year": 2022,
-   "title": "Case Studies on Blast Behaviour of Glass Façades: Sri Lanka Easter Bombings",
-   "authors": [
-    [
-     "Jayaweera",
-     "G. C. S."
-    ],
-    [
-     "Hidallana-Gamage",
-     "H. D."
-    ],
-    [
-     "Baleshan",
-     "B."
-    ]
-   ],
-   "group": "",
-   "journal": "2022 Moratuwa Engineering Research Conference (MERCon)",
-   "volume": "",
-   "issue": "",
-   "pages": "1-6",
-   "doi": "10.1109/mercon55799.2022.9906182",
-   "pmid": "",
-   "url": "https://doi.org/10.1109/mercon55799.2022.9906182",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 2958,
    "year": 2022,
    "title": "Accidental Blast Injuries While Making Indigenous Explosive Chemical Mixture: A Report of Two Incidents",
@@ -188236,47 +188191,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 3543,
-   "year": 2013,
-   "title": "Clinician-Performed Ultrasonography During the Boston Marathon Bombing Mass Casualty Incident",
-   "authors": [
-    [
-     "Kimberly",
-     "Heidi H."
-    ],
-    [
-     "Stone",
-     "Michael B."
-    ]
-   ],
-   "group": "",
-   "journal": "Annals of Emergency Medicine",
-   "volume": "62",
-   "issue": "2",
-   "pages": "199-200",
-   "doi": "10.1016/j.annemergmed.2013.05.014",
-   "pmid": "23870745",
-   "url": "https://doi.org/10.1016/j.annemergmed.2013.05.014",
-   "setting": "Civilian, non-occupational",
-   "exposure": "Not stated in abstract",
-   "stream": "Diagnostic accuracy",
-   "category": "Occupational blast and health outcomes",
-   "type": "Other",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 3544,
    "year": 2013,
    "title": "Integra™ permits early durable coverage of improvised explosive device (IED) amputation stumps",
@@ -197720,51 +197634,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC, OpenAlex"
-  },
-  {
-   "no": 3817,
-   "year": 2009,
-   "title": "Virtual Iraq - Simulation of insurgent attacks",
-   "authors": [
-    [
-     "Usmani",
-     "Zeeshan-ul-hassan"
-    ],
-    [
-     "Imana",
-     "Eyosias Yoseph"
-    ],
-    [
-     "Kirk",
-     "Daniel"
-    ]
-   ],
-   "group": "",
-   "journal": "2009 IEEE Workshop on Computational Intelligence in Virtual Environments",
-   "volume": "",
-   "issue": "",
-   "pages": "53-60",
-   "doi": "10.1109/cive.2009.4926318",
-   "pmid": "",
-   "url": "https://doi.org/10.1109/cive.2009.4926318",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3818,

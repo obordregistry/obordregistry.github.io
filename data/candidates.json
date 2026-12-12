@@ -34378,7 +34378,7 @@
   },
   {
    "key": "doi:10.1109/mercon55799.2022.9906182",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Case Studies on Blast Behaviour of Glass Façades: Sri Lanka Easter Bombings",
    "year": 2022,
@@ -34394,11 +34394,10 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The paper is a review of blast damage to glass façades from the 2019 Sri Lanka Easter bombings and of blast-resistant glazing design, addressing blast-related injury from free-flying glass fragments and occupant protection, which fits the review and mitigation criteria.",
-   "abstractSeen": true,
-   "recordNo": 2957
+   "screenedOn": "2026-12-12",
+   "screenedBy": "curator",
+   "screenReason": "Structural study of glass facades under blast load with no link to protecting people.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.1016/j.crtox.2022.100083",
@@ -98760,7 +98759,7 @@
   },
   {
    "key": "doi:10.1016/j.annemergmed.2013.05.014",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Clinician-performed ultrasonography during the Boston marathon bombing mass casualty incident.",
    "year": 2013,
@@ -98776,11 +98775,10 @@
    "hasAbstract": false,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes civilian victims of the Boston Marathon bombing (an explosive attack) examined with clinician-performed ultrasonography for injury, and no abstract is available, so the title alone supports blast-injury eligibility with unstated tags marked as not stated.",
-   "abstractSeen": false,
-   "recordNo": 3543
+   "screenedOn": "2026-12-12",
+   "screenedBy": "curator",
+   "screenReason": "Study of a care-delivery method in a mass-casualty response; blast is only the cause of injury.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.1016/j.crme.2013.06.004",
@@ -126596,7 +126594,7 @@
   },
   {
    "key": "doi:10.1109/cive.2009.4926318",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Virtual Iraq - Simulation of insurgent attacks",
    "year": 2009,
@@ -126612,11 +126610,10 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study is a computational agent-based simulation of suicide bombing blast injury and lethality in crowds, with explosive models and human-shield coverage, measuring casualties (dead and injured) from the blast, so it is preclinical and within the blast-overpressure population and outcome scope.",
-   "abstractSeen": true,
-   "recordNo": 3817
+   "screenedOn": "2026-12-12",
+   "screenedBy": "curator",
+   "screenReason": "Simulation of insurgent attacks for a therapy setting; it does not examine blast exposure or its effects on exposed people.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.1016/j.neuroimage.2009.02.019",

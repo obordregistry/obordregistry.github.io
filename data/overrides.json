@@ -1,4 +1,8 @@
 {
  "note": "Curator overrides. A DOI listed under exclude is kept out of the registry and is never re-screened. Give the reason in one sentence.",
- "exclude": {}
+ "exclude": {
+  "10.1109/mercon55799.2022.9906182": "Structural study of glass facades under blast load with no link to protecting people.",
+  "10.1109/cive.2009.4926318": "Simulation of insurgent attacks for a therapy setting; it does not examine blast exposure or its effects on exposed people.",
+  "10.1016/j.annemergmed.2013.05.014": "Study of a care-delivery method in a mass-casualty response; blast is only the cause of injury."
+ }
 }
