@@ -1,6 +1,6 @@
 {
  "schema": "obord-records/1",
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "license": "CC BY 4.0",
  "records": [
   {
@@ -580,7 +580,7 @@
   },
   {
    "no": 13,
-   "status": "indexed",
+   "status": "appraised",
    "year": 2015,
    "title": "Relation of repeated low-level blast exposure with symptomology similar to concussion",
    "authors": [
@@ -619,18 +619,23 @@
    "pages": "47–55",
    "doi": "10.1097/HTR.0000000000000064",
    "indexedFrom": "Crossref",
-   "setting": "",
-   "exposure": "",
-   "stream": "",
-   "category": "",
-   "type": "",
-   "population": "",
-   "finding": "",
-   "cond": []
+   "setting": "Military and law enforcement",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Cross-sectional",
+   "population": "184 military and law-enforcement survey respondents (135 exposed to breaching blast, 49 controls)",
+   "finding": "The number and severity of concussion-like symptoms increased with history of repeated low-level breaching blast exposure.",
+   "cond": [
+    "Post-concussive syndrome"
+   ],
+   "organs": [],
+   "appraisedFrom": "abstract",
+   "appraisedOn": "2026-12-12"
   },
   {
    "no": 14,
-   "status": "indexed",
+   "status": "appraised",
    "year": 2018,
    "title": "Longitudinal investigation of neurotrauma serum biomarkers, behavioral characterization, and brain imaging in soldiers following repeated low-level blast exposure (New Zealand Breacher Study)",
    "authors": [
@@ -665,18 +670,25 @@
    "pages": "28–33",
    "doi": "10.1093/milmed/usx186",
    "indexedFrom": "Crossref",
-   "setting": "",
-   "exposure": "",
-   "stream": "",
-   "category": "",
-   "type": "",
-   "population": "",
-   "finding": "",
-   "cond": []
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Field study, repeated measures",
+   "population": "22 military breachers followed over five years",
+   "finding": "Serum biomarkers showed no change or a decrease over time, and neurocognitive performance, symptom reporting, and neuroimaging showed no significant change. A mid-study change in training doctrine kept exposure below 4 psi.",
+   "cond": [
+    "Cognitive problems and memory loss"
+   ],
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "appraisedFrom": "abstract",
+   "appraisedOn": "2026-12-12"
   },
   {
    "no": 15,
-   "status": "indexed",
+   "status": "appraised",
    "year": 2016,
    "title": "The vestibular effects of repeated low-level blasts",
    "authors": [
@@ -703,18 +715,26 @@
    "pages": "71–81",
    "doi": "10.1089/neu.2014.3824",
    "indexedFrom": "Crossref",
-   "setting": "",
-   "exposure": "",
-   "stream": "",
-   "category": "",
-   "type": "",
-   "population": "",
-   "finding": "",
-   "cond": []
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Prospective cohort",
+   "population": "11 Marine Corps breaching instructors and 4 engineers followed for up to 17 months",
+   "finding": "No acute or longitudinal vestibular deterioration was found. Upbeat positional nystagmus was common and correlated with a history of mild TBI, and several instructors had abnormally short low-frequency phase leads on rotary chair testing.",
+   "cond": [
+    "Dizziness, vertigo, and balance",
+    "Traumatic brain injury"
+   ],
+   "organs": [
+    "Vestibular"
+   ],
+   "appraisedFrom": "abstract",
+   "appraisedOn": "2026-12-12"
   },
   {
    "no": 16,
-   "status": "indexed",
+   "status": "appraised",
    "year": 2026,
    "title": "Linking military blast exposure to Veterans Health Administration diagnoses: Chronic health outcomes in the Millennium Cohort Study",
    "authors": [
@@ -754,18 +774,26 @@
    "pages": "e218595",
    "doi": "10.1212/WNL.0000000000218595",
    "indexedFrom": "Crossref",
-   "setting": "",
-   "exposure": "",
-   "stream": "",
-   "category": "",
-   "type": "",
-   "population": "",
-   "finding": "",
-   "cond": []
+   "setting": "Military",
+   "exposure": "High-level blast and occupational proxy",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Prospective cohort",
+   "population": "36,641 veterans who used VHA care",
+   "finding": "High-level blast was associated with higher likelihood of several incident VHA diagnoses, including hepatitis B and C, diabetes, seizures, angina, hypertension, stroke, chronic bronchitis, emphysema, and neuropathy. Occupational risk for low-level blast was associated with lower likelihood of hepatitis C, diabetes, hyperlipidemia, sinusitis, and Crohn disease.",
+   "cond": [],
+   "organs": [
+    "Brain and nervous system",
+    "Cardiovascular",
+    "Pulmonary",
+    "Abdominal and gastrointestinal"
+   ],
+   "appraisedFrom": "abstract",
+   "appraisedOn": "2026-12-12"
   },
   {
    "no": 17,
-   "status": "indexed",
+   "status": "appraised",
    "year": 2021,
    "title": "Effects of blast exposure on psychiatric and health symptoms in combat veterans",
    "authors": [
@@ -792,14 +820,25 @@
    "pages": "189–195",
    "doi": "10.1016/j.jpsychires.2021.09.021",
    "indexedFrom": "OpenAlex",
-   "setting": "",
-   "exposure": "",
-   "stream": "",
-   "category": "",
-   "type": "",
-   "population": "",
-   "finding": "",
-   "cond": []
+   "setting": "Military",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Cross-sectional",
+   "population": "275 Iraq and Afghanistan combat veterans",
+   "finding": "Blast exposure severity was associated with posttraumatic stress, depressive, and neurobehavioral symptoms beyond PTSD diagnosis and mild TBI history, and it accounted for the association between mild TBI and those symptoms.",
+   "cond": [
+    "Traumatic brain injury",
+    "PTSD",
+    "Depressive disorders",
+    "Sleep disturbance",
+    "Post-concussive syndrome"
+   ],
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "appraisedFrom": "abstract",
+   "appraisedOn": "2026-12-12"
   }
  ]
 }
