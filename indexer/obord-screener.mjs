@@ -127,10 +127,13 @@ async function doiResolves(doi) {
   return !!(d && d.responseCode === 1);
 }
 
-// MEDLINE record from Europe PMC by PMID. Returns null if PubMed does not hold it.
+// MEDLINE record from Europe PMC by PMID. Returns null if PubMed does not hold it,
+// and undefined if Europe PMC could not be reached, so a timeout is never read as
+// "not found".
 async function medlineRecord(pmid) {
   const d = await get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=" + encodeURIComponent(`EXT_ID:${pmid} AND SRC:MED`));
-  const r = d?.resultList?.result?.[0];
+  if (!d || !d.resultList) return undefined;
+  const r = d.resultList.result?.[0];
   return r && String(r.pmid) === String(pmid) ? r : null;
 }
 function bibFromMedline(c, m) {
@@ -268,6 +271,10 @@ if (RS) for (const i of queue.items) {
 }
 if (RS === "nodoi") for (const i of queue.items)
   if (i.screening === "held" && i.screenedBy === "rules" && !overrides.exclude?.[(i.doi || "").toLowerCase()]) i.screening = "pending";
+// Holds caused by a lookup that can fail for a moment (an unresolved DOI, a PMID
+// not found) are retried on every run.
+for (const i of queue.items)
+  if (i.screening === "held" && i.screenedBy === "rules" && /^(DOI did not resolve|No DOI, and the PMID was not found)/.test(i.screenReason || "")) i.screening = "pending";
 const todo = queue.items.filter(i => i.screening === "pending").slice(0, MAX);
 const now = today();
 const tally = { screened: 0, included: 0, includedPreclinical: 0, excluded: 0, held: 0, withdrawn: 0, noDoi: 0, doiUnresolved: 0, pmidUnresolved: 0, errors: 0 };
@@ -280,6 +287,7 @@ async function screenOne(c) {
   let med = null;
   if (!c.doi && c.pmid) {
     med = await medlineRecord(c.pmid);
+    if (med === undefined) { tally.errors++; return; } // lookup failed; stays pending for the next run
     if (!med) { c.screening = "held"; c.screenReason = "No DOI, and the PMID was not found in PubMed at screening."; c.screenedOn = now; c.screenedBy = "rules"; tally.pmidUnresolved++; return; }
     if (med.doi) { c.doi = String(med.doi).toLowerCase(); med = null; }
   }
