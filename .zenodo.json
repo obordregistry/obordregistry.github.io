@@ -1,0 +1,13 @@
+{
+  "upload_type": "dataset",
+  "title": "OBORD: Occupational Blast Overpressure Research Database",
+  "creators": [
+    { "name": "Grossman, Timothy J." }
+  ],
+  "description": "<p>OBORD is a free, automatically updated index of published research on blast overpressure and blast injury among people exposed at work in military, law-enforcement, and civilian occupational settings, and among civilians physically exposed to explosions. Each record links to the primary source by DOI or PubMed ID and carries tags for setting, exposure, study design, organ systems examined, and conditions measured.</p><p>Twice a week, works are gathered from Europe PMC, PubMed, Crossref, and OpenAlex and screened against published inclusion rules by an AI language model, Anthropic's Claude Haiku 5.5. Appraised records have been reviewed by the operator against the study's abstract; machine-assigned tags have not been verified by a person. Abstracts are not stored.</p><p>This archive is a dated snapshot of the repository, including the appraised records, the machine-screened records, the screening queue with each decision and its reason, and the indexing and screening code. Methods: <a href=\"https://obordregistry.org/methods.html\">https://obordregistry.org/methods.html</a></p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["blast overpressure", "blast injury", "low-level blast", "traumatic brain injury", "occupational health", "military health", "research registry"],
+  "language": "eng",
+  "notes": "Data files are licensed under CC BY 4.0. The indexing, screening, and site code is released under the MIT License (see LICENSE)."
+}

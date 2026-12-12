@@ -1,0 +1,25 @@
+name: Quarterly release
+
+# Publishes a GitHub release on the first day of each quarter. With the
+# repository enabled in Zenodo, each release is archived there with its own DOI.
+on:
+  schedule:
+    - cron: "41 13 1 1,4,7,10 *"   # 13:41 UTC on Jan. 1, Apr. 1, Jul. 1, Oct. 1
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(date -u +%Y.%m)"
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "$TAG already exists."; exit 0; fi
+          gh release create "$TAG" --target main --title "OBORD $(date -u +%Y-%m-%d)" \
+            --notes "Dated snapshot of OBORD's records, screening queue, and code as of $(date -u +%Y-%m-%d). Data CC BY 4.0; code MIT."
