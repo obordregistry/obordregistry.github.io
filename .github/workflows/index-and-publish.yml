@@ -53,6 +53,9 @@ jobs:
             organ|included|all|excluded|human|every|nodoi) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
             *) node indexer/obord-screener.mjs ;;
           esac
+      - name: Remove duplicates and non-study documents
+        if: always()
+        run: node indexer/obord-dedupe.mjs
       - name: Update the summary counts
         if: always()
         run: node indexer/obord-summary.mjs

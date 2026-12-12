@@ -243,7 +243,8 @@ const queue = JSON.parse(readFileSync(P("data/candidates.json"), "utf8"));
 const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P("data/screened.json"), "utf8"))
   : { schema: "obord-records/1", license: "CC BY 4.0", note: "", records: [] };
 
-let nextNo = Math.max(0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
+// Record numbers are never reused: screened.lastNo remembers the highest number issued.
+let nextNo = Math.max(0, screened.lastNo || 0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
 const have = new Set([...records.records, ...screened.records].map(r => r.doi ? r.doi.toLowerCase() : (r.pmid ? "pmid:" + r.pmid : "")).filter(Boolean));
 // Curator overrides (data/overrides.json) always win and are never re-screened.
 const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")) : { exclude: {} };
@@ -332,6 +333,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
 }));
 
 screened.updated = now;
+screened.lastNo = Math.max(screened.lastNo || 0, nextNo - 1);
 screened.note = "Machine-screened records. Bibliographic fields from Crossref, or from the PubMed (MEDLINE) record for works without a DOI. Tags assigned automatically from the title and abstract.";
 screened.records.sort((a, b) => a.no - b.no);
 writeFileSync(P("data/screened.json"), JSON.stringify(screened, null, 1) + "\n");

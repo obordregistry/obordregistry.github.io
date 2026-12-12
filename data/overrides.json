@@ -3,6 +3,27 @@
  "exclude": {
   "10.1109/mercon55799.2022.9906182": "Structural study of glass facades under blast load with no link to protecting people.",
   "10.1109/cive.2009.4926318": "Simulation of insurgent attacks for a therapy setting; it does not examine blast exposure or its effects on exposed people.",
-  "10.1016/j.annemergmed.2013.05.014": "Study of a care-delivery method in a mass-casualty response; blast is only the cause of injury."
- }
+  "10.1016/j.annemergmed.2013.05.014": "Study of a care-delivery method in a mass-casualty response; blast is only the cause of injury.",
+  "10.1115/sbc2013-14235": "Conference abstract of the study published as No. 2207.",
+  "10.17925/usor.2013.06.01.48": "Same article as No. 2354, republished in a second journal.",
+  "10.1121/1.3383972": "Meeting abstract of the paper indexed as No. 2513.",
+  "10.1121/1.4784141": "Meeting abstract of the paper indexed as No. 2523.",
+  "10.1097/01.jtn.0000337149.29549.28": "Same article as No. 2570, republished in a second journal.",
+  "10.53370/001c.118792": "Earlier online version of the article indexed as No. 2780.",
+  "10.2316/p.2011.751-038": "Same paper as No. 3667, registered twice.",
+  "10.1007/978-3-540-49433-1_92": "Same chapter as No. 3855, published in a second volume.",
+  "10.5055/ajdm.2007.0005": "Same article as No. 3896, republished in a second journal.",
+  "10.1227/01.neu.0000045984.56852.28": "Second DOI for the article indexed as No. 3946.",
+  "10.1097/00005392-200205000-00050": "Second DOI for the article indexed as No. 3958."
+ },
+ "notDuplicates": [
+  [
+   "10.5539/jmsr.v5n2p65",
+   "10.5539/jmsr.v5n2p59"
+  ],
+  [
+   "10.1117/12.2020023",
+   "10.1097/aco.0b013e32834458da"
+  ]
+ ]
 }

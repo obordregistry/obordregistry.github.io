@@ -6183,7 +6183,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-9640448/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "A Novel Face-Level Blast Mechanism: CT Findings of Neuro-Ocular Injury from a Mass- Casualty Event",
    "year": 2026,
@@ -6200,10 +6200,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Retrospective study of civilians physically injured by handheld device detonations (a mass-casualty explosion) that measures intracranial, orbital, ocular, and neck blast injuries on CT, meeting the civilian non-occupational physical-exposure and blast-injury outcome criteria.",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 3988 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 3990
+   "removedRecordNo": 3990
   },
   {
    "key": "doi:10.3389/fpubh.2026.1815983",
@@ -9456,7 +9456,7 @@
   },
   {
    "key": "doi:10.31234/osf.io/8rzfk_v2",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Making Decisions in Context in Post-9/11 Veterans with Comorbid Chronic Blast Mild Traumatic Brain Injury and Posttraumatic Stress Disorder",
    "year": 2026,
@@ -9472,11 +9472,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Post-9/11 deployed Veterans with mTBI due to blast (occupational blast exposure defined by deployment) are compared with deployed Veterans without mTBI or PTSD, and the study measures decision-making task performance and neurobehavioral/PTSD symptoms as outcomes.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1675 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1684
+   "removedRecordNo": 1684
   },
   {
    "key": "doi:10.1016/j.ehb.2026.101582",
@@ -10183,7 +10183,7 @@
   },
   {
    "key": "doi:10.2139/ssrn.6460229",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Blast Wave Mitigation Performance of Rapid-Assembly Anti-Blast Walls under Explosion of Large Magnitude",
    "year": 2026,
@@ -10199,11 +10199,11 @@
    "hasAbstract": false,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Full-scale near-ground blast tests with 602 kg TNT measure peak overpressure behind rapid-assembly anti-blast walls, a protective engineering study of blast overpressure mitigation, so it fits the mitigation stream even though it is an engineering study rather than one on human protection.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 119 (preprint; the preprint is kept).",
    "abstractSeen": true,
-   "recordNo": 2712
+   "removedRecordNo": 2712
   },
   {
    "key": "doi:10.2139/ssrn.6790234",
@@ -11425,7 +11425,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-8065694/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Characteristics and Surgical Outcomes of Combat Blast-Related Full-Thickness Traumatic Macular Holes: Insights from War Eye Trauma in Ukraine",
    "year": 2025,
@@ -11441,11 +11441,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Combat blast-injured service members/civilians with blast-related full-thickness macular holes treated surgically, with visual acuity and macular hole closure outcomes measured, meeting the population, exposure, and outcome criteria for visual/ocular blast injury.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1678 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1711
+   "removedRecordNo": 1711
   },
   {
    "key": "doi:10.1097/scs.0000000000012250",
@@ -15735,7 +15735,7 @@
   },
   {
    "key": "doi:10.1101/2025.06.05.657660",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "PP2A methylesterase, PME-1, and PP2A methyltransferase, LCMT-1, control sensitivity to impairments caused by injury-related oligomeric tau",
    "year": 2025,
@@ -15751,11 +15751,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study is preclinical (mouse and in vitro work) on oligomeric tau prepared from mice subjected to blast-induced TBI, with cognitive and electrophysiological outcomes, so it meets the preclinical inclusion rule for blast overpressure with a biological outcome.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1704 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1734
+   "removedRecordNo": 1734
   },
   {
    "key": "doi:10.1016/j.ajem.2025.06.014",
@@ -21624,7 +21624,7 @@
   },
   {
    "key": "doi:10.53370/001c.118792",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "MODELING THE EFFECTS OF MOSQUE EXPLOSION ON PRAYERS",
    "year": 2024,
@@ -21640,11 +21640,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Numerical simulation of a 1.15 kg TNT bomb explosion in a mosque models blast overpressure and wind effects on casualties, a civilian explosive-attack population, with preclinical computational modeling of blast injury (primary to quaternary).",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Earlier online version of the article indexed as No. 2780.",
    "abstractSeen": true,
-   "recordNo": 2814
+   "removedRecordNo": 2814
   },
   {
    "key": "doi:10.21203/rs.3.rs-4908725/v1",
@@ -24818,7 +24818,7 @@
   },
   {
    "key": "doi:10.1101/2024.03.31.24304818",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Repetitive subconcussion results in disrupted neural activity independent of concussion history",
    "year": 2024,
@@ -24834,11 +24834,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Cross-sectional study of a military sample split into high and low blast exposure groups (generalized blast exposure value) that measures MEG neuronal activity, fMRI connectivity, and neurological symptoms and cognition as outcomes.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 216 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 259
+   "removedRecordNo": 259
   },
   {
    "key": "doi:10.1007/s00193-024-01169-2",
@@ -26238,7 +26238,7 @@
   },
   {
    "key": "doi:10.20944/preprints202401.1791.v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Association of Blast Exposure in Military Breaching with Intestinal Permeability Blood Biomarkers Associated with Leaky Gut",
    "year": 2024,
@@ -26254,11 +26254,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Military breachers exposed to controlled low-level explosive blast during training were sampled pre, post, and next day for intestinal permeability biomarkers, gene expression, and symptom reporting (headache, dizziness, concentration), meeting population, exposure, and outcome criteria with a pre/post comparator.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 264 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 279
+   "removedRecordNo": 279
   },
   {
    "key": "doi:10.1089/neu.2022.0192",
@@ -27522,7 +27522,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-3673715/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Periarticular Blast Wounds Without Fracture: A Prospective Case Series",
    "year": 2023,
@@ -27538,11 +27538,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Prospective case series of 12 service members with periarticular blast wounds (IED and other blast mechanisms) without fracture, measuring joint penetration and treatment outcomes, meeting military population and blast-injury criteria.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1797 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1807
+   "removedRecordNo": 1807
   },
   {
    "key": "doi:10.55460/99qw-k0hg",
@@ -29729,7 +29729,7 @@
   },
   {
    "key": "doi:10.1101/2023.08.08.552452",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "The Dynamic Response of Human Lungs Due to Underwater Shock Wave Exposure",
    "year": 2023,
@@ -29746,10 +29746,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical experimental study of isolated human lungs exposed to simulated underwater shock waves (blast overpressure) in service-member context, with lung pressure-volume dynamics as the injury-relevant outcome; no comparator is required for a preclinical characterization study.",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 4010 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 4012
+   "removedRecordNo": 4012
   },
   {
    "key": "doi:10.3390/ijms241612564",
@@ -36694,7 +36694,7 @@
   },
   {
    "key": "doi:10.1002/jnr.25123/v2/decision1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Decision letter for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
    "year": 2022,
@@ -36711,10 +36711,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical (bioengineered 3D brain-like tissue) study of primary blast-induced TBI, a blast overpressure injury outcome, though no abstract is available and this is a decision letter for that work.",
+   "screenedBy": "rules",
+   "screenReason": "Peer-review document, not a study.",
    "abstractSeen": false,
-   "recordNo": 4019
+   "removedRecordNo": 4019
   },
   {
    "key": "doi:10.1016/j.cobme.2022.100409",
@@ -37005,7 +37005,7 @@
   },
   {
    "key": "doi:10.1002/jnr.25123/v2/review1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
    "year": 2022,
@@ -37022,14 +37022,14 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical (bioengineered 3D brain-like tissue) study of primary blast-induced TBI, which meets population, exposure, and outcome criteria; no abstract is available, so unstated tags are marked as such.",
+   "screenedBy": "rules",
+   "screenReason": "Peer-review document, not a study.",
    "abstractSeen": false,
-   "recordNo": 4021
+   "removedRecordNo": 4021
   },
   {
    "key": "doi:10.1002/jnr.25123/v2/review2",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
    "year": 2022,
@@ -37046,10 +37046,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical study of primary blast-induced TBI using a bioengineered 3D brain-like tissue model, which is an in-scope preclinical blast overpressure study with a brain injury outcome, though the item is a peer review record and no abstract is available.",
+   "screenedBy": "rules",
+   "screenReason": "Peer-review document, not a study.",
    "abstractSeen": false,
-   "recordNo": 4022
+   "removedRecordNo": 4022
   },
   {
    "key": "doi:10.1016/j.rmed.2022.106963",
@@ -37196,7 +37196,7 @@
   },
   {
    "key": "doi:10.1101/2022.08.15.504055",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "The Dynorphin/Kappa Opioid Receptor mediates adverse immunological and behavioral outcomes induced by repetitive blast trauma",
    "year": 2022,
@@ -37212,11 +37212,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical mouse study of single versus repeated shock-tube blast exposure with norBNI pretreatment vs vehicle and sham controls, measuring brain/serum cytokines, dynorphin immunoreactivity, and anxiety-like behavior, so it meets the preclinical blast-overpressure criteria.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 384 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 408
+   "removedRecordNo": 408
   },
   {
    "key": "doi:10.1093/jrr/rrac020",
@@ -37524,7 +37524,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-1862815/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Methodology of the INVestigating traIning assoCiated blasT pAthology (INVICTA) Study",
    "year": 2022,
@@ -37540,11 +37540,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Study of military trainees exposed to subconcussive blast during training, with outcomes including cognition, gait/balance, audiologic, oculomotor, imaging and blood biomarkers, so population, exposure and outcome criteria are met as a protocol paper.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 380 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 410
+   "removedRecordNo": 410
   },
   {
    "key": "doi:10.1109/mercon55799.2022.9906182",
@@ -37785,7 +37785,7 @@
   },
   {
    "key": "doi:10.1002/jnr.25123/v1/decision1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Decision letter for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
    "year": 2022,
@@ -37802,10 +37802,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title indicates a preclinical bioengineered 3D brain tissue model for studying primary blast-induced TBI, so blast overpressure exposure and a brain injury outcome are in scope even without an abstract.",
+   "screenedBy": "rules",
+   "screenReason": "Peer-review document, not a study.",
    "abstractSeen": false,
-   "recordNo": 4028
+   "removedRecordNo": 4028
   },
   {
    "key": "doi:10.1021/acs.jpcb.2c02903",
@@ -37858,7 +37858,7 @@
   },
   {
    "key": "doi:10.1002/jnr.25123/v1/review2",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
    "year": 2022,
@@ -37875,10 +37875,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical (tissue model) study of primary blast-induced traumatic brain injury, an in-scope blast overpressure outcome, and no abstract is available so unstated tags are marked as such.",
+   "screenedBy": "rules",
+   "screenReason": "Peer-review document, not a study.",
    "abstractSeen": false,
-   "recordNo": 4026
+   "removedRecordNo": 4026
   },
   {
    "key": "doi:10.1016/j.cub.2022.06.042",
@@ -38591,7 +38591,7 @@
   },
   {
    "key": "doi:10.1002/jnr.25123/v1/review1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
    "year": 2022,
@@ -38608,10 +38608,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical (bioengineered 3D brain tissue) study of primary blast-induced TBI, a blast overpressure injury outcome, so it meets the preclinical inclusion rule even without an abstract.",
+   "screenedBy": "rules",
+   "screenReason": "Peer-review document, not a study.",
    "abstractSeen": false,
-   "recordNo": 4031
+   "removedRecordNo": 4031
   },
   {
    "key": "doi:10.1038/s41598-022-13826-6",
@@ -38735,7 +38735,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-1647085/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Resilience of females to acute blood-brain barrier damage and anxiety behavior following mild blast traumatic brain injury",
    "year": 2022,
@@ -38751,11 +38751,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Animal study (rats) of a single 11 psi blast overpressure modeling mild blast TBI with BBB, anxiety-like behavior, and cardiac (bradycardia) outcomes, so it is preclinical with an in-scope outcome despite the abstract not framing the population as occupational.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 413 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 422
+   "removedRecordNo": 422
   },
   {
    "key": "doi:10.1097/ono.0000000000000010",
@@ -43575,7 +43575,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-970772/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "A Novel Animal Model of Primary Blast Lung Injury and Its Pathological Changes in Mice",
    "year": 2021,
@@ -43592,10 +43592,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Mouse study exposing animals to 0.5 bar shock-tube blast overpressure versus sham controls, measuring lung injury histology, pulmonary edema, and inflammatory markers, so it is a preclinical blast lung injury study.",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 4032 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 4030
+   "removedRecordNo": 4030
   },
   {
    "key": "doi:10.1111/head.14216",
@@ -44615,7 +44615,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-834916/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Blast-Induced Axonal Degeneration In The Rat Cerebellum In The Absence of Head Movement",
    "year": 2021,
@@ -44631,11 +44631,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical rat study of blast exposure with axonal injury (brain) and ocular trauma outcomes, which meets the preclinical inclusion rule for blast overpressure with a biological injury outcome.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 459 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 487
+   "removedRecordNo": 487
   },
   {
    "key": "doi:10.1089/neu.2020.7392",
@@ -47483,7 +47483,7 @@
   },
   {
    "key": "doi:10.1101/2021.04.08.21255173",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "The association between blast exposure and transdiagnostic health symptoms on systemic inflammation",
    "year": 2021,
@@ -47499,11 +47499,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Post-9/11 Veterans with war-zone blast exposure are studied, with blast exposure as a moderator and an outcome of systemic inflammation plus psychiatric, somatic and metabolic symptoms measured.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 492 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 519
+   "removedRecordNo": 519
   },
   {
    "key": "doi:10.1212/wnl.96.15_supplement.4772",
@@ -51326,7 +51326,7 @@
   },
   {
    "key": "doi:10.1101/2020.11.06.371591",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Longitudinal Auditory Pathophysiology Following Mild Blast Induced Trauma",
    "year": 2020,
@@ -51342,11 +51342,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical rat study of mild blast overpressure exposure versus sham with auditory brainstem, middle-latency, and envelope following response outcomes, so it meets the preclinical inclusion rule.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 486 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 563
+   "removedRecordNo": 563
   },
   {
    "key": "doi:10.1177/2041419620970570",
@@ -54677,7 +54677,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-34671/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Bomb Blast: Imaging Findings, Treatment and Clinical Course of Extremity Traumas",
    "year": 2020,
@@ -54693,11 +54693,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Study of 101 patients with extremity injuries from a bomb explosion, measuring fractures, vascular injury, amputation and open-fracture severity, which is a blast injury outcome in a civilian bombing population.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 3057 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 3114
+   "removedRecordNo": 3114
   },
   {
    "key": "doi:10.1186/s40779-020-00257-5",
@@ -55712,7 +55712,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-22604/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Efficacy of Body Armor in Protection against Blast Injuries using a Swine Model in a Confined Space with a Blast Tube",
    "year": 2020,
@@ -55728,11 +55728,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Animal (pig) blast tube study comparing body armor versus no body armor for blast-wave injury outcomes including mortality, blood gas, lung and abdominal hemorrhage, which is a protective-equipment test under mitigation.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1926 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1968
+   "removedRecordNo": 1968
   },
   {
    "key": "doi:10.1016/j.amjoto.2020.102489",
@@ -56066,7 +56066,7 @@
   },
   {
    "key": "doi:10.21203/rs.3.rs-18787/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Bomb Blast: Imaging Findings, Treatment and Clinical Course of Extremity Traumas",
    "year": 2020,
@@ -56082,15 +56082,15 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Study of 101 patients with extremity injuries from a bomb explosion, measuring fractures, open injuries, vascular injury, and amputation, meets the explosive-injury population and blast-injury outcome criteria.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 3057 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 3121
+   "removedRecordNo": 3121
   },
   {
    "key": "doi:10.21203/rs.3.rs-18202/v1",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Quantitative analysis of the global proteome in lung from mice with blast injury",
    "year": 2020,
@@ -56106,11 +56106,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical mouse study of lung proteome after blast injury (primary shock wave) with a biological injury outcome, so it meets the preclinical inclusion rule, though the abstract does not state a military or occupational setting or a comparator explicitly.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1954 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1971
+   "removedRecordNo": 1971
   },
   {
    "key": "doi:10.1177/0020764020913314",
@@ -56660,7 +56660,7 @@
   },
   {
    "key": "doi:10.1101/2020.02.11.935718",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Repetitive blast promotes chronic aversion to neutral cues encountered in the peri-blast environment",
    "year": 2020,
@@ -56676,11 +56676,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical mouse study of repetitive and single shock-tube blast overpressure with outcomes of weight loss, corticosterone, and aversive/PTSD-like conditioned responses, meeting the preclinical inclusion rule for blast overpressure with biological and behavioral outcomes.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 550 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 623
+   "removedRecordNo": 623
   },
   {
    "key": "doi:10.5114/pjr.2020.93394",
@@ -59955,7 +59955,7 @@
   },
   {
    "key": "doi:10.1101/738054",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Acute and Chronic Molecular Signatures and Associated Symptoms of Blast Exposure in Military Breachers",
    "year": 2019,
@@ -59971,11 +59971,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Military breachers undergoing a 10-day explosive breaching course had controlled low-level blast exposure, with pre- versus post-blast blood omics and self-reported tinnitus, headache, and sleep symptoms as outcomes.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 640 (preprint; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 653
+   "removedRecordNo": 653
   },
   {
    "key": "doi:10.3389/fneur.2019.00891",
@@ -79065,7 +79065,7 @@
   },
   {
    "key": "doi:10.6084/m9.figshare.5619688",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Comprehensive assessment of shockwave intensity: Transcriptomic biomarker discovery for primary blast-induced mild traumatic brain injury using the mammalian hair follicle",
    "year": 2017,
@@ -79081,11 +79081,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Animal study of single-pulse primary blast overpressure (15-30 psi, Advanced Blast Simulator, head-only) with transcriptomic outcomes in hair follicles and blood for mild TBI biomarker discovery, so it is preclinical and in scope with a biological outcome.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 775 (repository or media copy; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 840
+   "removedRecordNo": 840
   },
   {
    "key": "t:central mechanisms and treatment of blast induced auditory and vestibular injuries",
@@ -107786,7 +107786,7 @@
   },
   {
    "key": "doi:10.1115/sbc2013-14235",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Effectiveness of Eye Armor During Blast Loading",
    "year": 2013,
@@ -107802,11 +107802,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study examines eye armor effectiveness against blast overpressure (underwash, clearance, incidence angle) with biomechanical globe deformation outcomes, which is a protective engineering study of blast overpressure protecting people, and the abstract indicates a preclinical or physical/computational model rather than human subjects.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Conference abstract of the study published as No. 2207.",
    "abstractSeen": true,
-   "recordNo": 2322
+   "removedRecordNo": 2322
   },
   {
    "key": "doi:10.1115/sbc2013-14388",
@@ -111604,7 +111604,7 @@
   },
   {
    "key": "doi:10.17925/usor.2013.06.01.48",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Visual Dysfunction in Combat Related Mild Traumatic Brain Injury: A Review",
    "year": 2013,
@@ -111620,11 +111620,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Narrative review of visual dysfunction after combat-related blast-induced mild TBI in military personnel from Iraq and Afghanistan, reporting near vision problems, photophobia, and oculomotor findings.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Same article as No. 2354, republished in a second journal.",
    "abstractSeen": true,
-   "recordNo": 2359
+   "removedRecordNo": 2359
   },
   {
    "key": "t:interval specific blood brain barrier disruption in vitro after repetitive primary blast injury",
@@ -121317,7 +121317,7 @@
   },
   {
    "key": "doi:10.3791/2723-v",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Impulsive Pressurization of Neuronal Cells for Traumatic Brain Injury Study",
    "year": 2011,
@@ -121333,11 +121333,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "This is a preclinical in vitro study in which neuronal cells are subjected to a blast-relevant impulsive pressure pulse (about 2 MPa) from a Kolsky bar and compared with unpressurized cells for neurite loss, a biological injury outcome.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 2423 (repository or media copy; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 2427
+   "removedRecordNo": 2427
   },
   {
    "key": "doi:10.1111/j.1556-4029.2011.01938.x",
@@ -125686,7 +125686,7 @@
   },
   {
    "key": "doi:10.2316/p.2011.751-038",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Modelling of Global Head Kinematics Resulting from Realistic Blast Loading",
    "year": 2011,
@@ -125702,11 +125702,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study uses a validated computational human body model to estimate head acceleration and head injury criterion exceedance from IED blast loading at varying standoffs, a preclinical modelling study of blast overpressure with an injury outcome.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Same paper as No. 3667, registered twice.",
    "abstractSeen": true,
-   "recordNo": 3728
+   "removedRecordNo": 3728
   },
   {
    "key": "t:trauma transfusion requirement from asymmetric warfare in afghanistan",
@@ -130087,7 +130087,7 @@
   },
   {
    "key": "doi:10.1121/1.3383972",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Numerical simulation of mechanisms of blast-induced traumatic brain injury.",
    "year": 2010,
@@ -130103,11 +130103,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study simulates weapon-generated blast overpressure propagating into an idealized head at the position of firing personnel and compares with anesthetized pig exposures to training weapon impulse noise, meeting the preclinical and military-training exposure criteria with brain-blast outcomes.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Meeting abstract of the paper indexed as No. 2513.",
    "abstractSeen": true,
-   "recordNo": 2499
+   "removedRecordNo": 2499
   },
   {
    "key": "doi:10.1121/1.3383970",
@@ -134095,7 +134095,7 @@
   },
   {
    "key": "doi:10.4076/1757-1626-2-6538",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Low pressure hyperbaric oxygen therapy and SPECT brain imaging in the treatment of blast-induced chronic traumatic brain injury (post-concussion syndrome) and post traumatic stress disorder: a case report.",
    "year": 2009,
@@ -134111,11 +134111,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "A military veteran with blast-induced post-concussion syndrome after an in-combat explosion is treated with hyperbaric oxygen and assessed with SPECT brain blood flow imaging, measuring brain outcomes and PTSD symptoms.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 2530 (published version; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 2533
+   "removedRecordNo": 2533
   },
   {
    "key": "doi:10.1186/1757-1626-0002-0000006538",
@@ -134973,7 +134973,7 @@
   },
   {
    "key": "doi:10.1121/1.4784141",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Skull flexure from blast waves: A mechanism for brain injury with implications for helmet design.",
    "year": 2009,
@@ -134989,11 +134989,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Numerical hydrodynamic simulation of blast-wave skull flexure and resulting brain loads in a military TBI context, with helmet design implications, is a computational (preclinical) study of blast overpressure with an injury and protective purpose.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Meeting abstract of the paper indexed as No. 2523.",
    "abstractSeen": true,
-   "recordNo": 2545
+   "removedRecordNo": 2545
   },
   {
    "key": "t:postmortem ct examination with 3d reconstruction in gunshot and post explosion injuries",
@@ -135160,7 +135160,7 @@
   },
   {
    "key": "doi:10.1089/neu.2008.0856",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Low levels of blast raises intracranial pressure and impairs cognitive function in rats",
    "year": 2009,
@@ -135176,11 +135176,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Rat shock-tube study of low-level blast overpressure (10-60 kPa) framed as occupational weapons-fire exposure, measuring intracranial pressure and Morris water maze cognition against unexposed controls, so it meets the preclinical population, exposure, and outcome criteria.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 1296 (published version; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 1309
+   "removedRecordNo": 1309
   },
   {
    "key": "doi:10.21236/ada499491",
@@ -138397,7 +138397,7 @@
   },
   {
    "key": "doi:10.1097/01.jtn.0000337149.29549.28",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Traumatic brain injuries sustained in the Afghanistan and Iraq wars.",
    "year": 2008,
@@ -138413,11 +138413,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Narrative clinical review of TBI in military and civilian personnel in Afghanistan and Iraq combat zones, where blast-related injuries are described as the majority of TBIs, and it addresses clinical assessment and care of TBI patients.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Same article as No. 2570, republished in a second journal.",
    "abstractSeen": true,
-   "recordNo": 2565
+   "removedRecordNo": 2565
   },
   {
    "key": "doi:10.7205/milmed.173.7.626",
@@ -142384,7 +142384,7 @@
   },
   {
    "key": "doi:10.5055/ajdm.2007.0005",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "The quinary pattern of blast injury",
    "year": 2007,
@@ -142400,11 +142400,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Clinical case series of civilian victims of a terrorist bombing at Tel Aviv Medical Center who were physically exposed to the blast wave (eardrum perforation, blast injuries), with outcomes of hyperinflammatory state and blast injury pattern measured.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Same article as No. 3896, republished in a second journal.",
    "abstractSeen": true,
-   "recordNo": 3864
+   "removedRecordNo": 3864
   },
   {
    "key": "t:mechanism of primary and secondary injury in lung injury of chest explosive wounds",
@@ -142716,7 +142716,7 @@
   },
   {
    "key": "doi:10.1007/978-3-540-49433-1_92",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Pathobiology of Blast Injury",
    "year": 2007,
@@ -142732,11 +142732,11 @@
    "hasAbstract": false,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a review-type study of blast injury pathobiology (blast overpressure injury effects in people), and with no abstract available the title alone establishes blast exposure and an injury-related focus, so it is admitted with unstated tags marked as not stated in the abstract.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Same chapter as No. 3855, published in a second volume.",
    "abstractSeen": false,
-   "recordNo": 3878
+   "removedRecordNo": 3878
   },
   {
    "key": "doi:10.1016/s0377-1237(07)80104-3",
@@ -148735,7 +148735,7 @@
   },
   {
    "key": "t:blast injury research modeling injury effects of landmines bullets and bombs",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Blast injury research: modeling injury effects of landmines, bullets, and bombs.",
    "year": 2004,
@@ -148751,11 +148751,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenReason": "Review-style abstract on blast injury modeling (instrumented cadavers, Hybrid III dummies, surrogates) of landmine and bomb blasts with biomechanical injury and protective-equipment outcomes (antimine footwear, shelters, glass, helmets), meeting the preclinical and mitigation criteria.",
+   "screenReason": "Duplicate of No. 2617 (PubMed-only record; the published version is kept).",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
+   "screenedBy": "rules",
    "abstractSeen": true,
-   "recordNo": 4220
+   "removedRecordNo": 4220
   },
   {
    "key": "doi:10.1097/01.ta.0000127771.06138.7d",
@@ -151304,7 +151304,7 @@
   },
   {
    "key": "doi:10.1227/01.neu.0000045984.56852.28",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Bilateral Multiple Cervical Root Avulsions without Skeletal or Ligamentous Damage Resulting from Blast Injury: Case Report",
    "year": 2003,
@@ -151320,11 +151320,11 @@
    "hasAbstract": false,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes blast injury causing bilateral cervical root avulsions in a case report, an in-scope blast injury outcome; no abstract is available, so unstated tags are marked as not stated.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Second DOI for the article indexed as No. 3946.",
    "abstractSeen": false,
-   "recordNo": 3949
+   "removedRecordNo": 3949
   },
   {
    "key": "doi:10.2514/6.2003-1142",
@@ -152498,7 +152498,7 @@
   },
   {
    "key": "doi:10.1097/00005392-200205000-00050",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Penile Reconstruction With Prosthesis and Free Skin Graft in a Patient With Land Mine Blast Injury",
    "year": 2002,
@@ -152514,11 +152514,11 @@
    "hasAbstract": false,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a land mine blast injury in an individual (occupational or civilian setting not specified) with an in-scope blast injury outcome (penile reconstruction after blast injury), so the case report is included with unstated tags marked as not stated in abstract.",
+   "screenedOn": "2026-12-12",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Second DOI for the article indexed as No. 3958.",
    "abstractSeen": false,
-   "recordNo": 3959
+   "removedRecordNo": 3959
   },
   {
    "key": "doi:10.1016/s0924-9338(02)80856-2",
@@ -155763,7 +155763,7 @@
   },
   {
    "key": "t:one year vestibular and balance outcomes of oklahoma city bombing survivors",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "One-year vestibular and balance outcomes of Oklahoma City bombing survivors.",
    "year": 1999,
@@ -155780,10 +155780,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Civilian bombing survivors of the 1995 Oklahoma City blast were physically exposed to the explosion and the study measures vestibular outcomes (ENG, computerized dynamic posturography, dizziness and imbalance questionnaire) over one year.",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 4246 (PubMed-only record; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 4244
+   "removedRecordNo": 4244
   },
   {
    "key": "doi:10.1097/00005373-199910000-00019",
@@ -167138,7 +167138,7 @@
   },
   {
    "key": "t:gunshot and bomb blast injuries of the large intestine",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Gunshot and bomb blast injuries of the large intestine.",
    "year": 1986,
@@ -167155,10 +167155,10 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes bomb blast injury of the large intestine in a human injury population, which is a blast injury to an organ system (abdominal/gastrointestinal) within scope, though the abstract is unavailable and the setting is unstated.",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 4441 (PubMed-only record; the published version is kept).",
    "abstractSeen": false,
-   "recordNo": 4438
+   "removedRecordNo": 4438
   },
   {
    "key": "doi:10.1007/bf00200856",

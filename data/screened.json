@@ -16109,77 +16109,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 259,
-   "year": 2024,
-   "title": "Repetitive subconcussion results in disrupted neural activity independent of concussion history",
-   "authors": [
-    [
-     "Solar",
-     "Kevin Grant"
-    ],
-    [
-     "Ventresca",
-     "Matthew"
-    ],
-    [
-     "Zamyadi",
-     "Rouzbeh"
-    ],
-    [
-     "Zhang",
-     "Jing"
-    ],
-    [
-     "Vartanian",
-     "Oshin"
-    ],
-    [
-     "Rhind",
-     "Shawn G"
-    ],
-    [
-     "Dunkley",
-     "Benjamin T"
-    ]
-   ],
-   "group": "",
-   "journal": "medRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2024.03.31.24304818",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2024.03.31.24304818",
-   "setting": "Military",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Cross-sectional",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Cognitive problems and memory loss",
-    "Headache",
-    "Dizziness, vertigo, and balance",
-    "Fatigue",
-    "Sleep disturbance",
-    "Depressive disorders",
-    "Anxiety disorders",
-    "PTSD",
-    "Post-concussive syndrome"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 260,
    "year": 2024,
    "title": "Traumatic brain injury and occupational risk of low-level blast exposure on adverse career outcomes: an examination of administrative and medical separations from Service (2005–2015)",
@@ -17321,89 +17250,6 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 279,
-   "year": 2024,
-   "title": "Association of Blast Exposure in Military Breaching with Intestinal Permeability Blood Biomarkers Associated with Leaky Gut",
-   "authors": [
-    [
-     "Liu",
-     "Qingkun"
-    ],
-    [
-     "Wang",
-     "Zhaoyu"
-    ],
-    [
-     "Sun",
-     "Shengnan"
-    ],
-    [
-     "Nemes",
-     "Jeffrey"
-    ],
-    [
-     "Brenner",
-     "Lisa"
-    ],
-    [
-     "Hoisington",
-     "Andrew"
-    ],
-    [
-     "Skotak",
-     "Maciej"
-    ],
-    [
-     "LaValle",
-     "Christina R."
-    ],
-    [
-     "Ge",
-     "Yongchao"
-    ],
-    [
-     "Carr",
-     "Walter"
-    ],
-    [
-     "Haghighi",
-     "Fatemeh"
-    ]
-   ],
-   "group": "",
-   "journal": "Preprints.org",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.20944/preprints202401.1791.v1",
-   "pmid": "",
-   "url": "https://doi.org/10.20944/preprints202401.1791.v1",
-   "setting": "Military",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Prospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Abdominal and gastrointestinal"
-   ],
-   "cond": [
-    "Post-concussive syndrome",
-    "Headache",
-    "Dizziness, vertigo, and balance",
-    "Cognitive problems and memory loss"
-   ],
-   "preclinical": false,
-   "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
@@ -25489,75 +25335,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 408,
-   "year": 2022,
-   "title": "The Dynorphin/Kappa Opioid Receptor mediates adverse immunological and behavioral outcomes induced by repetitive blast trauma",
-   "authors": [
-    [
-     "Lee",
-     "Suhjung Janet"
-    ],
-    [
-     "Logsdon",
-     "Aric F."
-    ],
-    [
-     "Yagi",
-     "Mayumi"
-    ],
-    [
-     "Baskin",
-     "Britahny M."
-    ],
-    [
-     "Peskind",
-     "Elaine. R."
-    ],
-    [
-     "Raskind",
-     "Murray M."
-    ],
-    [
-     "Cook",
-     "David G."
-    ],
-    [
-     "Schindler",
-     "Abigail. G."
-    ]
-   ],
-   "group": "",
-   "journal": "bioRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2022.08.15.504055",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2022.08.15.504055",
-   "setting": "Not setting-specific",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Not stated in abstract"
-   ],
-   "cond": [
-    "Anxiety disorders",
-    "Adjustment disorder"
-   ],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 409,
    "year": 2022,
    "title": "Mitigation of Hearing Damage After Repeated Blast Exposures in Animal Model of Chinchilla",
@@ -25607,114 +25384,6 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 410,
-   "year": 2022,
-   "title": "Methodology of the INVestigating traIning assoCiated blasT pAthology (INVICTA) Study",
-   "authors": [
-    [
-     "Roy",
-     "Michael J."
-    ],
-    [
-     "Keyser",
-     "David O."
-    ],
-    [
-     "Rowe",
-     "Sheilah"
-    ],
-    [
-     "Hernandez",
-     "Rene S."
-    ],
-    [
-     "Dovel",
-     "Marcia"
-    ],
-    [
-     "Romero",
-     "Holland"
-    ],
-    [
-     "Lee",
-     "Diana"
-    ],
-    [
-     "Menezes",
-     "Matthew"
-    ],
-    [
-     "MA",
-     "Elizabeth Magee"
-    ],
-    [
-     "Lai",
-     "Chen"
-    ],
-    [
-     "Gill",
-     "J Jessica"
-    ],
-    [
-     "Metzger",
-     "Elizabeth"
-    ],
-    [
-     "Werner",
-     "J. Kent"
-    ],
-    [
-     "Brungart",
-     "Douglas"
-    ],
-    [
-     "Nathan",
-     "Dominic"
-    ],
-    [
-     "Carr",
-     "Walter S."
-    ],
-    [
-     "Brooks",
-     "Danielle J."
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-1862815/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-1862815/v1",
-   "setting": "Military",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Other",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Auditory",
-    "Vestibular",
-    "Visual and ocular"
-   ],
-   "cond": [
-    "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance",
-    "Hearing loss"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -26468,59 +26137,6 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 422,
-   "year": 2022,
-   "title": "Resilience of females to acute blood-brain barrier damage and anxiety behavior following mild blast traumatic brain injury",
-   "authors": [
-    [
-     "Hubbard",
-     "Brad"
-    ],
-    [
-     "Velmurugan",
-     "Gopal V."
-    ],
-    [
-     "Brown",
-     "Emily"
-    ],
-    [
-     "Sullivan",
-     "Patrick G."
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-1647085/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-1647085/v1",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Cardiovascular"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Anxiety disorders"
-   ],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -30940,66 +30556,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 487,
-   "year": 2021,
-   "title": "Blast-Induced Axonal Degeneration In The Rat Cerebellum In The Absence of Head Movement",
-   "authors": [
-    [
-     "Bishop",
-     "Robin"
-    ],
-    [
-     "Won",
-     "Seok Joon"
-    ],
-    [
-     "Irvine",
-     "Karen-Amanda"
-    ],
-    [
-     "Basu",
-     "Jayinee"
-    ],
-    [
-     "Rome",
-     "Eric S."
-    ],
-    [
-     "Swanson",
-     "Raymond A"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-834916/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-834916/v1",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Visual and ocular"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 488,
    "year": 2021,
    "title": "Blast Exposure and Self-Reported Hearing Difficulty in Service Members and Veterans Who Have Normal Pure-Tone Hearing Sensitivity: The Mediating Role of Posttraumatic Stress Disorder",
@@ -32983,80 +32539,6 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 519,
-   "year": 2021,
-   "title": "The association between blast exposure and transdiagnostic health symptoms on systemic inflammation",
-   "authors": [
-    [
-     "Hayes",
-     "Jasmeet P."
-    ],
-    [
-     "Pierce",
-     "Meghan E."
-    ],
-    [
-     "Valerio",
-     "Kate E."
-    ],
-    [
-     "Miller",
-     "Mark"
-    ],
-    [
-     "Russell Huber",
-     "Bertrand"
-    ],
-    [
-     "Fortier",
-     "Catherine B."
-    ],
-    [
-     "Fonda",
-     "Jennifer R."
-    ],
-    [
-     "Milberg",
-     "William"
-    ],
-    [
-     "McGlinchey",
-     "Regina"
-    ]
-   ],
-   "group": "",
-   "journal": "medRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2021.04.08.21255173",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2021.04.08.21255173",
-   "setting": "Military",
-   "exposure": "High-level and low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Cross-sectional",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "PTSD",
-    "Depressive disorders",
-    "Cognitive problems and memory loss"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -35902,63 +35384,6 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 563,
-   "year": 2020,
-   "title": "Longitudinal Auditory Pathophysiology Following Mild Blast Induced Trauma",
-   "authors": [
-    [
-     "Han",
-     "Emily X."
-    ],
-    [
-     "Fernandez",
-     "Joseph M."
-    ],
-    [
-     "Swanberg",
-     "Caitlin"
-    ],
-    [
-     "Shi",
-     "Riyi"
-    ],
-    [
-     "Bartlett",
-     "Edward L."
-    ]
-   ],
-   "group": "",
-   "journal": "bioRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2020.11.06.371591",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2020.11.06.371591",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Auditory",
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Hearing loss",
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -39917,91 +39342,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 623,
-   "year": 2020,
-   "title": "Repetitive blast promotes chronic aversion to neutral cues encountered in the peri-blast environment",
-   "authors": [
-    [
-     "Schindler",
-     "Abigail G."
-    ],
-    [
-     "Terry",
-     "Garth E."
-    ],
-    [
-     "Wolden-Hanson",
-     "Tami"
-    ],
-    [
-     "Cline",
-     "Marcella"
-    ],
-    [
-     "Park",
-     "Michael"
-    ],
-    [
-     "Lee",
-     "Janet"
-    ],
-    [
-     "Yagi",
-     "Mayumi"
-    ],
-    [
-     "Meabon",
-     "James S."
-    ],
-    [
-     "Peskind",
-     "Elaine R."
-    ],
-    [
-     "Raskind",
-     "Murray M."
-    ],
-    [
-     "Phillips",
-     "Paul E.M."
-    ],
-    [
-     "Cook",
-     "David G."
-    ]
-   ],
-   "group": "",
-   "journal": "bioRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2020.02.11.935718",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2020.02.11.935718",
-   "setting": "Not setting-specific",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "PTSD",
-    "Traumatic brain injury",
-    "Depressive disorders"
-   ],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 624,
    "year": 2020,
    "title": "Effect of mild blast-induced TBI on dendritic architecture of the cortex and hippocampus in the mouse",
@@ -41822,93 +41162,6 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 653,
-   "year": 2019,
-   "title": "Acute and Chronic Molecular Signatures and Associated Symptoms of Blast Exposure in Military Breachers",
-   "authors": [
-    [
-     "Wang",
-     "Zhaoyu"
-    ],
-    [
-     "Wilson",
-     "Caroline M"
-    ],
-    [
-     "Mendelev",
-     "Natalia"
-    ],
-    [
-     "Ge",
-     "Yongchao"
-    ],
-    [
-     "Galfalvy",
-     "Hanga"
-    ],
-    [
-     "Elder",
-     "Gregory"
-    ],
-    [
-     "Ahlers",
-     "Stephen"
-    ],
-    [
-     "Yarnell",
-     "Angela M"
-    ],
-    [
-     "LoPresti",
-     "Matthew L"
-    ],
-    [
-     "Kamimori",
-     "Gary"
-    ],
-    [
-     "Carr",
-     "Walter"
-    ],
-    [
-     "Haghighi",
-     "Fatemeh"
-    ]
-   ],
-   "group": "",
-   "journal": "bioRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/738054",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/738054",
-   "setting": "Military",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Field study, repeated measures",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Auditory",
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Tinnitus",
-    "Headache",
-    "Sleep disturbance",
-    "Hearing loss"
-   ],
-   "preclinical": false,
-   "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
@@ -53901,70 +53154,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 840,
-   "year": 2017,
-   "title": "Comprehensive assessment of shockwave intensity: Transcriptomic biomarker discovery for primary blast-induced mild traumatic brain injury using the mammalian hair follicle",
-   "authors": [
-    [
-     "Zhang",
-     ""
-    ],
-    [
-     "Jing",
-     ""
-    ],
-    [
-     "Rosalinda Knight",
-     ""
-    ],
-    [
-     "Yushan Wang",
-     ""
-    ],
-    [
-     "Thomas W. Sawyer",
-     ""
-    ],
-    [
-     "Christopher Joseph Martyniuk",
-     ""
-    ],
-    [
-     "Valérie S. Langlois",
-     ""
-    ]
-   ],
-   "group": "",
-   "journal": "Figshare",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.6084/m9.figshare.5619688",
-   "pmid": "",
-   "url": "https://doi.org/10.6084/m9.figshare.5619688",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Diagnostic accuracy",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Not stated in abstract"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 841,
@@ -82699,62 +81888,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 1309,
-   "year": 2009,
-   "title": "Low-Level Blasts Raise Intracranial Pressure and Impair Cognitive Function in Rats",
-   "authors": [
-    [
-     "Säljö",
-     "Annette"
-    ],
-    [
-     "Svensson",
-     "Berndt"
-    ],
-    [
-     "Mayorga",
-     "Maria"
-    ],
-    [
-     "Hamberger",
-     "Anders"
-    ],
-    [
-     "Bolouri",
-     "Hayde"
-    ]
-   ],
-   "group": "",
-   "journal": "Journal of Neurotrauma",
-   "volume": "26",
-   "issue": "8",
-   "pages": "1345-1352",
-   "doi": "10.1089/neu.2008.0856",
-   "pmid": "19317610",
-   "url": "https://doi.org/10.1089/neu.2008.0856",
-   "setting": "Military",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Cognitive problems and memory loss",
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 1310,
    "year": 2009,
    "title": "Overpressure‐induced brain injury at the cellular level",
@@ -102308,87 +101441,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 1684,
-   "year": 2026,
-   "title": "Making Decisions in Context in Post-9/11 Veterans with Comorbid Chronic Blast Mild Traumatic Brain Injury and Posttraumatic Stress Disorder",
-   "authors": [
-    [
-     "Newsome",
-     "Mary R"
-    ],
-    [
-     "de Souza",
-     "Nicola L."
-    ],
-    [
-     "Avci",
-     "Gunes"
-    ],
-    [
-     "Zeno",
-     "Darrell"
-    ],
-    [
-     "Su",
-     "Matthew"
-    ],
-    [
-     "Helmer",
-     "Drew"
-    ],
-    [
-     "Podell",
-     "Kenneth"
-    ],
-    [
-     "Durand-Sanchez",
-     "Ana V."
-    ],
-    [
-     "Figner",
-     "Bernd"
-    ],
-    [
-     "Hollowell",
-     "Laura L."
-    ],
-    [
-     "Wilde",
-     "Elisabeth A."
-    ]
-   ],
-   "group": "",
-   "journal": "PsyArXiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.31234/osf.io/8rzfk_v2",
-   "pmid": "",
-   "url": "https://doi.org/10.31234/osf.io/8rzfk_v2",
-   "setting": "Military",
-   "exposure": "Occupational proxy",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case-control",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "PTSD"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 1687,
    "year": 2026,
    "title": "Development and Characterization of a Rat Model of Blast Polytrauma and Hemorrhagic Shock for Evaluating Innate Immunotherapies During Prolonged Damage Control Resuscitation",
@@ -103689,73 +102741,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 1711,
-   "year": 2025,
-   "title": "Characteristics and Surgical Outcomes of Combat Blast-Related Full-Thickness Traumatic Macular Holes: Insights from War Eye Trauma in Ukraine",
-   "authors": [
-    [
-     "Ruban",
-     "Andrii"
-    ],
-    [
-     "Prudyus",
-     "Vitalyi"
-    ],
-    [
-     "Zolnikova",
-     "Anna"
-    ],
-    [
-     "Petrovski",
-     "Beáta Éva"
-    ],
-    [
-     "Petrovski",
-     "Goran"
-    ],
-    [
-     "Binder",
-     "Susanne"
-    ],
-    [
-     "Grzybowski",
-     "Andrzej"
-    ],
-    [
-     "Lytvynchuk",
-     "Lyubomyr M"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-8065694/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-8065694/v1",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Visual and ocular"
-   ],
-   "cond": [
-    "Vision problems"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 1712,
    "year": 2025,
    "title": "Prehospital extracorporeal cardiopulmonary resuscitation for refractory out-of-hospital cardiac arrest in goat with severe primary blast lung Injury-a pilot study",
@@ -104961,110 +103946,6 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 1734,
-   "year": 2025,
-   "title": "PP2A methylesterase, PME-1, and PP2A methyltransferase, LCMT-1, control sensitivity to impairments caused by injury-related oligomeric tau",
-   "authors": [
-    [
-     "Sundaresh",
-     "Sowmya N."
-    ],
-    [
-     "Vogel",
-     "Edward W."
-    ],
-    [
-     "Hue",
-     "Christopher D."
-    ],
-    [
-     "Zhang",
-     "Hong"
-    ],
-    [
-     "Staniszewski",
-     "Anna"
-    ],
-    [
-     "Berman",
-     "Hanna L."
-    ],
-    [
-     "Gill",
-     "Zafar"
-    ],
-    [
-     "Asam",
-     "Kesava"
-    ],
-    [
-     "Liang",
-     "Siqi"
-    ],
-    [
-     "Shen",
-     "Liwei"
-    ],
-    [
-     "Gnanaprakash",
-     "Madhumathi"
-    ],
-    [
-     "Acquarone",
-     "Erica"
-    ],
-    [
-     "Fà",
-     "Mauro"
-    ],
-    [
-     "Kanaan",
-     "Nicholas M."
-    ],
-    [
-     "Morrison",
-     "Barclay"
-    ],
-    [
-     "Arancio",
-     "Ottavio"
-    ],
-    [
-     "Nicholls",
-     "Russell E."
-    ]
-   ],
-   "group": "",
-   "journal": "bioRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2025.06.05.657660",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2025.06.05.657660",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Cognitive problems and memory loss",
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
@@ -109446,47 +108327,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 1807,
-   "year": 2023,
-   "title": "Periarticular Blast Wounds Without Fracture: A Prospective Case Series",
-   "authors": [
-    [
-     "Covey",
-     "Dana Curtis"
-    ],
-    [
-     "Gentchos",
-     "Christopher"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-3673715/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-3673715/v1",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Prospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
   },
   {
    "no": 1808,
@@ -118989,93 +117829,6 @@
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
-   "no": 1968,
-   "year": 2020,
-   "title": "Efficacy of Body Armor in Protection against Blast Injuries using a Swine Model in a Confined Space with a Blast Tube",
-   "authors": [
-    [
-     "Sekine",
-     "Yasumasa"
-    ],
-    [
-     "Saitoh",
-     "Daizoh"
-    ],
-    [
-     "Yoshimura",
-     "Yuya"
-    ],
-    [
-     "Fujita",
-     "Masanori"
-    ],
-    [
-     "Araki",
-     "Yoshiyuki"
-    ],
-    [
-     "Kobayashi",
-     "Yasushi"
-    ],
-    [
-     "Kusumi",
-     "Hitomi"
-    ],
-    [
-     "Yamagishi",
-     "Satomi"
-    ],
-    [
-     "Suto",
-     "Yuki"
-    ],
-    [
-     "Tamaki",
-     "Hiroshi"
-    ],
-    [
-     "Ono",
-     "Yosuke"
-    ],
-    [
-     "Mizukaki",
-     "Toshiharu"
-    ],
-    [
-     "Nemoto",
-     "Manabu"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-22604/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-22604/v1",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Pulmonary",
-    "Abdominal and gastrointestinal",
-    "Cardiovascular"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 1969,
    "year": 2020,
    "title": "Effects of Blast Wave-induced Biomechanical Changes on Lung Injury in Rats.",
@@ -119216,75 +117969,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 1971,
-   "year": 2020,
-   "title": "Quantitative analysis of the global proteome in lung from mice with blast injury",
-   "authors": [
-    [
-     "Liu",
-     "Ying"
-    ],
-    [
-     "Liu",
-     "Yunen"
-    ],
-    [
-     "Tong",
-     "Changci"
-    ],
-    [
-     "Cong",
-     "Peifang"
-    ],
-    [
-     "Shi",
-     "Xiuyun"
-    ],
-    [
-     "Shi",
-     "Lin"
-    ],
-    [
-     "Hou",
-     "Mingxiao"
-    ],
-    [
-     "Jin",
-     "Hongxu"
-    ],
-    [
-     "Bao",
-     "Yongli"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-18202/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-18202/v1",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Pulmonary"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
   },
   {
    "no": 1972,
@@ -138613,55 +137297,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 2322,
-   "year": 2013,
-   "title": "Effectiveness of Eye Armor During Blast Loading",
-   "authors": [
-    [
-     "Bailoor",
-     "Shantanu"
-    ],
-    [
-     "Soti",
-     "Atul"
-    ],
-    [
-     "Bhardwaj",
-     "Rajneesh"
-    ],
-    [
-     "Nguyen",
-     "Thao D."
-    ]
-   ],
-   "group": "",
-   "journal": "Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions",
-   "volume": "",
-   "issue": "",
-   "pages": "V01BT55A010",
-   "doi": "10.1115/sbc2013-14235",
-   "pmid": "",
-   "url": "https://doi.org/10.1115/sbc2013-14235",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Visual and ocular"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 2323,
    "year": 2013,
    "title": "A computational model of blast loading on the human eye",
@@ -140415,63 +139050,6 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 2359,
-   "year": 2013,
-   "title": "Visual Dysfunction in Combat Related Mild Traumatic Brain Injury: A Review",
-   "authors": [
-    [
-     "Magone",
-     "M Teresa"
-    ],
-    [
-     "Cockerham",
-     "Glenn C"
-    ],
-    [
-     "Shin",
-     "Soo Y"
-    ],
-    [
-     "National Program Director, VA Ophthalmology Service, VA Palo Alto Health Care System 112-B1, Palo Alto, CA, US",
-     ""
-    ],
-    [
-     "Chief, Ophthalmology Service, Department of Surgery, Veterans Affairs Medical Center, Washington, DC, US",
-     ""
-    ]
-   ],
-   "group": "Staff Ophthalmologist, Department of Surgery, Ophthalmology Service, Veterans Affairs Medical Center",
-   "journal": "US Ophthalmic Review",
-   "volume": "06",
-   "issue": "01",
-   "pages": "48",
-   "doi": "10.17925/usor.2013.06.01.48",
-   "pmid": "",
-   "url": "https://doi.org/10.17925/usor.2013.06.01.48",
-   "setting": "Military",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Visual and ocular",
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Vision problems"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
@@ -144100,57 +142678,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 2427,
-   "year": 2011,
-   "title": "Impulsive Pressurization of Neuronal Cells for Traumatic Brain Injury Study",
-   "authors": [
-    [
-     "Nienaber",
-     "Matthew"
-    ],
-    [
-     "Lee",
-     "Jeong Soon"
-    ],
-    [
-     "Feng",
-     "Ruqiang"
-    ],
-    [
-     "Lim",
-     "Jung Yul"
-    ]
-   ],
-   "group": "",
-   "journal": "Journal of Visualized Experiments",
-   "volume": "",
-   "issue": "56",
-   "pages": "",
-   "doi": "10.3791/2723-v",
-   "pmid": "",
-   "url": "https://doi.org/10.3791/2723-v",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 2428,
    "year": 2011,
    "title": "Effects of bilateral adrenalectomy on the innate immune responses following trauma in rats",
@@ -147738,69 +146265,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 2499,
-   "year": 2010,
-   "title": "Numerical simulation of mechanisms of blast-induced traumatic brain injury.",
-   "authors": [
-    [
-     "Teland",
-     "Jan Arild"
-    ],
-    [
-     "Arrhén",
-     "Fredrik"
-    ],
-    [
-     "Hamberger",
-     "Anders"
-    ],
-    [
-     "Huseby",
-     "Morten"
-    ],
-    [
-     "Rahimi",
-     "Reza"
-    ],
-    [
-     "Säljö",
-     "Annette"
-    ],
-    [
-     "Svinsås",
-     "Eirik"
-    ]
-   ],
-   "group": "",
-   "journal": "The Journal of the Acoustical Society of America",
-   "volume": "127",
-   "issue": "3_Supplement",
-   "pages": "1790-1790",
-   "doi": "10.1121/1.3383972",
-   "pmid": "",
-   "url": "https://doi.org/10.1121/1.3383972",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 2500,
    "year": 2010,
    "title": "Influence of skull microstructure on blast-induced pressures in the brain.",
@@ -149345,62 +147809,6 @@
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
-   "no": 2533,
-   "year": 2009,
-   "title": "Low pressure hyperbaric oxygen therapy and SPECT brain imaging in the treatment of blast-induced chronic traumatic brain injury (post-concussion syndrome) and post traumatic stress disorder: a case report",
-   "authors": [
-    [
-     "Harch",
-     "Paul G"
-    ],
-    [
-     "Fogarty",
-     "Edward F"
-    ],
-    [
-     "Staab",
-     "Paul K"
-    ],
-    [
-     "Van Meter",
-     "Keith"
-    ]
-   ],
-   "group": "",
-   "journal": "Cases Journal",
-   "volume": "2",
-   "issue": "1",
-   "pages": "6538",
-   "doi": "10.4076/1757-1626-2-6538",
-   "pmid": "19829822",
-   "url": "https://doi.org/10.4076/1757-1626-2-6538",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Post-concussive syndrome",
-    "PTSD",
-    "Cognitive problems and memory loss",
-    "Headache",
-    "Dizziness, vertigo, and balance"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 2534,
    "year": 2009,
    "title": "Antibiotic-impregnated Calcium Sulfate Use in Combat-related Open Fractures",
@@ -149982,53 +148390,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 2545,
-   "year": 2009,
-   "title": "Skull flexure from blast waves: A mechanism for brain injury with implications for helmet design.",
-   "authors": [
-    [
-     "Moss",
-     "William C."
-    ],
-    [
-     "King",
-     "Michael J."
-    ],
-    [
-     "Blackman",
-     "Eric G."
-    ]
-   ],
-   "group": "",
-   "journal": "The Journal of the Acoustical Society of America",
-   "volume": "125",
-   "issue": "4_Supplement",
-   "pages": "2650-2650",
-   "doi": "10.1121/1.4784141",
-   "pmid": "",
-   "url": "https://doi.org/10.1121/1.4784141",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2546,
@@ -150900,61 +149261,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC, OpenAlex"
-  },
-  {
-   "no": 2565,
-   "year": 2008,
-   "title": "Traumatic Brain Injuries Sustained in the Afghanistan and Iraq Wars*",
-   "authors": [
-    [
-     "Martin",
-     "Elisabeth Moy"
-    ],
-    [
-     "Lu",
-     "Wei C."
-    ],
-    [
-     "Helmick",
-     "Katherine"
-    ],
-    [
-     "French",
-     "Louis"
-    ],
-    [
-     "Warden",
-     "Deborah L."
-    ]
-   ],
-   "group": "",
-   "journal": "Journal of Trauma Nursing",
-   "volume": "15",
-   "issue": "3",
-   "pages": "94-99",
-   "doi": "10.1097/01.jtn.0000337149.29549.28",
-   "pmid": "18820555",
-   "url": "https://doi.org/10.1097/01.jtn.0000337149.29549.28",
-   "setting": "Military and law enforcement",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
   },
   {
    "no": 2566,
@@ -156913,67 +155219,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 2712,
-   "year": 2026,
-   "title": "Blast Wave Mitigation Performance of Rapid-Assembly Anti-Blast Walls under Explosion of Large Magnitude",
-   "authors": [
-    [
-     "Liu",
-     "Guoan"
-    ],
-    [
-     "Kong",
-     "Xinli"
-    ],
-    [
-     "Zhou",
-     "Wei"
-    ],
-    [
-     "Zhang",
-     "Lin"
-    ],
-    [
-     "Ge",
-     "Tao"
-    ],
-    [
-     "He",
-     "Huguang"
-    ],
-    [
-     "Wang",
-     "Peng"
-    ]
-   ],
-   "group": "",
-   "journal": "SSRN Electronic Journal",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.2139/ssrn.6460229",
-   "pmid": "",
-   "url": "https://doi.org/10.2139/ssrn.6460229",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 2713,
    "year": 2026,
    "title": "Reconstruction of the hip stump",
@@ -160998,43 +159243,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 2814,
-   "year": 2024,
-   "title": "MODELING THE EFFECTS OF MOSQUE EXPLOSION ON PRAYERS",
-   "authors": [
-    [
-     "Bagabir",
-     "Ahmed"
-    ]
-   ],
-   "group": "",
-   "journal": "Yanbu Journal of Engineering and Science",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.53370/001c.118792",
-   "pmid": "",
-   "url": "https://doi.org/10.53370/001c.118792",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2817,
@@ -172767,56 +170975,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 3114,
-   "year": 2020,
-   "title": "Bomb Blast: Imaging Findings, Treatment and Clinical Course of Extremity Traumas",
-   "authors": [
-    [
-     "Tahtabasi",
-     "Mehmet"
-    ],
-    [
-     "Er",
-     "Sadettin"
-    ],
-    [
-     "Karasu",
-     "Recep"
-    ],
-    [
-     "Ucaroglu",
-     "Erhan Renan"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-34671/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-34671/v1",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Retrospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Musculoskeletal and extremity",
-    "Vestibular"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 3115,
    "year": 2020,
    "title": "Killed in action (KIA): an analysis of military personnel who died of their injuries before reaching a definitive medical treatment facility in Afghanistan (2004–2014)",
@@ -173096,56 +171254,6 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 3121,
-   "year": 2020,
-   "title": "Bomb Blast: Imaging Findings, Treatment and Clinical Course of Extremity Traumas",
-   "authors": [
-    [
-     "Tahtabasi",
-     "Mehmet"
-    ],
-    [
-     "Er",
-     "Sadettin"
-    ],
-    [
-     "Karasu",
-     "Recep"
-    ],
-    [
-     "Ucaroglu",
-     "Erhan Renan"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-18787/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-18787/v1",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Retrospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Musculoskeletal and extremity",
-    "Cardiovascular"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
@@ -194586,57 +192694,6 @@
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
-   "no": 3728,
-   "year": 2011,
-   "title": "Modelling of Global Head Kinematics Resulting from Realistic Blast Loading",
-   "authors": [
-    [
-     "Haladuick",
-     "Tyler N."
-    ],
-    [
-     "Lockhart",
-     "Philip A."
-    ],
-    [
-     "Singh",
-     "Dilaver"
-    ],
-    [
-     "Cronin",
-     "Duane S."
-    ]
-   ],
-   "group": "",
-   "journal": "Biomechanics / 752: Robotics",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.2316/p.2011.751-038",
-   "pmid": "",
-   "url": "https://doi.org/10.2316/p.2011.751-038",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 3729,
    "year": 2011,
    "title": "Firearm Injuries and Bomb Blast Injuries",
@@ -200087,65 +198144,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 3864,
-   "year": 2007,
-   "title": "The quinary pattern of blast injury",
-   "authors": [
-    [
-     "Kluger, MD, FACS",
-     "Yoram"
-    ],
-    [
-     "Nimrod, MD",
-     "Adi"
-    ],
-    [
-     "Biderman, MD",
-     "Philippe"
-    ],
-    [
-     "Mayo, MD",
-     "Ami"
-    ],
-    [
-     "Sorkin, MD",
-     "Patric"
-    ]
-   ],
-   "group": "",
-   "journal": "American Journal of Disaster Medicine",
-   "volume": "2",
-   "issue": "1",
-   "pages": "21-25",
-   "doi": "10.5055/ajdm.2007.0005",
-   "pmid": "",
-   "url": "https://doi.org/10.5055/ajdm.2007.0005",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Auditory",
-    "Brain and nervous system",
-    "Cardiovascular",
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [
-    "Hearing loss",
-    "Traumatic brain injury"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 3865,
    "year": 2007,
    "title": "Visual function in patients of a polytrauma rehabilitation center: A descriptive study",
@@ -200752,47 +198750,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 3878,
-   "year": 2007,
-   "title": "Pathobiology of Blast Injury",
-   "authors": [
-    [
-     "Dennis",
-     "A. M."
-    ],
-    [
-     "Kochanek",
-     "P. M."
-    ]
-   ],
-   "group": "",
-   "journal": "Yearbook of Intensive Care and Emergency Medicine",
-   "volume": "",
-   "issue": "",
-   "pages": "1011-1022",
-   "doi": "10.1007/978-3-540-49433-1_92",
-   "pmid": "",
-   "url": "https://doi.org/10.1007/978-3-540-49433-1_92",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3879,
@@ -204285,44 +202242,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 3949,
-   "year": 2003,
-   "title": "Bilateral Multiple Cervical Root Avulsions without Skeletal or Ligamentous Damage Resulting from Blast Injury: Case Report",
-   "authors": [
-    [
-     "Kliot",
-     "Michel"
-    ]
-   ],
-   "group": "",
-   "journal": "Neurosurgery",
-   "volume": "",
-   "issue": "",
-   "pages": "482-483",
-   "doi": "10.1227/01.neu.0000045984.56852.28",
-   "pmid": "",
-   "url": "https://doi.org/10.1227/01.neu.0000045984.56852.28",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Crossref"
-  },
-  {
    "no": 3950,
    "year": 2003,
    "title": "A Health Hazard Assessment for Blast Overpressure Exposures",
@@ -204746,60 +202665,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 3959,
-   "year": 2002,
-   "title": "Penile Reconstruction With Prosthesis and Free Skin Graft in a Patient With Land Mine Blast Injury",
-   "authors": [
-    [
-     "PEKER",
-     "AHMET FUAT"
-    ],
-    [
-     "YILDIRIM",
-     "IBRAHIM"
-    ],
-    [
-     "BEDIR",
-     "SELAHATTIN"
-    ],
-    [
-     "S??MER",
-     "FAHRI"
-    ],
-    [
-     "DAYAN??",
-     "MURAT"
-    ]
-   ],
-   "group": "",
-   "journal": "The Journal of Urology",
-   "volume": "",
-   "issue": "",
-   "pages": "2133-2134",
-   "doi": "10.1097/00005392-200205000-00050",
-   "pmid": "",
-   "url": "https://doi.org/10.1097/00005392-200205000-00050",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Abdominal and gastrointestinal",
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Crossref"
   },
   {
    "no": 3960,
@@ -206414,84 +204279,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 3990,
-   "year": 2026,
-   "title": "A Novel Face-Level Blast Mechanism: CT Findings of Neuro-Ocular Injury from a Mass- Casualty Event",
-   "authors": [
-    [
-     "Tamer",
-     "Christel"
-    ],
-    [
-     "Ltaif",
-     "Diana Abou"
-    ],
-    [
-     "Ghalayini",
-     "Taima"
-    ],
-    [
-     "Sardouk",
-     "Omar El"
-    ],
-    [
-     "Rizkallah",
-     "Joe"
-    ],
-    [
-     "Zeid",
-     "Farah Abou"
-    ],
-    [
-     "Harake",
-     "Aya El"
-    ],
-    [
-     "Cherri",
-     "Hassan"
-    ],
-    [
-     "Ghanem",
-     "Alain Abi"
-    ],
-    [
-     "Hourani",
-     "Roula"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-9640448/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-9640448/v1",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Retrospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Visual and ocular",
-    "Musculoskeletal and extremity",
-    "Pulmonary"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 3991,
    "year": 2026,
    "title": "Long-Term Associations of Subconcussive Blast Exposure With Brain Function and Structure",
@@ -207762,63 +205549,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 4012,
-   "year": 2023,
-   "title": "The Dynamic Response of Human Lungs Due to Underwater Shock Wave Exposure",
-   "authors": [
-    [
-     "Bar-Kochba",
-     "Eyal"
-    ],
-    [
-     "Iwaskiw",
-     "Alexander S."
-    ],
-    [
-     "Dunn",
-     "Jenna M."
-    ],
-    [
-     "Ott",
-     "Kyle A."
-    ],
-    [
-     "Harrigan",
-     "Timothy P."
-    ],
-    [
-     "Demetropoulos",
-     "Constantine K."
-    ]
-   ],
-   "group": "",
-   "journal": "bioRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1101/2023.08.08.552452",
-   "pmid": "",
-   "url": "https://doi.org/10.1101/2023.08.08.552452",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Pulmonary"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 4013,
    "year": 2024,
    "title": "Impact of repeated exposure to low-level blast on brain structure: Canadian Armed Forces' (CAF) data",
@@ -208142,40 +205872,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 4019,
-   "year": 2022,
-   "title": "Decision letter for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
-   "authors": [],
-   "group": "",
-   "journal": "Publons reviews and discussion",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1002/jnr.25123/v2/decision1",
-   "pmid": "",
-   "url": "https://doi.org/10.1002/jnr.25123/v2/decision1",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 4020,
    "year": 2022,
    "title": "A numerical investigation of blast-structure interaction effects on primary blast injury risk and the suitability of existing injury prediction methods",
@@ -208220,74 +205916,6 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 4021,
-   "year": 2022,
-   "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
-   "authors": [],
-   "group": "",
-   "journal": "Publons reviews and discussion",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1002/jnr.25123/v2/review1",
-   "pmid": "",
-   "url": "https://doi.org/10.1002/jnr.25123/v2/review1",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 4022,
-   "year": 2022,
-   "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
-   "authors": [],
-   "group": "",
-   "journal": "Publons reviews and discussion",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1002/jnr.25123/v2/review2",
-   "pmid": "",
-   "url": "https://doi.org/10.1002/jnr.25123/v2/review2",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -208449,40 +206077,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 4026,
-   "year": 2022,
-   "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
-   "authors": [],
-   "group": "",
-   "journal": "Publons reviews and discussion",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1002/jnr.25123/v1/review2",
-   "pmid": "",
-   "url": "https://doi.org/10.1002/jnr.25123/v1/review2",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 4027,
    "year": 2022,
    "title": "Testing and multiscale modeling of a foam-based lung surrogate subjected to underwater shock loading",
@@ -208526,40 +206120,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 4028,
-   "year": 2022,
-   "title": "Decision letter for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
-   "authors": [],
-   "group": "",
-   "journal": "Publons reviews and discussion",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1002/jnr.25123/v1/decision1",
-   "pmid": "",
-   "url": "https://doi.org/10.1002/jnr.25123/v1/decision1",
-   "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4029,
@@ -208618,109 +206178,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 4030,
-   "year": 2021,
-   "title": "A Novel Animal Model of Primary Blast Lung Injury and Its Pathological Changes in Mice",
-   "authors": [
-    [
-     "Meng",
-     "Xiangyan"
-    ],
-    [
-     "Lu",
-     "Qianying"
-    ],
-    [
-     "Zhang",
-     "Jianfeng"
-    ],
-    [
-     "Li",
-     "Junfeng"
-    ],
-    [
-     "Shi",
-     "Mingyu"
-    ],
-    [
-     "Huang",
-     "Siyi"
-    ],
-    [
-     "Yu",
-     "Sifan"
-    ],
-    [
-     "Zhao",
-     "Yanmei"
-    ],
-    [
-     "Fan",
-     "Haojun"
-    ]
-   ],
-   "group": "",
-   "journal": "Research Square",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21203/rs.3.rs-970772/v1",
-   "pmid": "",
-   "url": "https://doi.org/10.21203/rs.3.rs-970772/v1",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Pulmonary"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 4031,
-   "year": 2022,
-   "title": "Review for \"Development of a novel bioengineered 3D brain‐like tissue for studying primary blast‐induced traumatic brain injury\"",
-   "authors": [],
-   "group": "",
-   "journal": "Publons reviews and discussion",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1002/jnr.25123/v1/review1",
-   "pmid": "",
-   "url": "https://doi.org/10.1002/jnr.25123/v1/review1",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4032,
@@ -219331,51 +216788,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 4220,
-   "year": 2004,
-   "title": "Blast injury research: modeling injury effects of landmines, bullets, and bombs",
-   "authors": [
-    [
-     "Hayda",
-     "Roman"
-    ],
-    [
-     "Harris",
-     "Robert M"
-    ],
-    [
-     "Bass",
-     "Cameron Dale"
-    ]
-   ],
-   "group": "",
-   "journal": "Clinical orthopaedics and related research",
-   "volume": "",
-   "issue": "422",
-   "pages": "97-108",
-   "doi": "",
-   "pmid": "15187840",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15187840/",
-   "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 4221,
    "year": 2004,
    "title": "Beyond primary blast injury",
@@ -220584,62 +217996,6 @@
     "Cardiovascular"
    ],
    "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 4244,
-   "year": 1999,
-   "title": "One-year vestibular and balance outcomes of Oklahoma City bombing survivors",
-   "authors": [
-    [
-     "Van Campen",
-     "L E"
-    ],
-    [
-     "Dennis",
-     "J M"
-    ],
-    [
-     "King",
-     "S B"
-    ],
-    [
-     "Hanlin",
-     "R C"
-    ],
-    [
-     "Velderman",
-     "A M"
-    ]
-   ],
-   "group": "",
-   "journal": "Journal of the American Academy of Audiology",
-   "volume": "10",
-   "issue": "9",
-   "pages": "467-483",
-   "doi": "",
-   "pmid": "10522620",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/10522620/",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Prospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Vestibular",
-    "Auditory"
-   ],
-   "cond": [
-    "Dizziness, vertigo, and balance"
-   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -229913,43 +227269,6 @@
    "finding": "",
    "organs": [
     "Pulmonary"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 4438,
-   "year": 1986,
-   "title": "Gunshot and bomb blast injuries of the large intestine",
-   "authors": [
-    [
-     "Parks",
-     "T G"
-    ]
-   ],
-   "group": "",
-   "journal": "The British journal of clinical practice",
-   "volume": "40",
-   "issue": "1",
-   "pages": "7-10",
-   "doi": "",
-   "pmid": "3707830",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/3707830/",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Abdominal and gastrointestinal"
    ],
    "cond": [],
    "preclinical": false,
@@ -241480,5 +238799,6 @@
    "indexedFrom": "PubMed"
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-12",
+ "lastNo": 4682
 }
