@@ -1,7 +1,7 @@
 // OBORD indexer.
 //
-// Runs the OBORD search strategy against Europe PMC, Crossref, and OpenAlex,
-// merges what the three return, drops works already in the registry, sorts the
+// Runs the OBORD search strategy against Europe PMC, PubMed, Crossref, and
+// OpenAlex, merges what the four return, drops works already in the registry, sorts the
 // rest into lanes, and adds new works to the screening queue in
 // data/candidates.json for indexer/obord-screener.mjs to decide. It never edits
 // data/records.json, which holds curator-appraised records. It also writes data/status.json for the site and
@@ -43,6 +43,14 @@ const OUTCOME_TERMS = ["brain", "neuro*", "traumatic brain", "TBI", "concussion*
 const NOT_TERMS = ["supernova*", "astrophys*"];
 const ta = t => (/\s/.test(t) ? `TITLE_ABS:"${t}"` : `TITLE_ABS:${t}`);
 const EUROPE_PMC_QUERY = `((${BLAST_PHRASES.map(ta).join(" OR ")}) AND (${OUTCOME_TERMS.map(ta).join(" OR ")}) NOT (${NOT_TERMS.map(ta).join(" OR ")}))`;
+// PubMed is searched with the same phrase lists in [tiab] form (title, abstract, and
+// author keywords), plus the exact cowac.org PubMed search, so that nothing that
+// search finds is missed. Preclinical work and preprints are kept, as elsewhere.
+const tiab = t => `"${t}"[tiab]`.replace(/^"([^\s"]+)"\[tiab\]$/, "$1[tiab]");
+const PUBMED_QUERIES = [
+  `((${BLAST_PHRASES.map(tiab).join(" OR ")}) AND (${OUTCOME_TERMS.map(tiab).join(" OR ")}) NOT (${NOT_TERMS.map(tiab).join(" OR ")}))`,
+  `(("blast overpressure"[tiab] OR "blast over-pressure"[tiab] OR "blast exposure"[tiab] OR "blast exposures"[tiab] OR "blast-exposed"[tiab] OR "blast exposed"[tiab] OR "blast-induced"[tiab] OR "blast induced"[tiab] OR "blast injury"[tiab] OR "blast injuries"[tiab] OR "primary blast"[tiab] OR "blast-related"[tiab] OR "blast related"[tiab] OR "blast wave"[tiab] OR "blast waves"[tiab] OR "low-level blast"[tiab] OR "low level blast"[tiab] OR "repetitive blast"[tiab] OR "repeated blast"[tiab] OR "subconcussive blast"[tiab]) AND (brain[tiab] OR neuro*[tiab] OR "traumatic brain"[tiab] OR TBI[tiab] OR concussion*[tiab] OR cognit*[tiab] OR auditory[tiab] OR hearing[tiab] OR tinnitus[tiab] OR vestibular[tiab] OR ocular[tiab] OR psychiatric[tiab] OR PTSD[tiab] OR military[tiab] OR veteran*[tiab] OR soldier*[tiab] OR "service member*"[tiab] OR warfighter*[tiab] OR combat[tiab]))`
+];
 const CROSSREF_TERMS = ["blast overpressure exposure", "low-level blast", "repeated blast exposure brain", "breacher blast", "blast overpressure hearing", "blast overpressure helmet", "blast-induced traumatic brain injury", "primary blast injury", "terrorist bombing injuries", "improvised explosive device injuries", "industrial explosion injuries"];
 const OPENALEX_TERMS = ["blast overpressure", "low-level blast", "breachers", "blast exposure traumatic brain injury", "blast-induced traumatic brain injury", "primary blast injury", "bombing injuries", "improvised explosive device injuries"];
 
@@ -53,6 +61,9 @@ const OUTCOME = /\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|hearing|tinnitus|aud
 // "underwater" blast, "therapeutic window") and industrial gas and dust explosions are left out of this list,
 // so the screener, not the title, decides those studies.
 const OFF_TOPIC = /\b(concrete|reinforced|steel plates?|sandwich|composite panels?|structural (response|members?|engineering|elements?|damage|design|integrity|components?|behaviou?r)|buildings?|bridges?|tunnels?|rock fragmentation|blast furnaces?|furnaces?|slag|ships?|hull|glazing|glass windows?|masonry|abrasive blast\w*|sand ?blast\w*|shot ?blast\w*|grit blast\w*|blastocysts?|blast crisis|myeloblast\w*|lymphoblast\w*|osteoblast\w*|fibroblast\w*|neuroblast\w*|blastoma\w*|sequence alignment|dunes?|sediment\w*|basins?|reservoirs?|pore pressure|permian|drilling|wellbore|aquifers?|geolog\w*|tectonic\w*|hydrocarbon|data breach\w*|cyber\w*|passwords?|privacy|semiotic\w*|literary|supernova\w*|astrophys\w*|ironmaking|steelmaking|smelt\w*)\b/i;
+// A title that names a human injury or body site is never set aside by OFF_TOPIC
+// ("Bomb blast injuries to the ear: the London Bridge incident series").
+const CLINICAL_TITLE = /\b(injur(y|ies|ed)|patients?|trauma\w*|wounds?|casualt\w*|victims?|survivors?|tympan\w*|ears?|eyes?|ocular|brain|hearing|lungs?|soldiers?|veterans?|service members?)\b/i;
 const NEEDS_HUMAN_ANCHOR = /^(?!.*\b(blast|breachers?|flash[- ]?bangs?)\b).*\boverpressure\b/is; // "overpressure" alone is ambiguous
 const HUMAN_ANCHOR = /\b(human|participants?|patients?|personnel|service members?|soldiers?|veterans?|military|police|officers?|workers?|operators?|instructors?|trainees?|cohort|occupational)\b/i;
 const PRECLINICAL = /\b(rats?|mice|mouse|murine|rodents?|swine|porcine|pigs?|ferrets?|sheep|primates?|animal models?|in vitro|cell cultures?|organotypic|organoids?|zebrafish|cadavers?|post mortem human surrogates?|PMHS|finite element|in silico|computational model\w*|headforms?)\b/i;
@@ -61,7 +72,7 @@ const PRECLINICAL = /\b(rats?|mice|mouse|murine|rodents?|swine|porcine|pigs?|fer
 async function getJSON(url) {
   for (let i = 0; i < 4; i++) {
     try {
-      const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
+      const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(90000) });
       if (r.status === 429 || r.status >= 500) { await sleep(3000 * (i + 1)); continue; }
       if (!r.ok) throw new Error("HTTP " + r.status + " " + url.replace(/([?&]api_key=)[^&]*/, "$1***").slice(0, 120));
       return await r.json();
@@ -87,6 +98,67 @@ async function europePMC(since, cap = 40) {
     });
     if (!d?.nextCursorMark || d.nextCursorMark === cursor || items.length < 500) break;
     cursor = d.nextCursorMark; await sleep(300);
+  }
+  return out;
+}
+
+// PubMed through NCBI E-utilities. Date ranges holding more than 9,000 records are
+// split, because E-utilities returns at most 10,000 records for one search.
+const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
+const NCBI = "&tool=obord-indexer&email=info%40obordregistry.org" + (process.env.NCBI_API_KEY ? "&api_key=" + encodeURIComponent(process.env.NCBI_API_KEY) : "");
+async function getText(url, body) {
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await fetch(url, { method: body ? "POST" : "GET", body, headers: { "User-Agent": UA, ...(body ? { "content-type": "application/x-www-form-urlencoded" } : {}) }, signal: AbortSignal.timeout(90000) });
+      if (r.status === 429 || r.status >= 500) { await sleep(3000 * (i + 1)); continue; }
+      if (!r.ok) throw new Error("HTTP " + r.status + " " + url.slice(0, 80));
+      return await r.text();
+    } catch (e) { if (i === 3) throw e; await sleep(2000 * (i + 1)); }
+  }
+}
+const xmlText = s => strip(String(s || "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&amp;/g, "&"));
+function parsePubmed(xml) {
+  const out = [];
+  for (const a of xml.split("<PubmedArticle>").slice(1)) {
+    const g = re => (a.match(re) || [])[1] || "";
+    const pmid = g(/<PMID[^>]*>(\d+)<\/PMID>/);
+    const title = xmlText(g(/<ArticleTitle[^>]*>([\s\S]*?)<\/ArticleTitle>/) || g(/<BookTitle[^>]*>([\s\S]*?)<\/BookTitle>/)).replace(/\.$/, "");
+    const abs = [...a.matchAll(/<AbstractText[^>]*>([\s\S]*?)<\/AbstractText>/g)].map(m => xmlText(m[1])).join(" ");
+    const year = +(g(/<PubDate>[\s\S]*?<Year>(\d{4})<\/Year>/) || g(/<MedlineDate>(\d{4})/)) || null;
+    const doi = (g(/<ArticleId IdType="doi">([^<]+)<\/ArticleId>/) || g(/<ELocationID EIdType="doi"[^>]*>([^<]+)<\/ELocationID>/)).trim().toLowerCase();
+    const authors = [...a.matchAll(/<Author[^>]*>[\s\S]*?<LastName>([^<]+)<\/LastName>[\s\S]*?(?:<Initials>([^<]+)<\/Initials>)?[\s\S]*?<\/Author>/g)].map(m => (m[1] + " " + (m[2] || "")).trim()).join(", ");
+    const kw = [...a.matchAll(/<Keyword[^>]*>([\s\S]*?)<\/Keyword>/g)].map(m => xmlText(m[1])).join("; ");
+    const types = [...a.matchAll(/<PublicationType[^>]*>([^<]+)<\/PublicationType>/g)].map(m => m[1]);
+    const ed = a.match(/<PubMedPubDate PubStatus="(?:entrez|pubmed)">\s*<Year>(\d{4})<\/Year>\s*<Month>(\d+)<\/Month>\s*<Day>(\d+)<\/Day>/);
+    if (!pmid || !title) continue;
+    out.push({ title, year, date: ed ? [ed[1], ed[2].padStart(2, "0"), ed[3].padStart(2, "0")].join("-") : String(year || ""),
+      journal: xmlText(g(/<Title>([\s\S]*?)<\/Title>/)), authors, doi, pmid, abstract: abs, kw,
+      preprint: types.includes("Preprint"), src: "PubMed" });
+  }
+  return out;
+}
+async function pubmedIds(term, from, to) {
+  const q = `(${term}) AND ("${from}"[edat] : "${to}"[edat])`;
+  const t = await getText(EUTILS + "esearch.fcgi", "db=pubmed&retmode=json&retmax=9999&term=" + encodeURIComponent(q) + NCBI);
+  const d = JSON.parse(t).esearchresult;
+  const n = +d.count;
+  if (n > 9000) {
+    const a = new Date(from.replace(/\//g, "-")), b = new Date(to.replace(/\//g, "-"));
+    if (b - a < 86400000 * 30) throw new Error("PubMed: more than 9,000 records within one month");
+    const mid = new Date((+a + +b) / 2), f = x => x.toISOString().slice(0, 10).replace(/-/g, "/");
+    const next = new Date(+mid + 86400000);
+    await sleep(400);
+    return [...await pubmedIds(term, from, f(mid)), ...await pubmedIds(term, f(next), to)];
+  }
+  return d.idlist;
+}
+async function pubmed(since) {
+  const ids = new Set(), from = since.replace(/-/g, "/"), to = "3000/12/31";
+  for (const term of PUBMED_QUERIES) { (await pubmedIds(term, from, to)).forEach(i => ids.add(i)); await sleep(400); }
+  const list = [...ids], out = [];
+  for (let i = 0; i < list.length; i += 200) {
+    const xml = await getText(EUTILS + "efetch.fcgi", "db=pubmed&retmode=xml&id=" + list.slice(i, i + 200).join(",") + NCBI);
+    out.push(...parsePubmed(xml)); await sleep(400);
   }
   return out;
 }
@@ -159,7 +231,10 @@ if (!since) {
 
 const fetched = {}, errors = {};
 let all = [];
-for (const [name, fn] of [["Europe PMC", europePMC], ["Crossref", crossref], ["OpenAlex", openAlex]]) {
+// OBORD_SOURCES (comma list) limits a run to named sources, for testing.
+const ONLY = (process.env.OBORD_SOURCES || "").split(",").map(x => x.trim()).filter(Boolean);
+for (const [name, fn] of [["Europe PMC", europePMC], ["PubMed", pubmed], ["Crossref", crossref], ["OpenAlex", openAlex]]) {
+  if (ONLY.length && !ONLY.includes(name)) continue;
   try { const r = await fn(since); fetched[name] = r.length; all.push(...r); }
   catch (e) { fetched[name] = 0; errors[name] = String(e.message || e); }
 }
@@ -171,7 +246,7 @@ for (const w of all) {
   const k = keyOf(w), prev = merged.get(k);
   if (!prev) { merged.set(k, { ...w, sources: [w.src] }); continue; }
   if (!prev.sources.includes(w.src)) prev.sources.push(w.src);
-  for (const f of ["abstract", "pmid", "journal", "authors", "date", "year"]) if (!prev[f] && w[f]) prev[f] = w[f];
+  for (const f of ["abstract", "kw", "pmid", "journal", "authors", "date", "year"]) if (!prev[f] && w[f]) prev[f] = w[f];
   prev.preprint = prev.preprint || w.preprint;
 }
 
@@ -187,8 +262,9 @@ for (const w of merged.values()) {
   const k = keyOf(w);
   if (inRegistry.has(k) || inRegistry.has("t:" + norm(w.title))) { counts.alreadyInRegistry++; continue; }
   if (inQueue.has(k) || titleInQueue.has("t:" + norm(w.title))) { counts.alreadyQueued++; const q = inQueue.get(k); if (q) q.lastSeen = now; continue; }
-  const text = w.title + " " + w.abstract;
-  if ((w.doi && overrides.exclude?.[w.doi]) || OFF_TOPIC.test(w.title) || !EXPOSURE.test(text) || !OUTCOME.test(text) || (NEEDS_HUMAN_ANCHOR.test(text) && !HUMAN_ANCHOR.test(text))) { counts.offTopic++; continue; }
+  // PubMed's [tiab] field also covers author keywords, so they count toward the match.
+  const text = w.title + " " + w.abstract + " " + (w.kw || "");
+  if ((w.doi && overrides.exclude?.[w.doi]) || (OFF_TOPIC.test(w.title) && !CLINICAL_TITLE.test(w.title)) || !EXPOSURE.test(text) || !OUTCOME.test(text) || (NEEDS_HUMAN_ANCHOR.test(text) && !HUMAN_ANCHOR.test(text))) { counts.offTopic++; continue; }
   const lane = PRECLINICAL.test(text) ? "preclinical" : (w.abstract ? "human" : "unclassified");
   counts.added++; counts[lane === "human" ? "addedHuman" : lane === "preclinical" ? "addedPreclinical" : "addedUnclear"]++;
   queue.items.push({
@@ -221,4 +297,4 @@ const md = [
 ].join("\n");
 writeFileSync(P("data/index-report.md"), md + "\n");
 console.log(md.split("## Added this run, human")[0]);
-if (Object.keys(errors).length === 3) process.exit(1);
+if (Object.keys(errors).length === 4) process.exit(1);
