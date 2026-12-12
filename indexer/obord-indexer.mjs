@@ -9,7 +9,7 @@
 //
 // Usage:
 //   node indexer/obord-indexer.mjs              incremental run (from the last run, with a 14-day overlap)
-//   node indexer/obord-indexer.mjs --since 2000-01-01   backfill from a date
+//   node indexer/obord-indexer.mjs --since 1900-01-01   backfill from a date
 //
 // Needs Node 18 or later. No packages.
 
@@ -49,7 +49,10 @@ const OPENALEX_TERMS = ["blast overpressure", "low-level blast", "breachers", "b
 // ---- Screening rules ----
 const EXPOSURE = /\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching|improvised explosive devices?|VBIEDs?|explosively formed (penetrators?|projectiles?)|bombings?|explosion[- ](injur(y|ies)|related)|explosive injur(y|ies))\b/i;
 const OUTCOME = /\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|hearing|tinnitus|auditory|vestibul\w*|balance|oculomotor|biomarker\w*|psychiatr\w*|ptsd|sleep|headache|mental health|symptom\w*|dosimet\w*|blast gauges?|helmet\w*|mitigat\w*|protective equipment|occupational|military|service members?|soldiers?|veterans?|police|law enforcement|warfighters?|mortar\w*|artillery|howitzer|weapons?|training|ocular|eyes?|combat|pulmonary|lungs?|injur(y|ies|ed)|trauma\w*|casualt\w*|survivors?|workers?|miners?)\b/i;
-const OFF_TOPIC = /\b(concrete|reinforced|steel plates?|sandwich|composite panels?|structur(e|es|al)|buildings?|bridges?|tunnels?|rock fragmentation|blast furnaces?|furnaces?|slag|gas explosions?|dust explosions?|underwater|ships?|hull|glazing|windows?|masonry|abrasive blast\w*|sand ?blast\w*|shot ?blast\w*|grit blast\w*|blastocysts?|blast crisis|myeloblast\w*|lymphoblast\w*|osteoblast\w*|fibroblast\w*|neuroblast\w*|blastoma\w*|sequence alignment|dunes?|sediment\w*|basins?|reservoirs?|pore pressure|permian|drilling|wellbore|aquifers?|geolog\w*|tectonic\w*|hydrocarbon|data breach\w*|cyber\w*|passwords?|privacy|semiotic\w*|literary|novel|supernova\w*|astrophys\w*|ironmaking|steelmaking|smelt\w*)\b/i;
+// Checked against the title only. Words common in clinical titles ("novel", "structural" MRI,
+// "underwater" blast, "therapeutic window") and industrial gas and dust explosions are left out of this list,
+// so the screener, not the title, decides those studies.
+const OFF_TOPIC = /\b(concrete|reinforced|steel plates?|sandwich|composite panels?|structural (response|members?|engineering|elements?|damage|design|integrity|components?|behaviou?r)|buildings?|bridges?|tunnels?|rock fragmentation|blast furnaces?|furnaces?|slag|ships?|hull|glazing|glass windows?|masonry|abrasive blast\w*|sand ?blast\w*|shot ?blast\w*|grit blast\w*|blastocysts?|blast crisis|myeloblast\w*|lymphoblast\w*|osteoblast\w*|fibroblast\w*|neuroblast\w*|blastoma\w*|sequence alignment|dunes?|sediment\w*|basins?|reservoirs?|pore pressure|permian|drilling|wellbore|aquifers?|geolog\w*|tectonic\w*|hydrocarbon|data breach\w*|cyber\w*|passwords?|privacy|semiotic\w*|literary|supernova\w*|astrophys\w*|ironmaking|steelmaking|smelt\w*)\b/i;
 const NEEDS_HUMAN_ANCHOR = /^(?!.*\b(blast|breachers?|flash[- ]?bangs?)\b).*\boverpressure\b/is; // "overpressure" alone is ambiguous
 const HUMAN_ANCHOR = /\b(human|participants?|patients?|personnel|service members?|soldiers?|veterans?|military|police|officers?|workers?|operators?|instructors?|trainees?|cohort|occupational)\b/i;
 const PRECLINICAL = /\b(rats?|mice|mouse|murine|rodents?|swine|porcine|pigs?|ferrets?|sheep|primates?|animal models?|in vitro|cell cultures?|organotypic|organoids?|zebrafish|cadavers?|post mortem human surrogates?|PMHS|finite element|in silico|computational model\w*|headforms?)\b/i;

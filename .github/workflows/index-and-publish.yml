@@ -11,7 +11,7 @@ on:
         description: "Backfill from this date (YYYY-MM-DD). Leave blank for an incremental run."
         required: false
       rescreen:
-        description: "Re-screen earlier model decisions first: organ, included, all, excluded, human, or every. Leave blank for none."
+        description: "Re-screen earlier decisions first: organ, included, all, excluded, human, every, or nodoi. Leave blank for none."
         required: false
 
 permissions:
@@ -50,9 +50,12 @@ jobs:
           RESCREEN: ${{ github.event.inputs.rescreen }}
         run: |
           case "$RESCREEN" in
-            organ|included|all|excluded|human|every) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
+            organ|included|all|excluded|human|every|nodoi) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
             *) node indexer/obord-screener.mjs ;;
           esac
+      - name: Update the summary counts
+        if: always()
+        run: node indexer/obord-summary.mjs
       - name: Commit the updated queue, screened records, and status
         if: always()
         run: |
@@ -72,6 +75,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Update the summary counts
+        run: node indexer/obord-summary.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

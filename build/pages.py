@@ -124,12 +124,12 @@ PAGES["methods.html"] = ("Methods and AI Disclosure", "How OBORD finds, screens,
         <li><strong>Crossref</strong>, the registry of DOIs.</li>
         <li><strong>OpenAlex</strong>, an open index of scholarly works.</li>
       </ul>
-      <p>The search counts the word "blast" only within defined phrases, such as "blast overpressure," "blast-induced," "primary blast," and "low-level blast," or one of a set of explosion terms, such as "improvised explosive device," "explosively formed penetrator," and "bombing," and it requires a health, occupational, or protective term alongside. Each search looks back two weeks from the previous run so that late-indexed works are not missed, and the initial collection reached back to 2000. Results from the three sources are merged by DOI, and works already in the registry are set aside. Keyword rules then remove clear mismatches, such as blast furnaces, rice blast, and astrophysics. Everything that remains enters a public screening queue.</p>""",
+      <p>The search counts the word "blast" only within defined phrases, such as "blast overpressure," "blast-induced," "primary blast," and "low-level blast," or one of a set of explosion terms, such as "improvised explosive device," "explosively formed penetrator," and "bombing," and it requires a health, occupational, or protective term alongside. Each search looks back two weeks from the previous run so that late-indexed works are not missed, and a backfill extends the collection back to the earliest records the sources hold. Results from the three sources are merged by DOI, or by title for a work without one, and works already in the registry are set aside. Keyword rules then remove clear mismatches, such as blast furnaces, rice blast, and astrophysics. Everything that remains enters a public screening queue.</p>""",
   """      <h2>Screening</h2>
       <p>Each work in the queue passes through four steps:</p>
       <ol>
-        <li>The DOI must resolve to the cited work. A work without a DOI that resolves is held for the operator and is not published.</li>
-        <li>Bibliographic details are taken from the work's Crossref registration.</li>
+        <li>The DOI must resolve to the cited work. For a work without a DOI, its PubMed ID (PMID) must match a record in PubMed. A work that passes neither check is held for the operator and is not published.</li>
+        <li>Bibliographic details are taken from the work's Crossref registration, or from its PubMed record when it has no DOI.</li>
         <li>The abstract is retrieved from Europe PMC, OpenAlex, or Crossref. Abstracts are read for screening only and are never stored or published by OBORD.</li>
         <li>An AI language model, Anthropic's Claude Haiku 5.5, reads the title and abstract and applies OBORD's published inclusion rules. It decides whether to include, exclude, or hold the work, and gives a one-sentence reason.</li>
       </ol>
@@ -173,8 +173,8 @@ PAGES["accessibility.html"] = ("Accessibility Statement", "OBORD's accessibility
 ]))
 
 PAGES["corrections.html"] = ("Corrections and Contact", "How to report an error, suggest a study, or contact OBORD.", "\n".join([
-  S("Reporting an error", "If a record is wrong, write to <a href=\"mailto:info@obordregistry.org\">info@obordregistry.org</a>. Give the record number or the study's DOI, describe the error, and, where you can, point to the passage in the study that shows the correct information. Errors worth reporting include a wrong title, author, or journal, a missing or incorrect tag, a condition tagged that the study did not measure, and a study that does not belong in the registry."),
-  S("Suggesting a study", "To suggest a study that OBORD has missed, send its DOI to the same address. It will be checked against the inclusion rules on the <a href=\"methods.html\">Methods page</a> and added if it meets them."),
+  S("Reporting an error", "If a record is wrong, write to <a href=\"mailto:info@obordregistry.org\">info@obordregistry.org</a>. Give the record number or the study's DOI or PubMed ID (PMID), describe the error, and, where you can, point to the passage in the study that shows the correct information. Errors worth reporting include a wrong title, author, or journal, a missing or incorrect tag, a condition tagged that the study did not measure, and a study that does not belong in the registry."),
+  S("Suggesting a study", "To suggest a study that OBORD has missed, send its DOI or PMID to the same address. It will be checked against the inclusion rules on the <a href=\"methods.html\">Methods page</a> and added if it meets them."),
   S("How reports are handled", "Each report is checked against the study itself. Corrections are made in OBORD's public repository, with the date and the reason, so anyone can see what changed. A study removed from the registry is recorded with its reason, and the automated screening will not add it back. A study reported as retracted will be removed once the retraction is confirmed at its source."),
   S("Response", "OBORD is operated by one person, and reports are answered as soon as practicable. The names and addresses of people who write in are not published or shared."),
   S("Other questions", "Questions about the site, its data, embedding, or these policies can be sent to <a href=\"mailto:info@obordregistry.org\">info@obordregistry.org</a>."),
@@ -182,56 +182,91 @@ PAGES["corrections.html"] = ("Corrections and Contact", "How to report an error,
 
 def footer(): return FOOTER.replace("THEMEATTR", "data-theme-toggle")
 
+# Pages revised after the common date carry their own.
+DATES = {"methods.html": "December 12, 2026", "corrections.html": "December 12, 2026"}
 for fname, (title, desc, body) in PAGES.items():
-    out = HEAD.format(title=html.escape(title), desc=html.escape(desc), updated=UPDATED, body=body, footer=footer(), extra="")
+    out = HEAD.format(title=html.escape(title), desc=html.escape(desc), updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
     (ROOT / fname).write_text(out, encoding="utf-8")
     print("wrote", fname, len(out))
 
 # ---- Embed page ----
+EMBED_UPDATED = "December 12, 2026"
 CONDS = ["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Vision problems","Syncope","Fatigue"]
 cond_opts = "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in CONDS)
 embed_body = "\n".join([
-  P("You can place a compact OBORD search, with its newest studies, on your own website at no charge. Choose the options below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block."),
+  P("You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block."),
   f"""      <h2>Build your embed</h2>
       <form class="embed-form" id="eb" onsubmit="return false">
-        <div><label for="eb-q">Search term</label><input id="eb-q" type="text" placeholder="Optional, for example breacher"></div>
-        <div><label for="eb-cond">Condition</label><select id="eb-cond"><option value="">Any condition</option>{cond_opts}</select></div>
+        <div><label for="eb-q">Starting search term</label><input id="eb-q" type="text" placeholder="Optional, for example breacher"></div>
         <div><label for="eb-set">Population</label><select id="eb-set"><option value="">All populations</option><option value="mil">Military</option><option value="mle">Military and law enforcement</option><option value="le">Law enforcement</option><option value="civ">Civilian</option></select></div>
-        <div><label for="eb-n">Number of studies</label><select id="eb-n"><option>5</option><option selected>10</option><option>20</option></select></div>
-        <div><label for="eb-theme">Colors</label><select id="eb-theme"><option value="">Match the visitor's setting</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
+        <div><label for="eb-exp">Exposure</label><select id="eb-exp"><option value="">All exposures</option><option value="hlb">High-level blast</option><option value="llb">Low-level blast</option><option value="mix">Mixed exposure</option></select></div>
+        <div><label for="eb-cond">Condition</label><select id="eb-cond"><option value="">Any condition</option>{cond_opts}</select></div>
+        <div><label for="eb-from">From year</label><input id="eb-from" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
+        <div><label for="eb-to">To year</label><input id="eb-to" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
+        <div><label for="eb-sort">Sort</label><select id="eb-sort"><option value="date">Newest first</option><option value="rel">Best match</option><option value="old">Oldest first</option></select></div>
+        <div><label for="eb-n">Studies per page</label><select id="eb-n"><option>10</option><option>25</option><option>50</option></select></div>
         <div><label for="eb-search">Search box</label><select id="eb-search"><option value="1">Show</option><option value="0">Hide</option></select></div>
+        <div><label for="eb-filters">Filters and sorting</label><select id="eb-filters"><option value="open">Show, open</option><option value="closed">Show, closed</option><option value="0">Hide</option></select></div>
+        <div><label for="eb-head">OBORD heading</label><select id="eb-head"><option value="1">Show</option><option value="0">Hide</option></select></div>
+        <div><label for="eb-pcl">Preclinical studies</label><select id="eb-pcl"><option value="0">Hidden at first</option><option value="1">Shown at first</option></select></div>
+        <div><label for="eb-theme">Colors</label><select id="eb-theme"><option value="">Match the visitor's setting</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
+        <div><label for="eb-bg">Background color</label><input id="eb-bg" type="text" placeholder="Optional, for example f5f3ee" maxlength="7"></div>
+        <div><label for="eb-ink">Text color</label><input id="eb-ink" type="text" placeholder="Optional, for example 0b0b0b" maxlength="7"></div>
+        <div><label for="eb-acc">Accent color</label><input id="eb-acc" type="text" placeholder="Optional, for example 1f6f8b" maxlength="7"></div>
+        <div><label for="eb-font">Typeface</label><select id="eb-font"><option value="">Sans serif</option><option value="serif">Serif</option></select></div>
+        <div><label for="eb-auto">Height</label><select id="eb-auto"><option value="1">Resize to fit (adds a short script)</option><option value="0">Fixed height</option></select></div>
       </form>
+      <p class="embed-help">Colors are six-digit hex codes. Custom colors replace OBORD's light and dark colors, so the embed keeps them whatever the visitor's setting. If your site does not allow scripts in pages, choose a fixed height; the embed then scrolls inside its frame.</p>
       <h2>Your code</h2>
       <pre class="embed-code" id="eb-code" tabindex="0"></pre>
       <p><button type="button" class="btn" id="eb-copy">Copy code</button> <span id="eb-status" role="status" style="font-size:.86rem;color:var(--muted)"></span></p>
       <h2>Preview</h2>
       <iframe class="embed-preview" id="eb-preview" title="Preview of the OBORD embed"></iframe>""",
   S("Terms for embedding", "Embedding is free. Leave the embedded content unaltered, keep the link back to OBORD in place, and do not present the embed in a way that suggests OBORD endorses your site or its views. The full terms are in the <a href=\"terms.html\">Terms of Use</a>."),
-  S("Privacy", "The embed loads OBORD's data files from obordregistry.org. It does not use the live research feed and stores nothing in the visitor's browser. GitHub, which hosts OBORD, logs visitors' IP addresses as described in the <a href=\"privacy.html\">Privacy Notice</a>."),
+  S("Privacy", "The embed loads OBORD's data files from obordregistry.org. It does not use the live research feed and stores nothing in the visitor's browser. The optional resize script only reads the embed's height. GitHub, which hosts OBORD, logs visitors' IP addresses as described in the <a href=\"privacy.html\">Privacy Notice</a>."),
+  S("Showing OBORD's counts", "The numbers in OBORD's catalog headings are published in a small open data file, <a href=\"data/summary.json\">data/summary.json</a>, updated with each indexing run. A site that shows these numbers should credit OBORD and link to obordregistry.org."),
   S("For developers", "OBORD's records are published as open data files: <a href=\"data/records.json\">data/records.json</a> for appraised records and <a href=\"data/screened.json\">data/screened.json</a> for machine-screened records. They are licensed under CC BY 4.0, and any site may read them directly. Please give credit as the <a href=\"terms.html\">Terms of Use</a> describe."),
 ])
 embed_script = """<script>
 (function(){
   var BASE="https://obordregistry.org/widget.html";
-  var ids=["eb-q","eb-cond","eb-set","eb-n","eb-theme","eb-search"];
-  function v(id){ return document.getElementById(id).value; }
+  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
+  function v(id){ return document.getElementById(id).value.trim(); }
+  function hx(id){ var x=v(id).replace(/^#/,""); return /^[0-9a-fA-F]{6}$/.test(x)?x.toLowerCase():""; }
   function params(){
     var p=new URLSearchParams();
-    if(v("eb-q").trim()) p.set("q",v("eb-q").trim());
-    if(v("eb-cond")) p.set("cond",v("eb-cond"));
+    if(v("eb-q")) p.set("q",v("eb-q"));
     if(v("eb-set")) p.set("setting",v("eb-set"));
-    p.set("limit",v("eb-n"));
-    if(v("eb-theme")) p.set("theme",v("eb-theme"));
+    if(v("eb-exp")) p.set("exp",v("eb-exp"));
+    if(v("eb-cond")) p.set("cond",v("eb-cond"));
+    if(/^\\d{4}$/.test(v("eb-from"))) p.set("from",v("eb-from"));
+    if(/^\\d{4}$/.test(v("eb-to"))) p.set("to",v("eb-to"));
+    if(v("eb-sort")!=="date") p.set("sort",v("eb-sort"));
+    p.set("per",v("eb-n"));
     if(v("eb-search")==="0") p.set("search","0");
+    if(v("eb-filters")!=="open") p.set("filters",v("eb-filters"));
+    if(v("eb-head")==="0") p.set("head","0");
+    if(v("eb-pcl")==="1") p.set("preclinical","1");
+    if(v("eb-theme")) p.set("theme",v("eb-theme"));
+    if(hx("eb-bg")) p.set("bg",hx("eb-bg"));
+    if(hx("eb-ink")) p.set("ink",hx("eb-ink"));
+    if(hx("eb-acc")) p.set("accent",hx("eb-acc"));
+    if(v("eb-font")) p.set("font",v("eb-font"));
     return p.toString();
   }
   function update(){
-    var qs=params();
-    var h=Math.round(150+parseInt(v("eb-n"),10)*94);
-    document.getElementById("eb-code").textContent='<iframe src="'+BASE+'?'+qs+'" title="OBORD research index" width="100%" height="'+h+'" style="border:1px solid #dde2e9;border-radius:10px" loading="lazy"></iframe>';
-    document.getElementById("eb-preview").src="widget.html?"+qs;
-    document.getElementById("eb-preview").style.height=h+"px";
+    var qs=params(), auto=v("eb-auto")==="1";
+    var h=Math.round(330+parseInt(v("eb-n"),10)*108); if(h>1400) h=1400;
+    var frame='<iframe id="obord-embed" src="'+BASE+'?'+qs+'" title="OBORD research index" width="100%" height="'+(auto?900:h)+'" style="border:1px solid #dde2e9;border-radius:10px;width:100%" loading="lazy"></iframe>';
+    var script='\\n<script>window.addEventListener("message",function(e){if(e.origin!=="https://obordregistry.org"||!e.data||e.data.obord!=="height")return;var f=document.getElementById("obord-embed");if(f)f.style.height=(e.data.h+2)+"px";});<\\/script>';
+    document.getElementById("eb-code").textContent=frame+(auto?script:"");
+    var pv=document.getElementById("eb-preview");
+    pv.src="widget.html?"+qs; pv.style.height=(auto?900:h)+"px"; pv.dataset.auto=auto?"1":"";
   }
+  window.addEventListener("message",function(e){
+    var pv=document.getElementById("eb-preview");
+    if(e.origin===location.origin && e.data && e.data.obord==="height" && pv.dataset.auto) pv.style.height=(e.data.h+2)+"px";
+  });
   ids.forEach(function(id){ var e=document.getElementById(id); e.addEventListener("input",update); e.addEventListener("change",update); });
   document.getElementById("eb-copy").addEventListener("click",function(){
     var t=document.getElementById("eb-code").textContent, s=document.getElementById("eb-status");
@@ -241,5 +276,5 @@ embed_script = """<script>
   update();
 })();
 </script>"""
-out = HEAD.format(title="Embed OBORD", desc="Place a compact OBORD search on your own website.", updated=UPDATED, body=embed_body, footer=footer(), extra=embed_script)
+out = HEAD.format(title="Embed OBORD", desc="Place an OBORD search on your own website.", updated=EMBED_UPDATED, body=embed_body, footer=footer(), extra=embed_script)
 (ROOT / "embed.html").write_text(out, encoding="utf-8"); print("wrote embed.html", len(out))

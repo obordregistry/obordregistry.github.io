@@ -315,7 +315,9 @@ function obordStart(){
   // Bibliographic fields from Crossref registration records. Appraisal fields from abstracts.
   var DATA=(window.OBORD_RECORDS&&window.OBORD_RECORDS.records)||[];
   var STATUS=window.OBORD_STATUS||{};
+  function ent(t){ return String(t||"").replace(/&(amp|lt|gt|quot|#39|apos);/g,function(m,k){ return {amp:"&",lt:"<",gt:">",quot:"\"","#39":"'",apos:"'"}[k]; }); }
   DATA.forEach(function(d){
+    d.title=ent(d.title); d.journal=ent(d.journal);
     d.status=d.status||"appraised";
     ["setting","exposure","stream","category","type","population","finding"].forEach(function(k){ if(d[k]==null) d[k]=""; });
     d.cond=d.cond||[]; d.organs=d.organs||[];
@@ -467,10 +469,10 @@ function obordStart(){
     return list.slice(0,-1).join(", ")+", & "+list[list.length-1];
   }
   function citation(d,style){
-    var A=d.authors, Y=d.year, T=d.title, J=d.journal, V=d.volume, I=d.issue, P=d.pages;
+    var A=d.authors.length?d.authors:[[d.group||"Anonymous",""]], Y=d.year, T=d.title, J=d.journal, V=d.volume, I=d.issue, P=d.pages;
     var loc=d.doi?("https://doi.org/"+d.doi):(d.url||"");
     if(style==="mla"){
-      var a1=A[0][0]+", "+A[0][1];
+      var a1=A[0][1]?A[0][0]+", "+A[0][1]:A[0][0];
       var au=A.length===1?a1:(A.length===2?(a1+", and "+A[1][1]+" "+A[1][0]):(a1+", et al"));
       return au+'. "'+titleCase(T)+'." '+J+(V?", vol. "+V:"")+(I?", no. "+I:"")+", "+Y+(P?", "+(/^\d+$/.test(P)?P:"pp. "+P):"")+"."+(loc?" "+loc+".":"");
     }
@@ -491,7 +493,7 @@ function obordStart(){
       return f.join(",\n")+"\n}";
     }
     var list=A.map(function(a){return a[0]+", "+initials(a[1],true);});
-    if(d.group) list.push(d.group);
+    if(d.group && d.authors.length) list.push(d.group);
     var au=joinApa(list); if(!/\.$/.test(au)) au+=".";
     return au+" ("+Y+"). "+T+". "+J+(V?", "+V:"")+(I?"("+I+")":"")+(P?", "+P:"")+"."+(loc?" "+loc:"");
   }
@@ -541,7 +543,7 @@ function obordStart(){
           (appraised?'<div class="facts"><span><b>Population:</b> '+esc(d.population)+'</span></div><p class="finding">'+esc(d.finding)+'</p>':'')+
           (conds?'<div class="tags">'+conds+'</div>':'')+
           '<div class="actions">'+
-            '<a class="srclink" href="'+esc(url)+'" target="_blank" rel="noopener">'+(d.doi?'DOI '+esc(d.doi):'View source')+'</a>'+
+            '<a class="srclink" href="'+esc(url)+'" target="_blank" rel="noopener">'+(d.doi?'DOI '+esc(d.doi):(d.pmid?'PubMed '+esc(d.pmid):'View source'))+'</a>'+
             '<button type="button" class="btn cite-btn" aria-expanded="false">Cite</button>'+
             '<span class="status">'+(appraised?'Appraised from abstract':machine?'Tags assigned automatically from the title and abstract':'Indexed from '+esc(d.indexedFrom||'registry metadata')+'; appraisal pending')+'</span>'+
           '</div>'+

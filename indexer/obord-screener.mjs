@@ -2,8 +2,10 @@
 //
 // Screens the pending works in data/candidates.json against the inclusion rules
 // in Section 3 of the research and architecture memo. For each work it:
-//   1. confirms the DOI resolves (the verification gate in memo 1.5),
-//   2. takes the bibliographic fields from Crossref,
+//   1. confirms the DOI resolves, or for a work with no DOI confirms its PubMed
+//      ID (PMID) in Europe PMC's MEDLINE record (the verification gate in memo 1.4),
+//   2. takes the bibliographic fields from Crossref, or from that MEDLINE record
+//      when there is no DOI,
 //   3. fetches the abstract from Europe PMC, OpenAlex, or Crossref (abstracts
 //      are read for screening only and are never stored or published),
 //   4. asks Claude to apply the PECO rules and assign tags from the fixed
@@ -16,7 +18,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
-//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every   return earlier model decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -35,7 +37,7 @@ const MOCK = process.argv.includes("--mock");
 const BUDGET_MS = +(process.env.SCREEN_BUDGET_MIN || 170) * 60000;
 const STARTED = Date.now();
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const strip = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const strip = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/&(amp|lt|gt|quot|#39|apos);/g, (m, k) => ({ amp: "&", lt: "<", gt: ">", quot: "\"", "#39": "'", apos: "'" })[k]).replace(/\s+/g, " ").trim();
 const today = () => new Date().toISOString().slice(0, 10);
 
 // ---- Controlled vocabulary (memo Sections 1 and 2) ----
@@ -123,6 +125,23 @@ async function get(url, json = true) {
 async function doiResolves(doi) {
   const d = await get("https://doi.org/api/handles/" + encodeURIComponent(doi));
   return !!(d && d.responseCode === 1);
+}
+
+// MEDLINE record from Europe PMC by PMID. Returns null if PubMed does not hold it.
+async function medlineRecord(pmid) {
+  const d = await get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=" + encodeURIComponent(`EXT_ID:${pmid} AND SRC:MED`));
+  const r = d?.resultList?.result?.[0];
+  return r && String(r.pmid) === String(pmid) ? r : null;
+}
+function bibFromMedline(c, m) {
+  const ji = m.journalInfo || {};
+  const people = (m.authorList?.author || []).filter(a => a.lastName).map(a => [a.lastName, a.firstName || a.initials || ""]);
+  const group = (m.authorList?.author || []).find(a => !a.lastName && a.collectiveName)?.collectiveName || "";
+  return {
+    year: +m.pubYear || c.year || null, title: strip(m.title).replace(/\.$/, "") || c.title, authors: people, group,
+    journal: strip(ji.journal?.title) || c.journal || "", volume: ji.volume || "", issue: ji.issue || "", pages: m.pageInfo || "",
+    doi: "", pmid: String(m.pmid), url: "https://pubmed.ncbi.nlm.nih.gov/" + m.pmid + "/"
+  };
 }
 
 async function crossrefWork(doi) {
@@ -222,7 +241,7 @@ const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P
   : { schema: "obord-records/1", license: "CC BY 4.0", note: "", records: [] };
 
 let nextNo = Math.max(0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
-const have = new Set([...records.records, ...screened.records].map(r => (r.doi || "").toLowerCase()).filter(Boolean));
+const have = new Set([...records.records, ...screened.records].map(r => r.doi ? r.doi.toLowerCase() : (r.pmid ? "pmid:" + r.pmid : "")).filter(Boolean));
 // Curator overrides (data/overrides.json) always win and are never re-screened.
 const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")) : { exclude: {} };
 let curatorRemoved = 0;
@@ -247,19 +266,30 @@ if (RS) for (const i of queue.items) {
   if (RS === "excluded" && ["excluded", "held"].includes(i.screening)) i.screening = "pending";
   if (RS === "human" && i.screening === "included" && i.recordNo && !preclinicalNos.has(i.recordNo)) i.screening = "pending";
 }
+if (RS === "nodoi") for (const i of queue.items)
+  if (i.screening === "held" && i.screenedBy === "rules" && !overrides.exclude?.[(i.doi || "").toLowerCase()]) i.screening = "pending";
 const todo = queue.items.filter(i => i.screening === "pending").slice(0, MAX);
 const now = today();
-const tally = { screened: 0, included: 0, includedPreclinical: 0, excluded: 0, held: 0, withdrawn: 0, noDoi: 0, doiUnresolved: 0, errors: 0 };
+const tally = { screened: 0, included: 0, includedPreclinical: 0, excluded: 0, held: 0, withdrawn: 0, noDoi: 0, doiUnresolved: 0, pmidUnresolved: 0, errors: 0 };
 let fatal = "";
 
 async function screenOne(c) {
   if (fatal) return;
-  if (!c.doi) { c.screening = "held"; c.screenReason = "No DOI. The verification gate needs a DOI that resolves."; c.screenedOn = now; c.screenedBy = "rules"; tally.noDoi++; return; }
-  if (!c.recordNo && have.has(c.doi.toLowerCase())) { c.screening = "included"; c.screenReason = "Already in the registry."; c.screenedOn = now; c.screenedBy = "rules"; return; }
-  if (!(await doiResolves(c.doi))) { c.screening = "held"; c.screenReason = "DOI did not resolve at screening."; c.screenedOn = now; c.screenedBy = "rules"; tally.doiUnresolved++; return; }
-  const cr = await crossrefWork(c.doi);
-  const b = bib(c, cr);
-  const abstract = await abstractFor(c, cr);
+  // A work with no DOI is verified by its PMID against the MEDLINE record. If that
+  // record carries a DOI, the work goes through the DOI route instead.
+  let med = null;
+  if (!c.doi && c.pmid) {
+    med = await medlineRecord(c.pmid);
+    if (!med) { c.screening = "held"; c.screenReason = "No DOI, and the PMID was not found in PubMed at screening."; c.screenedOn = now; c.screenedBy = "rules"; tally.pmidUnresolved++; return; }
+    if (med.doi) { c.doi = String(med.doi).toLowerCase(); med = null; }
+  }
+  if (!c.doi && !med) { c.screening = "held"; c.screenReason = "No DOI or PMID. The verification gate needs a DOI that resolves or a PMID that PubMed holds."; c.screenedOn = now; c.screenedBy = "rules"; tally.noDoi++; return; }
+  const idKey = c.doi ? c.doi.toLowerCase() : "pmid:" + c.pmid;
+  if (!c.recordNo && have.has(idKey)) { c.screening = "included"; c.screenReason = "Already in the registry."; c.screenedOn = now; c.screenedBy = "rules"; return; }
+  if (c.doi && !(await doiResolves(c.doi))) { c.screening = "held"; c.screenReason = "DOI did not resolve at screening."; c.screenedOn = now; c.screenedBy = "rules"; tally.doiUnresolved++; return; }
+  let b, abstract;
+  if (med) { b = bibFromMedline(c, med); abstract = strip(med.abstractText); }
+  else { const cr = await crossrefWork(c.doi); b = bib(c, cr); abstract = await abstractFor(c, cr); }
   let x;
   try { x = clean(await classify(c, b, abstract)); }
   catch (e) { tally.errors++; if (/Claude API 4\d\d/.test(e.message)) fatal = e.message; return; }
@@ -281,7 +311,7 @@ async function screenOne(c) {
   };
   c.recordNo = rec.no;
   if (prev >= 0) screened.records[prev] = rec; else screened.records.push(rec);
-  have.add(c.doi.toLowerCase());
+  have.add(idKey);
 }
 
 // Run with limited concurrency.
@@ -294,7 +324,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
 }));
 
 screened.updated = now;
-screened.note = "Machine-screened records. Bibliographic fields from Crossref. Tags assigned automatically from the title and abstract.";
+screened.note = "Machine-screened records. Bibliographic fields from Crossref, or from the PubMed (MEDLINE) record for works without a DOI. Tags assigned automatically from the title and abstract.";
 screened.records.sort((a, b) => a.no - b.no);
 writeFileSync(P("data/screened.json"), JSON.stringify(screened, null, 1) + "\n");
 queue.updated = now;
@@ -312,7 +342,7 @@ writeFileSync(statusPath, JSON.stringify(status, null, 1) + "\n");
 // Audit report with a random sample of this run's decisions
 const thisRun = queue.items.filter(i => i.screenedOn === now && (i.screenedBy === MODEL || i.screenedBy === "mock"));
 const sample = (arr, frac) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, Math.min(a.length, Math.max(5, Math.min(40, Math.ceil(a.length * frac))))); };
-const L = i => `- ${i.year ?? ""} | ${i.title} | https://doi.org/${i.doi}${i.recordNo ? " | record No. " + i.recordNo : ""}\n  Reason: ${i.screenReason}${i.abstractSeen ? "" : " (no abstract found)"}`;
+const L = i => `- ${i.year ?? ""} | ${i.title} | ${i.doi ? "https://doi.org/" + i.doi : "https://pubmed.ncbi.nlm.nih.gov/" + i.pmid + "/"}${i.recordNo ? " | record No. " + i.recordNo : ""}\n  Reason: ${i.screenReason}${i.abstractSeen ? "" : " (no abstract found)"}`;
 const inc = thisRun.filter(i => i.screening === "included"), exc = thisRun.filter(i => i.screening === "excluded"), held = thisRun.filter(i => i.screening === "held");
 const md = [
   `# OBORD screening report`, ``,
@@ -323,7 +353,7 @@ const md = [
   `- Withdrawn on re-screening: ${tally.withdrawn}`,
   `- Removed by curator override: ${curatorRemoved}`,
   `- Excluded: ${tally.excluded}`,
-  `- Held for a person: ${tally.held + tally.noDoi + tally.doiUnresolved} (model hold ${tally.held}, no DOI ${tally.noDoi}, DOI did not resolve ${tally.doiUnresolved})`,
+  `- Held for a person: ${tally.held + tally.noDoi + tally.doiUnresolved + tally.pmidUnresolved} (model hold ${tally.held}, no DOI or PMID ${tally.noDoi}, DOI did not resolve ${tally.doiUnresolved}, PMID not found ${tally.pmidUnresolved})`,
   `- Errors: ${tally.errors}${fatal ? " (run stopped: " + fatal + ")" : ""}`,
   ...(outOfTime ? [`- Time budget reached; the remaining works stay pending for the next run.`] : []),
   `- Still pending: ${status.pending}`,
