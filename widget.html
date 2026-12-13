@@ -60,7 +60,7 @@
   .rc{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
   .rc label{font-size:.82rem;font-weight:700;color:var(--muted)}
   .rc select{padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;max-width:100%}
-  .vw[hidden],.rc[hidden]{display:none}
+  .vw[hidden],.rc[hidden],.pager[hidden]{display:none}
   .com{display:block;font-size:.8rem;margin-top:2px}
   .sum{font-size:.84rem;margin:6px 0 0}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -144,7 +144,7 @@
   RCATS.forEach(function(c){ var o=document.createElement("option"); o.value=c; o.textContent=c; fRcat.appendChild(o); });
   if(RCATS.indexOf(P.get("rcat"))!==-1) fRcat.value=P.get("rcat");
   if(P.get("reports")!=="0") $("vw").hidden=false;
-  function noun(){ return view==="reports"?"reports":"studies"; }
+  function noun(n){ return view==="reports"?(n===1?"report":"reports"):(n===1?"study":"studies"); }
   function setView(v){
     view=v; DATA=v==="reports"?REPORTS:STUDIES;
     Array.prototype.forEach.call(document.querySelectorAll("#vw button"),function(b){ b.setAttribute("aria-pressed",String(b.dataset.v===v)); });
@@ -241,7 +241,7 @@
     var pages=Math.max(1,Math.ceil(rows.length/per)); if(page>pages) page=pages;
     var start=(page-1)*per, slice=rows.slice(start,start+per);
     var fmt=function(n){ return n.toLocaleString("en-US"); };
-    $("n").textContent=rows.length?("Showing "+fmt(start+1)+" to "+fmt(start+slice.length)+" of "+fmt(rows.length)+" "+noun()+(mode==="date"?", newest first.":mode==="old"?", oldest first.":", best match first.")):"No "+noun()+" match. Clear a filter or the search to see more.";
+    $("n").textContent=rows.length?("Showing "+fmt(start+1)+" to "+fmt(start+slice.length)+" of "+fmt(rows.length)+" "+noun(rows.length)+(mode==="date"?", newest first.":mode==="old"?", oldest first.":", best match first.")):"No "+noun()+" match. Clear a filter or the search to see more.";
     var list=$("list"); list.innerHTML="";
     slice.forEach(function(d){
       var by=(d.authors||[]).slice(0,3).map(function(a){return a[0];}).join(", ")+((d.authors||[]).length>3?" and others":"");
