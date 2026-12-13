@@ -120,7 +120,15 @@
     "Anxiety disorders"
    ],
    "report": true,
-   "status": "appraised"
+   "status": "appraised",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Surveillance report"
+   ],
+   "issuer": "Armed Forces Health Surveillance Division",
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 3,

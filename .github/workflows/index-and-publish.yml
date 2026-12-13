@@ -56,6 +56,9 @@ jobs:
       - name: Remove duplicates and non-study documents
         if: always()
         run: node indexer/obord-dedupe.mjs
+      - name: Sort government and NATO reports and check report addresses
+        if: always()
+        run: node indexer/obord-reports.mjs
       - name: Update the summary counts
         if: always()
         run: node indexer/obord-summary.mjs

@@ -271,7 +271,7 @@
   }
 
   Promise.all([get("data/records.json"),get("data/screened.json").catch(function(){return {records:[]};})]).then(function(v){
-    DATA=(v[0].records||[]).concat(v[1].records||[]);
+    DATA=(v[0].records||[]).concat(v[1].records||[]).filter(function(d){ return !d.reportCategory; });
     function ent(t){ return String(t||"").replace(/&(amp|lt|gt|quot|#39|apos);/g,function(m,k){ return {amp:"&",lt:"<",gt:">",quot:"\"","#39":"'",apos:"'"}[k]; }); }
     DATA.forEach(function(d){ d.title=ent(d.title); d.journal=ent(d.journal); d.cond=d.cond||[]; d.organs=d.organs||[]; d.authors=d.authors||[]; d.title=d.title||""; d._h=hay(d); BYNO[d.no]=d; });
     draw();

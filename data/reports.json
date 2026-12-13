@@ -1,0 +1,61 @@
+{
+ "schema": "obord-reports/1",
+ "license": "CC BY 4.0",
+ "note": "Government and NATO reports added by the operator under memo section 1.4. Each record links to the report on the issuing body's own website; the address is checked on every indexing run. Summaries are OBORD's own words; no report text is reproduced.",
+ "updated": "2026-12-12",
+ "allowedHosts": [
+  ".gov",
+  ".mil",
+  "nato.int",
+  "gov.uk",
+  "canada.ca",
+  "gc.ca",
+  "tno.nl",
+  "ffi.no",
+  "foi.se"
+ ],
+ "records": [
+  {
+   "no": 4683,
+   "title": "Guidelines to Mitigate Military Occupational Brain Health Risks from Repetitive Blast Exposure",
+   "year": 2026,
+   "date": "2026-06",
+   "authors": [],
+   "group": "NATO Science and Technology Organization, Research Task Group HFM-338",
+   "journal": "STO Technical Report",
+   "issuer": "NATO Science and Technology Organization, Human Factors and Medicine Panel",
+   "pubTypes": [
+    "Technical report",
+    "Guideline"
+   ],
+   "reportNumber": "STO-TR-HFM-338 (AC/323(HFM-338)TP/1344)",
+   "isbn": "978-92-837-2641-8",
+   "doi": "",
+   "url": "https://www.sto.nato.int/document/guidelines-to-mitigate-military-occupational-brain-health-risks-from-repetitive-blast-exposure-report/",
+   "access": "Open access; STO states there are no restrictions on distribution.",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "focus": [
+    "Exposure monitoring",
+    "Mitigation",
+    "Policy",
+    "Research agenda"
+   ],
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "summary": "Expert-based guidelines from nine countries for limiting brain health risk from repeated military occupational blast exposure. Gives interim thresholds of 4 psi (28 kPa) peak on-body overpressure for a single exposure, a cumulative impulse of 31.7 psi·ms (219 kPa·ms) over a single day, and a Generalized Blast Exposure Value of 200,000 to 400,000; sets out a national blast exposure mitigation program in four capabilities and thirteen sub-capabilities, each graded in six levels; and lists 29 research gaps in eight focus areas. The report states that the guidance is subject to change as new evidence emerges.",
+   "preclinical": false,
+   "report": true,
+   "status": "appraised",
+   "appraisedFrom": "full text",
+   "appraisedOn": "2026-12-12",
+   "urlCheckedOn": "2026-12-12",
+   "reportCategory": "NATO",
+   "urlAutoCheck": "refused by the site 2026-12-13 (403); checked by hand"
+  }
+ ]
+}

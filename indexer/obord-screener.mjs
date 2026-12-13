@@ -244,7 +244,8 @@ const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P
   : { schema: "obord-records/1", license: "CC BY 4.0", note: "", records: [] };
 
 // Record numbers are never reused: screened.lastNo remembers the highest number issued.
-let nextNo = Math.max(0, screened.lastNo || 0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0)) + 1;
+const curatedReports = existsSync(P("data/reports.json")) ? JSON.parse(readFileSync(P("data/reports.json"), "utf8")).records : [];
+let nextNo = Math.max(0, screened.lastNo || 0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0), ...curatedReports.map(r => r.no || 0)) + 1;
 const have = new Set([...records.records, ...screened.records].map(r => r.doi ? r.doi.toLowerCase() : (r.pmid ? "pmid:" + r.pmid : "")).filter(Boolean));
 // Curator overrides (data/overrides.json) always win and are never re-screened.
 const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")) : { exclude: {} };

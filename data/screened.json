@@ -17689,7 +17689,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 286,
@@ -17835,7 +17843,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 289,
@@ -19528,7 +19544,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 316,
@@ -44191,7 +44215,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 701,
@@ -47093,7 +47125,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 746,
@@ -57011,7 +57050,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Evidence synthesis"
+   ],
+   "issuer": "U.S. Department of Veterans Affairs",
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 902,
@@ -68241,7 +68288,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1086,
@@ -68570,7 +68624,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1091,
@@ -76875,7 +76936,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1220,
@@ -77044,7 +77112,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1223,
@@ -79529,7 +79604,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1264,
@@ -79866,7 +79948,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ]
   },
   {
    "no": 1270,
@@ -81283,7 +81372,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1296,
@@ -81381,7 +81477,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1298,
@@ -81575,7 +81678,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1302,
@@ -81993,7 +82103,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 1312,
@@ -82706,7 +82823,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 1326,
@@ -87895,7 +88019,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ]
   },
   {
    "no": 1423,
@@ -94103,7 +94234,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1538,
@@ -94152,7 +94290,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1540,
@@ -94402,7 +94547,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1545,
@@ -94452,7 +94604,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1546,
@@ -94493,7 +94652,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1547,
@@ -94789,7 +94955,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 1553,
@@ -95535,7 +95708,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1568,
@@ -96068,7 +96248,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1579,
@@ -96409,7 +96596,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1587,
@@ -96627,7 +96821,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1591,
@@ -96666,7 +96867,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 1593,
@@ -97126,7 +97334,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 1603,
@@ -133329,7 +133544,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 2248,
@@ -133368,7 +133590,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2249,
@@ -135687,7 +135916,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2293,
@@ -136051,7 +136287,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2299,
@@ -139053,7 +139296,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2360,
@@ -139367,7 +139617,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2367,
@@ -139780,7 +140037,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2375,
@@ -148209,7 +148473,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2541,
@@ -172044,7 +172315,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 3143,
@@ -183396,7 +183675,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 3454,
@@ -186085,7 +186371,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ]
   },
   {
    "no": 3536,
@@ -188851,7 +189144,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 3616,
@@ -189933,7 +190233,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 3648,
@@ -190168,7 +190475,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ]
   },
   {
    "no": 3655,
@@ -192385,7 +192699,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 3721,
@@ -193023,7 +193344,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 3743,
@@ -199562,7 +199890,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 3896,
@@ -202701,7 +203036,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 3961,
@@ -211915,7 +212257,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "National Academies of Sciences, Engineering, and Medicine",
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 4131,
@@ -212506,7 +212856,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 4141,
@@ -214101,7 +214458,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4168,
@@ -214222,7 +214586,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 4170,
@@ -218053,7 +218424,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ]
   },
   {
    "no": 4246,
@@ -219271,7 +219649,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4269,
@@ -219906,7 +220291,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 4282,
@@ -220009,7 +220401,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4284,
@@ -220506,7 +220905,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4295,
@@ -220931,7 +221337,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Policy"
+   ]
   },
   {
    "no": 4304,
@@ -223222,7 +223635,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4350,
@@ -225434,7 +225854,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4399,
@@ -226497,7 +226924,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4422,
@@ -228484,7 +228918,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4466,
@@ -228856,7 +229297,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 4475,
@@ -230970,7 +231418,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4524,
@@ -231015,7 +231470,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4525,
@@ -231215,7 +231677,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4530,
@@ -231755,7 +232224,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4543,
@@ -232450,7 +232926,14 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4560,
@@ -238796,7 +239279,15 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-12",
-   "indexedFrom": "PubMed"
+   "indexedFrom": "PubMed",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "issuer": "Naval Medical Research Institute",
+   "focus": [
+    "Policy"
+   ]
   }
  ],
  "updated": "2026-12-12",

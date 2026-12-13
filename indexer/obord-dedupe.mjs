@@ -117,7 +117,8 @@ for (const g of groups.values()) {
 
 // Apply
 const before = screened.records.length;
-const maxNo = Math.max(0, screened.lastNo || 0, ...all.map(r => r.no || 0));
+const curatedReports = existsSync(P("data/reports.json")) ? JSON.parse(readFileSync(P("data/reports.json"), "utf8")).records : [];
+const maxNo = Math.max(0, screened.lastNo || 0, ...all.map(r => r.no || 0), ...curatedReports.map(r => r.no || 0));
 const gone = screened.records.filter(r => removed.has(r.no));
 screened.records = screened.records.filter(r => !removed.has(r.no));
 screened.lastNo = maxNo;

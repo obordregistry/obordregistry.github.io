@@ -170,6 +170,7 @@
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .page-head .home .logo-l{display:none} :root:not([data-theme="light"]) .page-head .home .logo-d{display:block} }
 :root[data-theme="dark"] .page-head .home .logo-l{display:none} :root[data-theme="dark"] .page-head .home .logo-d{display:block}
 .page-head nav a{font-size:.9rem}
+.page-head nav a+a{margin-left:18px}
 article.policy{max-width:74ch;padding-top:28px;padding-bottom:12px}
 article.policy h1{font-size:1.6rem;margin:0 0 4px}
 article.policy .updated{color:var(--muted);font-size:.88rem;margin:0 0 22px;font-style:italic}

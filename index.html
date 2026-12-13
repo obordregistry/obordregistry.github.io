@@ -72,6 +72,7 @@
   .stat{font:inherit;font-size:.92rem;background:none;border:0;padding:0;color:var(--accent-ink);cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
   .stat b{font-size:1.35rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);margin-right:5px;text-decoration:none;display:inline-block}
   .stat:hover{color:var(--accent)}
+  a.stat{display:inline-block}
   .asof{font-size:.84rem;color:var(--muted)}
   main{padding:20px 0 48px}
 
@@ -244,7 +245,7 @@
         <div class="grp">
           <p class="glabel">Include</p>
           <div class="opt"><input type="checkbox" id="inc-pre" checked><label for="inc-pre">Preprints</label></div>
-          <div class="opt"><input type="checkbox" id="inc-rep" checked><label for="inc-rep">Reports and policy</label></div>
+          <input type="checkbox" id="inc-rep" checked hidden>
           <div class="opt"><input type="checkbox" id="inc-pcl"><label for="inc-pcl">Preclinical studies</label></div>
         </div>
 
@@ -296,6 +297,7 @@
       <li><a href="privacy.html">Privacy Notice</a></li>
       <li><a href="accessibility.html">Accessibility</a></li>
       <li><a href="corrections.html">Corrections and Contact</a></li>
+      <li><a href="reports.html">Government and NATO reports</a></li>
       <li><a href="embed.html">Embed OBORD</a></li>
       <li><button type="button" data-privacy-settings>Privacy settings</button></li>
     </ul>
@@ -714,10 +716,11 @@ function obordStart(){
       '<button type="button" class="stat" data-v="llb"><b>'+nExp("llb")+'</b>low-level blast</button>'+
       '<button type="button" class="stat" data-v="mix"><b>'+nExp("mix")+'</b>mixed exposure</button>'+
       '<button type="button" class="stat" data-v="civ"><b>'+civ+'</b>civilian</button>'+
-      '<button type="button" class="stat" data-v="rep"><b>'+HUM.filter(function(d){ return d.report; }).length+'</b>reports</button>'+
+      '<a class="stat" id="stat-rep" href="reports.html"><b>'+(window.OBORD_REPORTS||0)+'</b>government and NATO reports</a>'+
       '<button type="button" class="stat" data-v="preclinical"><b>'+pcl+'</b>preclinical</button>'+
       '<span class="asof">Catalog as of '+CATALOG_AS_OF+(STATUS.lastRun?'. Last checked for new studies '+fmtDate(STATUS.lastRun)+(STATUS.pending!=null?', '+STATUS.pending+' in the screening queue':''):'')+'.</span>';
-    Array.prototype.forEach.call(host.querySelectorAll(".stat"),function(b){ b.addEventListener("click",function(){ showStatus(b.dataset.v); }); });
+    Array.prototype.forEach.call(host.querySelectorAll("button.stat"),function(b){ b.addEventListener("click",function(){ showStatus(b.dataset.v); }); });
+    fetch("data/reports.json",{cache:"no-cache"}).then(function(r){ return r.ok?r.json():{records:[]}; }).then(function(j){ var k=(j.records||[]).filter(function(d){ return !d.preclinical && !d.withdrawn; }).length; if(k) $("stat-rep").querySelector("b").textContent=(window.OBORD_REPORTS||0)+k; }).catch(function(){});
   })();
 
   render();
@@ -729,6 +732,9 @@ function obordStart(){
   function get(u){ return fetch(u,{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(u+" "+r.status); return r.json(); }); }
   Promise.all([get("data/records.json"), get("data/status.json").catch(function(){ return {}; }), get("data/screened.json").catch(function(){ return {records:[]}; })]).then(function(v){
     v[0].records=v[0].records.concat(v[2].records||[]); if(v[2].updated&&v[2].updated>v[0].updated) v[0].updated=v[2].updated;
+    // Government and NATO reports have their own page, reports.html; the study search leaves them out.
+    window.OBORD_REPORTS=v[0].records.filter(function(d){ return d.reportCategory && !d.preclinical; }).length;
+    v[0].records=v[0].records.filter(function(d){ return !d.reportCategory; });
     window.OBORD_RECORDS=v[0]; window.OBORD_STATUS=v[1]; obordStart();
   }).catch(function(){
     var c=document.getElementById("count"); if(c) c.textContent="The registry data could not be loaded. Refresh the page to try again.";

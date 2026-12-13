@@ -18,8 +18,12 @@ const read = (f, d) => (existsSync(P(f)) ? JSON.parse(readFileSync(P(f), "utf8")
 const records = read("data/records.json", { records: [] });
 const screened = read("data/screened.json", { records: [] });
 const status = read("data/status.json", {});
-const all = [...records.records, ...(screened.records || [])];
+const curatedReports = read("data/reports.json", { records: [] });
+// Government and NATO reports are counted apart from the studies, as on reports.html.
+const combined = [...records.records, ...(screened.records || [])];
+const all = combined.filter(r => !r.reportCategory);
 const human = all.filter(r => !r.preclinical);
+const reportCount = [...combined.filter(r => r.reportCategory), ...(curatedReports.records || []).filter(r => !r.withdrawn)].filter(r => !r.preclinical).length;
 
 // Same groups as EXPG and the population buttons in index.html.
 const EXPG = {
@@ -43,12 +47,12 @@ const summary = {
   mixed: n(r => EXPG.mixed.includes(r.exposure)),
   civilian: n(r => r.setting === "Civilian occupational" || r.setting === "Civilian, non-occupational"),
   preclinical: all.length - human.length,
-  reports: n(r => r.report),
+  reports: reportCount,
   military: n(r => r.setting === "Military"),
   militaryAndLawEnforcement: n(r => r.setting === "Military and law enforcement"),
   lawEnforcement: n(r => r.setting === "Law enforcement"),
   appraised: records.records.length,
-  note: "Counts exclude preclinical studies except the preclinical count itself. Low-level blast includes occupational proxy studies."
+  note: "Studies exclude government and NATO reports, which are counted under reports. Counts exclude preclinical studies except the preclinical count itself. Low-level blast includes occupational proxy studies."
 };
 writeFileSync(P("data/summary.json"), JSON.stringify(summary, null, 1) + "\n");
 console.log(JSON.stringify(summary));
