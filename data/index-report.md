@@ -1,270 +1,29 @@
 # OBORD indexing report
 
-Run 2026-12-12T19:55:06.182Z. Window: works published from 1900-01-01.
+Run 2026-12-13T02:05:44.896Z. Window: works published from 2026-11-28.
 
 ## Totals
 
-- Europe PMC: 6925 returned
-- PubMed: 5363 returned
-- Crossref: 11000 returned
-- OpenAlex: 8000 returned
-- Unique after merging sources: 20600
-- Already in the registry: 17
-- Already in the screening queue: 7123
-- Set aside as off topic: 13220
-- Added to the queue this run: 240 (human 174, preclinical 25, unclassified 41)
-- Pending screening in total: 247
+- Europe PMC: 9 returned
+- PubMed: 13 returned
+- Crossref: 8594 returned
+- OpenAlex: 822 returned
+- Unique after merging sources: 7440
+- Already in the registry: 0
+- Already in the screening queue: 59
+- Set aside as off topic: 7378
+- Added to the queue this run: 3 (human 1, preclinical 1, unclassified 1)
+- Pending screening in total: 7
 
 ## Added this run, human studies
 
-- 2026 | Digital protocol for the surgical treatment of post-enucleation socket syndrome associated with orbital wall fractures: preliminary results with one-year follow-up | Orbit (Amsterdam, Netherlands) | https://doi.org/10.1080/01676830.2026.2763110 | PubMed
-- 2026 | Intraoperative Localization of Metallic Shrapnel Using a Handheld Magnetometer (Sentimag®): A Novel Application. | Cureus | https://doi.org/10.7759/cureus.120725 | Europe PMC
-- 2026 | Trauma-Focused Group-Based Psychological Program for Children and Adolescents Following a Terrorist Attack on a School in Afghanistan: An Uncontrolled Pre-Post Follow-Up Study | Journal of child & adolescent trauma | https://doi.org/10.1007/s40653-026-00911-5 | PubMed
-- 2027 | Injury patterns and early operative demand in a combined military and civilian casualty cohort: A single-centre study from the first 11&#x202f;weeks of the 2023 Israel-Hamas war | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2026.10.022 | PubMed
-- 2026 | Injury patterns in a war zone: A comparative analysis of civilians and military personnel | Injury | https://doi.org/10.1016/j.injury.2026.113759 | PubMed
-- 2026 | From Devastation to Function: A Comprehensive Reconstructive Approach to High-Energy Hand Trauma with Multiple Amputated Digits | Hand clinics | https://doi.org/10.1016/j.hcl.2026.06.006 | PubMed
-- 2026 | Occupational Injury Patterns and Safety Risks in Humanitarian Demining: A Systematic Review | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2026.10430 | PubMed
-- 2026 | The Evolution of Modern Combat Orthopaedic Care From Clinical Investigation to Battlefield Application: Three Decades of Research to Decrease Morbidity and Mortality | The Journal of the American Academy of Orthopaedic Surgeons | https://doi.org/10.5435/jaaos-d-26-00773 | PubMed
-- 2026 | ELECTRONIC TRAINING PROGRAM &#xab;DRAINAGE IN MINE-BLAST INJURIES&#xbb; FOR STUDYING THE MODULES OF GENERAL SURGERY | Georgian medical news | PubMed
-- 2026 | [Diagnostic significance of ubiquitin C-terminal hydrolase L1 in patients with mine-blast traumatic brain injury] | Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova | https://doi.org/10.17116/jnevro2026126041135 | PubMed
-- 2026 | Extended high-frequency audiometry in battlefield acoustic trauma: diagnostic value and steroid treatment outcomes | International journal of audiology | https://doi.org/10.1080/14992027.2026.2666356 | PubMed
-- 2026 | Injury as a silent witness: forensic medicine's role in the legal qualification of an explosive case | Legal medicine (Tokyo, Japan) | https://doi.org/10.1016/j.legalmed.2026.102845 | PubMed, OpenAlex
-- 2026 | The Beirut Pager Explosions of 2024: A Systematic Review of an Unprecedented Mass Casualty Event. | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2026.10357 | Europe PMC, PubMed
-- 2026 | Beyond standard audiometry: Auditory dysfunction and steroid treatment outcomes in young adults following acoustic trauma | European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery | https://doi.org/10.1007/s00405-025-09989-3 | PubMed
-- 2026 | Denying humanitarian aid in a war zone: The intersecting impacts of the war on Gaza on adolescent girls' and young women's health | Women's health (London, England) | https://doi.org/10.1177/17455057251414296 | PubMed
-- 2026 | Treatment Algorithms From the Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury, Second Edition | Neurosurgery | https://doi.org/10.1227/neu.0000000000003739 | PubMed
-- 2026 | Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury, Second Edition | Neurosurgery | https://doi.org/10.1227/neu.0000000000003738 | PubMed
-- 2026 | Patterns of orthopedic injuries presenting to emergency departments in Gaza amid the 2023-2025 conflict: A cross-sectional analysis | Journal of orthopaedic surgery (Hong Kong) | https://doi.org/10.1177/10225536261426604 | PubMed
-- 2026 | Pediatric Injury Patterns Following the Pager Explosion Trauma in Lebanon: A Brief Report | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2025.10271 | PubMed
-- 2026 | Digital Trauma as a Health Safety and Security Risk: The Impact of Love Bombing and Breadcrumbing Through Concepts in Cyberpsychology and Mental Public Health | Safety and Security Advances | https://doi.org/10.61093/ssa.2(1).1-24.2026 | OpenAlex
-- 2026 | Wartime penetrating sellar/parasellar injuries: a novel classification and management based on trajectory | Journal of neurosurgery | https://doi.org/10.3171/2025.8.jns251191 | PubMed
-- 2025 | [Acoustic reflexometry in diagnostics of acubarotrauma] | Vestnik otorinolaringologii | https://doi.org/10.17116/otorino20259006134 | PubMed
-- 2025 | [Identification of additional diagnostic signs of gas-detonation wounds of the lower extremities in blast trauma using the immunohistochemistry method] | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed20256806138 | PubMed
-- 2025 | Traumatic Brain Injury Across the Lifespan and in Conflict Zones | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000012250 | PubMed
-- 2025 | Craniofacial Soft Tissue Injuries in Gaza: Insights from a Plastic Surgeon's Notebook | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000012023 | PubMed
-- 2025 | War-related urological trauma in Israel: a retrospective national registry analysis | World journal of urology | https://doi.org/10.1007/s00345-025-05899-5 | PubMed
-- 2025 | Surgical multidisciplinary approach to a complex war case with urological, colorectal and orthopaedics lesions | Trauma case reports | https://doi.org/10.1016/j.tcr.2025.101200 | PubMed
-- 2025 | Management of Embedded Unexploded Ordnance in Low-resource Settings: A Scoping Review | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2025.10081 | PubMed
-- 2025 | Corrigendum: Headache among combat-exposed veterans and service members and its relation to mild TBI history and other factors: a LIMBIC-CENC study | Frontiers in neurology | https://doi.org/10.3389/fneur.2025.1577480 | PubMed
-- 2025 | Fatal ingestion of firecracker in borderline personality disorder: suicide or not? | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-025-01006-7 | PubMed
-- 2025 | Theodoros Aretaios (1829-1893) and the Foundation of Greek Orthopedic Surgery | Acta medica academica | https://doi.org/10.5644/ama2006-124.468 | PubMed
-- 2025 | The Relationship Between Concussion and Combat History and Mental Health and Suicide Ideation Among United States Military Veterans-A Pilot Study | Brain sciences | https://doi.org/10.3390/brainsci15030234 | PubMed
-- 2025 | A novel approach used for reconstruction of facial blast wound injury-a case report from the Russo-Ukrainian war | Journal of surgical case reports | https://doi.org/10.1093/jscr/rjae709 | PubMed
-- 2025 | Early multimodal neurointerventional and neurosurgical management of penetrating craniocerebral injuries: wartime experience from Ukraine | Journal of neurosurgery | https://doi.org/10.3171/2024.10.jns241938 | PubMed
-- 2025 | Experimental model and simulant for studying blast penetrating injury to the skin | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2025.106936 | PubMed
-- 2024 | Synthesizing the Evidence Base to Enhance Coordination between Humanitarian Mine Action and Emergency Care for Casualties of Explosive Ordnance and Explosive Weapons: A Scoping Review | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x24000669 | PubMed
-- 2024 | When Simple Orthopedic Cases Become Complex: Case Presentations From Gaza | Cureus | https://doi.org/10.7759/cureus.75601 | PubMed
-- 2024 | Learning from Hindsight: Examining Autonomic, Inflammatory, and Endocrine Stress Biomarkers and Mental Health in Healthy Terrorism Survivors Many Years Later | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x24000360 | PubMed
-- 2024 | APOE4 and age affect the brain entorhinal cortex structure and blood arachidonic acid and docosahexaenoic acid levels after mild TBI | Scientific reports | https://doi.org/10.1038/s41598-024-80153-3 | PubMed
-- 2024 | Intersection of CBRN, military forensic science, and counterterrorism | Forensic science international | https://doi.org/10.1016/j.forsciint.2024.112218 | PubMed
-- 2024 | Associations between concussion and more severe TBIs, mild cognitive impairment, and early-onset dementia among military retirees over 40 years | Frontiers in neurology | https://doi.org/10.3389/fneur.2024.1442715 | PubMed
-- 2024 | [Forensic characteristic of damages caused by offensive grenades detonation] | Sudebno-meditsinskaia ekspertiza | https://doi.org/10.17116/sudmed20246704131 | PubMed
-- 2024 | Upper Limb Function in People With Upper and Lower Limb Loss 8&#xa0;Years Postinjury: The Armed Services Trauma Outcome Study (ADVANCE) Cohort Study | Physical therapy | https://doi.org/10.1093/ptj/pzae082 | PubMed
-- 2024 | Our experience with blast and gunshot induced traumatic vascular injuries at Somalia's major vascular referral center. | Scientific reports | https://doi.org/10.1038/s41598-024-63686-5 | Europe PMC, PubMed
-- 2024 | Gastric perforation after polyurethane foam ingestion | Clinical toxicology (Philadelphia, Pa.) | https://doi.org/10.1080/15563650.2024.2330632 | PubMed
-- 2025 | The Scope and Distribution of Upper Extremity Nerve Injuries Associated With Combat-Related Extremity Limb Salvage. | The Journal of hand surgery | https://doi.org/10.1016/j.jhsa.2023.09.008 | Europe PMC, PubMed
-- 2023 | Firework-Related Ocular Trauma at a Level 1 Trauma Center During a City-Wide Pandemic Lockdown: A Case Series | Cureus | https://doi.org/10.7759/cureus.48531 | PubMed
-- 2024 | Patterns of War-Related Traumatic Brain Injuries and Predictors of Mortality Among Civilians During the Syrian Armed Conflict | Neurosurgery | https://doi.org/10.1227/neu.0000000000002772 | PubMed
-- 2023 | "I did not expect the doctor to treat a ghost": a systematic review of published reports regarding chronic postamputation pain in British First World War veterans | Pain reports | https://doi.org/10.1097/pr9.0000000000001094 | PubMed
-- 2023 | Traffic safety and public health in China - Past knowledge, current status, and future directions | Accident; analysis and prevention | https://doi.org/10.1016/j.aap.2023.107272 | PubMed
-- 2023 | Human lung simulants subjected to underwater explosions - An experimental investigation | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2023.106035 | PubMed
-- 2023 | FLUCTUATING HEARING LOSS AS A SYMPTOM OF ACQUIRED PERILYMPHATIC FISTULA (PLF) UNDER EXTERNAL INJURIES FACTOR | Wiadomosci lekarskie (Warsaw, Poland : 1960) | https://doi.org/10.36740/wlek202305217 | PubMed
-- 2023 | Assessing Firefighters' Tourniquet Skill Attainment and Retention: A Controlled Simulation-Based Experiment | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2023.68 | PubMed
-- 2023 | High-pressure water jet injury to the chest | Trauma case reports | https://doi.org/10.1016/j.tcr.2023.100847 | PubMed
-- 2023 | The risk of fragment penetrating injury to the heart | Journal of the mechanical behavior of biomedical materials | https://doi.org/10.1016/j.jmbbm.2023.105776 | PubMed
-- 2023 | War-related traumatic brain injuries during the Syrian armed conflict in Damascus 2014-2017: a cohort study and a literature review | BMC emergency medicine | https://doi.org/10.1186/s12873-023-00799-6 | PubMed
-- 2023 | Lower Extremity Sandblast Injury: A Rarely Seen Injury Mechanism in the Civilian Population. | The American surgeon | https://doi.org/10.1177/00031348231157843 | Europe PMC, PubMed
-- 2023 | 50 Years of Terrorism against the Nuclear Industry: A Review of 91 Incidents in the Global Terrorism Database | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x2300002x | PubMed
-- 2022 | [Emergency Department visits due to firework accidents in the Reykjavik capital area from 2010 to 2022] | Laeknabladid | https://doi.org/10.17992/lbl.2022.12.719 | PubMed
-- 2022 | Rationale and Methods for Updated Guidelines for the Management of Penetrating Traumatic Brain Injury | Neurotrauma reports | https://doi.org/10.1089/neur.2022.0008 | PubMed
-- 2022 | Penetrating liver injury caused by a metal fragment from a blast accident in a factory: a case report | Journal of trauma and injury | https://doi.org/10.20408/jti.2021.0085 | PubMed
-- 2022 | A Storm, An Explosion, and Flying Rocks - An Unusual Injury due to a Lightning Strike in the Mountains. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x22000899 | Europe PMC, PubMed
-- 2022 | Forensic pathological characteristics of explosion trauma in confined space terrorist mass fatalities classified with a 3-dimensional model | Legal medicine (Tokyo, Japan) | https://doi.org/10.1016/j.legalmed.2022.102090 | PubMed
-- 2022 | Profile of explosives's use in ATMs/cash safes robberies in Brazil | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.15056 | PubMed
-- 2022 | Military Dogs and Their Soldier Companions: The More-than-human Biopolitics of Leishmaniasis in Conflict-torn Colombia | Medical anthropology quarterly | https://doi.org/10.1111/maq.12694 | PubMed
-- 2021 | Understanding the psychological impacts of responding to a terrorist incident | European journal of psychotraumatology | https://doi.org/10.1080/20008198.2021.1959116 | PubMed
-- 2021 | Ocular trauma in counter insurgency and proxy war environment: Epidemiological study, 1992-2004 | Medical journal, Armed Forces India | https://doi.org/10.1016/j.mjafi.2020.02.001 | PubMed
-- 2021 | It's all about timing, early treatment with hyperbaric oxygen therapy and corticosteroids is essential in acute acoustic trauma | Journal of otology | https://doi.org/10.1016/j.joto.2021.05.001 | PubMed
-- 2021 | The first case of C4-Blast related death in Malaysia: A multidisciplinary approach illustrated with emphasis on conjoint anthropologic and radiologic expertise in forensic identification of skeletal remains | Journal of forensic and legal medicine | https://doi.org/10.1016/j.jflm.2021.102253 | PubMed
-- 2021 | Health symptoms after war zone deployment-related mild traumatic brain injury: contributions of mental disorders and lifetime brain injuries | Brain injury | https://doi.org/10.1080/02699052.2021.1959058 | PubMed
-- 2021 | Characteristics of open eye injuries in the Beirut Port explosion | Injury | https://doi.org/10.1016/j.injury.2021.07.031 | PubMed, OpenAlex
-- 2021 | Terrorist Attacks Against Healthcare Facilities: A Review | Health security | https://doi.org/10.1089/hs.2021.0004 | PubMed
-- 2021 | Forensic investigative issues in a fireworks production factory explosion. | International journal of legal medicine | https://doi.org/10.1007/s00414-021-02564-5 | Europe PMC, PubMed
-- 2021 | Evaluation of rapid DNA using ANDE&#x2122; in a technical exploitation Level 2 laboratory workflow | Journal of forensic sciences | https://doi.org/10.1111/1556-4029.14728 | PubMed
-- 2021 | Coordinating Global Multi-Site Studies of Military-Relevant Traumatic Brain Injury: Opportunities, Challenges, and Harmonization Guidelines | Brain imaging and behavior | https://doi.org/10.1007/s11682-020-00423-2 | PubMed
-- 2021 | Links between thrombosis and inflammation in traumatic brain injury | Thrombosis research | https://doi.org/10.1016/j.thromres.2020.10.041 | PubMed
-- 2020 | Belgium experience in disaster victim identification applied in handling terrorist attack at Brussels Airport 2016 | Forensic sciences research | https://doi.org/10.1080/20961790.2020.1775932 | PubMed
-- 2020 | Gelatine Backing Affects the Performance of Single-Layer Ballistic-Resistant Materials Against Blast Fragments | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2020.00744 | PubMed
-- 2020 | The relationship between neurovascular coupling, vision and sensory performance, and concussion history in Special Operations Forces combat soldiers | The Clinical neuropsychologist | https://doi.org/10.1080/13854046.2020.1783367 | PubMed
-- 2021 | The Ethical Triage and Management Guidelines of the Entrapped and Mangled Extremity in Resource Scarce Environments: A Systematic Literature Review | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2020.49 | PubMed
-- 2020 | The Behavioral Neuroscience of Traumatic Brain Injury | The Psychiatric clinics of North America | https://doi.org/10.1016/j.psc.2020.02.009 | PubMed
-- 2020 | The Face of War: Maxillofacial Patients in the Syrian Civil War | The Journal of craniofacial surgery | https://doi.org/10.1097/scs.0000000000006321 | PubMed
-- 2020 | Value of lung ultrasound score for evaluation of blast lung injury in goats | Chinese journal of traumatology = Zhonghua chuang shang za zhi | https://doi.org/10.1016/j.cjtee.2019.11.005 | PubMed
-- 2019 | Corrigendum: Repeated Low Intensity Blast Exposure Is Associated With Damaged Endothelial Glycocalyx and Downstream Behavioral Deficits | Frontiers in behavioral neuroscience | https://doi.org/10.3389/fnbeh.2019.00251 | PubMed, OpenAlex
-- 2020 | Assessment of hearing loss induced by tympanic membrane perforations under blast environment. | European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery | https://doi.org/10.1007/s00405-019-05710-3 | Europe PMC, PubMed
-- 2020 | Thoracic Injury in Patients Injured by Explosions on the Battlefield and in Terrorist Incidents | Chest | https://doi.org/10.1016/j.chest.2019.09.020 | PubMed
-- 2019 | Anthropogenic Disasters. | Critical care clinics | https://doi.org/10.1016/j.ccc.2019.06.002 | Europe PMC, PubMed
-- 2019 | Development of Military Concussion Readiness Inventory for Dizziness and Balance | Patient related outcome measures | https://doi.org/10.2147/prom.s171380 | PubMed
-- 2019 | Terrorist explosive belt attacks: specific patterns of bone traumas | International journal of legal medicine | https://doi.org/10.1007/s00414-018-1977-3 | PubMed
-- 2018 | Treatment Strategies in the Management of Maxillofacial Ballistic Injuries in Low-Intensity Conflict Scenarios | Journal of maxillofacial and oral surgery | https://doi.org/10.1007/s12663-018-1089-0 | PubMed
-- 2018 | The use of a skin-stretching device combined with vacuum sealing drainage for closure of a large skin defect: a case report | Journal of medical case reports | https://doi.org/10.1186/s13256-018-1779-8 | PubMed
-- 2018 | Patterns of Complex Carpal Injuries in the Hand from Fireworks | Journal of hand and microsurgery | https://doi.org/10.1055/s-0038-1642069 | PubMed
-- 2018 | Examining the relationship and clinical management between traumatic brain injury and pain in military and civilian populations | Brain injury | https://doi.org/10.1080/02699052.2018.1495339 | PubMed
-- 2018 | War-related penile injuries in Libya: Single-institution experience | Arab journal of urology | https://doi.org/10.1016/j.aju.2018.01.005 | PubMed
-- 2019 | Protection of the lung from blast overpressure by stress wave decouplers, buffer plates or sandwich panels. | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2017-000882 | Europe PMC, PubMed, OpenAlex
-- 2018 | Where is the fracture? Penetrating injury with a foreign bone | Acta orthopaedica et traumatologica turcica | https://doi.org/10.1016/j.aott.2018.01.004 | PubMed, OpenAlex
-- 2018 | Post-Traumatic Heterotopic Ossification: An Old Problem in Need of New Solutions | Journal of orthopaedic research : official publication of the Orthopaedic Research Society | https://doi.org/10.1002/jor.23808 | PubMed
-- 2017 | Long-term consequences of landmine injury: A survey of civilian survivors in Bosnia-Herzegovina 20 years after the war | Injury | https://doi.org/10.1016/j.injury.2017.08.019 | PubMed
-- 2017 | [Analysis on on-site rescue and traumatic features of victims involved in gas explosion accident in Hangzhou] | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | https://doi.org/10.3760/cma.j.issn.1009-2587.2017.10.010 | PubMed
-- 2017 | [Terrorist attack trauma - an individual entity of polytrauma : A 10-year update] | Der Chirurg; Zeitschrift fur alle Gebiete der operativen Medizen | https://doi.org/10.1007/s00104-017-0488-y | PubMed
-- 2017 | [Review of the major work and challenge of emergency medical rescue from gas explosion accident in Hangzhou]. | Zhonghua shao shang za zhi = Zhonghua shaoshang zazhi = Chinese journal of burns | https://doi.org/10.3760/cma.j.issn.1009-2587.2017.08.001 | Europe PMC, PubMed
-- 2017 | Mediastinal injury is the strongest predictor of mortality in mounted blast amongst UK deployed forces. | Injury | https://doi.org/10.1016/j.injury.2017.07.019 | Europe PMC, PubMed
-- 2017 | Impact of psychiatric symptomatology on neuropsychological assessment performance in persons with TBI: A comparison of OEF/OIF veteran and civilian samples | Brain injury | https://doi.org/10.1080/02699052.2017.1339124 | PubMed
-- 2017 | Fatalities from Firearm-Related Injuries in Selected Governorates of Iraq, 2010-2013 | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x17006495 | PubMed
-- 2017 | Unique Aspects of Traumatic Brain Injury in Military and Veteran Populations | Physical medicine and rehabilitation clinics of North America | https://doi.org/10.1016/j.pmr.2016.12.008 | PubMed
-- 2017 | Surgical management of penetrating thoracic injuries during the Paris attacks on 13 November 2015 | European journal of cardio-thoracic surgery : official journal of the European Association for Cardio-thoracic Surgery | https://doi.org/10.1093/ejcts/ezx036 | PubMed
-- 2017 | Like a bridge over troubled water? A longitudinal study of general social support, colleague support, and leader support as recovery factors after a traumatic event. | European journal of psychotraumatology | https://doi.org/10.1080/20008198.2017.1302692 | Europe PMC, PubMed
-- 2016 | [Not Available] | Annals of burns and fire disasters | PubMed
-- 2017 | Traumatic Brain Injury Incidence, Clinical Overview, and Policies in the US Military Health System Since 2000 | Public health reports (Washington, D.C. : 1974) | https://doi.org/10.1177/0033354916687748 | PubMed
-- 2017 | Epidemiology of Genitourinary Injuries among Male U.S. Service Members Deployed to Iraq and Afghanistan: Early Findings from the Trauma Outcomes and Urogenital Health (TOUGH) Project | The Journal of urology | https://doi.org/10.1016/j.juro.2016.08.005 | PubMed
-- 2006 | [Not Available] | Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association | https://doi.org/10.7748/en.13.9.2.s5 | PubMed
-- 2016 | Clinical Traumatic Brain Injury in the Preclinical Setting | Methods in molecular biology (Clifton, N.J.) | https://doi.org/10.1007/978-1-4939-3816-2_2 | PubMed
-- 2016 | Locating bomb factories by detecting hydrogen peroxide | Talanta | https://doi.org/10.1016/j.talanta.2016.06.033 | PubMed
-- 2016 | Systematic review of the anaesthetic management of non-iatrogenic acute adult airway trauma | British journal of anaesthesia | https://doi.org/10.1093/bja/aew193 | PubMed
-- 2016 | Pain and psychiatric comorbidities among two groups of Iraq and Afghanistan era Veterans | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2014.05.0126 | PubMed
-- 2016 | The Impact of Age upon Contingency Planning for Multiple-casualty Incidents Based on a Single Center's Experience | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x16000613 | PubMed
-- 2007 | Injuries due to Landmine Blast Referred to Shahid Motahhary Hospital, Iran | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(07)80063-3 | PubMed
-- 2007 | Foot Protective System : A Boon to Demining Soldiers | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(07)80095-5 | PubMed
-- 2016 | Management of External Hemorrhage in Tactical Combat Casualty Care: The Adjunctive Use of XStat&#x2122; Compressed Hemostatic Sponges: TCCC Guidelines Change 15-03 | Journal of special operations medicine : a peer reviewed journal for SOF medical professionals | PubMed
-- 2016 | Changing paradigms in lower extremity reconstruction in war-related injuries. | Military Medical Research | https://doi.org/10.1186/s40779-016-0080-7 | Europe PMC, PubMed, OpenAlex
-- 2014 | Wounds of war in the civilian sector: principles of treatment and pitfalls to avoid | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-014-0395-6 | PubMed
-- 2012 | Assessment of hospital disaster plans for conventional mass casualty incidents following terrorist explosions using a live exercise based upon the real data of actual patients | European journal of trauma and emergency surgery : official publication of the European Trauma Society | https://doi.org/10.1007/s00068-011-0154-x | PubMed
-- 2016 | Application of Tauroursodeoxycholic Acid for Treatment of Neurological and Non-neurological Diseases: Is There a Potential for Treating Traumatic Brain Injury? | Neurocritical care | https://doi.org/10.1007/s12028-015-0225-7 | PubMed
-- 2015 | An exploration of the experiences of wound healing in military traumatic amputees and its impact on their rehabilitation | Journal of the Royal Army Medical Corps | https://doi.org/10.1136/jramc-2015-000589 | PubMed
-- 2015 | Static and dynamic postural stability in veterans with combat-related mild traumatic brain injury | Gait & posture | https://doi.org/10.1016/j.gaitpost.2015.08.012 | PubMed
-- 2015 | Treatment of persistent post-concussive symptoms after mild traumatic brain injury: a systematic review of cognitive rehabilitation and behavioral health interventions in military service members and veterans | Brain imaging and behavior | https://doi.org/10.1007/s11682-015-9440-2 | PubMed
-- 2015 | Utility of basic fibroblast growth factor in the repair of blast-induced total or near-total tympanic membrane perforations: A pilot study. | American journal of otolaryngology | https://doi.org/10.1016/j.amjoto.2015.08.007 | Europe PMC, PubMed
-- 2015 | Human factors in decision making in major trauma in Camp Bastion, Afghanistan | Annals of the Royal College of Surgeons of England | https://doi.org/10.1308/003588414x14055925060875 | PubMed
-- 2015 | Preparation for mass casualty incidents | Critical care nursing clinics of North America | https://doi.org/10.1016/j.cnc.2015.02.008 | PubMed
-- 2015 | Killing Range: Explaining Lethality Variance within a Terrorist Organization | The Journal of conflict resolution | https://doi.org/10.1177/0022002713508927 | PubMed
-- 2015 | Acute management of military-related injury | Handbook of clinical neurology | https://doi.org/10.1016/b978-0-444-52892-6.00024-6 | PubMed
-- 2015 | The neuropathology of traumatic brain injury | Handbook of clinical neurology | https://doi.org/10.1016/b978-0-444-52892-6.00004-0 | PubMed
-- 2015 | Perception of threat and safety at work among employees in the Norwegian ministries after the 2011 Oslo bombing | Anxiety, stress, and coping | https://doi.org/10.1080/10615806.2015.1009831 | PubMed
-- 2015 | Suicidal Ideation among Florida National Guard Members: Combat Deployment and Non-Deployment Risk and Protective Factors | Archives of suicide research : official journal of the International Academy for Suicide Research | https://doi.org/10.1080/13811118.2014.957454 | PubMed
-- 2014 | Factors associated with neurocognitive performance in OIF/OEF servicemembers with postconcussive complaints in postdeployment clinical settings | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2013.05.0140 | PubMed
-- 2014 | Elevated liver enzymes following polytraumatic injury | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2013.10.0233 | PubMed
-- 2014 | Effects of hyperbaric oxygen on eye tracking abnormalities in males after mild traumatic brain injury | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2014.01.0013 | PubMed
-- 2014 | Corrigendum: Blood brain barrier dysfunction and delayed neurological deficits in mild traumatic brain injury induced by blast shock waves. | Frontiers in cellular neuroscience | https://doi.org/10.3389/fncel.2014.00404 | Europe PMC, PubMed, OpenAlex
-- 2014 | Visual function, traumatic brain injury, and posttraumatic stress disorder | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2013.02.0049 | PubMed
-- 2014 | Special problems in burns | The Surgical clinics of North America | https://doi.org/10.1016/j.suc.2014.05.002 | PubMed
-- 2014 | Concordance of clinician judgment of mild traumatic brain injury history with a diagnostic standard | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2013.05.0115 | PubMed
-- 2014 | Military traumatic brain injury: a review | Alzheimer's & dementia : the journal of the Alzheimer's Association | https://doi.org/10.1016/j.jalz.2014.04.012 | PubMed
-- 2014 | Terror attacks increase the risk of vascular injuries | Frontiers in public health | https://doi.org/10.3389/fpubh.2014.00047 | PubMed
-- 2013 | [Ocular findings in Polish Armed Forces in Iraq and Afghanistan, a review of medical examinations by The Military Medical Commission in &#x141;odz] | Klinika oczna | PubMed
-- 2014 | Ectopic banking of amputated great toe for delayed thumb reconstruction: case report | The Journal of hand surgery | https://doi.org/10.1016/j.jhsa.2014.03.017 | PubMed
-- 2013 | Exploratory pilot study of driving perceptions among OIF/OEF Veterans with mTBI and PTSD | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2013.04.0084 | PubMed
-- 2014 | Systematic review of prognosis after mild traumatic brain injury in the military: results of the International Collaboration on Mild Traumatic Brain Injury Prognosis | Archives of physical medicine and rehabilitation | https://doi.org/10.1016/j.apmr.2013.08.297 | PubMed
-- 2012 | Investigation of severe craniomaxillofacial battle injuries sustained by u.s. Service members: a case series | Craniomaxillofacial trauma & reconstruction | https://doi.org/10.1055/s-0032-1329542 | PubMed
-- 2014 | Accidental death involving professional fireworks | Forensic science international | https://doi.org/10.1016/j.forsciint.2013.09.024 | PubMed
-- 2014 | Correlation of otologic complaints in soldiers with speech disorders after traumatic brain injury | Journal of voice : official journal of the Voice Foundation | https://doi.org/10.1016/j.jvoice.2013.08.005 | PubMed
-- 2013 | Foreign body in scrotum following a boat engine blast accident | Ghana medical journal | PubMed
-- 2013 | Head and neck trauma in Iraq and Afghanistan: different war, different surgery, lessons learned | The Laryngoscope | https://doi.org/10.1002/lary.24096 | PubMed
-- 2012 | Management challenges in a short-range low-velocity gunshot injury | Annals of maxillofacial surgery | https://doi.org/10.4103/2231-0746.101367 | PubMed
-- 2014 | Military trauma care in Birmingham: observational study of care requirements and resource utilisation | Injury | https://doi.org/10.1016/j.injury.2012.08.036 | PubMed
-- 2010 | Radiation-related heart disease: current knowledge and future prospects | International journal of radiation oncology, biology, physics | https://doi.org/10.1016/j.ijrobp.2009.09.064 | PubMed
-- 2009 | Posttraumatic epilepsy and treatment | Journal of rehabilitation research and development | https://doi.org/10.1682/jrrd.2008.09.0130 | PubMed
-- 2008 | War surgical care--experience from Franciscan Hospital "dr. fra Mato Nikoli&#x107;" in Nova Bila during conflict in Central Bosnia (1993-1994) | Collegium antropologicum | PubMed
-- 2008 | Two hundred cases of paralytic foot stabilization after the method of Hoke : O. L. Miller MD (1887-1970). The 10th president of the AAOS 1941 | Clinical orthopaedics and related research | https://doi.org/10.1007/s11999-007-0029-y | PubMed
-- 2007 | Management of Combat Related Vascular Injuries in a Zonal Hospital. | Medical journal, Armed Forces India | https://doi.org/10.1016/s0377-1237(07)80104-3 | Europe PMC, PubMed
-- 2004 | [Health service of the "Krak&#xf3;w" Army in the 1939 campaign] | Archiwum historii i filozofii medycyny | PubMed
-- 2005 | Prediction of Injuries to Building Occupants From Column Failure and Progressive Collapse With the Bicads Computer Program | ASCE Structures Congress | https://doi.org/10.1061/40753(171)205 | OpenAlex
-- 1999 | Words and actions | Conscience (Washington, D.C.) | PubMed
-- 1999 | The role of the medical examiner in mass casualty situations with special reference to the Alfred P. Murrah Building bombing. | The Journal of the Oklahoma State Medical Association | Europe PMC, PubMed, OpenAlex
-- 1998 | [The contribution of civilian health and social workers in the districts of S&#xf8;r-Varanger and Vads&#xf8; during World War II] | Tidsskrift for den Norske laegeforening : tidsskrift for praktisk medicin, ny raekke | PubMed
-- 1997 | The EMS response to the Oklahoma City bombing. | Prehospital and disaster medicine | https://doi.org/10.1017/s1049023x0003733x | Europe PMC, OpenAlex
-- 1997 | Standing strong against violence: abortion facilities not the only target | Contraceptive technology update | PubMed
-- 1996 | The World Trade Center bombing: injury prevention strategies for high-rise building fires. | Disasters | https://doi.org/10.1111/j.1467-7717.1996.tb00522.x | Europe PMC, PubMed, OpenAlex
-- 1995 | Bomb blast injuries to the ear: the London Bridge incident series. | Journal of accident & emergency medicine | https://doi.org/10.1136/emj.12.3.194 | Europe PMC, PubMed, OpenAlex
-- 1993 | As Congress adjourns, FACE bill wins passage in House and Senate. But conference postponed until early next year | Washington memo | PubMed
-- 1993 | Antiabortion violence: causes and effects | Women's health issues : official publication of the Jacobs Institute of Women's Health | https://doi.org/10.1016/s1049-3867(05)80248-8 | PubMed
-- 1991 | [Changes in basic fibroblast growth factor in lung injury induced by combined injury]. | Zhonghua zheng xing shao shang wai ke za zhi = Zhonghua zheng xing shao shang waikf [i.e. waike] zazhi = Chinese journal of plastic surgery and burns | Europe PMC, PubMed
-- 1989 | No more Hiroshimas | Lancet (London, England) | PubMed
-- 1989 | Tire explosion injuries. | Orthopedics | https://doi.org/10.3928/0147-7447-19890101-14 | Europe PMC
-- 1986 | Risk management in pregnancy termination | Clinics in obstetrics and gynaecology | PubMed
-- 1986 | How technology is reframing the abortion debate | The Hastings Center report | PubMed
-- 1983 | Remembrances of the war and the bomb | JAMA | PubMed
-- 1962 | Rupture of bacteria by explosive decompression | Journal of bacteriology | https://doi.org/10.1128/jb.83.2.330-334.1962 | PubMed
+- 2027 | Performance of an Important Underground Structure Subjected to an Accidental Blast Load with and without a Barrier | Journal of Performance of Constructed Facilities | https://doi.org/10.1061/jpcfev.cfeng-5344 | Crossref
 
 ## Added this run, unclassified (no abstract)
 
-- 2026 | The Evolution of Terrorism-Related Injuries in the Sahel: Perspective From Local Surgical Teams | World journal of surgery | https://doi.org/10.1002/wjs.70581 | PubMed
-- 2026 | Mental health consequences of the Minab school bombing in southern Iran: Community-based response and the role of the ministry of health | Asian journal of psychiatry | https://doi.org/10.1016/j.ajp.2026.105030 | PubMed
-- 2025 | Management of Embedded Unexploded Ordnance in Low-resource Settings: A Scoping Review - ADDENDUM | Disaster medicine and public health preparedness | https://doi.org/10.1017/dmp.2025.10196 | PubMed
-- 2024 | Stressed reptiles pay the metabolic price of war | Ecology | https://doi.org/10.1002/ecy.4370 | PubMed
-- 2023 | Editorial: Traumatic brain injury and neurodegeneration: bridging the gap | Frontiers in neuroscience | https://doi.org/10.3389/fnins.2023.1197376 | PubMed
-- 2022 | Implications for trauma system development in a low- and middle-income country: the Sri Lanka 2019 Easter Sunday terrorist attack | British journal of anaesthesia | https://doi.org/10.1016/j.bja.2021.10.014 | PubMed
-- 2021 | The road taken | Headache | https://doi.org/10.1111/head.14216 | PubMed
-- 2021 | Editorial: Traumatic Brain Injury and Autoimmune Disease | Frontiers in neurology | https://doi.org/10.3389/fneur.2021.702431 | PubMed
-- 2018 | Firework-related hand injuries: A novel classification system | The American journal of emergency medicine | https://doi.org/10.1016/j.ajem.2017.09.040 | PubMed
-- 2017 | Cutaneous manifestations of lightning strike - variability in Lichtenberg figures | Forensic science, medicine, and pathology | https://doi.org/10.1007/s12024-017-9870-9 | PubMed
-- 2015 | Toward a High-Resolution Neuroimaging Biomarker for Mild Traumatic Brain Injury: From Bench to Bedside | Frontiers in neurology | https://doi.org/10.3389/fneur.2015.00148 | PubMed
-- 1946 | Seven hundred and fifty psychoneurotics and ten weeks' fly-bombing | The Journal of mental science | https://doi.org/10.1192/bjp.92.386.110 | PubMed
-- 2001 | Sand blast injury. | Injury | https://doi.org/10.1016/s0020-1383(00)00185-6 | Europe PMC, PubMed, Crossref
-- 1979 | Blast injuries to the ear: an historical and literary review. | The Journal of laryngology and otology | https://doi.org/10.1017/s0022215100086989 | Europe PMC, PubMed
-- 1975 | [Surgical therapy of gunshot and explosion injuries]. | Fortschritte der Kiefer- und Gesichts-Chirurgie | Europe PMC
-- 1965 | MANAGEMENT OF UNDERWATER ACCIDENTS | JAMA | https://doi.org/10.1001/jama.1965.03080160035009 | PubMed
-- 1965 | [TRANSANAL COMBINED INJURY TO THE RECTUM AND URINARY BLADDER] | Vojnosanitetski pregled | PubMed
-- 1965 | [EXPLOSIVE LESIONS OF THE EAR] | Vojnosanitetski pregled | PubMed
-- 1965 | HEMODYNAMIC INFLUENCES UPON BRAIN AND CEREBROSPINAL FLUID PULSATIONS AND PRESSURES | The Journal of trauma | https://doi.org/10.1097/00005373-196503000-00005 | PubMed
-- 1964 | DIFFERENCES IN DISPLACEMENT OF RIBS AND COSTAL INTERSPACES IN RABBITS EXPOSED TO AIR SHOCK WAVES | The American journal of physiology | https://doi.org/10.1152/ajplegacy.1964.207.4.931 | PubMed
-- 1964 | [CASE OF SPONTANEOUS DISAPPEARANCE OF CHALCOSIS LENTIS] | Rinsho ganka. Japanese journal of clinical ophthalmology | PubMed
-- 1964 | CURLING'S ULCER IN CHILDHOOD: REVIEW OF THE LITERATURE AND REPORT OF FIVE CASES | Surgery | PubMed
-- 1964 | [DATA ON THE ARTERIAL LESIONS OF MINE FOOT] | Memoires. Academie de chirurgie (France) | PubMed
-- 1964 | DYNAMIC RESPONSE OF CHEST WALL AND LUNG INJURIES IN RABBITS EXPOSED TO AIR SHOCK WAVES OF SHORT DURATION | Acta physiologica Scandinavica. Supplementum | https://doi.org/10.1111/j.1748-1716.1964.tb04033.x | PubMed
-- 1964 | PRODUCTION OF CLINICAL FORMS OF HEAD INJURY IN THE DOG | Surgical forum | PubMed
-- 1964 | [AIRBORNE TRANSPORT OF THE SICK] | Tidskrift i militar halsovard | PubMed
-- 1963 | THERMOELECTRIC RECORDING OF LOCAL BLOOD FLOW IN BLAST AND EXPLOSIVE DECOMPRESSION INJURIES IN RABBITS | Aerospace medicine | PubMed
-- 1962 | [Apropos of 48 war wounds of the abdomen] | Memoires. Academie de chirurgie (France) | PubMed
-- 1962 | Severe burn | Texas state journal of medicine | PubMed
-- 1962 | [A case of heart injury by dynamite explosion] | Kyobu geka. The Japanese journal of thoracic surgery | PubMed
-- 1962 | [Post-commotional stato-acoustic syndrome] | Vojnosanitetski pregled | PubMed
-- 1962 | A technique for the removal of gunpowder tattoos | Archives of surgery (Chicago, Ill. : 1960) | https://doi.org/10.1001/archsurg.1962.01300230031007 | PubMed
-- 1962 | Trials of underwater blast from Martin-Baker Type 4 ejection seat gun--June, 1961 | Journal of the Royal Naval Medical Service | PubMed
-- 1961 | [Mine foot during the Algerian campaign] | Journal de radiologie, d'electrologie, et de medecine nucleaire | PubMed
-- 1961 | Injuries from fireworks | British medical journal | https://doi.org/10.1136/bmj.2.5261.1184 | PubMed
-- 1961 | Biological effects of overpressures of 400 milliseconds duration and its employment in biomedical experiments | Aerospace medicine | PubMed
-- 1961 | [Corneal changes caused by explosions of blank cartridges. Clinical and experimental contribution] | Minerva oftalmologica | PubMed
-- 1961 | Comparative nuclear effects of biomedical interest | Memorandum report. Naval Medical Research Institute (U.S.) | PubMed
-- 1961 | [Acute detonation injuries of the ear] | Tidskrift i militar halsovard | PubMed
-- 1960 | [Sequelae of closed mine-foot. (Considerations on 49 cases)] | Bulletin mensuel - Societe de medecine militaire francaise | PubMed
-- 1959 | Blast biology | ORNL. U.S. Atomic Energy Commission | PubMed
-- 1948 | [The Hamburg experience with air blast damage to the ear] | HNO | PubMed
+- 2026 | Blast-induced vibration in deep cavern groups: A state-of-the-art review of mitigation strategies and perspectives on intelligent control | Intelligent Geoengineering | https://doi.org/10.1016/j.ige.2026.11.002 | Crossref
 
 ## Added this run, preclinical
 
-- 2027 | Post-traumatic epilepsy: An historical review from ancient observations to modern molecular mechanisms | Experimental neurology | https://doi.org/10.1016/j.expneurol.2026.116081 | PubMed
-- 2026 | Combined Basic Fibroblast Growth Factor and Gelatin Sponge Therapy Achieves Near-Normal Tympanic Membrane Regeneration After Blast Injury in Mice. | Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology | https://doi.org/10.1097/mao.0000000000005018 | Europe PMC, PubMed
-- 2025 | Effect of basic-fibroblast growth factor on tympanic membrane perforation in a mouse model of blast injury. | Acta oto-laryngologica | https://doi.org/10.1080/00016489.2025.2470971 | Europe PMC, PubMed
-- 2024 | Assessing the effect of chest orientation on pulmonary pressure under free field shock waves: a numerical analysis | Acta of bioengineering and biomechanics | https://doi.org/10.37190/abb-02427-2024-04 | PubMed
-- 2024 | Insights from Rodent Models for Improving Bench-to-Bedside Translation in Traumatic Brain Injury | Methods in molecular biology (Clifton, N.J.) | https://doi.org/10.1007/978-1-0716-3662-6_40 | PubMed
-- 2023 | Computational assessment of leg response to extreme loadings using a detailed finite element model | International journal for numerical methods in biomedical engineering | https://doi.org/10.1002/cnm.3768 | PubMed
-- 2023 | Stature and mitigation systems affect the risk of leg injury in vehicles attacked under the body by explosive devices | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2023.918013 | PubMed
-- 2023 | Occluded insertion loss from intracochlear pressure measurements during acoustic shock wave exposure | Hearing research | https://doi.org/10.1016/j.heares.2022.108669 | PubMed
-- 2022 | The overview of neutron-induced 56Mn radioactive microparticle effects in experimental animals and related studies | Journal of radiation research | https://doi.org/10.1093/jrr/rrac020 | PubMed
-- 2022 | Metformin mitigates gas explosion-induced blast lung injuries through AMPK-mediated energy metabolism and NOX2-related oxidation pathway in rats. | Experimental and therapeutic medicine | https://doi.org/10.3892/etm.2022.11456 | Europe PMC, PubMed
-- 2021 | Severe Calcaneus Injury Probability Curves Due to Under-Body Blast | Annals of biomedical engineering | https://doi.org/10.1007/s10439-021-02768-1 | PubMed
-- 2021 | The Injury Mechanism of Traumatic Amputation | Frontiers in bioengineering and biotechnology | https://doi.org/10.3389/fbioe.2021.665248 | PubMed, OpenAlex
-- 2021 | Seizures are a druggable mechanistic link between TBI and subsequent tauopathy | eLife | https://doi.org/10.7554/elife.58744 | PubMed
-- 2021 | Cognitive effects of low dose of ionizing radiation - Lessons learned and research gaps from epidemiological and biological studies | Environment international | https://doi.org/10.1016/j.envint.2020.106295 | PubMed
-- 2018 | Intracochlear pressure measurements during acoustic shock wave exposure | Hearing research | https://doi.org/10.1016/j.heares.2018.05.014 | PubMed
-- 2017 | [Study on changes of calpain and myocardial damage in rats with burn-blast combined injury] | Zhonghua yi xue za zhi | https://doi.org/10.3760/cma.j.issn.0376-2491.2017.46.012 | PubMed
-- 2018 | Region-specific alterations in astrocyte and microglia morphology following exposure to blasts in the mouse hippocampus | Neuroscience letters | https://doi.org/10.1016/j.neulet.2017.11.016 | PubMed, OpenAlex
-- 2015 | Animal models of traumatic brain injury | Handbook of clinical neurology | https://doi.org/10.1016/b978-0-444-52892-6.00008-8 | PubMed
-- 2014 | Changes of serum Tau, GFAP, TNF-&#x3b1; and malonaldehyde after blast-related traumatic brain injury | Chinese journal of traumatology = Zhonghua chuang shang za zhi | PubMed
-- 2014 | Hemorrhagic shock shifts the serum cytokine profile from pro- to anti-inflammatory after experimental traumatic brain injury in mice | Journal of neurotrauma | https://doi.org/10.1089/neu.2013.2985 | PubMed
-- 1962 | The effect of prior x-irradiation on the survival of mice in explosive decompression | Research report. Naval School of Aviation Medicine (U.S.) | PubMed
-- 2013 | A novel bridge wire model of blast traumatic brain injury - biomed 2013. | Biomedical sciences instrumentation | Europe PMC, PubMed, OpenAlex
-- 1997 | [Treatment effects of fibroblast growth factors on blast-induced hearing loss]. | Zhonghua er bi yan hou ke za zhi | Europe PMC, PubMed
-- 1964 | A COMPARATIVE ANALYSIS OF SOME OF THE IMMEDIATE ENVIRONMENTAL EFFECTS AT HIROSHIMA AND NAGASAKI | Health physics | https://doi.org/10.1097/00004032-196403000-00001 | PubMed
-- 1961 | Tertiary blast effects. Effects of impact on mice, rats, guinea pigs and rabbits | Aerospace medicine | PubMed
+- 2026 | Fibroblast mechanotransduction across mechanical loading methods: from conventional stimulation to high-rate and blast-related injury | Frontiers in Medical Engineering | https://doi.org/10.3389/fmede.2026.2014964 | Crossref
 

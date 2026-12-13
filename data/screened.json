@@ -9182,94 +9182,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 155,
-   "year": 2025,
-   "title": "Rapid evidence synthesis #132: Examining the association between individuals who are occupationally exposed to repetitive low-level blasts and experience mid- to long-term TBI-like symptoms",
-   "authors": [
-    [
-     "Goodale",
-     "G"
-    ],
-    [
-     "Waddell",
-     "K"
-    ],
-    [
-     "Dass",
-     "R"
-    ],
-    [
-     "Mishra",
-     "S"
-    ],
-    [
-     "P Ciurea",
-     ""
-    ],
-    [
-     "Bain",
-     "T"
-    ],
-    [
-     "A Phelps",
-     ""
-    ],
-    [
-     "Grewal",
-     "E"
-    ],
-    [
-     "T Sivanesanathan",
-     ""
-    ],
-    [
-     "Alam",
-     "S"
-    ],
-    [
-     "Bhuiya",
-     "AR"
-    ],
-    [
-     "Peter DeMaio",
-     ""
-    ],
-    [
-     "Wilson",
-     "MG"
-    ]
-   ],
-   "group": "",
-   "journal": "",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.71548/205",
-   "pmid": "",
-   "url": "https://doi.org/10.71548/205",
-   "setting": "Not setting-specific",
-   "exposure": "Repetitive low-level blast",
-   "stream": "Epidemiology",
-   "category": "Policy, official reports and surveillance",
-   "type": "Systematic review or meta-analysis",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Post-concussive syndrome"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 156,
    "year": 2025,
    "title": "Alterations in topology, cost, and dynamics of gamma-band EEG functional networks in a preclinical model of traumatic brain injury",
@@ -17666,6 +17578,7 @@
    ],
    "group": "",
    "journal": "RAND Corporation eBooks",
+   "publisher": "RAND Corporation",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -17674,9 +17587,9 @@
    "url": "https://doi.org/10.7249/cta3250-1",
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
@@ -17686,18 +17599,20 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "RAND Corporation",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Policy",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Commissioned study"
-   ],
-   "issuer": "RAND Corporation",
-   "focus": [
-    "Policy"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 286,
@@ -17820,6 +17735,7 @@
    ],
    "group": "",
    "journal": "RAND Corporation eBooks",
+   "publisher": "RAND Corporation",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -17829,8 +17745,8 @@
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "category": "Occupational blast and health outcomes",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
@@ -17840,18 +17756,21 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "RAND Corporation",
    "pubTypes": [
+    "Technical report",
     "Commissioned study"
    ],
-   "issuer": "RAND Corporation",
    "focus": [
+    "Research agenda",
     "Policy"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 289,
@@ -19519,13 +19438,14 @@
    ],
    "group": "",
    "journal": "Rand health quarterly",
+   "publisher": "RAND Corporation",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.7249/cfa2262-1",
    "pmid": "37720077",
    "url": "https://doi.org/10.7249/cfa2262-1",
-   "setting": "Military",
+   "setting": "Not setting-specific",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
@@ -19535,24 +19455,26 @@
    "organs": [
     "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "U.S. Department of Defense",
+   "commissionedBy": "U.S. Department of Defense",
+   "pubTypes": [
+    "Proceedings",
+    "Technical report"
+   ],
+   "focus": [
+    "Research agenda",
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Commissioned study"
-   ],
-   "issuer": "RAND Corporation",
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "Europe PMC"
   },
   {
    "no": 316,
@@ -44192,6 +44114,7 @@
    ],
    "group": "",
    "journal": "RAND Corporation eBooks",
+   "publisher": "RAND Corporation",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -44200,30 +44123,39 @@
    "url": "https://doi.org/10.7249/cf380.1",
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
-   "stream": "Exposure and outcome",
+   "stream": "Epidemiology",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Traumatic brain injury",
+    "Post-concussive syndrome",
+    "Cognitive problems and memory loss"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Department of Defense",
+   "commissionedBy": "Department of Defense",
+   "pubTypes": [
+    "Technical report",
+    "Evidence synthesis"
+   ],
+   "focus": [
+    "Medical",
+    "Policy",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Commissioned study"
-   ],
-   "issuer": "RAND Corporation",
-   "focus": [
-    "Policy"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 701,
@@ -47100,6 +47032,7 @@
    ],
    "group": "Sandia National Laboratories (SNL-NM), Albuquerque, NM (United States)",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -47122,17 +47055,21 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "commissionedBy": "U.S. Naval Health Research Center; Office of Naval Research",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Mitigation",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 746,
@@ -49649,6 +49586,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "34",
    "issue": "1_suppl",
    "pages": "",
@@ -49656,7 +49594,7 @@
    "pmid": "28937955",
    "url": "https://doi.org/10.1089/neu.2017.5220",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
@@ -49667,14 +49605,17 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Post-concussive syndrome"
+    "Cognitive problems and memory loss",
+    "Post-concussive syndrome",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -49745,17 +49686,18 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "34",
    "issue": "1_suppl",
    "pages": "",
    "doi": "10.1089/neu.2017.5222",
    "pmid": "",
    "url": "https://doi.org/10.1089/neu.2017.5222",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
@@ -49763,15 +49705,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Post-concussive syndrome",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -57016,6 +56958,7 @@
    ],
    "group": "",
    "journal": "Department of Veterans Affairs (US), Washington (DC)",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -57033,32 +56976,33 @@
     "Brain and nervous system",
     "Visual and ocular",
     "Pulmonary",
-    "Abdominal and gastrointestinal",
     "Auditory",
     "Musculoskeletal and extremity",
+    "Abdominal and gastrointestinal",
     "Skin and burns"
    ],
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Hearing loss",
     "Post-concussive syndrome"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Department of Veterans Affairs",
    "pubTypes": [
+    "Technical report",
     "Evidence synthesis"
    ],
-   "issuer": "U.S. Department of Veterans Affairs",
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "Europe PMC"
   },
   {
    "no": 902,
@@ -57913,6 +57857,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -57931,16 +57876,24 @@
    ],
    "cond": [
     "Cognitive problems and memory loss",
-    "Depressive disorders",
-    "Anxiety disorders",
-    "PTSD"
+    "PTSD",
+    "Depressive disorders"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Not stated in abstract",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -68262,6 +68215,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -68280,22 +68234,25 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Delirium and dementia"
    ],
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Defense Technical Information Center",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1086,
@@ -68597,6 +68554,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -68604,7 +68562,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada610841",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Animal study",
@@ -68615,23 +68573,24 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Vision problems",
-    "Traumatic brain injury"
+    "Vision problems"
    ],
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1091,
@@ -69787,6 +69746,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -69794,7 +69754,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada588181",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
@@ -69811,7 +69771,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -72936,6 +72896,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -72960,10 +72921,18 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -75190,14 +75159,15 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada580182",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada580182",
-   "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -75212,9 +75182,10 @@
    "preclinical": true,
    "preprint": false,
    "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -76911,6 +76882,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -76933,17 +76905,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1220,
@@ -77085,13 +77059,14 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada558587",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada558587",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -77109,17 +77084,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1223,
@@ -79573,6 +79550,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -79593,25 +79571,19 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Sleep disturbance",
+    "Dizziness, vertigo, and balance",
     "Anxiety disorders",
     "Depressive disorders",
-    "Dizziness, vertigo, and balance"
+    "Sleep disturbance"
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1264,
@@ -79923,6 +79895,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -79944,18 +79917,12 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Exposure monitoring"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1270,
@@ -80384,6 +80351,7 @@
    ],
    "group": "",
    "journal": "2010 Biomedical Sciences and Engineering Conference",
+   "publisher": "IEEE",
    "volume": "",
    "issue": "",
    "pages": "1-2",
@@ -80392,24 +80360,35 @@
    "url": "https://doi.org/10.1109/bsec.2010.5510794",
    "setting": "Not setting-specific",
    "exposure": "Blast exposure, multiple definitions",
-   "stream": "Exposure and outcome",
+   "stream": "Epidemiology",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Department of Defense Blast Injury Research Program Coordinating Office",
+   "commissionedBy": "Department of Defense Blast Injury Research Program Coordinating Office",
+   "pubTypes": [
+    "Technical report",
+    "Proceedings"
+   ],
+   "focus": [
+    "Research agenda",
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -80989,6 +80968,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "26",
    "issue": "12",
    "pages": "2127-2144",
@@ -80997,7 +80977,7 @@
    "url": "https://doi.org/10.1089/neu.2009.0885",
    "setting": "Military and law enforcement",
    "exposure": "Not stated in abstract",
-   "stream": "Diagnostic accuracy",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
@@ -81011,10 +80991,10 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -81346,6 +81326,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -81353,33 +81334,35 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada513217",
    "setting": "Military",
-   "exposure": "Occupational proxy",
+   "exposure": "High-level and low-level blast",
    "stream": "Epidemiology",
    "category": "Occupational blast and health outcomes",
-   "type": "Technical or surveillance report",
+   "type": "Prospective cohort",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
-    "Post-concussive syndrome",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Post-concussive syndrome"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1296,
@@ -81452,6 +81435,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -81459,7 +81443,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada511849",
    "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
@@ -81473,18 +81457,12 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1298,
@@ -81653,6 +81631,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -81674,18 +81653,12 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1302,
@@ -81742,6 +81715,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -81764,10 +81738,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -81868,6 +81851,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -81877,13 +81861,12 @@
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "category": "Blast physics and mitigation engineering",
    "type": "Animal study",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system",
-    "Pulmonary",
     "Cardiovascular"
    ],
    "cond": [
@@ -81894,50 +81877,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 1307,
-   "year": 2009,
-   "title": "Private Practice Will See More Brain-Injury Patients",
-   "authors": [
-    [
-     "Levin",
-     "Aaron"
-    ]
-   ],
-   "group": "",
-   "journal": "Psychiatric News",
-   "volume": "44",
-   "issue": "7",
-   "pages": "8-8",
-   "doi": "10.1176/pn.44.7.0008",
-   "pmid": "",
-   "url": "https://doi.org/10.1176/pn.44.7.0008",
-   "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
-   "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Headache",
-    "Sleep disturbance",
-    "Vision problems"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -82080,6 +82020,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -82100,17 +82041,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Mitigation"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1312,
@@ -82177,7 +82119,7 @@
   {
    "no": 1313,
    "year": 2009,
-   "title": "&amp;#x201C;Blast-related traumatic brain injury research gaps&amp;#x201D;",
+   "title": "&#x201C;Blast-related traumatic brain injury research gaps&#x201D;",
    "authors": [
     [
      "Leggieri",
@@ -82185,7 +82127,8 @@
     ]
    ],
    "group": "",
-   "journal": "2009 First Annual ORNL Biomedical Science &amp; Engineering Conference",
+   "journal": "2009 First Annual ORNL Biomedical Science & Engineering Conference",
+   "publisher": "IEEE",
    "volume": "",
    "issue": "",
    "pages": "1-2",
@@ -82193,26 +82136,24 @@
    "pmid": "",
    "url": "https://doi.org/10.1109/bsec.2009.5090452",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
-   "stream": "Exposure and outcome",
+   "exposure": "Blast exposure, multiple definitions",
+   "stream": "Epidemiology",
    "category": "Policy, official reports and surveillance",
    "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Pulmonary",
-    "Abdominal and gastrointestinal"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -82800,6 +82741,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -82807,7 +82749,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada452669",
    "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -82820,17 +82762,18 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Mitigation"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1326,
@@ -84856,6 +84799,7 @@
    ],
    "group": "",
    "journal": "RAND Health Quarterly",
+   "publisher": "Rand Corporation",
    "volume": "13",
    "issue": "2",
    "pages": "",
@@ -84863,10 +84807,10 @@
    "pmid": "41821668",
    "url": "https://doi.org/10.7249/rhq-13-02-07",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "Not stated in abstract",
    "stream": "Epidemiology",
    "category": "Policy, official reports and surveillance",
-   "type": "",
+   "type": "Scoping review",
    "population": "",
    "finding": "",
    "organs": [
@@ -84874,6 +84818,7 @@
    ],
    "cond": [
     "Traumatic brain injury",
+    "Post-concussive syndrome",
     "PTSD",
     "Depressive disorders"
    ],
@@ -84882,7 +84827,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -87994,16 +87939,17 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "DEVCOM Army Research Laboratory",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ad1167299",
    "pmid": "",
    "url": "https://doi.org/10.21236/ad1167299",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "stream": "Diagnostic accuracy",
+   "category": "Occupational blast and health outcomes",
    "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
@@ -88016,17 +87962,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "DEVCOM Army Research Laboratory",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Exposure monitoring"
-   ]
+    "Medical"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1423,
@@ -89569,6 +89517,7 @@
    ],
    "group": "Sandia National Laboratories (SNL-NM), Albuquerque, NM (United States)",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -89579,7 +89528,7 @@
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
+   "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
@@ -89590,10 +89539,18 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -93734,6 +93691,7 @@
    ],
    "group": "Sandia National Laboratories (SNL-NM), Albuquerque, NM (United States)",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -93743,7 +93701,7 @@
    "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -93752,15 +93710,22 @@
     "Cardiovascular",
     "Pulmonary"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Sandia National Laboratories",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -94209,6 +94174,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -94218,7 +94184,7 @@
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "category": "Brain injury mechanisms",
    "type": "Other",
    "population": "",
    "finding": "",
@@ -94231,17 +94197,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1538,
@@ -94263,6 +94230,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -94270,10 +94238,10 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada613444",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -94282,22 +94250,16 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "PTSD"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1540,
@@ -94510,6 +94472,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -94535,26 +94498,23 @@
     "PTSD",
     "Depressive disorders",
     "Anxiety disorders",
-    "Dizziness, vertigo, and balance",
-    "Tinnitus",
-    "Hearing loss",
-    "Migraine",
-    "Fatigue"
+    "Dizziness, vertigo, and balance"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1545,
@@ -94576,6 +94536,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -94583,10 +94544,10 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada591184",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Other",
+   "type": "",
    "population": "",
    "finding": "",
    "organs": [
@@ -94595,23 +94556,23 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome",
     "PTSD"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1546,
@@ -94625,14 +94586,15 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada591067",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada591067",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
+   "setting": "Military",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "",
@@ -94649,17 +94611,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1547,
@@ -94930,6 +94893,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -94937,10 +94901,10 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada612001",
    "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
+   "category": "Brain injury mechanisms",
+   "type": "Animal study",
    "population": "",
    "finding": "",
    "organs": [
@@ -94952,17 +94916,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Mitigation"
-   ]
+    "Mitigation",
+    "Medical"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1553,
@@ -95681,6 +95647,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -95688,7 +95655,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada626323",
    "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
+   "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "",
@@ -95700,22 +95667,17 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
+    "Post-concussive syndrome",
     "PTSD"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1568,
@@ -96223,6 +96185,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -96233,7 +96196,7 @@
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Technical or surveillance report",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -96244,18 +96207,12 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1579,
@@ -96479,17 +96436,18 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada558758",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada558758",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Military",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "",
+   "category": "Occupational blast and health outcomes",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -96498,15 +96456,15 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome",
     "PTSD"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -96570,6 +96528,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -96584,7 +96543,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Not stated in abstract"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury",
@@ -96593,17 +96552,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1587,
@@ -96796,6 +96756,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -96806,7 +96767,7 @@
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -96818,17 +96779,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1591,
@@ -96842,6 +96804,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -96849,10 +96812,10 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada555892",
    "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
@@ -96864,17 +96827,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Mitigation"
-   ]
+    "Mitigation",
+    "Medical"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1593,
@@ -97309,15 +97274,16 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada532141",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada532141",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "setting": "Military",
+   "exposure": "High-level and low-level blast",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Narrative review",
    "population": "",
@@ -97330,18 +97296,12 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Mitigation"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1603,
@@ -97355,6 +97315,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -97364,8 +97325,8 @@
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "",
+   "category": "Brain injury mechanisms",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -97377,9 +97338,10 @@
    "preclinical": false,
    "preprint": false,
    "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -98081,6 +98043,7 @@
    ],
    "group": "",
    "journal": "The Journal of Rehabilitation Research and Development",
+   "publisher": "Journal of Rehabilitation Research & Development",
    "volume": "46",
    "issue": "6",
    "pages": "vii",
@@ -98089,9 +98052,9 @@
    "url": "https://doi.org/10.1682/jrrd.2009.06.0079",
    "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
@@ -98105,10 +98068,10 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -98297,13 +98260,14 @@
    ],
    "group": "",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.2172/1028900",
    "pmid": "",
    "url": "https://doi.org/10.2172/1028900",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -98318,10 +98282,20 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Office of Scientific and Technical Information (OSTI)",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -133479,6 +133453,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -133501,9 +133476,10 @@
    "preclinical": true,
    "preprint": false,
    "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -133518,14 +133494,15 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada613175",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada613175",
-   "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -133535,23 +133512,16 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Traumatic brain injury"
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Mitigation"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2248,
@@ -133565,15 +133535,16 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada613176",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada613176",
-   "setting": "Military",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
+   "stream": "Mitigation",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
@@ -133587,17 +133558,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2249,
@@ -133611,6 +133584,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -133619,9 +133593,9 @@
    "url": "https://doi.org/10.21236/ada611613",
    "setting": "Military",
    "exposure": "Not stated in abstract",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "",
+   "type": "Randomized trial",
    "population": "",
    "finding": "",
    "organs": [
@@ -133634,10 +133608,18 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -135355,6 +135337,7 @@
    ],
    "group": "",
    "journal": "JAMA",
+   "publisher": "American Medical Association (AMA)",
    "volume": "311",
    "issue": "11",
    "pages": "1098",
@@ -135362,10 +135345,10 @@
    "pmid": "24643588",
    "url": "https://doi.org/10.1001/jama.2014.1993",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Epidemiology",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
@@ -135374,10 +135357,11 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -135891,6 +135875,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -135898,32 +135883,36 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada595250",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Technical or surveillance report",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Cognitive problems and memory loss"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Cleveland Clinic",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2293,
@@ -136260,6 +136249,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -136270,7 +136260,7 @@
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Randomized trial",
+   "type": "Field study, exposed and control",
    "population": "",
    "finding": "",
    "organs": [
@@ -136284,17 +136274,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2299,
@@ -139265,17 +139257,18 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada577405",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada577405",
-   "setting": "Military",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Technical or surveillance report",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
@@ -139286,24 +139279,17 @@
     "Traumatic brain injury",
     "Tinnitus",
     "Hearing loss",
-    "Cognitive problems and memory loss",
     "Anxiety disorders",
-    "Headache"
+    "Cognitive problems and memory loss"
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2360,
@@ -139429,6 +139415,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -139436,9 +139423,9 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada574341",
    "setting": "Military",
-   "exposure": "Occupational proxy",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "exposure": "Not stated in abstract",
+   "stream": "Mitigation",
+   "category": "",
    "type": "Randomized trial",
    "population": "",
    "finding": "",
@@ -139456,7 +139443,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -139591,13 +139578,14 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada582352",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada582352",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -139605,8 +139593,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Not stated in abstract"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury"
@@ -139614,17 +139601,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Exposure monitoring"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2367,
@@ -139646,6 +139635,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -139666,9 +139656,10 @@
    "preclinical": true,
    "preprint": false,
    "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -140012,6 +140003,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -140022,7 +140014,7 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Technical or surveillance report",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -140031,20 +140023,23 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": false,
+   "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Mitigation",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2375,
@@ -142636,6 +142631,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -142643,7 +142639,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada594179",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Other",
@@ -142659,10 +142655,18 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -148447,6 +148451,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -148454,7 +148459,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada501624",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Prospective cohort",
@@ -148470,17 +148475,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2541,
@@ -171996,6 +172003,7 @@
    ],
    "group": "",
    "journal": "Joint Research Centre (European Commission)",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -172003,10 +172011,10 @@
    "pmid": "",
    "url": "https://doi.org/10.2760/685",
    "setting": "Not setting-specific",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Narrative review",
+   "category": "",
+   "type": "Systematic review or meta-analysis",
    "population": "",
    "finding": "",
    "organs": [
@@ -172016,9 +172024,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
+   "reportCategory": "NATO member-country reports",
+   "reportScreened": true,
+   "issuer": "Joint Research Centre (European Commission)",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical",
+    "Mitigation"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -172292,6 +172310,7 @@
    ],
    "group": "",
    "journal": "RAND Corporation eBooks",
+   "publisher": "RAND Corporation",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -172302,7 +172321,7 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -172312,18 +172331,22 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "RAND Corporation",
+   "commissionedBy": "U.S. Department of Defense",
+   "pubTypes": [
+    "Technical report",
+    "Proceedings"
+   ],
+   "focus": [
+    "Medical",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Commissioned study"
-   ],
-   "issuer": "RAND Corporation",
-   "focus": [
-    "Policy"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3143,
@@ -182518,38 +182541,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 3421,
-   "year": 2015,
-   "title": "The report about the scientific and practical conference «The topical problems of forensic medical expertise of the explosion injury». Sankt-Petersburg, 9—10 October 2014",
-   "authors": [],
-   "group": "Redaktsiia",
-   "journal": "Sudebno-meditsinskaya ekspertiza",
-   "volume": "58",
-   "issue": "2",
-   "pages": "67",
-   "doi": "10.17116/sudmed201558267-68",
-   "pmid": "26036079",
-   "url": "https://doi.org/10.17116/sudmed201558267-68",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Epidemiology",
-   "category": "Policy, official reports and surveillance",
-   "type": "Technical or surveillance report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 3423,
    "year": 2015,
    "title": "Operative Treatment of New Onset Radiculopathy Secondary to Combat Injury",
@@ -183650,17 +183641,18 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada613647",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada613647",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Diagnostic accuracy",
-   "category": "Brain injury mechanisms",
-   "type": "Laboratory or field test",
+   "category": "Occupational blast and health outcomes",
+   "type": "Validation study",
    "population": "",
    "finding": "",
    "organs": [
@@ -183672,17 +183664,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Defense Technical Information Center",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3454,
@@ -186345,6 +186339,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -186352,15 +186347,14 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada597814",
    "setting": "Military and law enforcement",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "Not stated in abstract",
    "stream": "Diagnostic accuracy",
-   "category": "Exposure assessment and monitoring",
+   "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Cardiovascular"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury"
@@ -186368,17 +186362,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Exposure monitoring"
-   ]
+    "Medical"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3536,
@@ -189102,58 +189097,6 @@
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
-   "no": 3614,
-   "year": 2012,
-   "title": "Mechanical Loading for Peripheral Nerve Stabilization and Regeneration",
-   "authors": [
-    [
-     "Shah",
-     "Sameer B."
-    ],
-    [
-     "Chuang",
-     "Ting-Hsien"
-    ],
-    [
-     "Wilson",
-     "Robin E."
-    ]
-   ],
-   "group": "",
-   "journal": "Defense Technical Information Center (DTIC)",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21236/ada581724",
-   "pmid": "",
-   "url": "https://doi.org/10.21236/ada581724",
-   "setting": "Military",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Mitigation"
-   ]
-  },
-  {
    "no": 3616,
    "year": 2014,
    "title": "Intra-abdominal injury from extra-peritoneal ballistic trauma",
@@ -190208,6 +190151,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -190218,7 +190162,7 @@
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
+   "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
    "organs": [
@@ -190230,17 +190174,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
+    "Medical",
     "Mitigation"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3648,
@@ -190439,52 +190385,6 @@
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
-   "no": 3654,
-   "year": 2012,
-   "title": "Towards Development of a Field-Deployable Imaging Device for TBI",
-   "authors": [
-    [
-     "Mourad",
-     "Pierre D."
-    ]
-   ],
-   "group": "",
-   "journal": "Defense Technical Information Center (DTIC)",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21236/ada578639",
-   "pmid": "",
-   "url": "https://doi.org/10.21236/ada578639",
-   "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Diagnostic accuracy",
-   "category": "Exposure assessment and monitoring",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Exposure monitoring"
-   ]
-  },
-  {
    "no": 3655,
    "year": 2012,
    "title": "Types of injuries among Polish soldiers and civilian staff in the 7th, 8th, 9th and 10th rotation of the Afghan stabilization mission",
@@ -190594,32 +190494,40 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada554690",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada554690",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
+   "setting": "Not stated in abstract",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Cardiovascular"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury"
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -191599,6 +191507,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -191621,10 +191530,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -192662,7 +192580,7 @@
   {
    "no": 3720,
    "year": 2011,
-   "title": "Can You Hear Me Now: The Leading Army Injury &amp; Disability",
+   "title": "Can You Hear Me Now: The Leading Army Injury & Disability",
    "authors": [
     [
      "Smith",
@@ -192671,6 +192589,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -192678,9 +192597,9 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada543846",
    "setting": "Military",
-   "exposure": "Occupational proxy",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "category": "Policy, official reports and surveillance",
    "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
@@ -192696,17 +192615,21 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "U.S. Army",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Mitigation",
+    "Policy"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3721,
@@ -193153,6 +193076,7 @@
    ],
    "group": "",
    "journal": "PsycEXTRA Dataset",
+   "publisher": "American Psychological Association (APA)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -193177,9 +193101,21 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "RAND National Defense Research Institute",
+   "commissionedBy": "Assistant Secretary of Defense for Health Affairs",
+   "pubTypes": [
+    "Technical report",
+    "Commissioned study"
+   ],
+   "focus": [
+    "Policy",
+    "Medical"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -193321,6 +193257,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -193329,9 +193266,9 @@
    "url": "https://doi.org/10.21236/ada540409",
    "setting": "Military",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Technical or surveillance report",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
@@ -193340,18 +193277,12 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Mitigation"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3743,
@@ -193410,6 +193341,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -193417,9 +193349,9 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada549767",
    "setting": "Military and law enforcement",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
+   "category": "",
    "type": "Cross-sectional",
    "population": "",
    "finding": "",
@@ -193428,15 +193360,23 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Cognitive problems and memory loss"
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical",
+    "Research agenda"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -193609,6 +193549,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -193631,9 +193572,10 @@
    "preclinical": true,
    "preprint": false,
    "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -199864,6 +199806,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -199872,14 +199815,15 @@
    "url": "https://doi.org/10.21236/ada445195",
    "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Retrospective cohort",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system",
-    "Visual and ocular"
+    "Visual and ocular",
+    "Musculoskeletal and extremity"
    ],
    "cond": [
     "Traumatic brain injury"
@@ -199887,17 +199831,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "US Navy and Marine Corps Combat Trauma Registry",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3896,
@@ -202588,6 +202534,7 @@
    ],
    "group": "US Department of Defense; Defense Technical Information Center",
    "journal": "PsycEXTRA Dataset",
+   "publisher": "American Psychological Association (APA)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -202595,7 +202542,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1037/e452132006-001",
    "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Policy, official reports and surveillance",
    "type": "Technical or surveillance report",
@@ -202607,10 +202554,11 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -203013,16 +202961,17 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada413062",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada413062",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
-   "category": "Policy, official reports and surveillance",
+   "category": "Occupational blast and health outcomes",
    "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
@@ -203032,18 +202981,12 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Policy"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 3961,
@@ -212226,46 +212169,24 @@
    "pmid": "24872971",
    "url": "https://pubmed.ncbi.nlm.nih.gov/24872971/",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "High-level blast",
    "stream": "Epidemiology",
-   "category": "Policy, official reports and surveillance",
+   "category": "Occupational blast and health outcomes",
    "type": "Systematic review or meta-analysis",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Auditory",
-    "Vestibular",
     "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Headache",
-    "Tinnitus",
-    "Hearing loss",
-    "Sleep disturbance",
-    "PTSD",
-    "Depressive disorders",
-    "Anxiety disorders",
-    "Post-concussive syndrome",
-    "Dizziness, vertigo, and balance"
-   ],
+   "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Commissioned study"
-   ],
-   "issuer": "National Academies of Sciences, Engineering, and Medicine",
-   "focus": [
-    "Policy"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "Europe PMC"
   },
   {
    "no": 4131,
@@ -212830,6 +212751,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -212838,7 +212760,7 @@
    "url": "https://doi.org/10.21236/ada606425",
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
@@ -212848,22 +212770,16 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Cognitive problems and memory loss"
+    "Traumatic brain injury"
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Mitigation"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4141,
@@ -214430,13 +214346,14 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada535037",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada535037",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -214455,17 +214372,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4168,
@@ -214558,15 +214477,16 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ada546266",
    "pmid": "",
    "url": "https://doi.org/10.21236/ada546266",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
@@ -214582,18 +214502,12 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Mitigation"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4170,
@@ -218399,6 +218313,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -218408,30 +218323,37 @@
    "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
-   "type": "Laboratory or field test",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Field study, exposed and control",
    "population": "",
    "finding": "",
    "organs": [
     "Auditory"
    ],
    "cond": [
-    "Hearing loss"
+    "Hearing loss",
+    "Tinnitus"
    ],
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Defense Technical Information Center",
+   "commissionedBy": "US Army Medical Research and Materiel Command",
    "pubTypes": [
-    "Technical report"
+    "Technical report",
+    "Commissioned study"
    ],
    "focus": [
-    "Exposure monitoring"
-   ]
+    "Medical",
+    "Mitigation",
+    "Policy"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4246,
@@ -219624,6 +219546,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -219631,9 +219554,9 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada394766",
    "setting": "Not setting-specific",
-   "exposure": "High-level blast",
+   "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
    "finding": "",
@@ -219646,17 +219569,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4269,
@@ -220268,6 +220193,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -220278,7 +220204,7 @@
    "exposure": "Repetitive low-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Technical or surveillance report",
+   "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
@@ -220288,17 +220214,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Mitigation"
-   ]
+    "Mitigation",
+    "Policy"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4282,
@@ -220378,6 +220306,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -220386,7 +220315,7 @@
    "url": "https://doi.org/10.21236/ada334995",
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Animal study",
    "population": "",
@@ -220398,17 +220327,18 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4284,
@@ -220882,6 +220812,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -220902,17 +220833,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4295,
@@ -221314,6 +221247,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -221321,9 +221255,9 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada395008",
    "setting": "Military and law enforcement",
-   "exposure": "High-level and low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Policy, official reports and surveillance",
+   "exposure": "Not stated in abstract",
+   "stream": "Epidemiology",
+   "category": "Blast physics and mitigation engineering",
    "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
@@ -221334,17 +221268,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Policy"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4304,
@@ -223610,6 +223546,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -223620,7 +223557,7 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Field study, repeated measures",
+   "type": "Field study, exposed and control",
    "population": "",
    "finding": "",
    "organs": [
@@ -223632,17 +223569,20 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "commissionedBy": "U.S. Army",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Mitigation"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4350,
@@ -225831,6 +225771,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -225838,7 +225779,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21236/ada223667",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Narrative review",
@@ -225851,17 +225792,19 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4399,
@@ -226897,6 +226840,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -226915,23 +226859,15 @@
     "Auditory",
     "Abdominal and gastrointestinal"
    ],
-   "cond": [
-    "Hearing loss"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4422,
@@ -228894,6 +228830,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -228909,23 +228846,25 @@
    "finding": "",
    "organs": [
     "Pulmonary",
-    "Abdominal and gastrointestinal"
+    "Abdominal and gastrointestinal",
+    "Not stated in abstract"
    ],
    "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4466,
@@ -229274,6 +229213,7 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -229294,17 +229234,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Mitigation"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4475,
@@ -230679,6 +230620,7 @@
    ],
    "group": "Oak Ridge National Lab., Tenn. (USA)",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -230686,7 +230628,7 @@
    "pmid": "",
    "url": "https://doi.org/10.2172/4439623",
    "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Laboratory or field test",
@@ -230698,10 +230640,18 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
+   "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -231395,37 +231345,32 @@
    ],
    "group": "",
    "journal": "Defense Technical Information Center (DTIC)",
+   "publisher": "Defense Technical Information Center",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.21236/ad0296340",
    "pmid": "",
    "url": "https://doi.org/10.21236/ad0296340",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
+   "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
    "organs": [
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
-   "report": true,
+   "report": false,
+   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "reportCategory": "U.S. government reports",
-   "pubTypes": [
-    "Technical report"
-   ],
-   "focus": [
-    "Medical"
-   ]
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4524,
@@ -231447,17 +231392,18 @@
    ],
    "group": "",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.2172/4733438",
    "pmid": "",
    "url": "https://doi.org/10.2172/4733438",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Modeling or simulation",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Technical or surveillance report",
    "population": "",
    "finding": "",
    "organs": [
@@ -231467,17 +231413,18 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4525,
@@ -231652,6 +231599,7 @@
    ],
    "group": "",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -231662,29 +231610,40 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Technical or surveillance report",
+   "type": "Animal study",
    "population": "",
    "finding": "",
    "organs": [
     "Pulmonary",
     "Brain and nervous system",
-    "Abdominal and gastrointestinal"
+    "Abdominal and gastrointestinal",
+    "Musculoskeletal and extremity",
+    "Skin and burns",
+    "Auditory",
+    "Vestibular",
+    "Visual and ocular",
+    "Cardiovascular"
    ],
-   "cond": [],
+   "cond": [
+    "Traumatic brain injury"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "U.S. Department of Energy",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
-    "Medical"
-   ]
+    "Medical",
+    "Research agenda"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4530,
@@ -232201,13 +232160,14 @@
    ],
    "group": "",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.2172/1060502",
    "pmid": "",
    "url": "https://doi.org/10.2172/1060502",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -232221,17 +232181,19 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4543,
@@ -232899,23 +232861,24 @@
    ],
    "group": "",
    "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.2172/4818806",
    "pmid": "",
    "url": "https://doi.org/10.2172/4818806",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
+   "category": "Occupational blast and health outcomes",
    "type": "Animal study",
    "population": "",
    "finding": "",
    "organs": [
     "Pulmonary",
     "Abdominal and gastrointestinal",
-    "Brain and nervous system"
+    "Vestibular"
    ],
    "cond": [
     "Dizziness, vertigo, and balance"
@@ -232923,17 +232886,18 @@
    "preclinical": true,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
    "pubTypes": [
     "Technical report"
    ],
    "focus": [
     "Medical"
-   ]
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "OpenAlex"
   },
   {
    "no": 4560,
@@ -239188,51 +239152,6 @@
    "indexedFrom": "PubMed"
   },
   {
-   "no": 4681,
-   "year": 1961,
-   "title": "TERTIARY BLAST EFFECTS: THE EFFECTS OF IMPACT ON MICE, RATS, GUINEA PIGS AND RABBITS",
-   "authors": [
-    [
-     "Richmond",
-     "D. R."
-    ],
-    [
-     "Bowen",
-     "I. G."
-    ],
-    [
-     "White",
-     "Clayton S."
-    ]
-   ],
-   "group": "",
-   "journal": "Aerospace medicine",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.21236/ad0419911",
-   "pmid": "13741354",
-   "url": "https://doi.org/10.21236/ad0419911",
-   "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "PubMed"
-  },
-  {
    "no": 4682,
    "year": 1960,
    "title": "COMPARATIVE NUCLEAR EFFECTS OF BIOMEDICAL INTEREST",
@@ -239256,6 +239175,7 @@
    ],
    "group": "",
    "journal": "Memorandum report. Naval Medical Research Institute (U.S.)",
+   "publisher": "Office of Scientific and Technical Information (OSTI)",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -239276,20 +239196,67 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "PubMed",
    "reportCategory": "U.S. government reports",
+   "reportScreened": true,
+   "issuer": "Naval Medical Research Institute",
    "pubTypes": [
     "Technical report"
    ],
-   "issuer": "Naval Medical Research Institute",
    "focus": [
-    "Policy"
-   ]
+    "Medical"
+   ],
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4684,
+   "year": 2027,
+   "title": "Performance of an Important Underground Structure Subjected to an Accidental Blast Load with and without a Barrier",
+   "authors": [
+    [
+     "Sharma",
+     "Harshada"
+    ],
+    [
+     "Singh",
+     "S. P."
+    ],
+    [
+     "Matsagar",
+     "Vasant"
+    ]
+   ],
+   "group": "",
+   "journal": "Journal of Performance of Constructed Facilities",
+   "publisher": "American Society of Civil Engineers (ASCE)",
+   "volume": "41",
+   "issue": "1",
+   "pages": "04026067",
+   "doi": "10.1061/jpcfev.cfeng-5344",
+   "pmid": "",
+   "url": "https://doi.org/10.1061/jpcfev.cfeng-5344",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
+   "stream": "Mitigation",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Modeling or simulation",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Not stated in abstract"
+   ],
+   "cond": [],
+   "preclinical": true,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-13",
+   "indexedFrom": "Crossref"
   }
  ],
- "updated": "2026-12-12",
- "lastNo": 4682
+ "updated": "2026-12-13",
+ "lastNo": 4684
 }
