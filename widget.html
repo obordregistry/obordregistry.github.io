@@ -53,6 +53,16 @@
   .cite .note{font-size:.74rem;color:var(--muted);margin:6px 0 0}
   .pager{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:12px 0 0;font-size:.85rem}
   .foot{font-size:.8rem;color:var(--muted);margin:12px 0 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+  .vw{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:0 0 10px;max-width:100%}
+  .vw button{padding:7px 14px;border:0;background:var(--bg);color:var(--ink);font:inherit;font-size:.88rem;cursor:pointer}
+  .vw button+button{border-left:1px solid var(--line)}
+  .vw button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);font-weight:600}
+  .rc{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+  .rc label{font-size:.82rem;font-weight:700;color:var(--muted)}
+  .rc select{padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;max-width:100%}
+  .vw[hidden],.rc[hidden]{display:none}
+  .com{display:block;font-size:.8rem;margin-top:2px}
+  .sum{font-size:.84rem;margin:6px 0 0}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   @media (max-width:520px){.glabel{min-width:100%}}
 </style>
@@ -60,6 +70,8 @@
 <body>
 <div class="w">
   <div class="top" id="top"><h1><a href="https://obordregistry.org/" target="_blank" rel="noopener">OBORD research index</a></h1></div>
+  <div class="vw" id="vw" role="group" aria-label="What to show" hidden><button type="button" data-v="studies" aria-pressed="true">Studies</button><button type="button" data-v="reports" aria-pressed="false">Government and NATO reports</button></div>
+  <div class="rc" id="rc" hidden><label for="rcat">Report category</label><select id="rcat"><option value="">All government and NATO reports</option></select></div>
   <form class="sb" id="f" role="search" hidden><label class="sr" for="q">Search OBORD</label><input type="search" id="q" placeholder="Search titles, authors, journals, conditions"><button type="submit" class="btn">Search</button></form>
   <details class="f" id="fx" open hidden>
     <summary>Filters and sorting</summary>
@@ -123,8 +135,25 @@
     to:/^\d{4}$/.test(P.get("to")||"")?P.get("to"):"",
     sort:pick(P.get("sort")||"",["date","rel","old"],"date"),
     per:pick(P.get("per")||P.get("limit")||"",["10","25","50"],"10"),
-    pcl:P.get("preclinical")==="1"
+    pcl:P.get("preclinical")==="1",
+    view:P.get("view")==="reports"?"reports":"studies"
   };
+  // Government and NATO reports are kept apart from the studies, as on obordregistry.org.
+  var RCATS=["U.S. government reports","Reports to Congress","NATO","NATO member-country reports","Allied nation reports"];
+  var view=DEF.view, STUDIES=[], REPORTS=[], fRcat=$("rcat");
+  RCATS.forEach(function(c){ var o=document.createElement("option"); o.value=c; o.textContent=c; fRcat.appendChild(o); });
+  if(RCATS.indexOf(P.get("rcat"))!==-1) fRcat.value=P.get("rcat");
+  if(P.get("reports")!=="0") $("vw").hidden=false;
+  function noun(){ return view==="reports"?"reports":"studies"; }
+  function setView(v){
+    view=v; DATA=v==="reports"?REPORTS:STUDIES;
+    Array.prototype.forEach.call(document.querySelectorAll("#vw button"),function(b){ b.setAttribute("aria-pressed",String(b.dataset.v===v)); });
+    $("rc").hidden=v!=="reports";
+    $("q").placeholder=v==="reports"?"Search titles, issuers, report numbers, topics":"Search titles, authors, journals, conditions";
+    $("pcl").parentNode.lastChild.textContent=v==="reports"?" Include preclinical reports":" Include preclinical studies";
+    $("list").setAttribute("aria-label",v==="reports"?"OBORD government and NATO reports":"OBORD studies");
+    page=1; draw();
+  }
   var st={set:DEF.set,exp:DEF.exp}, page=1;
   var q=$("q"), fCond=$("cond"), fFrom=$("yf"), fTo=$("yt"), fSort=$("sort"), fPer=$("per"), fPcl=$("pcl");
   if(P.get("search")!=="0") $("f").hidden=false;
@@ -154,13 +183,16 @@
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
   function get(u){ return fetch(u,{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
   var DATA=[], BYNO={};
+  Array.prototype.forEach.call(document.querySelectorAll("#vw button"),function(b){ b.addEventListener("click",function(){ if(b.dataset.v!==view) setView(b.dataset.v); }); });
+  fRcat.addEventListener("change",function(){ page=1; draw(); });
   function authorText(d){ return (d.authors||[]).map(function(a){return a[0]+" "+a[1];}).join(" "); }
-  function hay(d){ return [d.title,authorText(d),d.group,d.journal,(d.cond||[]).join(" "),(d.organs||[]).join(" "),d.setting,d.exposure,d.type,d.year].join(" ").toLowerCase(); }
+  function hay(d){ return [d.title,authorText(d),d.group,d.journal,(d.cond||[]).join(" "),(d.organs||[]).join(" "),d.setting,d.exposure,d.type,d.year,d.issuer,d.reportNumber,d.commissionedBy,(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),d.summary].join(" ").toLowerCase(); }
   function link(d){ return d.doi?("https://doi.org/"+d.doi):(d.url||(d.pmid?"https://pubmed.ncbi.nlm.nih.gov/"+d.pmid+"/":"https://obordregistry.org/")); }
   function yr(v){ var n=parseInt(v,10); return isNaN(n)?null:n; }
   function base(d,skipCond){
     var term=q.value.trim().toLowerCase(), a=yr(fFrom.value), b=yr(fTo.value);
     if(!fPcl.checked && d.preclinical) return false;
+    if(view==="reports" && fRcat.value && d.reportCategory!==fRcat.value) return false;
     if(!inSet(d,st.set) || !inExp(d,st.exp)) return false;
     if(a!==null && (d.year||0)<a) return false;
     if(b!==null && (d.year||0)>b) return false;
@@ -209,7 +241,7 @@
     var pages=Math.max(1,Math.ceil(rows.length/per)); if(page>pages) page=pages;
     var start=(page-1)*per, slice=rows.slice(start,start+per);
     var fmt=function(n){ return n.toLocaleString("en-US"); };
-    $("n").textContent=rows.length?("Showing "+fmt(start+1)+" to "+fmt(start+slice.length)+" of "+fmt(rows.length)+" studies"+(mode==="date"?", newest first.":mode==="old"?", oldest first.":", best match first.")):"No studies match. Clear a filter or the search to see more.";
+    $("n").textContent=rows.length?("Showing "+fmt(start+1)+" to "+fmt(start+slice.length)+" of "+fmt(rows.length)+" "+noun()+(mode==="date"?", newest first.":mode==="old"?", oldest first.":", best match first.")):"No "+noun()+" match. Clear a filter or the search to see more.";
     var list=$("list"); list.innerHTML="";
     slice.forEach(function(d){
       var by=(d.authors||[]).slice(0,3).map(function(a){return a[0];}).join(", ")+((d.authors||[]).length>3?" and others":"");
@@ -217,12 +249,19 @@
       var tags=[d.setting,d.exposure].filter(function(v){return v&&v!=="Not stated in abstract"&&v!=="Not setting-specific";}).concat((d.cond||[]).slice(0,3));
       if(d.preclinical) tags.unshift("Preclinical");
       if(d.preprint) tags.unshift("Preprint");
+      var meta=[by,d.journal,d.year], extra="";
+      if(d.reportCategory){
+        meta=[d.issuer&&d.issuer!==d.journal?d.issuer:d.journal,d.reportNumber,d.date&&String(d.date).length>4?d.date:d.year];
+        tags=[d.reportCategory].concat(d.pubTypes||[],d.focus||[],tags,[d.status==="appraised"?"Appraised":d.status==="indexed"?"Indexed, not yet appraised":"Machine-screened"]);
+        if(d.commissionedBy) extra+='<span class="com">Commissioned by '+esc(d.commissionedBy)+'</span>';
+        if(d.summary) extra+='<p class="sum">'+esc(d.summary)+'</p>';
+      }
       var li=document.createElement("li"); li.className="it";
       li.innerHTML='<a class="t" href="'+esc(link(d))+'" target="_blank" rel="noopener">'+esc(d.title)+'</a>'+
-        '<span class="s">'+esc([by,d.journal,d.year].filter(Boolean).join(" · "))+'</span>'+
+        '<span class="s">'+esc(meta.filter(Boolean).join(" · "))+'</span>'+extra+
         (tags.length?'<div class="tags">'+tags.map(function(t){return '<span>'+esc(t)+'</span>';}).join("")+'</div>':'')+
         '<div class="acts"><button type="button" class="btn ghost cb" aria-expanded="false" data-no="'+d.no+'">Cite</button>'+
-        '<a href="'+esc(link(d))+'" target="_blank" rel="noopener">'+(d.doi?"DOI "+esc(d.doi):(d.pmid?"PubMed "+esc(d.pmid):"View source"))+'</a></div>'+
+        '<a href="'+esc(link(d))+'" target="_blank" rel="noopener">'+(d.doi?"DOI "+esc(d.doi):(d.pmid?"PubMed "+esc(d.pmid):(d.reportCategory?"View on issuer's site":"View source")))+'</a></div>'+
         '<div class="cite" hidden><label for="cs'+d.no+'">Citation style</label> <select id="cs'+d.no+'" class="cs" data-no="'+d.no+'"><option value="apa">APA 7</option><option value="mla">MLA 9</option><option value="chicago">Chicago author-date</option><option value="vancouver">Vancouver</option><option value="bibtex">BibTeX</option></select>'+
         '<pre tabindex="0" id="co'+d.no+'">'+esc(citation(d,"apa"))+'</pre><button type="button" class="btn cc" data-no="'+d.no+'">Copy</button> <span role="status" class="s" id="cst'+d.no+'" style="display:inline"></span>'+
         '<p class="note">Generated from the record\'s bibliographic fields. Check italics and proper nouns before use.</p></div>';
@@ -248,7 +287,7 @@
   q.addEventListener("search",function(){ if(!q.value){ page=1; draw(); } });
   [fCond,fSort,fPer,fPcl].forEach(function(el){ el.addEventListener("change",function(){ page=1; draw(); }); });
   [fFrom,fTo].forEach(function(el){ el.addEventListener("change",function(){ page=1; draw(); }); });
-  $("reset").addEventListener("click",function(){ applyDefaults(); q.value=""; st.set=""; st.exp=""; fCond.value=""; fFrom.value=""; fTo.value=""; mark(); draw(); });
+  $("reset").addEventListener("click",function(){ applyDefaults(); q.value=""; st.set=""; st.exp=""; fCond.value=""; fFrom.value=""; fTo.value=""; fRcat.value=""; mark(); draw(); });
   $("fx").addEventListener("toggle",sendHeight);
 
   // Lets the host page size the frame to its content (see the Embed page).
@@ -270,11 +309,14 @@
     document.head.appendChild(cf);
   }
 
-  Promise.all([get("data/records.json"),get("data/screened.json").catch(function(){return {records:[]};})]).then(function(v){
-    DATA=(v[0].records||[]).concat(v[1].records||[]).filter(function(d){ return !d.reportCategory; });
+  Promise.all([get("data/records.json"),get("data/screened.json").catch(function(){return {records:[]};}),get("data/reports.json").catch(function(){return {records:[]};})]).then(function(v){
+    var all=(v[0].records||[]).concat(v[1].records||[]);
     function ent(t){ return String(t||"").replace(/&(amp|lt|gt|quot|#39|apos);/g,function(m,k){ return {amp:"&",lt:"<",gt:">",quot:"\"","#39":"'",apos:"'"}[k]; }); }
-    DATA.forEach(function(d){ d.title=ent(d.title); d.journal=ent(d.journal); d.cond=d.cond||[]; d.organs=d.organs||[]; d.authors=d.authors||[]; d.title=d.title||""; d._h=hay(d); BYNO[d.no]=d; });
-    draw();
+    all=all.concat(v[2].records||[]);
+    all.forEach(function(d){ d.title=ent(d.title||""); d.journal=ent(d.journal); d.issuer=ent(d.issuer); d.cond=d.cond||[]; d.organs=d.organs||[]; d.authors=d.authors||[]; d._h=hay(d); BYNO[d.no]=d; });
+    STUDIES=all.filter(function(d){ return !d.reportCategory; });
+    REPORTS=all.filter(function(d){ return d.reportCategory && !d.withdrawn; });
+    setView(view);
   }).catch(function(){ $("n").textContent="The studies could not be loaded. Visit obordregistry.org."; });
 })();
 </script>

@@ -38,6 +38,8 @@
         <div><label for="eb-n">Studies per page</label><select id="eb-n"><option>10</option><option>25</option><option>50</option></select></div>
         <div><label for="eb-search">Search box</label><select id="eb-search"><option value="1">Show</option><option value="0">Hide</option></select></div>
         <div><label for="eb-filters">Filters and sorting</label><select id="eb-filters"><option value="open">Show, open</option><option value="closed">Show, closed</option><option value="0">Hide</option></select></div>
+        <div><label for="eb-rep">Government and NATO reports switch</label><select id="eb-rep"><option value="1">Show</option><option value="0">Hide</option></select></div>
+        <div><label for="eb-view">Show at first</label><select id="eb-view"><option value="">Studies</option><option value="reports">Government and NATO reports</option></select></div>
         <div><label for="eb-head">OBORD heading</label><select id="eb-head"><option value="1">Show</option><option value="0">Hide</option></select></div>
         <div><label for="eb-pcl">Preclinical studies</label><select id="eb-pcl"><option value="0">Hidden at first</option><option value="1">Shown at first</option></select></div>
         <div><label for="eb-theme">Colors</label><select id="eb-theme"><option value="">Match the visitor's setting</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
@@ -47,7 +49,7 @@
         <div><label for="eb-font">Typeface</label><select id="eb-font"><option value="">Sans serif</option><option value="serif">Serif</option></select></div>
         <div><label for="eb-auto">Height</label><select id="eb-auto"><option value="1">Resize to fit (adds a short script)</option><option value="0">Fixed height</option></select></div>
       </form>
-      <p class="embed-help">Colors are six-digit hex codes. Custom colors replace OBORD's light and dark colors, so the embed keeps them whatever the visitor's setting. If your site does not allow scripts in pages, choose a fixed height; the embed then scrolls inside its frame.</p>
+      <p class="embed-help">The embed shows studies, with a switch to OBORD's government and NATO reports and a report category list. Hide the switch to show studies only. Colors are six-digit hex codes. Custom colors replace OBORD's light and dark colors, so the embed keeps them whatever the visitor's setting. If your site does not allow scripts in pages, choose a fixed height; the embed then scrolls inside its frame.</p>
       <h2>Your code</h2>
       <pre class="embed-code" id="eb-code" tabindex="0"></pre>
       <p><button type="button" class="btn" id="eb-copy">Copy code</button> <span id="eb-status" role="status" style="font-size:.86rem;color:var(--muted)"></span></p>
@@ -60,7 +62,7 @@
       <h2>Showing OBORD's counts</h2>
       <p>The numbers in OBORD's catalog headings are published in a small open data file, <a href="data/summary.json">data/summary.json</a>, updated with each indexing run. A site that shows these numbers should credit OBORD and link to obordregistry.org.</p>
       <h2>For developers</h2>
-      <p>OBORD's records are published as open data files: <a href="data/records.json">data/records.json</a> for appraised records and <a href="data/screened.json">data/screened.json</a> for machine-screened records. They are licensed under CC BY 4.0, and any site may read them directly. Please give credit as the <a href="terms.html">Terms of Use</a> describe.</p>
+      <p>OBORD's records are published as open data files: <a href="data/records.json">data/records.json</a> for appraised records and <a href="data/screened.json">data/screened.json</a> for machine-screened records, and <a href="data/reports.json">data/reports.json</a> for government and NATO reports added by the operator. They are licensed under CC BY 4.0, and any site may read them directly. Please give credit as the <a href="terms.html">Terms of Use</a> describe.</p>
     </article>
   </div>
 </main>
@@ -87,7 +89,7 @@
 <script>
 (function(){
   var BASE="https://obordregistry.org/widget.html";
-  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
+  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-rep","eb-view","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
   function v(id){ return document.getElementById(id).value.trim(); }
   function hx(id){ var x=v(id).replace(/^#/,""); return /^[0-9a-fA-F]{6}$/.test(x)?x.toLowerCase():""; }
   function params(){
@@ -102,6 +104,8 @@
     p.set("per",v("eb-n"));
     if(v("eb-search")==="0") p.set("search","0");
     if(v("eb-filters")!=="open") p.set("filters",v("eb-filters"));
+    if(v("eb-rep")==="0") p.set("reports","0");
+    if(v("eb-view")==="reports"&&v("eb-rep")!=="0") p.set("view","reports");
     if(v("eb-head")==="0") p.set("head","0");
     if(v("eb-pcl")==="1") p.set("preclinical","1");
     if(v("eb-theme")) p.set("theme",v("eb-theme"));
