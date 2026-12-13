@@ -18,7 +18,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
-//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi|reports   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI; "reports" = report records and records with a report-repository DOI)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -45,6 +45,9 @@ const V = {
   setting: ["Military", "Law enforcement", "Military and law enforcement", "Civilian occupational", "Civilian, non-occupational", "Not setting-specific", "Not stated in abstract"],
   exposure: ["High-level blast", "Repetitive low-level blast", "High-level and low-level blast", "Occupational proxy", "High-level blast and occupational proxy", "Blast exposure, multiple definitions", "Not stated in abstract"],
   stream: ["Exposure and outcome", "Diagnostic accuracy", "Mitigation", "Epidemiology"],
+  reportCategory: ["U.S. government reports", "Reports to Congress", "NATO", "NATO member-country reports", "Not a government or NATO report"],
+  pubType: ["Technical report", "Report to Congress", "GAO report", "CRS report", "Proceedings", "Guideline", "Evidence synthesis", "Surveillance report", "Commissioned study"],
+  focus: ["Medical", "Mitigation", "Exposure monitoring", "Policy", "Research agenda"],
   category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
   type: ["Prospective cohort", "Retrospective cohort", "Cross-sectional", "Case-control", "Randomized trial", "Field study, exposed and control", "Field study, repeated measures", "Field exposure measurement", "Validation study", "Laboratory or field test", "Modeling or simulation", "Animal study", "Case series or case report", "Systematic review or meta-analysis", "Scoping review", "Narrative review", "Secondary analysis", "Technical or surveillance report", "Other"],
   organ: ["Brain and nervous system", "Auditory", "Vestibular", "Visual and ocular", "Pulmonary", "Cardiovascular", "Abdominal and gastrointestinal", "Musculoskeletal and extremity", "Skin and burns", "Not stated in abstract"],
@@ -84,6 +87,13 @@ TAGGING (only for "include"):
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured.
 - report=true only for government technical, surveillance, or conference reports.
+
+REPORT FIELDS (only when report=true; these decide whether the work is listed on OBORD's Government and NATO reports page instead of with the studies):
+- reportCategory: "U.S. government reports" for reports issued by a U.S. federal department, agency, laboratory, or military command, or commissioned by one (for example RAND or National Academies studies); "Reports to Congress" for GAO reports, Congressional Research Service reports, and reports an agency submits to Congress; "NATO" for NATO Science and Technology Organization, AGARD, or other NATO body reports; "NATO member-country reports" for reports issued by the government or national defence research establishment of a NATO member or partner country other than the United States. Choose "Not a government or NATO report" for a journal article, including an article that summarises a meeting, workshop, or report, and for any work whose issuing body is not a government, NATO, or a body it commissioned.
+- issuer: the organization that issued the report, as named in the title, venue, or abstract. Never name a repository or distributor (DTIC, OSTI, PubMed, Europe PMC) as the issuer. Leave it empty when the issuer is not named.
+- commissionedBy: the government body that sponsored or requested the report, only when the title, venue, or abstract names it. Leave it empty otherwise. Never infer a sponsor.
+- pubTypes: every type that applies. "Commissioned study" applies only to a study an outside organization produced for a government body.
+- focus: every focus the report addresses: "Medical" (health effects, injury, diagnosis, treatment), "Mitigation" (protection, engineering controls, equipment), "Exposure monitoring" (measurement, sensors, dosimetry), "Policy" (guidance, standards, oversight, recommendations to decision makers), "Research agenda" (research gaps and priorities).
 - The reason is one plain sentence a reviewer can check against the abstract.`;
 
 const TOOL = {
@@ -102,7 +112,12 @@ const TOOL = {
       category: { type: "string", enum: V.category },
       type: { type: "string", enum: V.type },
       organs: { type: "array", items: { type: "string", enum: V.organ } },
-      conditions: { type: "array", items: { type: "string", enum: V.cond } }
+      conditions: { type: "array", items: { type: "string", enum: V.cond } },
+      reportCategory: { type: "string", enum: V.reportCategory },
+      issuer: { type: "string" },
+      commissionedBy: { type: "string" },
+      pubTypes: { type: "array", items: { type: "string", enum: V.pubType } },
+      focus: { type: "array", items: { type: "string", enum: V.focus } }
     },
     required: ["decision", "reason", "preclinical"]
   }
@@ -184,6 +199,7 @@ function bib(c, cr) {
     authors: authorsFrom(cr, c).filter(a => !(groupAuthor && a[0] === groupAuthor.name)),
     group: groupAuthor ? groupAuthor.name : "",
     journal: strip(cr?.["container-title"]?.[0]) || c.journal || "",
+    publisher: strip(cr?.publisher) || "",
     volume: cr?.volume || "", issue: cr?.issue || "", pages: cr?.page || cr?.["article-number"] || "",
     doi: c.doi, pmid: c.pmid || "", url: "https://doi.org/" + c.doi
   };
@@ -197,9 +213,9 @@ async function classify(c, b, abstract) {
     return { decision: inc ? "include" : "exclude", reason: "Mock classifier: keyword match only.", preclinical: c.lane === "preclinical", report: false,
       setting: "Not stated in abstract", exposure: "Not stated in abstract", stream: "Exposure and outcome", category: "Occupational blast and health outcomes", type: "Other", organs: ["Not stated in abstract"], conditions: [] };
   }
-  const user = `Title: ${b.title}\nJournal: ${b.journal || "not given"}\nYear: ${b.year || "not given"}\nPublication note: ${c.preprint ? "preprint" : "not flagged as preprint"}\n\nAbstract:\n${abstract || "(No abstract available.)"}`;
+  const user = `Title: ${b.title}\nJournal or venue: ${b.journal || "not given"}\nPublisher: ${b.publisher || "not given"}\nDOI: ${b.doi || "none"}\nYear: ${b.year || "not given"}\nPublication note: ${c.preprint ? "preprint" : "not flagged as preprint"}\n\nAbstract:\n${abstract || "(No abstract available.)"}`;
   const body = {
-    model: MODEL, max_tokens: 600, system: SYSTEM,
+    model: MODEL, max_tokens: 800, system: SYSTEM,
     tools: [TOOL], tool_choice: { type: "tool", name: "record_screening" },
     messages: [{ role: "user", content: user }]
   };
@@ -230,8 +246,26 @@ function clean(x) {
     setting: pick("setting", x.setting), exposure: pick("exposure", x.exposure), stream: pick("stream", x.stream),
     category: pick("category", x.category), type: pick("type", x.type),
     organs: [...new Set((x.organs || []).filter(c => V.organ.includes(c)))],
-    conditions: [...new Set((x.conditions || []).filter(c => V.cond.includes(c)))]
+    conditions: [...new Set((x.conditions || []).filter(c => V.cond.includes(c)))],
+    reportCategory: x.report && V.reportCategory.includes(x.reportCategory) ? x.reportCategory : "",
+    issuer: x.report ? strip(x.issuer).slice(0, 200) : "",
+    commissionedBy: x.report ? strip(x.commissionedBy).slice(0, 200) : "",
+    pubTypes: x.report ? [...new Set((x.pubTypes || []).filter(c => V.pubType.includes(c)))] : [],
+    focus: x.report ? [...new Set((x.focus || []).filter(c => V.focus.includes(c)))] : []
   };
+}
+
+// A report the model places in a category goes to reports.html; one it judges not to be
+// a government or NATO report stays with the studies, and obord-reports.mjs leaves it there.
+function reportFields(x) {
+  if (!x.reportCategory) return {};
+  if (x.reportCategory === "Not a government or NATO report") return { report: false, reportScreened: true };
+  const f = { reportCategory: x.reportCategory, reportScreened: true };
+  if (x.issuer) f.issuer = x.issuer;
+  if (x.commissionedBy) f.commissionedBy = x.commissionedBy;
+  if (x.pubTypes.length) f.pubTypes = x.pubTypes;
+  if (x.focus.length) f.focus = x.focus;
+  return f;
 }
 
 // ---- Run ----
@@ -271,6 +305,12 @@ if (RS) for (const i of queue.items) {
   if (RS === "excluded" && ["excluded", "held"].includes(i.screening)) i.screening = "pending";
   if (RS === "human" && i.screening === "included" && i.recordNo && !preclinicalNos.has(i.recordNo)) i.screening = "pending";
 }
+// "reports" returns every report record, and every record held in a report repository
+// (DTIC, OSTI, RAND, National Academies, NATO STO DOIs), so the report fields are set.
+const REPORT_DOI = /^10\.(21236|2172|7249|17226|14339)\//;
+const reportNos = new Set(screened.records.filter(r => r.report || REPORT_DOI.test(r.doi || "")).map(r => r.no));
+if (RS === "reports") for (const i of queue.items)
+  if (i.screening === "included" && i.recordNo && reportNos.has(i.recordNo) && i.screenedBy !== "curator") i.screening = "pending";
 if (RS === "nodoi") for (const i of queue.items)
   if (i.screening === "held" && i.screenedBy === "rules" && !overrides.exclude?.[(i.doi || "").toLowerCase()]) i.screening = "pending";
 // Holds caused by a lookup that can fail for a moment (an unresolved DOI, a PMID
@@ -317,6 +357,7 @@ async function screenOne(c) {
     setting: x.setting, exposure: x.exposure, stream: x.stream, category: x.category, type: x.type,
     population: "", finding: "", organs: x.organs, cond: x.conditions,
     preclinical: x.preclinical, preprint: !!c.preprint, report: x.report,
+    ...(x.report ? reportFields(x) : {}),
     status: "screened", screenedBy: c.screenedBy, screenedOn: now, indexedFrom: (c.sources || []).join(", ")
   };
   c.recordNo = rec.no;
