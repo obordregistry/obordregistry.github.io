@@ -121,6 +121,14 @@
   .searchbox input{width:100%;padding:11px 12px;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
   .count{font-weight:600;font-size:.9rem;white-space:nowrap;margin:0}
   .count span{color:var(--accent-ink)}
+  .share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-4px 0 14px}
+  .share .st{font-size:.84rem;color:var(--muted)}
+  .citepanel{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:12px 14px;margin:0 0 14px}
+  .citepanel[hidden]{display:none}
+  .citepanel label{font-size:.84rem;font-weight:600}
+  .citepanel select{font:inherit;font-size:.86rem;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+  .citepanel pre{white-space:pre-wrap;font-family:inherit;font-size:.9rem;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin:10px 0}
+  .citepanel .note{font-size:.8rem;color:var(--muted);margin:8px 0 0}
 
   ol.results{list-style:none;margin:0;padding:0;display:grid;gap:12px}
   .entry{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:14px}
@@ -266,6 +274,18 @@
           <button type="button" class="btn" id="clear">Clear all</button>
         </div>
 
+        <div class="share" role="group" aria-label="Share or cite this search">
+          <button type="button" class="btn" id="sh-link">Copy link</button>
+          <button type="button" class="btn" id="sh-cite" aria-expanded="false" aria-controls="citepanel">Cite this search</button>
+          <button type="button" class="btn" id="sh-csv">Download CSV</button>
+          <span class="st" id="sh-status" role="status"></span>
+        </div>
+        <div class="citepanel" id="citepanel" hidden>
+          <label for="sh-style">Citation style</label> <select id="sh-style"><option value="apa">APA 7</option><option value="mla">MLA 9</option></select>
+          <pre id="sh-text" tabindex="0"></pre>
+          <button type="button" class="btn" id="sh-copy">Copy citation</button> <span class="st" id="sh-cstatus" role="status"></span>
+          <p class="note" id="sh-note"></p>
+        </div>
         <ol class="results" id="results" aria-label="Registry records"></ol>
         <div class="empty" id="empty" hidden>No records match. Clear the search or widen the filters.</div>
         <nav class="pager" id="pager" aria-label="Result pages" hidden>
@@ -501,13 +521,13 @@ function obordStart(){
     return au+" ("+Y+"). "+T+". "+J+(V?", "+V:"")+(I?"("+I+")":"")+(P?", "+P:"")+"."+(loc?" "+loc:"");
   }
 
-  var page=1, keepPage=false;
+  var page=1, keepPage=false, lastRows=[];
   function render(){
     var all=sortRows(DATA.filter(matches));
     var size=parseInt($("per-page").value,10)||25, pages=Math.max(1,Math.ceil(all.length/size));
     if(!keepPage) page=1; keepPage=false; if(page>pages) page=pages;
     var first=(page-1)*size, rows=all.slice(first,first+size);
-    elCount.textContent=all.length;
+    elCount.textContent=all.length; lastRows=all; writeURL();
     elResults.innerHTML="";
     elEmpty.hidden=all.length!==0;
     var pg=$("pager"); pg.hidden=all.length<=size;
@@ -723,6 +743,115 @@ function obordStart(){
     fetch("data/reports.json",{cache:"no-cache"}).then(function(r){ return r.ok?r.json():{records:[]}; }).then(function(j){ var k=(j.records||[]).filter(function(d){ return !d.preclinical && !d.withdrawn; }).length; if(k) $("stat-rep").querySelector("b").textContent=(window.OBORD_REPORTS||0)+k; }).catch(function(){});
   })();
 
+  // ---- Shareable, citable searches ----
+  // The address holds the search, so a link reopens the same view. Names match the embed's.
+  var PRESETS=["2026","2024","2017"], restoring=false;
+  var FIELDS=[["status","f-status"],["setting_tag",fSetting],["exposure_tag",fExp],["stream",fStream],["topic",fTopic],["type",fType],["organ",fOrgan]];
+  function el(x){ return typeof x==="string"?$(x):x; }
+  function stateParams(){
+    var p=new URLSearchParams(), t=timeVal();
+    if(q.value.trim()) p.set("q",q.value.trim());
+    if(setState) p.set("setting",setState);
+    if(expState) p.set("exp",expState);
+    if(condState) p.set("cond",condState);
+    FIELDS.forEach(function(f){ var v=el(f[1]).value; if(v) p.set(f[0],v); });
+    if(PRESETS.indexOf(t)!==-1) p.set("from",t);
+    if(t==="custom"){ if(/^\d{4}$/.test(yrFrom.value)) p.set("from",yrFrom.value); if(/^\d{4}$/.test(yrTo.value)) p.set("to",yrTo.value); }
+    if(sortVal()==="date") p.set("sort","date");
+    if(!incPre.checked) p.set("preprints","0");
+    if(pclOnly) p.set("preclinical","only"); else if(incPcl.checked) p.set("preclinical","1");
+    if($("per-page").value!=="25") p.set("per",$("per-page").value);
+    return p;
+  }
+  function shareURL(){ var s=stateParams().toString(); return "https://obordregistry.org/"+(s?"?"+s:""); }
+  function writeURL(){
+    if(restoring||!window.history||!history.replaceState) return;
+    var s=stateParams().toString();
+    try{ history.replaceState(null,"",location.pathname+(s?"?"+s:"")+location.hash); }catch(e){}
+    if(!$("citepanel").hidden) showCite();
+  }
+  function readURL(){
+    var p=new URLSearchParams(location.search); if(!p.toString()) return;
+    restoring=true;
+    if(p.get("q")) q.value=p.get("q");
+    if(["mil","mle","le","civ"].indexOf(p.get("setting"))!==-1){ setState=p.get("setting"); setButtons(); }
+    if(EXPG[p.get("exp")]) expState=p.get("exp");
+    if(p.get("cond") && condCount[p.get("cond")]){ condState=p.get("cond"); allChips().forEach(function(ch){ ch.setAttribute("aria-pressed", ch.dataset.cond===condState?"true":"false"); }); }
+    FIELDS.forEach(function(f){ var v=p.get(f[0]), s=el(f[1]); if(v && Array.prototype.some.call(s.options,function(o){ return o.value===v; })) s.value=v; });
+    var from=p.get("from"), to=p.get("to");
+    if(from && !to && PRESETS.indexOf(from)!==-1) $("t-"+from).checked=true;
+    else if(/^\d{4}$/.test(from||"")||/^\d{4}$/.test(to||"")){ $("t-custom").checked=true; if(/^\d{4}$/.test(from||"")) yrFrom.value=from; if(/^\d{4}$/.test(to||"")) yrTo.value=to; }
+    if(p.get("sort")==="date") $("s-date").checked=true;
+    if(p.get("preprints")==="0") incPre.checked=false;
+    if(p.get("preclinical")==="1"){ incPcl.checked=true; }
+    if(p.get("preclinical")==="only"){ incPcl.checked=true; pclOnly=true; }
+    if(["25","50","100"].indexOf(p.get("per"))!==-1) $("per-page").value=p.get("per");
+    restoring=false;
+  }
+
+  // Plain-words description of the current search, for the citation and the CSV name.
+  var SETNAME={mil:"military",mle:"military and law enforcement",le:"law enforcement",civ:"civilian"};
+  var EXPNAME={hlb:"high-level blast",llb:"low-level blast",mix:"mixed exposure"};
+  function describe(){
+    var parts=[], t=timeVal();
+    if(q.value.trim()) parts.push('search, "'+q.value.trim()+'"');
+    if(setState) parts.push("population, "+SETNAME[setState]);
+    if(fSetting.value) parts.push("setting, "+fSetting.value.toLowerCase());
+    if(expState) parts.push("exposure, "+EXPNAME[expState]);
+    if(fExp.value) parts.push("exposure, "+fExp.value.toLowerCase());
+    if(condState) parts.push("condition, "+condState.toLowerCase());
+    if(fOrgan.value) parts.push("organ system, "+fOrgan.value.toLowerCase());
+    if(fStream.value) parts.push("evidence stream, "+fStream.value.toLowerCase());
+    if(fTopic.value) parts.push("topic, "+fTopic.value.toLowerCase());
+    if(fType.value) parts.push("study type, "+fType.value.toLowerCase());
+    if($("f-status").value) parts.push("status, "+$("f-status").selectedOptions[0].textContent.toLowerCase());
+    if(PRESETS.indexOf(t)!==-1) parts.push("years, "+t+" onward");
+    if(t==="custom" && (yrFrom.value||yrTo.value)) parts.push("years, "+(yrFrom.value||"earliest")+" to "+(yrTo.value||"latest"));
+    if(!incPre.checked) parts.push("preprints excluded");
+    if(pclOnly) parts.push("preclinical studies only"); else if(incPcl.checked) parts.push("preclinical studies included");
+    return parts.length?parts.join("; "):"all human studies";
+  }
+  var BUILD=null;
+  fetch("data/build.json",{cache:"no-cache"}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(j&&/^[0-9a-f]{7,40}$/.test(j.commit||"")) BUILD=j; if(!$("citepanel").hidden) showCite(); }).catch(function(){});
+  var MON=["Jan.","Feb.","Mar.","Apr.","May","June","July","Aug.","Sept.","Oct.","Nov.","Dec."], MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function ucTitle(s){ return s.replace(/(^|[\s;,(\-"])([a-z])/g,function(m,a,b){ return a+b.toUpperCase(); }).replace(/\b(And|Or|Of|The|In|To|For|On)\b/g,function(w,x,i){ return i?w.toLowerCase():w; }); }
+  function citeText(style){
+    var now=new Date(), n=lastRows.length, rec=n===1?"record":"records", url=shareURL(), desc=describe();
+    var ver=BUILD?("Catalog version "+BUILD.commit.slice(0,7)+"."):"";
+    if(style==="mla"){
+      var tm="Search Results: "+ucTitle(desc);
+      return '"'+tm+'." OBORD: Occupational Blast Overpressure Research Database, created by Timothy J. Grossman, '+(BUILD?"catalog version "+BUILD.commit.slice(0,7)+", ":"")+now.getFullYear()+", "+url+". Accessed "+now.getDate()+" "+MON[now.getMonth()]+" "+now.getFullYear()+". "+n.toLocaleString("en-US")+" "+rec+".";
+    }
+    return "OBORD. ("+now.getFullYear()+"). Search results: "+desc+" ("+n.toLocaleString("en-US")+" "+rec+") [Data set query]. In T. J. Grossman, OBORD: Occupational Blast Overpressure Research Database. Retrieved "+MONL[now.getMonth()]+" "+now.getDate()+", "+now.getFullYear()+", from "+url+(ver?". "+ver:".")+" https://doi.org/10.5281/zenodo.25135939";
+  }
+  function showCite(){
+    $("sh-text").textContent=citeText($("sh-style").value);
+    $("sh-note").innerHTML="Italicize the title of the database (APA) or the database name (MLA) when you paste the citation. The live catalog changes with each indexing run. "+(BUILD?'The catalog version identifies the data exactly as it stood when you searched: <a href="https://github.com/obordregistry/obordregistry.github.io/tree/'+BUILD.commit+'/data" target="_blank" rel="noopener">view the data at version '+BUILD.commit.slice(0,7)+'</a>.':"");
+  }
+  function flash(id,msg){ $(id).textContent=msg; setTimeout(function(){ if($(id).textContent===msg) $(id).textContent=""; },4000); }
+  function copyText(txt,id,ok){
+    if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function(){ flash(id,ok); },function(){ fallbackCopy(txt,function(){ flash(id,ok); }); });
+    else fallbackCopy(txt,function(){ flash(id,ok); });
+  }
+  $("sh-link").addEventListener("click",function(){ copyText(shareURL(),"sh-status","Link copied."); });
+  $("sh-cite").addEventListener("click",function(){ var p=$("citepanel"); p.hidden=!p.hidden; this.setAttribute("aria-expanded",String(!p.hidden)); if(!p.hidden){ showCite(); $("sh-text").focus(); } });
+  $("sh-style").addEventListener("change",showCite);
+  $("sh-copy").addEventListener("click",function(){ copyText($("sh-text").textContent,"sh-cstatus","Citation copied."); });
+  function csvCell(v){ v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
+  $("sh-csv").addEventListener("click",function(){
+    var today=new Date().toISOString().slice(0,10), ver=BUILD?BUILD.commit.slice(0,7):"";
+    var head=["record_no","title","authors","year","journal","doi","pmid","link","status","setting","exposure","evidence_stream","topic","study_type","organ_systems","conditions","preprint","preclinical","search","retrieved","catalog_version"];
+    var lines=[head.join(",")], desc=describe(), url=shareURL();
+    lastRows.forEach(function(d){
+      lines.push([d.no,d.title,d.authors.map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.year,d.journal,d.doi||"",d.pmid||"",link(d),d.status,d.setting,d.exposure,d.stream,d.category,d.type,d.organs.join("; "),(d.cond||[]).join("; "),d.preprint?"yes":"no",d.preclinical?"yes":"no",url,today,ver].map(csvCell).join(","));
+    });
+    var blob=new Blob(["\ufeff"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}), a=document.createElement("a");
+    a.href=URL.createObjectURL(blob); a.download="obord-search-"+today+".csv"; document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1000);
+    flash("sh-status","Downloaded "+lastRows.length.toLocaleString("en-US")+" "+(lastRows.length===1?"record":"records")+".");
+  });
+
+  readURL();
   render();
   loadLive();
 }

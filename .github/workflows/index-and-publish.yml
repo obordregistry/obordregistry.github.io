@@ -83,6 +83,8 @@ jobs:
           ref: main
       - name: Update the summary counts
         run: node indexer/obord-summary.mjs
+      - name: Record the catalog version
+        run: echo "{\"commit\":\"$(git rev-parse HEAD)\",\"builtAt\":\"$(date -u +%Y-%m-%dT%H:%M:%SZ)\"}" > data/build.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
