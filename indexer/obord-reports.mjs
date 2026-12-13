@@ -104,7 +104,10 @@ if (!process.argv.includes("--no-url-check")) {
       if (!r.url) continue;
       let ok = false, blocked = false, why = "";
       try {
-        const res = await fetch(r.url, { redirect: "follow", headers: { "User-Agent": "OBORD indexer (https://obordregistry.org; info@obordregistry.org)" }, signal: AbortSignal.timeout(60000) });
+        let res = await fetch(r.url, { redirect: "follow", headers: { "User-Agent": "OBORD indexer (https://obordregistry.org; info@obordregistry.org)" }, signal: AbortSignal.timeout(60000) });
+        // Some sites (health.mil among them) answer a declared indexer with "not found";
+        // the address is tried once more as an ordinary browser before it counts as failed.
+        if (!res.ok) res = await fetch(r.url, { redirect: "follow", headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept": "text/html,application/pdf,*/*" }, signal: AbortSignal.timeout(60000) });
         ok = res.ok; why = String(res.status);
         // Some issuing sites (sto.nato.int among them) refuse all scripted requests. A refusal
         // says nothing about whether the report is still there, so it is not counted as a

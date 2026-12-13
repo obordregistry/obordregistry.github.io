@@ -12,7 +12,8 @@
   "gc.ca",
   "tno.nl",
   "ffi.no",
-  "foi.se"
+  "foi.se",
+  ".gov.au"
  ],
  "records": [
   {
@@ -56,6 +57,259 @@
    "urlCheckedOn": "2026-12-12",
    "reportCategory": "NATO",
    "urlAutoCheck": "refused by the site 2026-12-13 (403); checked by hand"
+  },
+  {
+   "no": 4685,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "Defense Health Care: DOD Should Assess Its Needs for Managing Potential Brain Health Effects from Weapons Blast Exposures",
+   "year": 2026,
+   "date": "2026-08-18",
+   "issuer": "U.S. Government Accountability Office",
+   "journal": "GAO Report to Congressional Addressees",
+   "reportNumber": "GAO-26-107829",
+   "reportCategory": "Reports to Congress",
+   "pubTypes": [
+    "GAO report"
+   ],
+   "focus": [
+    "Policy"
+   ],
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "url": "https://www.gao.gov/products/gao-26-107829",
+   "access": "Public",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4686,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "National Defense Authorization Act for Fiscal Year 2018 Section 734 Interim Recommendation for Blast Overpressure Exposure Safety for Brain Health",
+   "year": 2021,
+   "date": "2021-11-01",
+   "group": "Section 734 Workgroup",
+   "issuer": "Section 734 Workgroup, for the Defense Health Agency",
+   "journal": "U.S. Department of Defense",
+   "reportNumber": "",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Guideline"
+   ],
+   "focus": [
+    "Policy"
+   ],
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "url": "https://www.denix.osd.mil/soh/denix-files/sites/21/2024/04/Interim-Safety-Guidance-For-Managing-Brain-Health-Risk-From-Blast-Overpressure-3.pdf",
+   "note": "The document states that its views do not necessarily represent the official policy or position of the Defense Health Agency or the Department of Defense.",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4687,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "DoD Blast Overpressure Reference and Information Guide (D-BOP RIG)",
+   "year": 2024,
+   "date": "2024-05",
+   "issuer": "U.S. Department of Defense",
+   "journal": "Military Health System",
+   "reportNumber": "",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Guideline"
+   ],
+   "focus": [
+    "Mitigation",
+    "Exposure monitoring"
+   ],
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "url": "https://health.mil/Reference-Center/Publications/2024/06/03/DOD-Blast-Overpressure-Guide",
+   "note": "Funding source stated in the guide: OASD Health Affairs/USUHS.",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4688,
+   "doi": "10.7249/rr2350",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "Neurological Effects of Repeated Exposure to Military Occupational Levels of Blast: A Review of Scientific Literature",
+   "year": 2020,
+   "date": "2020-03-18",
+   "issuer": "RAND Corporation",
+   "journal": "RAND Corporation",
+   "reportNumber": "RR-2350-A",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Evidence synthesis",
+    "Commissioned study"
+   ],
+   "commissionedBy": "United States Army",
+   "focus": [
+    "Medical"
+   ],
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "url": "https://doi.org/10.7249/RR2350",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4689,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "6th International Forum on Blast Injury Countermeasures (IFBIC 2022)",
+   "year": 2023,
+   "date": "2023",
+   "issuer": "The MITRE Corporation",
+   "journal": "DoD Blast Injury Research Coordinating Office",
+   "reportNumber": "",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Proceedings",
+    "Commissioned study"
+   ],
+   "commissionedBy": "U.S. Army Medical Research and Development Command",
+   "focus": [],
+   "url": "https://blastinjuryresearch.health.mil/assets/docs/newsHighlights/facilitating_collaboration/IFBIC_2022_Report_Final.pdf",
+   "note": "Forum held 9 to 11 May 2022. Sponsors named in the preface: Defense Health Agency, USD(R&E), USAMRDC, DoD BIRCO, and the National Defense Medical College, Ministry of Defense, Japan.",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4690,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "8th International Forum on Blast Injury Countermeasures (IFBIC 2024)",
+   "year": 2024,
+   "date": "2024",
+   "issuer": "The MITRE Corporation",
+   "journal": "DoD Blast Injury Research Coordinating Office",
+   "reportNumber": "",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Proceedings",
+    "Commissioned study"
+   ],
+   "commissionedBy": "DoD Blast Injury Research Coordinating Office",
+   "focus": [],
+   "url": "https://blastinjuryresearch.health.mil/assets/docs/newsHighlights/facilitating_collaboration/IFBIC_2024_Report_Jan-2025.pdf",
+   "note": "Forum held 1 to 3 May 2024. Joint sponsors named in the preface: Defense Health Agency, USD(R&E), USAMRDC, DoD BIRCO, and the National Defense Medical College, Ministry of Defense, Japan.",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4691,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "Trykkbelastning på personell ved bruk av 84 mm Carl Gustaf rekylfri kanon [Blast load on personnel using 84 mm Carl Gustaf recoilless rifle]",
+   "year": 2023,
+   "date": "2023-12-13",
+   "authors": [
+    [
+     "Bjerke",
+     "Audun"
+    ]
+   ],
+   "issuer": "Norwegian Defence Research Establishment (FFI)",
+   "journal": "FFI-Report",
+   "reportNumber": "",
+   "isbn": "9788246435077",
+   "reportCategory": "NATO member-country reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ],
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "url": "https://www.ffi.no/en/publications-archive/trykkbelastning-pa-personell-ved-bruk-av-84-mm-carl-gustaf-rekylfri-kanon",
+   "language": "Norwegian",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
+  },
+  {
+   "no": 4692,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-13",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "Neurocognitive Effects of Repetitive Low-Level Blast (rLLB) Overpressure Exposure in Humans: A Rapid Assessment of the Evidence",
+   "year": 2026,
+   "date": "2026-01-30",
+   "authors": [
+    [
+     "Heslop",
+     "D. J."
+    ],
+    [
+     "Fortington",
+     "L. V."
+    ],
+    [
+     "Gardner",
+     "A. J."
+    ]
+   ],
+   "issuer": "University of New South Wales",
+   "journal": "Australian Government Department of Veterans' Affairs",
+   "reportNumber": "",
+   "reportCategory": "Allied nation reports",
+   "pubTypes": [
+    "Evidence synthesis",
+    "Commissioned study"
+   ],
+   "commissionedBy": "Australian Government Department of Veterans' Affairs",
+   "focus": [
+    "Medical"
+   ],
+   "exposure": "Repetitive low-level blast",
+   "url": "https://www.dva.gov.au/node/23261",
+   "note": "Baseline report. DVA also lists Addendum 1, not yet indexed.",
+   "urlCheckedOn": "2026-12-13",
+   "preclinical": false,
+   "urlFailures": 0
   }
  ]
 }

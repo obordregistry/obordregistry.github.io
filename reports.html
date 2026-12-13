@@ -25,7 +25,7 @@
     <article class="policy">
       <h1>Government and NATO reports</h1>
       <p class="updated">Last updated December 12, 2026</p>
-      <p>Official reports on blast overpressure and blast injury, kept apart from the academic studies: U.S. government reports, reports to the U.S. Congress, NATO reports, and reports from NATO member countries. Each record links to the report on the issuing body's own website, or to its DOI. Reports found by the automated search are tagged automatically; those marked <em>appraised</em> were reviewed by the operator against the report itself. Condition and organ tags on a report mean the report addresses that topic.</p>
+      <p>Official reports on blast overpressure and blast injury, kept apart from the academic studies: U.S. government reports, reports to the U.S. Congress, NATO reports, and reports from NATO member countries and allied nations. Each record links to the report on the issuing body's own website, or to its DOI. Reports found by the automated search are tagged automatically. Reports marked <em>appraised</em> were reviewed by the operator against the report itself; those marked <em>indexed, not yet appraised</em> were added by the operator and await that review. Condition and organ tags on a report mean the report addresses that topic.</p>
       <form class="rp-controls" id="rp-form" role="search" onsubmit="return false">
         <div class="rp-row">
           <div class="rp-fld rp-cat"><label for="rp-cat">Report category</label><select id="rp-cat"><option value="">All government and NATO reports</option></select></div>
@@ -98,7 +98,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
 (function(){
   "use strict";
   function $(id){ return document.getElementById(id); }
-  var CATS=["U.S. government reports","Reports to Congress","NATO","NATO member-country reports"];
+  var CATS=["U.S. government reports","Reports to Congress","NATO","NATO member-country reports","Allied nation reports"];
   var EXPG={hlb:["High-level blast"],llb:["Repetitive low-level blast","Occupational proxy"],mix:["High-level and low-level blast","High-level blast and occupational proxy","Blast exposure, multiple definitions"]};
   var DATA=[], BYNO={}, page=1, PER=25;
   var P=new URLSearchParams(location.search);
@@ -137,7 +137,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
       if(d.exposure&&d.exposure!=="Not stated in abstract") tags.push('<span class="e">'+esc(d.exposure)+'</span>');
       (d.cond||[]).slice(0,4).forEach(function(t){ tags.push('<span>'+esc(t)+'</span>'); });
       if(d.preclinical) tags.push('<span>Preclinical</span>');
-      tags.push('<span>'+(d.status==="appraised"?"Appraised":"Machine-screened")+'</span>');
+      tags.push('<span>'+(d.status==="appraised"?"Appraised":d.status==="indexed"?"Indexed, not yet appraised":"Machine-screened")+'</span>');
       var li=document.createElement("li"); li.className="rp-item";
       li.innerHTML='<a class="t" href="'+esc(link(d))+'" target="_blank" rel="noopener">'+esc(ent(d.title))+'</a>'+
         '<span class="rp-meta">No. '+d.no+(meta?' · '+esc(meta):'')+'</span>'+

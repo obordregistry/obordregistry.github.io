@@ -45,7 +45,7 @@ const V = {
   setting: ["Military", "Law enforcement", "Military and law enforcement", "Civilian occupational", "Civilian, non-occupational", "Not setting-specific", "Not stated in abstract"],
   exposure: ["High-level blast", "Repetitive low-level blast", "High-level and low-level blast", "Occupational proxy", "High-level blast and occupational proxy", "Blast exposure, multiple definitions", "Not stated in abstract"],
   stream: ["Exposure and outcome", "Diagnostic accuracy", "Mitigation", "Epidemiology"],
-  reportCategory: ["U.S. government reports", "Reports to Congress", "NATO", "NATO member-country reports", "Not a government or NATO report"],
+  reportCategory: ["U.S. government reports", "Reports to Congress", "NATO", "NATO member-country reports", "Allied nation reports", "Not a government or NATO report"],
   pubType: ["Technical report", "Report to Congress", "Testimony", "GAO report", "CRS report", "Proceedings", "Guideline", "Evidence synthesis", "Surveillance report", "Commissioned study"],
   focus: ["Medical", "Mitigation", "Exposure monitoring", "Policy", "Research agenda"],
   category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
@@ -89,7 +89,7 @@ TAGGING (only for "include"):
 - report=true only for government technical, surveillance, or conference reports.
 
 REPORT FIELDS (only when report=true; these decide whether the work is listed on OBORD's Government and NATO reports page instead of with the studies):
-- reportCategory: "U.S. government reports" for reports issued by a U.S. federal department, agency, laboratory, or military command, or commissioned by one (for example RAND or National Academies studies); "Reports to Congress" for GAO reports, Congressional Research Service reports, reports an agency submits to Congress, and testimony before a congressional committee; "NATO" for NATO Science and Technology Organization, AGARD, or other NATO body reports; "NATO member-country reports" for reports issued by the government or national defence research establishment of a NATO member or partner country other than the United States. Choose "Not a government or NATO report" for a journal article, including an article that summarises a meeting, workshop, or report, and for any work whose issuing body is not a government, NATO, or a body it commissioned.
+- reportCategory: "U.S. government reports" for reports issued by a U.S. federal department, agency, laboratory, or military command, or commissioned by one (for example RAND or National Academies studies); "Reports to Congress" for GAO reports, Congressional Research Service reports, reports an agency submits to Congress, and testimony before a congressional committee; "NATO" for NATO Science and Technology Organization, AGARD, or other NATO body reports; "NATO member-country reports" for reports issued by the government or national defence research establishment of a NATO member country other than the United States; "Allied nation reports" for reports issued or commissioned by the government of an allied nation that is not a NATO member, such as Australia, New Zealand, Japan, or the Republic of Korea. Choose "Not a government or NATO report" for a journal article, including an article that summarises a meeting, workshop, or report, and for any work whose issuing body is not a government, NATO, or a body it commissioned.
 - issuer: the organization that issued the report, as named in the title, venue, or abstract. Never name a repository or distributor (DTIC, OSTI, PubMed, Europe PMC) as the issuer. Leave it empty when the issuer is not named.
 - commissionedBy: the government body that sponsored or requested the report, only when the title, venue, or abstract names it. Leave it empty otherwise. Never infer a sponsor.
 - pubTypes: every type that applies. "Commissioned study" applies only to a study an outside organization produced for a government body.
@@ -280,7 +280,7 @@ const screened = existsSync(P("data/screened.json")) ? JSON.parse(readFileSync(P
 // Record numbers are never reused: screened.lastNo remembers the highest number issued.
 const curatedReports = existsSync(P("data/reports.json")) ? JSON.parse(readFileSync(P("data/reports.json"), "utf8")).records : [];
 let nextNo = Math.max(0, screened.lastNo || 0, ...records.records.map(r => r.no || 0), ...screened.records.map(r => r.no || 0), ...curatedReports.map(r => r.no || 0)) + 1;
-const have = new Set([...records.records, ...screened.records].map(r => r.doi ? r.doi.toLowerCase() : (r.pmid ? "pmid:" + r.pmid : "")).filter(Boolean));
+const have = new Set([...records.records, ...screened.records, ...curatedReports].map(r => r.doi ? r.doi.toLowerCase() : (r.pmid ? "pmid:" + r.pmid : "")).filter(Boolean));
 // Curator overrides (data/overrides.json) always win and are never re-screened.
 const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")) : { exclude: {} };
 let curatorRemoved = 0;
