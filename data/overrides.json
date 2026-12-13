@@ -25,5 +25,45 @@
    "10.1117/12.2020023",
    "10.1097/aco.0b013e32834458da"
   ]
- ]
+ ],
+ "reports": {
+  "10.7249/cta3250-1": {
+   "reportCategory": "Reports to Congress",
+   "pubTypes": [
+    "Testimony"
+   ],
+   "issuer": "RAND Corporation",
+   "commissionedBy": null,
+   "reason": "RAND testimony presented before the U.S. Senate Armed Services Committee, Military Personnel Subcommittee, February 28, 2024; the RAND page names no sponsor (https://www.rand.org/pubs/testimonies/CTA3250-1.html)."
+  },
+  "10.7249/cta3250-2": {
+   "reportCategory": "Reports to Congress",
+   "pubTypes": [
+    "Testimony"
+   ],
+   "issuer": "RAND Corporation",
+   "commissionedBy": null,
+   "reason": "Addendum submitted May 1, 2024, to the RAND testimony of February 28, 2024; the RAND page names no sponsor (https://www.rand.org/pubs/testimonies/CTA3250-2.html)."
+  },
+  "10.7249/cf380.1": {
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Proceedings",
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "commissionedBy": "Army Medical Research and Materiel Command",
+   "reason": "RAND page: 'The meeting and these proceedings were sponsored by the Army Medical Research and Materiel Command' (https://www.rand.org/pubs/conf_proceedings/CF380z1.html)."
+  },
+  "10.7249/cfa807-2": {
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Proceedings",
+    "Commissioned study"
+   ],
+   "issuer": "RAND Corporation",
+   "commissionedBy": "U.S. Army Medical Research and Development Command and the DoD Blast Injury Research Coordinating Office",
+   "reason": "RAND page: 'sponsored by the U.S. Army Medical Research and Development Command and the DoD Blast Injury Research Coordinating Office' (https://www.rand.org/pubs/conf_proceedings/CFA807-2.html)."
+  }
+ }
 }

@@ -17599,11 +17599,11 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "reportCategory": "U.S. government reports",
+   "reportCategory": "Reports to Congress",
    "reportScreened": true,
    "issuer": "RAND Corporation",
    "pubTypes": [
-    "Technical report"
+    "Testimony"
    ],
    "focus": [
     "Policy",
@@ -17756,12 +17756,11 @@
    "preclinical": false,
    "preprint": false,
    "report": true,
-   "reportCategory": "U.S. government reports",
+   "reportCategory": "Reports to Congress",
    "reportScreened": true,
    "issuer": "RAND Corporation",
    "pubTypes": [
-    "Technical report",
-    "Commissioned study"
+    "Testimony"
    ],
    "focus": [
     "Research agenda",
@@ -19462,7 +19461,6 @@
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
    "issuer": "U.S. Department of Defense",
-   "commissionedBy": "U.S. Department of Defense",
    "pubTypes": [
     "Proceedings",
     "Technical report"
@@ -44141,11 +44139,10 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Department of Defense",
-   "commissionedBy": "Department of Defense",
+   "issuer": "RAND Corporation",
    "pubTypes": [
-    "Technical report",
-    "Evidence synthesis"
+    "Proceedings",
+    "Commissioned study"
    ],
    "focus": [
     "Medical",
@@ -44155,7 +44152,8 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "commissionedBy": "Army Medical Research and Materiel Command"
   },
   {
    "no": 701,
@@ -47057,7 +47055,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "commissionedBy": "U.S. Naval Health Research Center; Office of Naval Research",
    "pubTypes": [
     "Technical report"
    ],
@@ -57884,7 +57881,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],
@@ -68242,7 +68238,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Defense Technical Information Center",
    "pubTypes": [
     "Technical report"
    ],
@@ -69768,11 +69763,18 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1108,
@@ -75181,12 +75183,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1191,
@@ -79578,12 +79587,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1264,
@@ -79917,12 +79933,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Exposure monitoring"
+   ]
   },
   {
    "no": 1270,
@@ -80377,7 +80400,6 @@
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
    "issuer": "Department of Defense Blast Injury Research Program Coordinating Office",
-   "commissionedBy": "Department of Defense Blast Injury Research Program Coordinating Office",
    "pubTypes": [
     "Technical report",
     "Proceedings"
@@ -81457,12 +81479,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1298,
@@ -81653,12 +81682,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1302,
@@ -81874,11 +81910,18 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 1308,
@@ -94254,12 +94297,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1540,
@@ -95672,12 +95722,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1568,
@@ -96207,12 +96264,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1579,
@@ -96460,12 +96524,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1585,
@@ -97296,12 +97367,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1603,
@@ -97337,12 +97415,19 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 1604,
@@ -98285,7 +98370,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Office of Scientific and Technical Information (OSTI)",
    "pubTypes": [
     "Technical report"
    ],
@@ -133475,12 +133559,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2247,
@@ -133516,12 +133607,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 2248,
@@ -136276,7 +136374,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],
@@ -139284,12 +139381,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2360,
@@ -139440,11 +139544,18 @@
    ],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 2363,
@@ -139655,12 +139766,19 @@
    "cond": [],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 2368,
@@ -172334,10 +172452,9 @@
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
    "issuer": "RAND Corporation",
-   "commissionedBy": "U.S. Department of Defense",
    "pubTypes": [
-    "Technical report",
-    "Proceedings"
+    "Proceedings",
+    "Commissioned study"
    ],
    "focus": [
     "Medical",
@@ -172346,7 +172463,8 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "commissionedBy": "U.S. Army Medical Research and Development Command and the DoD Blast Injury Research Coordinating Office"
   },
   {
    "no": 3143,
@@ -183666,7 +183784,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Defense Technical Information Center",
    "pubTypes": [
     "Technical report"
    ],
@@ -193277,12 +193394,19 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 3743,
@@ -193571,12 +193695,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Mitigation"
+   ]
   },
   {
    "no": 3751,
@@ -202981,12 +203112,19 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 3961,
@@ -212181,12 +212319,20 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Commissioned study"
+   ],
+   "issuer": "National Academies of Sciences, Engineering, and Medicine",
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4131,
@@ -212774,12 +212920,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4141,
@@ -214502,12 +214655,19 @@
    ],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4170,
@@ -218339,7 +218499,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Defense Technical Information Center",
    "commissionedBy": "US Army Medical Research and Materiel Command",
    "pubTypes": [
     "Technical report",
@@ -220835,7 +220994,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],
@@ -223571,7 +223729,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "commissionedBy": "U.S. Army",
    "pubTypes": [
     "Technical report"
    ],
@@ -226862,12 +227019,19 @@
    "cond": [],
    "preclinical": true,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4422,
@@ -231365,12 +231529,19 @@
    "cond": [],
    "preclinical": false,
    "preprint": false,
-   "report": false,
+   "report": true,
    "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-13",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Technical report"
+   ],
+   "focus": [
+    "Medical"
+   ]
   },
   {
    "no": 4524,
@@ -232183,7 +232354,6 @@
    "report": true,
    "reportCategory": "U.S. government reports",
    "reportScreened": true,
-   "issuer": "Not stated in abstract",
    "pubTypes": [
     "Technical report"
    ],

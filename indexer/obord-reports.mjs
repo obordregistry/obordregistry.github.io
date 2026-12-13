@@ -1,12 +1,10 @@
 // OBORD government and NATO reports.
 //
-// 1. Sorts report records found by the automated search into the categories on
-//    reports.html. A record flagged as a report by the screener moves to the reports
-//    page only when its venue or DOI shows an issuing government body, a national
-//    defence research establishment, NATO, or a commissioned study (RAND, the National
-//    Academies). Other report-flagged records, such as journal articles that summarise
-//    a meeting, stay with the studies. Fields the screener or the curator already set
-//    are left alone.
+// 1. Completes and checks the report fields on records found by the automated search.
+//    The screener sets the category, issuer, sponsor, types, and focus. Records held in
+//    a report repository (DTIC, OSTI) or published by RAND or the National Academies are
+//    always reports. A repository is never named as the issuer, and a sponsor is shown
+//    only for a commissioned study. Curator corrections in data/overrides.json win.
 // 2. Checks the address of every curated report in data/reports.json. A report whose
 //    address fails on two indexing runs in a row is withdrawn from the page until the
 //    address opens again. A site that refuses scripted requests is not counted as a
@@ -23,43 +21,71 @@ const read = (f, d) => (existsSync(P(f)) ? JSON.parse(readFileSync(P(f), "utf8")
 const today = new Date().toISOString().slice(0, 10);
 
 const VENUES = [
-  [/Defense Technical Information Center|\bDTIC\b/i, "U.S. government reports", "Technical report", ""],
-  [/OSTI|Office of Scientific and Technical Information/i, "U.S. government reports", "Technical report", ""],
-  [/Naval Medical Research/i, "U.S. government reports", "Technical report", "Naval Medical Research Institute"],
+  [/Defense Technical Information Center|\bDTIC\b/, "U.S. government reports", "Technical report", ""],
+  [/\bOSTI\b|Office of Scientific and Technical Information/, "U.S. government reports", "Technical report", ""],
+  [/Naval Medical Research/, "U.S. government reports", "Technical report", "Naval Medical Research Institute"],
   [/Medical Surveillance Monthly Report/i, "U.S. government reports", "Surveillance report", "Armed Forces Health Surveillance Division"],
   [/Department of Veterans Affairs/i, "U.S. government reports", "Evidence synthesis", "U.S. Department of Veterans Affairs"],
-  [/RAND Corporation/i, "U.S. government reports", "Commissioned study", "RAND Corporation"],
-  [/National Academies Press/i, "U.S. government reports", "Commissioned study", "National Academies of Sciences, Engineering, and Medicine"],
-  [/Government Accountability Office|\bGAO\b/i, "Reports to Congress", "GAO report", "U.S. Government Accountability Office"],
+  [/RAND Corporation eBooks/, "U.S. government reports", "Technical report", "RAND Corporation"],
+  [/National Academies Press/, "U.S. government reports", "Commissioned study", "National Academies of Sciences, Engineering, and Medicine"],
+  [/Government Accountability Office|\bGAO\b/, "Reports to Congress", "GAO report", "U.S. Government Accountability Office"],
   [/Congressional Research Service/i, "Reports to Congress", "CRS report", "Congressional Research Service"],
-  [/\bNATO\b|Science and Technology Organization|AGARD|Research and Technology Organisation/i, "NATO", "Technical report", "NATO"],
-  [/Defence Research and Development Canada|\bDRDC\b/i, "NATO member-country reports", "Technical report", "Defence Research and Development Canada"],
-  [/Defence Science and Technology Laboratory|\bDstl\b|Ministry of Defence/i, "NATO member-country reports", "Technical report", "UK Ministry of Defence"],
+  [/\bNATO\b|NATO Science and Technology Organization|\bAGARD\b|Research and Technology Organisation/, "NATO", "Technical report", "NATO"],
+  [/Defence Research and Development Canada|\bDRDC\b/, "NATO member-country reports", "Technical report", "Defence Research and Development Canada"],
+  [/Defence Science and Technology Laboratory|\bDstl\b|Ministry of Defence/, "NATO member-country reports", "Technical report", "UK Ministry of Defence"],
   [/\bTNO\b/, "NATO member-country reports", "Technical report", "TNO"],
   [/Norwegian Defence Research|\bFFI\b/, "NATO member-country reports", "Technical report", "Norwegian Defence Research Establishment (FFI)"],
   [/Swedish Defence Research|\bFOI\b/, "NATO member-country reports", "Technical report", "Swedish Defence Research Agency (FOI)"]
 ];
-const DOI_PREFIX = { "10.21236": 0, "10.2172": 1, "10.7249": 5, "10.17226": 6, "10.14339": 9 };
+const DOI_PREFIX = { "10.21236": 0, "10.2172": 1, "10.17226": 6, "10.14339": 9 };
 
-function classify(r) {
-  if (!r.report || r.reportCategory) return false;
+const REPOSITORY = /^10\.(21236|2172|17226)\/|^10\.7249\/(?!rhq)/;
+const REPOSITORY_VENUE = /Defense Technical Information Center|\bDTIC\b|\bOSTI\b|Office of Scientific and Technical Information|RAND Corporation eBooks|National Academies Press/;
+const NOT_ISSUER = /Defense Technical Information|\bDTIC\b|\bOSTI\b|Office of Scientific and Technical|PubMed|Europe PMC|Not stated/;
+const overrides = read("data/overrides.json", {});
+const curated = overrides.reports || {};
+
+function venueHit(r) {
   const v = `${r.journal || ""} ${r.publisher || ""}`;
   let hit = VENUES.find(([re]) => re.test(v));
   if (!hit && r.doi) { const k = DOI_PREFIX[String(r.doi).split("/")[0]]; if (k != null) hit = VENUES[k]; }
-  if (!hit) return false;
-  const [, category, type, issuer] = hit;
-  r.reportCategory = category;
-  if (!r.pubTypes || !r.pubTypes.length) r.pubTypes = [type];
-  if (!r.issuer && issuer) r.issuer = issuer;
-  if (!r.focus || !r.focus.length) {
-    const f = [];
-    if (r.stream === "Mitigation") f.push("Mitigation");
-    if (r.category === "Exposure assessment and monitoring") f.push("Exposure monitoring");
-    if (r.category === "Policy, official reports and surveillance") f.push("Policy");
-    if (!f.length) f.push("Medical");
-    r.focus = f;
+  return hit;
+}
+
+function classify(r) {
+  const before = JSON.stringify(r);
+  // A work held in a government report repository (DTIC, OSTI) or published as a RAND or
+  // National Academies study is a report whatever the screener judged.
+  const repository = REPOSITORY.test(r.doi || "") || REPOSITORY_VENUE.test(`${r.journal || ""} ${r.publisher || ""}`);
+  if (repository) r.report = true;
+  if (r.report && !r.reportCategory) {
+    const hit = venueHit(r);
+    if (hit) {
+      const [, category, type, issuer] = hit;
+      r.reportCategory = category;
+      if (!r.pubTypes || !r.pubTypes.length) r.pubTypes = [type];
+      if (!r.issuer && issuer) r.issuer = issuer;
+    }
   }
-  return true;
+  if (r.reportCategory) {
+    if (r.issuer && NOT_ISSUER.test(r.issuer)) delete r.issuer;
+    if (/RAND Corporation eBooks/.test(r.journal || "")) r.issuer = "RAND Corporation";
+    if (/National Academies Press/i.test(r.journal || "")) r.issuer = "National Academies of Sciences, Engineering, and Medicine";
+    // A sponsor is shown only for a commissioned study.
+    if (r.commissionedBy && !(r.pubTypes || []).includes("Commissioned study")) delete r.commissionedBy;
+    if (!r.focus || !r.focus.length) {
+      const f = [];
+      if (r.stream === "Mitigation") f.push("Mitigation");
+      if (r.category === "Exposure assessment and monitoring") f.push("Exposure monitoring");
+      if (r.category === "Policy, official reports and surveillance") f.push("Policy");
+      if (!f.length) f.push("Medical");
+      r.focus = f;
+    }
+  }
+  // Curator corrections in data/overrides.json ("reports", keyed by DOI or pmid:<PMID>) win.
+  const fix = curated[(r.doi || "").toLowerCase()] || (r.pmid ? curated["pmid:" + r.pmid] : null);
+  if (fix) for (const [k, v] of Object.entries(fix)) { if (k === "reason") continue; if (v === null || v === "") delete r[k]; else r[k] = v; }
+  return JSON.stringify(r) !== before;
 }
 
 let sorted = 0;
@@ -69,7 +95,7 @@ for (const f of ["data/records.json", "data/screened.json"]) {
   if (n) writeFileSync(P(f), JSON.stringify(j, null, 1) + "\n");
   sorted += n;
 }
-console.log(`Report records sorted into categories: ${sorted}`);
+console.log(`Report records sorted or corrected: ${sorted}`);
 
 if (!process.argv.includes("--no-url-check")) {
   const rep = read("data/reports.json", null);
