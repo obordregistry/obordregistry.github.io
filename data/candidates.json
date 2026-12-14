@@ -119,7 +119,7 @@
   },
   {
    "key": "doi:10.5603/imh.109922",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Dangerous fishing practices in the Philippines and their impact on the health of fishermen.",
    "year": 2026,
@@ -135,11 +135,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
-   "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Narrative review of occupational health outcomes, including blast-related trauma from blast/dynamite fishing, in Philippine fishermen, which meets the review admission rule despite the lack of comparator or quantitative data.",
+   "screenedOn": "2026-12-14",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: A review of dangerous fishing practices in general, outside OBORD's scope.",
    "abstractSeen": true,
-   "recordNo": 3981
+   "removedRecordNo": 3981
   },
   {
    "key": "doi:10.3389/fneur.2026.2019331",

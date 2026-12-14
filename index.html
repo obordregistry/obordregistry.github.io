@@ -690,6 +690,11 @@ function obordStart(){
   // A title must also name a health, human, or protective subject, so blast physics, mining, and materials papers stay out.
   var SUBJECT_RE=/\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|auditory|hearing|tinnitus|vestibul\w*|ocular|eyes?|retin\w*|psychiatr\w*|ptsd|mental|military|veterans?|soldiers?|service members?|warfighters?|combat|police|law enforcement|occupational|helmets?|dosimet\w*|biomarkers?|pulmonary|lungs?|injur(y|ies|ed)|trauma\w*|casualt\w*|survivors?|workers?|miners?|humans?|personnel|patients?|protect\w*|armou?r|headforms?|rats?|mice|mouse|swine|porcine|ferrets?|health|clinical|medical|symptoms?)\b/i;
   function topical(s){ s=s||""; return EXPOSURE_RE.test(s) && SUBJECT_RE.test(s) && !OFFTOPIC_RE.test(s); }
+  // The indexer's title rules, applied to every feed item: a title on an off-topic subject is set aside
+  // unless it names a human injury or body site. Works the curator has excluded never appear.
+  var IDX_OFF=/\b(concrete|reinforced|steel plates?|sandwich|composite panels?|structural (response|members?|engineering|elements?|damage|design|integrity|components?|behaviou?r)|buildings?|bridges?|tunnels?|rock fragmentation|blast furnaces?|furnaces?|slag|ships?|hull|glazing|glass windows?|masonry|abrasive blast\w*|sand ?blast\w*|shot ?blast\w*|grit blast\w*|blastocysts?|blast crisis|myeloblast\w*|lymphoblast\w*|osteoblast\w*|fibroblast\w*|neuroblast\w*|blastoma\w*|sequence alignment|dunes?|sediment\w*|basins?|reservoirs?|pore pressure|permian|drilling|wellbore|aquifers?|geolog\w*|tectonic\w*|hydrocarbon|data breach\w*|cyber\w*|passwords?|privacy|semiotic\w*|literary|supernova\w*|astrophys\w*|ironmaking|steelmaking|smelt\w*)\b/i;
+  var IDX_CLINICAL=/\b(injur(y|ies|ed)|patients?|trauma\w*|wounds?|casualt\w*|victims?|survivors?|tympan\w*|ears?|eyes?|ocular|brain|hearing|lungs?|soldiers?|veterans?|service members?)\b/i;
+  function offTopic(t){ t=t||""; return IDX_OFF.test(t) && !IDX_CLINICAL.test(t); }
   function pad2(n){ n=parseInt(n,10)||1; return (n<10?"0":"")+n; }
   function fromEuropePMC(){
     var B=["blast overpressure","blast over-pressure","blast exposure","blast exposures","blast-exposed","blast exposed","blast-induced","blast induced","blast injury","blast injuries","primary blast","blast-related","blast related","blast wave","blast waves","low-level blast","low level blast","repetitive blast","repeated blast","subconcussive blast","overpressure exposure","explosive breaching","breacher","breachers","flash bang","flashbang","improvised explosive device","improvised explosive devices","VBIED","explosively formed penetrator","explosively formed projectile","bombing","bombings","explosion injury","explosion injuries","explosion-related","explosive injury","explosive injuries"];
@@ -729,13 +734,14 @@ function obordStart(){
     var status=$("live-status"), list=$("live-list");
     if(window.OBORDPrivacy && !OBORDPrivacy.feedAllowed()){ status.innerHTML='The live research feed is turned off. <button type="button" class="btn" data-privacy-settings>Privacy settings</button>'; status.querySelector("button").addEventListener("click",OBORDPrivacy.open); return; }
     if(!window.fetch||!window.Promise){ status.textContent="The live feed needs a current browser."; return; }
-    Promise.all([fromEuropePMC(),fromCrossref(),fromOpenAlex()]).then(function(sets){
-      var merged=[]; sets.forEach(function(a){ merged=merged.concat(a); });
+    Promise.all([fromEuropePMC(),fromCrossref(),fromOpenAlex(),fetchJSON("data/overrides.json",6000).catch(function(){ return {}; })]).then(function(sets){
+      var excl=(sets.pop()||{}).exclude||{}, merged=[]; sets.forEach(function(a){ merged=merged.concat(a); });
       merged.sort(function(a,b){ return a.date<b.date?1:(a.date>b.date?-1:0); });
       var seen={}, out=[];
       merged.forEach(function(it){
         if(!it.title) return;
         if(/^OBORD: Occupational Blast Overpressure Research Database/i.test(it.title)) return; // OBORD's own Zenodo dataset record
+        if(offTopic(it.title) || (it.doi && excl[it.doi])) return;
         var key=it.doi?("doi:"+it.doi):("t:"+normTitle(it.title));
         if(seen[key]) return; seen[key]=1; out.push(it);
       });

@@ -204100,65 +204100,6 @@
    "indexedFrom": "OpenAlex"
   },
   {
-   "no": 3981,
-   "year": 2026,
-   "title": "Dangerous fishing practices in the Philippines and their impact on the health of fishermen",
-   "authors": [
-    [
-     "Gado",
-     "Vincent Jay Hindap"
-    ],
-    [
-     "Malinda",
-     "Reymark Padla"
-    ],
-    [
-     "Moscoso Jr.",
-     "Cresenciano B."
-    ],
-    [
-     "Morada",
-     "Joseph M."
-    ],
-    [
-     "Lucero-Prisno",
-     "Don Eliseo III"
-    ]
-   ],
-   "group": "",
-   "journal": "International Maritime Health",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.5603/imh.109922",
-   "pmid": "43162341",
-   "url": "https://doi.org/10.5603/imh.109922",
-   "setting": "Civilian occupational",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
-   "category": "Occupational blast and health outcomes",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Pulmonary",
-    "Auditory",
-    "Abdominal and gastrointestinal",
-    "Musculoskeletal and extremity"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 3982,
    "year": 2026,
    "title": "Brain Structural Changes in Blast-Exposed Special Operations Forces Soldiers",
