@@ -18,7 +18,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
-//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi|reports|engineering   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI; "reports" = report records and records with a report-repository DOI)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi|reports|engineering|cte   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI; "reports" = report records and records with a report-repository DOI)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -52,7 +52,7 @@ const V = {
   type: ["Prospective cohort", "Retrospective cohort", "Cross-sectional", "Case-control", "Randomized trial", "Field study, exposed and control", "Field study, repeated measures", "Field exposure measurement", "Validation study", "Laboratory or field test", "Modeling or simulation", "Animal study", "Case series or case report", "Systematic review or meta-analysis", "Scoping review", "Narrative review", "Secondary analysis", "Technical or surveillance report", "Other"],
   organ: ["Brain and nervous system", "Auditory", "Vestibular", "Visual and ocular", "Pulmonary", "Cardiovascular", "Abdominal and gastrointestinal", "Musculoskeletal and extremity", "Skin and burns", "Not stated in abstract"],
   cond: ["Traumatic brain injury", "Cognitive problems and memory loss", "Headache", "Tinnitus", "Hearing loss", "Sleep disturbance", "PTSD", "Adjustment disorder",
-    "Depressive disorders", "Anxiety disorders", "Bipolar disorder", "Migraine", "Dizziness, vertigo, and balance", "Post-concussive syndrome", "Delirium and dementia", "Vision problems", "Syncope", "Fatigue"]
+    "Depressive disorders", "Anxiety disorders", "Bipolar disorder", "Migraine", "Dizziness, vertigo, and balance", "Post-concussive syndrome", "Delirium and dementia", "Chronic traumatic encephalopathy and neurodegeneration", "Vision problems", "Syncope", "Fatigue"]
 };
 
 const SYSTEM = `You screen studies for OBORD, the Occupational Blast Overpressure Research Database, a public registry used by clinicians and researchers. You read one study's title and abstract and apply the registry's inclusion rules exactly. Accuracy matters more than coverage: when the abstract does not establish a point, say so rather than guess.
@@ -85,7 +85,7 @@ HOLD (decision "hold"): use only when the title and abstract together cannot est
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
-- Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured.
+- Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
 - report=true only for government technical, surveillance, or conference reports.
 
 REPORT FIELDS (only when report=true; these decide whether the work is listed on OBORD's Government and NATO reports page instead of with the studies):
@@ -323,6 +323,12 @@ const REPORT_DOI = /^10\.(21236|2172|7249|17226|14339)\//;
 const reportNos = new Set(screened.records.filter(r => r.report || REPORT_DOI.test(r.doi || "")).map(r => r.no));
 if (RS === "reports") for (const i of queue.items)
   if (i.screening === "included" && i.recordNo && reportNos.has(i.recordNo) && i.screenedBy !== "curator") i.screening = "pending";
+// "cte" returns records whose titles or tags point to CTE or neurodegeneration, so the
+// condition added in December 2026 is applied to them.
+const CTE_TITLE = /chronic traumatic encephalopath|\bCTE\b|neurodegenerat|tauopath|\btau\b|astroglial scar|dementia|alzheimer/i;
+const cteNos = new Set(screened.records.filter(r => CTE_TITLE.test(r.title || "") || (r.cond || []).includes("Delirium and dementia")).map(r => r.no));
+if (RS === "cte") for (const i of queue.items)
+  if (i.screening === "included" && i.recordNo && cteNos.has(i.recordNo) && i.screenedBy !== "curator") i.screening = "pending";
 // "engineering" returns preclinical records that are protective-equipment or exposure-
 // measurement studies rather than animal, cadaver, or cell work, so the revised rule
 // moves them to the human-relevant index.

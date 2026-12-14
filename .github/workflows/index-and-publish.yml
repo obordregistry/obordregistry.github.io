@@ -11,7 +11,7 @@ on:
         description: "Backfill from this date (YYYY-MM-DD). Leave blank for an incremental run."
         required: false
       rescreen:
-        description: "Re-screen earlier decisions first: organ, included, all, excluded, human, every, nodoi, reports, or engineering. Leave blank for none."
+        description: "Re-screen earlier decisions first: organ, included, all, excluded, human, every, nodoi, reports, engineering, or cte. Leave blank for none."
         required: false
 
 permissions:
@@ -50,7 +50,7 @@ jobs:
           RESCREEN: ${{ github.event.inputs.rescreen }}
         run: |
           case "$RESCREEN" in
-            organ|included|all|excluded|human|every|nodoi|reports|engineering) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
+            organ|included|all|excluded|human|every|nodoi|reports|engineering|cte) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
             *) node indexer/obord-screener.mjs ;;
           esac
       - name: Remove duplicates and non-study documents

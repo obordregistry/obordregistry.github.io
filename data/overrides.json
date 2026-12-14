@@ -131,6 +131,13 @@
   "10.1093/milmed/usae400": {
    "exposure": "High-level blast",
    "reason": "December 2026 audit: the abstract concerns combat blast-related mild TBI against blunt-impact TBI and uninjured controls; no low-level blast exposure is described."
+  },
+  "10.1002/jmri.29419": {
+   "cond": [
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
+   ],
+   "reason": "December 2026 audit: the authors list chronic traumatic encephalopathy as a keyword and interpret the volume loss, white matter lesions and enlarged Virchow-Robin spaces as a possible neurodegenerative process on the spectrum of CTE (full text, Discussion)."
   }
  }
 }
