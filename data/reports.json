@@ -307,11 +307,10 @@
    "exposure": "Repetitive low-level blast",
    "url": "https://www.dva.gov.au/node/23261",
    "note": "Baseline report. DVA also lists Addendum 1, not yet indexed.",
-   "urlCheckedOn": "2026-12-13",
+   "urlCheckedOn": "2026-12-14",
    "preclinical": false,
-   "urlFailures": 2,
-   "urlLastFailure": "2026-12-14 timed out",
-   "withdrawn": true
+   "urlFailures": 0,
+   "urlAutoCheck": "refused by the site 2026-12-14 (timed out); checked by hand"
   }
  ]
 }

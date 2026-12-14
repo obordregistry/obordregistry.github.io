@@ -103,22 +103,29 @@ if (!process.argv.includes("--no-url-check")) {
     for (const r of rep.records) {
       if (!r.url) continue;
       let ok = false, blocked = false, why = "";
-      try {
-        let res = await fetch(r.url, { redirect: "follow", headers: { "User-Agent": "OBORD indexer (https://obordregistry.org; info@obordregistry.org)" }, signal: AbortSignal.timeout(60000) });
-        // Some sites (health.mil among them) answer a declared indexer with "not found";
-        // the address is tried once more as an ordinary browser before it counts as failed.
-        if (!res.ok) res = await fetch(r.url, { redirect: "follow", headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept": "text/html,application/pdf,*/*" }, signal: AbortSignal.timeout(60000) });
+      const get = async ua => {
+        try { return await fetch(r.url, { redirect: "follow", headers: { "User-Agent": ua, "Accept": "text/html,application/pdf,*/*" }, signal: AbortSignal.timeout(60000) }); }
+        catch (e) { why = e.name === "TimeoutError" ? "timed out" : e.message; return null; }
+      };
+      let res = await get("OBORD indexer (https://obordregistry.org; info@obordregistry.org)");
+      // Some sites (health.mil among them) answer a declared indexer with "not found", and
+      // some (dva.gov.au among them) never answer it at all; the address is tried once more
+      // as an ordinary browser before it counts as failed.
+      if (!res || !res.ok) res = (await get("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36")) || res;
+      if (res) {
         ok = res.ok; why = String(res.status);
         // Some issuing sites (sto.nato.int among them) refuse all scripted requests. A refusal
         // says nothing about whether the report is still there, so it is not counted as a
-        // failure; the curator checks those addresses by hand at the quarterly review.
+        // failure; the curator checks those addresses by hand at the monthly review.
         blocked = [401, 403, 429].includes(res.status) || res.headers.get("cf-mitigated") === "challenge";
-      } catch (e) { why = e.name === "TimeoutError" ? "timed out" : e.message; }
+      } else if (why === "timed out") blocked = true; // a site that never answers the runner is treated as a refusal
       if (blocked) { r.urlAutoCheck = `refused by the site ${today} (${why}); checked by hand`; console.log(`No. ${r.no} could not be checked automatically (${why}); last checked by hand ${r.urlCheckedOn || "never"}`); continue; }
       delete r.urlAutoCheck;
       if (ok) { r.urlCheckedOn = today; r.urlFailures = 0; if (r.withdrawn) { delete r.withdrawn; console.log(`Restored No. ${r.no}`); } }
       else {
-        r.urlFailures = (r.urlFailures || 0) + 1; r.urlLastFailure = `${today} ${why}`;
+        // Failures count once per day, so two runs on the same day cannot withdraw a report.
+        if (!(r.urlLastFailure || "").startsWith(today)) r.urlFailures = (r.urlFailures || 0) + 1;
+        r.urlLastFailure = `${today} ${why}`;
         if (r.urlFailures >= 2 && !r.withdrawn) { r.withdrawn = true; console.log(`Withdrawn No. ${r.no}: ${why}`); }
       }
       console.log(`No. ${r.no} ${ok ? "opens" : "failed (" + why + ")"}: ${r.url}`);
