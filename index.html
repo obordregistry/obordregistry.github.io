@@ -265,7 +265,7 @@
 
         <div class="grp">
           <p class="glabel">Refine</p>
-          <div class="field"><label for="f-status">Record status</label><select id="f-status"><option value="">All records</option><option value="appraised">Appraised</option><option value="screened">Machine-screened</option><option value="indexed">Indexed, not yet appraised</option></select></div>
+          <select id="f-status" hidden aria-hidden="true"><option value=""></option></select>
           <div class="field"><label for="f-setting">Setting</label><select id="f-setting"><option value="">All settings</option></select></div>
           <div class="field"><label for="f-exp">Exposure type</label><select id="f-exp"><option value="">All exposure types</option></select></div>
           <div class="field"><label for="f-stream">Evidence stream</label><select id="f-stream"><option value="">All streams</option></select></div>
@@ -591,18 +591,11 @@ function obordStart(){
         '<div class="recno">No. '+pad(d.no)+'</div>'+
         '<div>'+
           '<div class="tags">'+
-            (appraised?
-              '<span class="pill set">'+esc(d.setting)+'</span>'+
-              '<span class="pill exp">'+esc(d.exposure)+'</span>'+
-              '<span class="pill stream">'+esc(d.stream)+'</span>'+
-              '<span class="pill type">'+esc(d.type)+'</span>'
-            : machine?
-              '<span class="pill cond">Machine-screened</span>'+(d.preclinical?'<span class="pill type">Preclinical</span>':'')+
-              (d.setting&&d.setting!=="Not stated in abstract"?'<span class="pill set">'+esc(d.setting)+'</span>':'')+
-              (d.exposure&&d.exposure!=="Not stated in abstract"?'<span class="pill exp">'+esc(d.exposure)+'</span>':'')+
-              (d.stream?'<span class="pill stream">'+esc(d.stream)+'</span>':'')+
-              (d.type?'<span class="pill type">'+esc(d.type)+'</span>':'')
-            : '<span class="pill cond">Indexed, not yet appraised</span>')+
+            (d.preclinical?'<span class="pill type">Preclinical</span>':'')+
+            (d.setting&&d.setting!=="Not stated in abstract"?'<span class="pill set">'+esc(d.setting)+'</span>':'')+
+            (d.exposure&&d.exposure!=="Not stated in abstract"?'<span class="pill exp">'+esc(d.exposure)+'</span>':'')+
+            (d.stream?'<span class="pill stream">'+esc(d.stream)+'</span>':'')+
+            (d.type?'<span class="pill type">'+esc(d.type)+'</span>':'')+
           '</div>'+
           '<h3><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(d.title)+'</a></h3>'+
           '<p class="byline">'+esc(by)+'</p>'+
@@ -613,7 +606,6 @@ function obordStart(){
           '<div class="actions">'+
             '<a class="srclink" href="'+esc(url)+'" target="_blank" rel="noopener">'+(d.doi?'DOI '+esc(d.doi):(d.pmid?'PubMed '+esc(d.pmid):'View source'))+'</a>'+
             '<button type="button" class="btn cite-btn" aria-expanded="false">Cite</button>'+
-            '<span class="status">'+(appraised?'Appraised from abstract':machine?'Tags assigned automatically from the title and abstract':'Indexed from '+esc(d.indexedFrom||'registry metadata')+'; appraisal pending')+'</span>'+
           '</div>'+
           '<div class="cite-panel" hidden>'+
             '<div class="cite-row"><label for="cs-'+d.no+'">Citation style</label>'+
@@ -899,10 +891,10 @@ function obordStart(){
   function csvCell(v){ v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
   $("sh-csv").addEventListener("click",function(){
     var today=new Date().toISOString().slice(0,10), ver=BUILD?BUILD.commit.slice(0,7):"";
-    var head=["record_no","title","authors","year","journal","doi","pmid","link","status","setting","exposure","evidence_stream","topic","study_type","organ_systems","conditions","preprint","preclinical","search","retrieved","catalog_version"];
+    var head=["record_no","title","authors","year","journal","doi","pmid","link","setting","exposure","evidence_stream","topic","study_type","organ_systems","conditions","preprint","preclinical","search","retrieved","catalog_version"];
     var lines=[head.join(",")], desc=describe(), url=shareURL();
     lastRows.forEach(function(d){
-      lines.push([d.no,d.title,d.authors.map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.year,d.journal,d.doi||"",d.pmid||"",link(d),d.status,d.setting,d.exposure,d.stream,d.category,d.type,d.organs.join("; "),(d.cond||[]).join("; "),d.preprint?"yes":"no",d.preclinical?"yes":"no",url,today,ver].map(csvCell).join(","));
+      lines.push([d.no,d.title,d.authors.map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.year,d.journal,d.doi||"",d.pmid||"",link(d),d.setting,d.exposure,d.stream,d.category,d.type,d.organs.join("; "),(d.cond||[]).join("; "),d.preprint?"yes":"no",d.preclinical?"yes":"no",url,today,ver].map(csvCell).join(","));
     });
     var blob=new Blob(["\ufeff"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}), a=document.createElement("a");
     a.href=URL.createObjectURL(blob); a.download="obord-search-"+today+".csv"; document.body.appendChild(a); a.click();

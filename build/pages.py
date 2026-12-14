@@ -69,14 +69,7 @@ PAGES = {}
 PAGES["disclaimer.html"] = ("Disclaimer", "What OBORD is, what its tags mean, and the limits of its records.", "\n".join([
   S("About this site", "OBORD, the Occupational Blast Overpressure Research Database, is a free index of published research on blast overpressure and blast injury among people exposed at work and civilians exposed to explosions. Timothy J. Grossman operates it. OBORD links to studies published elsewhere and describes what each study examined. It is offered for research and educational use."),
   S("What a condition tag means", "A condition appears on a record when the study measured it as an outcome."),
-  """      <h2>Record status</h2>
-      <p>Each record carries one of three statuses:</p>
-      <ul>
-        <li>An <em>appraised</em> record has been reviewed by the curator against the study's abstract.</li>
-        <li>A <em>machine-screened</em> record was selected and tagged automatically by an AI language model applying OBORD's published inclusion rules to the title and abstract. Its tags have not been verified by a person and may contain errors.</li>
-        <li>An <em>indexed</em> record has been identified and awaits appraisal.</li>
-      </ul>
-      <p>The <a href="methods.html">Methods page</a> describes each step.</p>""",
+  S("How records are tagged", "Most records were selected and tagged automatically by an AI language model applying OBORD's published inclusion rules to the title and abstract. Their tags may contain errors. The <a href=\"methods.html\">Methods page</a> describes each step."),
   S("Accuracy and completeness", "Bibliographic details come from Crossref, Europe PMC, and OpenAlex, and OBORD does not guarantee that they are complete, current, or free of error. The index does not hold every relevant study, and a study's absence says nothing about its quality. Readers should rely on and cite the published study itself. The site and its data are provided as is, without warranty of any kind, as the <a href=\"terms.html\">Terms of Use</a> set out."),
   S("Outside links", "Links lead to publishers, repositories, and other sites that OBORD does not control. OBORD is not responsible for their content, availability, or privacy practices, and a link is not an endorsement."),
   S("Independence", "OBORD is not affiliated with, sponsored by, or endorsed by any government agency, or any publisher or author whose work it lists."),
@@ -90,7 +83,7 @@ PAGES["terms.html"] = ("Terms of Use", "The terms for using OBORD, its data, and
   S("Credit", "When you share or adapt OBORD content, CC BY 4.0 requires you to do four things: name OBORD as the source, link to obordregistry.org, link to the license, and say whether you changed the material. A suggested citation:") +
   "\n      <blockquote>Grossman, T. J. (2026). <em>OBORD: Occupational Blast Overpressure Research Database</em> [Data set]. https://obordregistry.org</blockquote>\n      <p>To cite a particular search, use Cite this search on the home page; its catalog version identifies the data exactly as it stood when you searched.</p>",
   S("Embedding", "You may embed OBORD on your own website at no charge, using the code on the <a href=\"embed.html\">Embed page</a>. Leave the embedded content unaltered, keep the link back to OBORD in place, and do not present the embed in a way that suggests OBORD endorses your site or its views."),
-  S("Fair use of the site", "Please draw data from the published data files rather than through repeated automated page requests. Do not interfere with the site's operation, and do not misrepresent its records. That includes presenting machine-screened tags as verified, or presenting a condition tag as a finding that an exposure caused a condition."),
+  S("Fair use of the site", "Please draw data from the published data files rather than through repeated automated page requests. Do not interfere with the site's operation, and do not misrepresent its records. That includes presenting automatically assigned tags as verified, or presenting a condition tag as a finding that an exposure caused a condition."),
   S("No warranty", "The site and its data are provided as is and as available, without warranty of any kind, express or implied. This includes any warranty of accuracy, completeness, fitness for a particular purpose, or uninterrupted availability."),
   S("Limitation of liability", "To the fullest extent the law allows, the operator is not liable for any loss or damage arising from use of the site, its data, or the sites it links to. This covers direct, indirect, incidental, and consequential loss."),
   S("Changes", "The operator may change the site, its content, or these terms at any time. The date at the top shows when the terms last changed. Continued use after a change means acceptance of the revised terms."),
@@ -142,12 +135,6 @@ PAGES["methods.html"] = ("Methods and AI Disclosure", "How OBORD finds, screens,
       <p>For included works, the model assigns tags for setting, exposure type, evidence stream, topic, study design, organ systems examined, and conditions measured. It can only choose from the fixed vocabulary set out below. It is instructed to mark a point "Not stated in abstract" rather than infer it, and to tag a condition only when the study measured it as an outcome.</p>
       <p>Each study appears once. Peer-review reports and decision letters are removed. When the same work is found more than once, by a shared DOI or PubMed ID, or by the same title and first author within two years where one copy is a preprint, a repository or media copy, or a PubMed-only record, OBORD keeps one record, the published version where there is one. Record numbers of removed copies are never reused. Every indexing run is kept in the public repository's history, and each published catalog carries a version code, so any past state of the registry can be recovered.</p>""",
   S("What is included and excluded", "High-level blast events, such as improvised explosive devices (IEDs), vehicle-borne IEDs (VBIEDs), explosively formed penetrators (EFPs), mines, bombs, and industrial or accidental explosions, are included, as is repetitive low-level exposure from weapons fire, breaching, demolition, and training. Blast injury to any organ system is included, and each record is tagged by the organ systems it examined. Animal, cadaver, cell, and computational studies are included in a separate preclinical group, hidden from search by default. Civilian victims are included when they were physically exposed to the blast and the study measures a physical, neurological, auditory, vestibular, or visual outcome, a blast injury, or its treatment. Mental-health studies of survivors, witnesses, or responders are excluded unless the study establishes physical blast exposure and measures it as the exposure, because the psychological trauma of an attack is not blast exposure. For every population, studies of care delivery, triage, logistics, preparedness, public health planning, or media coverage, in which blast is only the cause of injury, are excluded. Also excluded are works that are not about blast overpressure or blast injury, and editorials, commentary, and news."),
-  """      <h2>Record status</h2>
-      <ul>
-        <li>An <em>appraised</em> record has been reviewed by the operator against the study's abstract.</li>
-        <li>A <em>machine-screened</em> record carries the model's tags, which a person has not yet verified.</li>
-        <li>An <em>indexed</em> record has been identified and awaits appraisal.</li>
-      </ul>""",
   """      <h2>Condition vocabulary</h2>
       <p>Conditions are held in tiers according to the state of the evidence:</p>
       <ul>
@@ -191,7 +178,7 @@ PAGES["corrections.html"] = ("Corrections and Contact", "How to report an error,
 def footer(): return FOOTER.replace("THEMEATTR", "data-theme-toggle")
 
 # Pages revised after the common date carry their own.
-DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 13, 2026", "methods.html": "December 13, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
+DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 14, 2026", "methods.html": "December 14, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
 for fname, (title, desc, body) in PAGES.items():
     out = HEAD.format(title=html.escape(title), desc=html.escape(desc), fname=fname, updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
     (ROOT / fname).write_text(out, encoding="utf-8")
@@ -199,7 +186,7 @@ for fname, (title, desc, body) in PAGES.items():
 
 # ---- Government and NATO reports page ----
 REPORTS_UPDATED = "December 14, 2026"
-reports_body = """      <p>Official reports on blast overpressure and blast injury, kept apart from the academic studies: U.S. government reports, reports to the U.S. Congress, NATO reports, and reports from NATO member countries and allied nations. Each record links to the report on the issuing body's own website, or to its DOI. Reports found by the automated search are tagged automatically. Reports marked <em>appraised</em> were reviewed by the operator against the report itself; those marked <em>indexed, not yet appraised</em> were added by the operator and await that review. Condition and organ tags on a report mean the report addresses that topic.</p>
+reports_body = """      <p>Official reports on blast overpressure and blast injury, kept apart from the academic studies: U.S. government reports, reports to the U.S. Congress, NATO reports, and reports from NATO member countries and allied nations. Each record links to the report on the issuing body's own website, or to its DOI. Reports found by the automated search are tagged automatically. Condition and organ tags on a report mean the report addresses that topic.</p>
       <form class="rp-controls" id="rp-form" role="search" onsubmit="return false">
         <div class="rp-row">
           <div class="rp-fld rp-cat"><label for="rp-cat">Report category</label><select id="rp-cat"><option value="">All government and NATO reports</option></select></div>
@@ -221,7 +208,7 @@ reports_body = """      <p>Official reports on blast overpressure and blast inju
           </fieldset>
         </div>
       </form>
-      <p class="rp-qual">Tags on reports found by the automated search are assigned by machine. Reports marked appraised were reviewed by the operator. See <a href="methods.html">Methods</a>.</p>
+      <p class="rp-qual">Tags on reports found by the automated search are assigned by machine. See <a href="methods.html">Methods</a>.</p>
       <div class="rp-active" id="rp-active" role="group" aria-label="Active filters" hidden></div>
       <div class="rp-share" role="group" aria-label="Share or cite this search">
         <button type="button" class="btn" id="sh-link">Copy link</button>
@@ -465,8 +452,8 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
   function cell(v){ v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
   $("sh-csv").addEventListener("click",function(){
     var today=new Date().toISOString().slice(0,10), ver=BUILD?BUILD.commit.slice(0,7):"", url=shareURL();
-    var lines=[["record_no","title","authors","issuer","report_number","date","year","category","publication_types","focus","commissioned_by","exposure","setting","conditions","status","doi","link","search","retrieved","catalog_version"].join(",")];
-    lastRows.forEach(function(d){ lines.push([d.no,d.title,(d.authors||[]).map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.issuer||d.journal||"",d.reportNumber||"",d.date||"",d.year||"",d.reportCategory,d.pubTypes.join("; "),d.focus.join("; "),d.commissionedBy||"",d.exposure||"",d.setting||"",(d.cond||[]).join("; "),d.status||"",d.doi||"",link(d),url,today,ver].map(cell).join(",")); });
+    var lines=[["record_no","title","authors","issuer","report_number","date","year","category","publication_types","focus","commissioned_by","exposure","setting","conditions","doi","link","search","retrieved","catalog_version"].join(",")];
+    lastRows.forEach(function(d){ lines.push([d.no,d.title,(d.authors||[]).map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.issuer||d.journal||"",d.reportNumber||"",d.date||"",d.year||"",d.reportCategory,d.pubTypes.join("; "),d.focus.join("; "),d.commissionedBy||"",d.exposure||"",d.setting||"",(d.cond||[]).join("; "),d.doi||"",link(d),url,today,ver].map(cell).join(",")); });
     var blob=new Blob(["﻿"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}), a=document.createElement("a");
     a.href=URL.createObjectURL(blob); a.download="obord-reports-"+today+".csv"; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1000);
     flash("sh-status","Downloaded "+fmt(lastRows.length)+" "+(lastRows.length===1?"report":"reports")+".");
@@ -491,7 +478,6 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
       if(d.exposure&&d.exposure!=="Not stated in abstract") tags.push('<span class="e">'+esc(d.exposure)+'</span>');
       (d.cond||[]).slice(0,4).forEach(function(t){ tags.push('<span>'+esc(t)+'</span>'); });
       if(d.preclinical) tags.push('<span>Preclinical</span>');
-      tags.push('<span>'+(d.status==="appraised"?"Appraised":d.status==="indexed"?"Indexed, not yet appraised":"Machine-screened")+'</span>');
       var li=document.createElement("li"); li.className="rp-item";
       li.innerHTML='<a class="t" href="'+esc(link(d))+'" target="_blank" rel="noopener">'+esc(ent(d.title))+'</a>'+
         '<span class="rp-meta">No. '+d.no+(meta?' · '+esc(meta):'')+'</span>'+
@@ -567,7 +553,7 @@ embed_body = "\n".join([
   S("Terms for embedding", "Embedding is free. Leave the embedded content unaltered, keep the link back to OBORD in place, and do not present the embed in a way that suggests OBORD endorses your site or its views. The full terms are in the <a href=\"terms.html\">Terms of Use</a>."),
   S("Privacy", "The embed loads OBORD's data files from obordregistry.org. It does not use the live research feed and stores nothing in the visitor's browser. It counts each time it loads with Cloudflare Web Analytics, as described in the Privacy Notice. The optional resize script only reads the embed's height. GitHub, which hosts OBORD, logs visitors' IP addresses as described in the <a href=\"privacy.html\">Privacy Notice</a>."),
   S("Showing OBORD's counts", "The numbers in OBORD's catalog headings are published in a small open data file, <a href=\"data/summary.json\">data/summary.json</a>, updated with each indexing run. A site that shows these numbers should credit OBORD and link to obordregistry.org."),
-  S("For developers", "OBORD's records are published as open data files: <a href=\"data/records.json\">data/records.json</a> for appraised records and <a href=\"data/screened.json\">data/screened.json</a> for machine-screened records, and <a href=\"data/reports.json\">data/reports.json</a> for government and NATO reports added by the operator. They are licensed under CC BY 4.0, and any site may read them directly. Please give credit as the <a href=\"terms.html\">Terms of Use</a> describe."),
+  S("For developers", "OBORD's records are published as open data files: <a href=\"data/records.json\">data/records.json</a> and <a href=\"data/screened.json\">data/screened.json</a> for studies, and <a href=\"data/reports.json\">data/reports.json</a> for government and NATO reports added by the operator. They are licensed under CC BY 4.0, and any site may read them directly. Please give credit as the <a href=\"terms.html\">Terms of Use</a> describe."),
 ])
 embed_script = """<script>
 (function(){

@@ -304,7 +304,7 @@
       var meta=[by,d.journal,d.year], extra="";
       if(d.reportCategory){
         meta=[d.issuer&&d.issuer!==d.journal?d.issuer:d.journal,d.reportNumber,d.date&&String(d.date).length>4?d.date:d.year];
-        tags=[d.reportCategory].concat(d.pubTypes||[],d.focus||[],tags,[d.status==="appraised"?"Appraised":d.status==="indexed"?"Indexed, not yet appraised":"Machine-screened"]);
+        tags=[d.reportCategory].concat(d.pubTypes||[],d.focus||[],tags);
         if(d.commissionedBy) extra+='<span class="com">Commissioned by '+esc(d.commissionedBy)+'</span>';
         if(d.summary) extra+='<p class="sum">'+esc(d.summary)+'</p>';
       }
