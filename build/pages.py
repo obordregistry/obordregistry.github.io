@@ -68,7 +68,7 @@ PAGES = {}
 
 PAGES["disclaimer.html"] = ("Disclaimer", "What OBORD is, what its tags mean, and the limits of its records.", "\n".join([
   S("About this site", "OBORD, the Occupational Blast Overpressure Research Database, is a free index of published research on blast overpressure and blast injury among people exposed at work and civilians exposed to explosions. Timothy J. Grossman operates it. OBORD links to studies published elsewhere and describes what each study examined. It is offered for research and educational use."),
-  S("What a condition tag means", "A condition appears on a record when the study measured it as an outcome. The tag does not mean the study found an effect, and it never means that an exposure caused a condition in any person."),
+  S("What a condition tag means", "A condition appears on a record when the study measured it as an outcome."),
   """      <h2>Record status</h2>
       <p>Each record carries one of three statuses:</p>
       <ul>
@@ -191,7 +191,7 @@ PAGES["corrections.html"] = ("Corrections and Contact", "How to report an error,
 def footer(): return FOOTER.replace("THEMEATTR", "data-theme-toggle")
 
 # Pages revised after the common date carry their own.
-DATES = {"terms.html": "December 13, 2026", "methods.html": "December 13, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
+DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 13, 2026", "methods.html": "December 13, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
 for fname, (title, desc, body) in PAGES.items():
     out = HEAD.format(title=html.escape(title), desc=html.escape(desc), fname=fname, updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
     (ROOT / fname).write_text(out, encoding="utf-8")
