@@ -86,6 +86,15 @@
   .chip:hover{border-color:var(--accent)}
   .chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
   .chip .n{opacity:.7;font-variant-numeric:tabular-nums;margin-left:5px}
+  .chip:disabled,.segchip:disabled{opacity:.45;cursor:default;border-color:var(--line)}
+  .active{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-4px 0 12px}
+  .active[hidden]{display:none}
+  .active .lbl{font-size:.84rem;font-weight:600;color:var(--muted);margin-right:2px}
+  .fchip{font:inherit;font-size:.84rem;padding:4px 10px;border:1px solid var(--chip-on);background:var(--chip-on);color:var(--chip-on-ink);border-radius:999px;cursor:pointer}
+  .fchip span{margin-left:6px;font-weight:700}
+  .fchip:hover{opacity:.85}
+  .linkbtn{font:inherit;font-size:.84rem;background:none;border:0;padding:4px 6px;color:var(--accent-ink);text-decoration:underline;cursor:pointer}
+  .qual{font-size:.82rem;color:var(--muted);margin:-6px 0 12px}
   .setrow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
   .segchip{font:inherit;font-size:.9rem;font-weight:600;padding:7px 14px;border:1px solid var(--line);background:var(--chip);color:var(--chip-ink);border-radius:999px;cursor:pointer}
   .segchip:hover{border-color:var(--accent)}
@@ -274,6 +283,8 @@
           <button type="button" class="btn" id="clear">Clear all</button>
         </div>
 
+        <p class="qual">Most tags are assigned by machine from abstracts. See <a href="methods.html">Methods</a>.</p>
+        <div class="active" id="active" role="group" aria-label="Active filters" hidden></div>
         <div class="share" role="group" aria-label="Share or cite this search">
           <button type="button" class="btn" id="sh-link">Copy link</button>
           <button type="button" class="btn" id="sh-cite" aria-expanded="false" aria-controls="citepanel">Cite this search</button>
@@ -424,25 +435,35 @@ function obordStart(){
   }
   function authorText(d){ return d.authors.map(function(a){return a[0]+" "+a[1];}).join(" "); }
   function hay(d){ return (d.title+" "+authorText(d)+" "+d.journal+" "+d.setting+" "+d.exposure+" "+d.stream+" "+d.category+" "+d.type+" "+d.population+" "+d.finding+" "+(d.cond||[]).join(" ")+" "+d.organs.join(" ")+" "+d.year).toLowerCase(); }
-  function matches(d){
+  // Filters that are not facets: a record failing one of these is out of every count.
+  function baseOK(d){
     var term=q.value.trim().toLowerCase();
-    if(term && hay(d).indexOf(term)===-1) return false;
-    if(condState && (d.cond||[]).indexOf(condState)===-1) return false;
-    if($("f-status").value && d.status!==$("f-status").value) return false;
+    if(term && (d._h||(d._h=hay(d))).indexOf(term)===-1) return false;
     if(!yearOK(d)) return false;
-    if(fSetting.value && d.setting!==fSetting.value) return false;
-    if(fExp.value && d.exposure!==fExp.value) return false;
-    if(fStream.value && d.stream!==fStream.value) return false;
-    if(fTopic.value && d.category!==fTopic.value) return false;
-    if(fType.value && d.type!==fType.value) return false;
-    if(fOrgan.value && d.organs.indexOf(fOrgan.value)===-1) return false;
     if(!incPre.checked && d.preprint) return false;
-    if(!incRep.checked && d.report) return false;
     if(!incPcl.checked && d.preclinical) return false;
     if(pclOnly && !d.preclinical) return false;
+    return true;
+  }
+  // Facets a record fails. Each facet's counts ignore its own choice and honor the others.
+  function fails(d){
+    var f=[];
+    if($("f-status").value && d.status!==$("f-status").value) f.push("status");
+    if(fSetting.value && d.setting!==fSetting.value) f.push("setting");
+    if(fExp.value && d.exposure!==fExp.value) f.push("exposure");
+    if(fStream.value && d.stream!==fStream.value) f.push("stream");
+    if(fTopic.value && d.category!==fTopic.value) f.push("topic");
+    if(fType.value && d.type!==fType.value) f.push("type");
+    if(fOrgan.value && d.organs.indexOf(fOrgan.value)===-1) f.push("organ");
+    if(condState && (d.cond||[]).indexOf(condState)===-1) f.push("cond");
+    if(!inSet(d,setState)) f.push("pop");
+    if(!inExp(d,expState)) f.push("expg");
+    return f;
+  }
+  function matches(d){
+    if(!baseOK(d) || fails(d).length) return false;
+    if(!incRep.checked && d.report) return false;
     if(repOnly && !d.report) return false;
-    if(!inSet(d,setState)) return false;
-    if(!inExp(d,expState)) return false;
     return true;
   }
   function score(d,term){
@@ -527,7 +548,7 @@ function obordStart(){
     var size=parseInt($("per-page").value,10)||25, pages=Math.max(1,Math.ceil(all.length/size));
     if(!keepPage) page=1; keepPage=false; if(page>pages) page=pages;
     var first=(page-1)*size, rows=all.slice(first,first+size);
-    elCount.textContent=all.length; lastRows=all; writeURL();
+    elCount.textContent=all.length; lastRows=all; writeURL(); updateFacets(); showActive();
     elResults.innerHTML="";
     elEmpty.hidden=all.length!==0;
     var pg=$("pager"); pg.hidden=all.length<=size;
@@ -792,25 +813,28 @@ function obordStart(){
   // Plain-words description of the current search, for the citation and the CSV name.
   var SETNAME={mil:"military",mle:"military and law enforcement",le:"law enforcement",civ:"civilian"};
   var EXPNAME={hlb:"high-level blast",llb:"low-level blast",mix:"mixed exposure"};
-  function describe(){
-    var parts=[], t=timeVal();
-    if(q.value.trim()) parts.push('search, "'+q.value.trim()+'"');
-    if(setState) parts.push("population, "+SETNAME[setState]);
-    if(fSetting.value) parts.push("setting, "+fSetting.value.toLowerCase());
-    if(expState) parts.push("exposure, "+EXPNAME[expState]);
-    if(fExp.value) parts.push("exposure, "+fExp.value.toLowerCase());
-    if(condState) parts.push("condition, "+condState.toLowerCase());
-    if(fOrgan.value) parts.push("organ system, "+fOrgan.value.toLowerCase());
-    if(fStream.value) parts.push("evidence stream, "+fStream.value.toLowerCase());
-    if(fTopic.value) parts.push("topic, "+fTopic.value.toLowerCase());
-    if(fType.value) parts.push("study type, "+fType.value.toLowerCase());
-    if($("f-status").value) parts.push("status, "+$("f-status").selectedOptions[0].textContent.toLowerCase());
-    if(PRESETS.indexOf(t)!==-1) parts.push("years, "+t+" onward");
-    if(t==="custom" && (yrFrom.value||yrTo.value)) parts.push("years, "+(yrFrom.value||"earliest")+" to "+(yrTo.value||"latest"));
-    if(!incPre.checked) parts.push("preprints excluded");
-    if(pclOnly) parts.push("preclinical studies only"); else if(incPcl.checked) parts.push("preclinical studies included");
-    return parts.length?parts.join("; "):"all human studies";
+  function activeFilters(){
+    var L=[], t=timeVal();
+    function add(text,clear){ L.push({text:text,clear:clear}); }
+    if(q.value.trim()) add('search, "'+q.value.trim()+'"',function(){ q.value=""; });
+    if(setState) add("population, "+SETNAME[setState],function(){ setState=""; setButtons(); });
+    if(fSetting.value) add("setting, "+fSetting.value.toLowerCase(),function(){ fSetting.value=""; });
+    if(expState) add("exposure, "+EXPNAME[expState],function(){ expState=""; });
+    if(fExp.value) add("exposure, "+fExp.value.toLowerCase(),function(){ fExp.value=""; });
+    if(condState) add("condition, "+condState.toLowerCase(),function(){ condState=""; allChips().forEach(function(ch){ ch.setAttribute("aria-pressed","false"); }); });
+    if(fOrgan.value) add("organ system, "+fOrgan.value.toLowerCase(),function(){ fOrgan.value=""; });
+    if(fStream.value) add("evidence stream, "+fStream.value.toLowerCase(),function(){ fStream.value=""; });
+    if(fTopic.value) add("topic, "+fTopic.value.toLowerCase(),function(){ fTopic.value=""; });
+    if(fType.value) add("study type, "+fType.value.toLowerCase(),function(){ fType.value=""; });
+    if($("f-status").value) add("status, "+($("f-status").selectedOptions[0].dataset.label||$("f-status").selectedOptions[0].textContent).toLowerCase(),function(){ $("f-status").value=""; });
+    if(PRESETS.indexOf(t)!==-1) add("years, "+t+" onward",function(){ $("t-any").checked=true; });
+    if(t==="custom" && (yrFrom.value||yrTo.value)) add("years, "+(yrFrom.value||"earliest")+" to "+(yrTo.value||"latest"),function(){ $("t-any").checked=true; yrFrom.value=""; yrTo.value=""; });
+    if(!incPre.checked) add("preprints excluded",function(){ incPre.checked=true; });
+    if(pclOnly) add("preclinical studies only",function(){ pclOnly=false; incPcl.checked=false; });
+    else if(incPcl.checked) add("preclinical studies included",function(){ incPcl.checked=false; });
+    return L;
   }
+  function describe(){ var L=activeFilters(); return L.length?L.map(function(x){ return x.text; }).join("; "):"all human studies"; }
   var BUILD=null;
   fetch("data/build.json",{cache:"no-cache"}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(j&&/^[0-9a-f]{7,40}$/.test(j.commit||"")) BUILD=j; if(!$("citepanel").hidden) showCite(); }).catch(function(){});
   var MON=["Jan.","Feb.","Mar.","Apr.","May","June","July","Aug.","Sept.","Oct.","Nov.","Dec."], MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -850,6 +874,57 @@ function obordStart(){
     setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1000);
     flash("sh-status","Downloaded "+lastRows.length.toLocaleString("en-US")+" "+(lastRows.length===1?"record":"records")+".");
   });
+
+  // ---- Live facet counts ----
+  var SELECTS={status:$("f-status"),setting:fSetting,exposure:fExp,stream:fStream,topic:fTopic,type:fType,organ:fOrgan};
+  var FVAL={status:function(d){return [d.status];},setting:function(d){return [d.setting];},exposure:function(d){return [d.exposure];},stream:function(d){return [d.stream];},topic:function(d){return [d.category];},type:function(d){return [d.type];},organ:function(d){return d.organs;},cond:function(d){return d.cond||[];},pop:function(d){ return SETS.slice(1).filter(function(x){ return inSet(d,x[0]); }).map(function(x){ return x[0]; }); }};
+  Object.keys(SELECTS).forEach(function(k){ Array.prototype.forEach.call(SELECTS[k].options,function(o){ o.dataset.label=o.textContent; }); });
+  function updateFacets(){
+    var keys=Object.keys(FVAL), C={}, T={};
+    keys.forEach(function(k){ C[k]={}; T[k]=0; });
+    DATA.forEach(function(d){
+      if(!baseOK(d)) return;
+      var f=fails(d); if(f.length>1) return;
+      keys.forEach(function(k){
+        if(f.length===1 && f[0]!==k) return;
+        T[k]++;
+        FVAL[k](d).forEach(function(v){ if(v) C[k][v]=(C[k][v]||0)+1; });
+      });
+    });
+    var fmt=function(n){ return n.toLocaleString("en-US"); };
+    Object.keys(SELECTS).forEach(function(k){
+      var sel=SELECTS[k];
+      Array.prototype.forEach.call(sel.options,function(o){
+        var n=o.value?(C[k][o.value]||0):T[k];
+        o.textContent=o.dataset.label+" ("+fmt(n)+")";
+        o.disabled=!!o.value && n===0 && sel.value!==o.value;
+      });
+    });
+    allChips().forEach(function(ch){
+      var n=C.cond[ch.dataset.cond]||0, on=ch.dataset.cond===condState;
+      ch.querySelector(".n").textContent=fmt(n); ch.disabled=n===0 && !on;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".segchip"),function(b){
+      var n=b.dataset.k?(C.pop[b.dataset.k]||0):T.pop, on=b.dataset.k===setState;
+      b.querySelector(".n").textContent=fmt(n); b.disabled=!!b.dataset.k && n===0 && !on;
+    });
+  }
+
+  // ---- Active-filter chips ----
+  function showActive(){
+    var host=$("active"), items=activeFilters();
+    host.innerHTML=""; host.hidden=!items.length; if(!items.length) return;
+    var l=document.createElement("span"); l.className="lbl"; l.textContent="Filters:"; host.appendChild(l);
+    items.forEach(function(it){
+      var b=document.createElement("button"); b.type="button"; b.className="fchip";
+      b.setAttribute("aria-label","Remove filter: "+it.text);
+      b.innerHTML=esc(it.text)+'<span aria-hidden="true">&times;</span>';
+      b.addEventListener("click",function(){ it.clear(); render(); var nx=$("active").querySelector(".fchip"); (nx||q).focus(); });
+      host.appendChild(b);
+    });
+    var c=document.createElement("button"); c.type="button"; c.className="linkbtn"; c.textContent="Clear all";
+    c.addEventListener("click",function(){ $("clear").click(); }); host.appendChild(c);
+  }
 
   readURL();
   render();
