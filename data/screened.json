@@ -107,7 +107,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "22",
    "issue": "12",
    "pages": "e72047",
@@ -127,18 +128,18 @@
    ],
    "cond": [
     "Cognitive problems and memory loss",
-    "Delirium and dementia",
     "Traumatic brain injury",
     "PTSD",
     "Depressive disorders",
-    "Hearing loss"
+    "Hearing loss",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -985,7 +986,8 @@
     ]
    ],
    "group": "",
-   "journal": "Neuroscience &amp; Biobehavioral Reviews",
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "publisher": "Elsevier BV",
    "volume": "192",
    "issue": "",
    "pages": "107052",
@@ -1004,19 +1006,17 @@
     "Cardiovascular"
    ],
    "cond": [
-    "Traumatic brain injury",
     "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Post-concussive syndrome",
-    "Depressive disorders",
-    "PTSD",
-    "Delirium and dementia"
+    "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -3597,6 +3597,7 @@
    ],
    "group": "",
    "journal": "bioRxiv",
+   "publisher": "openRxiv",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -3615,14 +3616,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -4547,6 +4549,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "",
    "issue": "",
    "pages": "08977151261446415",
@@ -4557,21 +4560,22 @@
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Prospective cohort",
+   "type": "Cross-sectional",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -5626,6 +5630,7 @@
    ],
    "group": "",
    "journal": "Brain Communications",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "8",
    "issue": "2",
    "pages": "fcag070",
@@ -5647,14 +5652,14 @@
     "Cognitive problems and memory loss",
     "Post-concussive syndrome",
     "Sleep disturbance",
-    "Fatigue"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -6222,6 +6227,7 @@
    ],
    "group": "",
    "journal": "Brain Communications",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "8",
    "issue": "2",
    "pages": "fcag061",
@@ -6239,6 +6245,7 @@
     "Brain and nervous system"
    ],
    "cond": [
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss"
    ],
    "preclinical": false,
@@ -6246,7 +6253,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -7334,6 +7341,7 @@
    ],
    "group": "",
    "journal": "JAMA Network Open",
+   "publisher": "American Medical Association (AMA)",
    "volume": "8",
    "issue": "12",
    "pages": "e2547954",
@@ -7341,8 +7349,8 @@
    "pmid": "41370079",
    "url": "https://doi.org/10.1001/jamanetworkopen.2025.47954",
    "setting": "Military",
-   "exposure": "",
-   "stream": "Exposure and outcome",
+   "exposure": "High-level blast",
+   "stream": "Epidemiology",
    "category": "Occupational blast and health outcomes",
    "type": "Prospective cohort",
    "population": "",
@@ -7357,19 +7365,14 @@
     "Anxiety disorders",
     "PTSD",
     "Post-concussive syndrome",
-    "Sleep disturbance",
-    "Headache",
-    "Dizziness, vertigo, and balance",
-    "Tinnitus",
-    "Hearing loss",
-    "Vision problems"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -8317,6 +8320,7 @@
    ],
    "group": "",
    "journal": "Ukrains'kyi Visnyk Psykhonevrolohii",
+   "publisher": "Public Organization Association of Neurologists, Psychiatrists and Narcologists of Ukraine",
    "volume": "",
    "issue": "Volume 33, issue 3 (124), 2025",
    "pages": "23-28",
@@ -8324,8 +8328,8 @@
    "pmid": "",
    "url": "https://doi.org/10.36927/2079-0325-v33-is3-2025-4",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
@@ -8336,16 +8340,16 @@
    "cond": [
     "Traumatic brain injury",
     "PTSD",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Post-concussive syndrome",
-    "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Sleep disturbance"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -9908,6 +9912,7 @@
    ],
    "group": "",
    "journal": "Health Science Reports",
+   "publisher": "Wiley",
    "volume": "8",
    "issue": "5",
    "pages": "e70863",
@@ -9922,23 +9927,22 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Visual and ocular"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Vision problems",
-    "PTSD",
     "Depressive disorders",
-    "Delirium and dementia"
+    "PTSD",
+    "Delirium and dementia",
+    "Vision problems"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -10160,6 +10164,7 @@
    ],
    "group": "",
    "journal": "MOspace Institutional Repository (University of Missouri)",
+   "publisher": "University of Missouri Libraries",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -10179,15 +10184,16 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "PTSD",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Depressive disorders",
+    "PTSD"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -10400,6 +10406,7 @@
    ],
    "group": "",
    "journal": "Neurotrauma Reports",
+   "publisher": "SAGE Publications",
    "volume": "6",
    "issue": "1",
    "pages": "374-390",
@@ -10418,14 +10425,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -14887,14 +14895,15 @@
    ],
    "group": "",
    "journal": "Frontiers in Cellular Neuroscience",
+   "publisher": "Frontiers Media SA",
    "volume": "18",
    "issue": "",
    "pages": "1397046",
    "doi": "10.3389/fncel.2024.1397046",
    "pmid": "38948027",
    "url": "https://doi.org/10.3389/fncel.2024.1397046",
-   "setting": "Not setting-specific",
-   "exposure": "High-level and low-level blast",
+   "setting": "Not stated in abstract",
+   "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -14905,14 +14914,14 @@
    ],
    "cond": [
     "Cognitive problems and memory loss",
-    "Traumatic brain injury"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -15408,7 +15417,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
@@ -15416,7 +15426,8 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "correctedBy": "curator"
   },
   {
    "no": 251,
@@ -16490,6 +16501,7 @@
    ],
    "group": "",
    "journal": "International Journal of Molecular Sciences",
+   "publisher": "MDPI AG",
    "volume": "25",
    "issue": "6",
    "pages": "3338",
@@ -16497,7 +16509,7 @@
    "pmid": "38542311",
    "url": "https://doi.org/10.3390/ijms25063338",
    "setting": "Not setting-specific",
-   "exposure": "High-level blast",
+   "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -16508,14 +16520,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -17650,6 +17663,7 @@
    ],
    "group": "",
    "journal": "NeuroRehabilitation",
+   "publisher": "SAGE Publications",
    "volume": "55",
    "issue": "3",
    "pages": "329-345",
@@ -17657,7 +17671,7 @@
    "pmid": "39093081",
    "url": "https://doi.org/10.3233/nre-230268",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
@@ -17673,14 +17687,14 @@
     "PTSD",
     "Depressive disorders",
     "Anxiety disorders",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -18110,7 +18124,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "19",
    "issue": "S15",
    "pages": "e073350",
@@ -18118,7 +18133,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1002/alz.073350",
    "setting": "Military",
-   "exposure": "High-level blast and occupational proxy",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Cross-sectional",
@@ -18130,14 +18145,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -18336,6 +18351,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "41",
    "issue": "3-4",
    "pages": "499-513",
@@ -18362,7 +18378,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -25910,6 +25926,7 @@
    ],
    "group": "",
    "journal": "New England Journal of Medicine",
+   "publisher": "Massachusetts Medical Society",
    "volume": "386",
    "issue": "23",
    "pages": "2169-2177",
@@ -25919,8 +25936,8 @@
    "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Cross-sectional",
+   "category": "Occupational blast and health outcomes",
+   "type": "Retrospective cohort",
    "population": "",
    "finding": "",
    "organs": [
@@ -25928,15 +25945,16 @@
    ],
    "cond": [
     "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Depressive disorders"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -27133,6 +27151,7 @@
    ],
    "group": "",
    "journal": "Brain Injury",
+   "publisher": "Informa UK Limited",
    "volume": "36",
    "issue": "5",
    "pages": "652-661",
@@ -27142,7 +27161,7 @@
    "setting": "Military",
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "category": "Brain injury mechanisms",
    "type": "Cross-sectional",
    "population": "",
    "finding": "",
@@ -27151,16 +27170,16 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Post-concussive syndrome",
+    "Cognitive problems and memory loss",
     "PTSD",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -27685,6 +27704,7 @@
    ],
    "group": "",
    "journal": "Brain Injury",
+   "publisher": "Informa UK Limited",
    "volume": "36",
    "issue": "5",
    "pages": "644-651",
@@ -27712,7 +27732,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -27853,6 +27873,7 @@
    ],
    "group": "",
    "journal": "Brain Injury",
+   "publisher": "Informa UK Limited",
    "volume": "36",
    "issue": "5",
    "pages": "587-597",
@@ -27861,7 +27882,7 @@
    "url": "https://doi.org/10.1080/02699052.2022.2033843",
    "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
@@ -27869,30 +27890,25 @@
    "organs": [
     "Brain and nervous system",
     "Auditory",
-    "Vestibular",
-    "Visual and ocular"
+    "Vestibular"
    ],
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Headache",
-    "Tinnitus",
-    "Hearing loss",
     "Sleep disturbance",
-    "PTSD",
-    "Depressive disorders",
-    "Anxiety disorders",
     "Dizziness, vertigo, and balance",
     "Post-concussive syndrome",
-    "Delirium and dementia",
-    "Fatigue"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Depressive disorders",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -28159,6 +28175,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "12",
    "issue": "",
    "pages": "818169",
@@ -28179,14 +28196,14 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Anxiety disorders",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -28281,6 +28298,7 @@
    ],
    "group": "",
    "journal": "Fluids and Barriers of the CNS",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "19",
    "issue": "1",
    "pages": "5",
@@ -28298,14 +28316,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -29094,6 +29113,7 @@
    ],
    "group": "",
    "journal": "International Journal of Environmental Research and Public Health",
+   "publisher": "MDPI AG",
    "volume": "18",
    "issue": "24",
    "pages": "12925",
@@ -29109,7 +29129,8 @@
    "finding": "",
    "organs": [
     "Brain and nervous system",
-    "Auditory"
+    "Auditory",
+    "Not stated in abstract"
    ],
    "cond": [
     "Traumatic brain injury",
@@ -29117,19 +29138,20 @@
     "Headache",
     "Tinnitus",
     "Hearing loss",
-    "PTSD",
-    "Anxiety disorders",
+    "Fatigue",
+    "Migraine",
     "Post-concussive syndrome",
     "Delirium and dementia",
-    "Migraine",
-    "Fatigue"
+    "PTSD",
+    "Anxiety disorders",
+    "Depressive disorders"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -29383,6 +29405,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "38",
    "issue": "23",
    "pages": "3248-3259",
@@ -29397,19 +29420,20 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Auditory"
+    "Auditory",
+    "Brain and nervous system"
    ],
    "cond": [
     "Hearing loss",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -30123,13 +30147,14 @@
    ],
    "group": "",
    "journal": "Military Medical Research",
+   "publisher": "Elsevier BV",
    "volume": "8",
    "issue": "1",
    "pages": "55",
    "doi": "10.1186/s40779-021-00346-z",
    "pmid": "34645526",
    "url": "https://doi.org/10.1186/s40779-021-00346-z",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Epidemiology",
    "category": "Occupational blast and health outcomes",
@@ -30142,16 +30167,16 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia",
     "PTSD",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -30234,6 +30259,7 @@
    ],
    "group": "",
    "journal": "Scientific Reports",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "11",
    "issue": "1",
    "pages": "19527",
@@ -30251,22 +30277,16 @@
     "Brain and nervous system"
    ],
    "cond": [
+    "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Headache",
-    "Sleep disturbance",
-    "Dizziness, vertigo, and balance",
-    "Post-concussive syndrome",
-    "Fatigue",
-    "Anxiety disorders",
-    "Depressive disorders",
-    "Traumatic brain injury"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -30420,6 +30440,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "38",
    "issue": "22",
    "pages": "3146-3173",
@@ -30438,6 +30459,7 @@
    ],
    "cond": [
     "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Anxiety disorders"
    ],
    "preclinical": true,
@@ -30445,7 +30467,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -31392,6 +31414,7 @@
    ],
    "group": "",
    "journal": "Antioxidants",
+   "publisher": "MDPI AG",
    "volume": "10",
    "issue": "6",
    "pages": "955",
@@ -31409,14 +31432,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -32264,15 +32288,16 @@
    ],
    "group": "",
    "journal": "Scientific Reports",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "11",
    "issue": "1",
    "pages": "8861",
    "doi": "10.1038/s41598-021-88237-0",
    "pmid": "33893374",
    "url": "https://doi.org/10.1038/s41598-021-88237-0",
-   "setting": "Not setting-specific",
-   "exposure": "High-level and low-level blast",
-   "stream": "Mitigation",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
@@ -32282,6 +32307,7 @@
    ],
    "cond": [
     "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss"
    ],
    "preclinical": true,
@@ -32289,7 +32315,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -33013,13 +33039,14 @@
    ],
    "group": "",
    "journal": "Frontiers in Cellular Neuroscience",
+   "publisher": "Frontiers Media SA",
    "volume": "15",
    "issue": "",
    "pages": "636707",
    "doi": "10.3389/fncel.2021.636707",
    "pmid": "33679327",
    "url": "https://doi.org/10.3389/fncel.2021.636707",
-   "setting": "Military",
+   "setting": "Not stated in abstract",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -33030,14 +33057,14 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -33104,13 +33131,14 @@
    ],
    "group": "",
    "journal": "Acta Neuropathologica Communications",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "9",
    "issue": "1",
    "pages": "33",
    "doi": "10.1186/s40478-021-01128-3",
    "pmid": "33648608",
    "url": "https://doi.org/10.1186/s40478-021-01128-3",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -33121,16 +33149,17 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Anxiety disorders",
-    "PTSD"
+    "PTSD",
+    "Cognitive problems and memory loss"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -33181,6 +33210,7 @@
    ],
    "group": "",
    "journal": "Brain Pathology",
+   "publisher": "Wiley",
    "volume": "31",
    "issue": "3",
    "pages": "e12936",
@@ -33198,15 +33228,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Cognitive problems and memory loss"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -34146,7 +34176,8 @@
     ]
    ],
    "group": "",
-   "journal": "Journal of Neuropathology &amp; Experimental Neurology",
+   "journal": "Journal of Neuropathology & Experimental Neurology",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "80",
    "issue": "2",
    "pages": "112-128",
@@ -34164,14 +34195,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -34785,6 +34817,7 @@
    ],
    "group": "",
    "journal": "JAMA Network Open",
+   "publisher": "American Medical Association (AMA)",
    "volume": "3",
    "issue": "12",
    "pages": "e2030824",
@@ -34792,7 +34825,7 @@
    "pmid": "33351088",
    "url": "https://doi.org/10.1001/jamanetworkopen.2020.30824",
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Prospective cohort",
@@ -34805,14 +34838,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Vision problems"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -37133,13 +37166,14 @@
    ],
    "group": "",
    "journal": "Seminars in Neurology",
+   "publisher": "Georg Thieme Verlag KG",
    "volume": "40",
    "issue": "04",
    "pages": "430-438",
    "doi": "10.1055/s-0040-1713620",
    "pmid": "32674181",
    "url": "https://doi.org/10.1055/s-0040-1713620",
-   "setting": "Military and law enforcement",
+   "setting": "Not setting-specific",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -37151,15 +37185,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Cognitive problems and memory loss"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -37552,6 +37586,7 @@
    ],
    "group": "",
    "journal": "Brain Injury",
+   "publisher": "Informa UK Limited",
    "volume": "34",
    "issue": "9",
    "pages": "1213-1221",
@@ -37562,21 +37597,22 @@
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Field study, repeated measures",
+   "type": "Prospective cohort",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -38020,13 +38056,14 @@
    ],
    "group": "",
    "journal": "Experimental Neurology",
+   "publisher": "Elsevier BV",
    "volume": "332",
    "issue": "",
    "pages": "113378",
    "doi": "10.1016/j.expneurol.2020.113378",
    "pmid": "32553593",
    "url": "https://doi.org/10.1016/j.expneurol.2020.113378",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -38039,14 +38076,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -39120,6 +39157,7 @@
    ],
    "group": "",
    "journal": "Molecular Psychiatry",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "26",
    "issue": "10",
    "pages": "5940-5954",
@@ -39129,8 +39167,8 @@
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Animal study",
+   "category": "Brain injury mechanisms",
+   "type": "Cross-sectional",
    "population": "",
    "finding": "",
    "organs": [
@@ -39138,15 +39176,16 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Anxiety disorders",
+    "Cognitive problems and memory loss"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -39424,7 +39463,8 @@
     ]
    ],
    "group": "",
-   "journal": "Journal of Neuropathology &amp; Experimental Neurology",
+   "journal": "Journal of Neuropathology & Experimental Neurology",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "79",
    "issue": "2",
    "pages": "144-162",
@@ -39444,16 +39484,16 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia",
     "PTSD",
-    "Depressive disorders"
+    "Delirium and dementia",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -40762,7 +40802,8 @@
     ]
    ],
    "group": "",
-   "journal": "Investigative Opthalmology &amp; Visual Science",
+   "journal": "Investigative Opthalmology & Visual Science",
+   "publisher": "Association for Research in Vision and Ophthalmology (ARVO)",
    "volume": "60",
    "issue": "13",
    "pages": "4159",
@@ -40770,7 +40811,7 @@
    "pmid": "31598627",
    "url": "https://doi.org/10.1167/iovs.19-27565",
    "setting": "Not setting-specific",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -40781,14 +40822,14 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -42133,6 +42174,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "10",
    "issue": "",
    "pages": "680",
@@ -42142,7 +42184,7 @@
    "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
+   "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -42152,15 +42194,15 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Depressive disorders"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -42323,7 +42365,8 @@
     ]
    ],
    "group": "",
-   "journal": "Investigative Opthalmology &amp; Visual Science",
+   "journal": "Investigative Opthalmology & Visual Science",
+   "publisher": "Association for Research in Vision and Ophthalmology (ARVO)",
    "volume": "60",
    "issue": "7",
    "pages": "2716",
@@ -42343,14 +42386,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -42373,6 +42416,7 @@
    ],
    "group": "",
    "journal": "Neuroscience Letters",
+   "publisher": "Elsevier BV",
    "volume": "707",
    "issue": "",
    "pages": "134294",
@@ -42382,7 +42426,7 @@
    "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Epidemiology",
-   "category": "Occupational blast and health outcomes",
+   "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -42393,15 +42437,15 @@
     "Traumatic brain injury",
     "Post-concussive syndrome",
     "PTSD",
-    "Delirium and dementia",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -43245,6 +43289,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "184",
    "issue": "Supplement_1",
    "pages": "265-272",
@@ -43262,14 +43307,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -43913,6 +43959,7 @@
    ],
    "group": "",
    "journal": "NeuroImage: Clinical",
+   "publisher": "Elsevier BV",
    "volume": "21",
    "issue": "",
    "pages": "101651",
@@ -43920,7 +43967,7 @@
    "pmid": "30642757",
    "url": "https://doi.org/10.1016/j.nicl.2019.101651",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Cross-sectional",
@@ -43930,14 +43977,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -44283,6 +44331,7 @@
    ],
    "group": "",
    "journal": "Journal of Alzheimer’s Disease",
+   "publisher": "SAGE Publications",
    "volume": "67",
    "issue": "4",
    "pages": "1277-1289",
@@ -44301,16 +44350,16 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "PTSD",
     "Delirium and dementia"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -48701,6 +48750,7 @@
    ],
    "group": "",
    "journal": "Journal of Alzheimer's Disease",
+   "publisher": "SAGE Publications",
    "volume": "66",
    "issue": "2",
    "pages": "751-773",
@@ -48719,14 +48769,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -49413,13 +49464,14 @@
    ],
    "group": "",
    "journal": "Scientific Reports",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "7",
    "issue": "1",
    "pages": "11372",
    "doi": "10.1038/s41598-017-11654-7",
    "pmid": "28900205",
    "url": "https://doi.org/10.1038/s41598-017-11654-7",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -49430,14 +49482,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -49611,9 +49664,9 @@
    "pmid": "28937955",
    "url": "https://doi.org/10.1089/neu.2017.5220",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -49622,17 +49675,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
-   "reportScreened": true,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-13",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -49711,8 +49761,8 @@
    "pmid": "",
    "url": "https://doi.org/10.1089/neu.2017.5222",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
-   "stream": "Exposure and outcome",
+   "exposure": "Not stated in abstract",
+   "stream": "Epidemiology",
    "category": "Policy, official reports and surveillance",
    "type": "Narrative review",
    "population": "",
@@ -49722,15 +49772,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-13",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -49861,13 +49910,14 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "34",
    "issue": "1_suppl",
    "pages": "",
    "doi": "10.1089/neu.2017.5218",
    "pmid": "28937953",
    "url": "https://doi.org/10.1089/neu.2017.5218",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -49880,15 +49930,15 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia",
-    "Depressive disorders"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Delirium and dementia"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -51348,6 +51398,7 @@
    ],
    "group": "",
    "journal": "Archives of Neuroscience",
+   "publisher": "Brieflands",
    "volume": "In press",
    "issue": "In press",
    "pages": "",
@@ -51355,7 +51406,7 @@
    "pmid": "28758136",
    "url": "https://doi.org/10.5812/archneurosci.44254",
    "setting": "Not setting-specific",
-   "exposure": "High-level and low-level blast",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -51366,6 +51417,7 @@
    ],
    "cond": [
     "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss"
    ],
    "preclinical": true,
@@ -51373,7 +51425,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -55321,17 +55373,18 @@
    ],
    "group": "",
    "journal": "The Lancet Neurology",
+   "publisher": "Elsevier BV",
    "volume": "15",
    "issue": "9",
    "pages": "944-953",
    "doi": "10.1016/s1474-4422(16)30057-6",
    "pmid": "27291520",
    "url": "https://doi.org/10.1016/s1474-4422(16)30057-6",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Case series or case report",
+   "type": "Cross-sectional",
    "population": "",
    "finding": "",
    "organs": [
@@ -55339,14 +55392,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "PTSD"
+    "PTSD",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -56091,6 +56145,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "33",
    "issue": "22",
    "pages": "2034-2043",
@@ -56109,14 +56164,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -57753,6 +57809,7 @@
    ],
    "group": "",
    "journal": "Oxidative Medicine and Cellular Longevity",
+   "publisher": "Wiley",
    "volume": "2016",
    "issue": "1",
    "pages": "4159357",
@@ -57761,7 +57818,7 @@
    "url": "https://doi.org/10.1155/2016/4159357",
    "setting": "Not setting-specific",
    "exposure": "Repetitive low-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
@@ -57771,14 +57828,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -58604,14 +58661,15 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "6",
    "issue": "",
    "pages": "",
    "doi": "10.3389/fneur.2015.00222",
    "pmid": "26539159",
    "url": "https://doi.org/10.3389/fneur.2015.00222",
-   "setting": "Not setting-specific",
-   "exposure": "High-level and low-level blast",
+   "setting": "Not stated in abstract",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -58622,14 +58680,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -58771,13 +58830,14 @@
    ],
    "group": "",
    "journal": "Neuroscience Letters",
+   "publisher": "Elsevier BV",
    "volume": "609",
    "issue": "",
    "pages": "152-158",
    "doi": "10.1016/j.neulet.2015.10.036",
    "pmid": "26483321",
    "url": "https://doi.org/10.1016/j.neulet.2015.10.036",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -58785,17 +58845,19 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Brain and nervous system",
+    "Not stated in abstract"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -59393,7 +59455,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "12",
    "issue": "1",
    "pages": "34-48",
@@ -59413,14 +59476,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -59537,13 +59600,14 @@
    ],
    "group": "",
    "journal": "Journal of Neurosurgery",
+   "publisher": "Journal of Neurosurgery Publishing Group (JNSPG)",
    "volume": "124",
    "issue": "3",
    "pages": "687-702",
    "doi": "10.3171/2015.3.jns141802",
    "pmid": "26381255",
    "url": "https://doi.org/10.3171/2015.3.jns141802",
-   "setting": "Military and law enforcement",
+   "setting": "Not stated in abstract",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -59555,14 +59619,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -59808,7 +59873,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "11",
    "issue": "7S_Part_10",
    "pages": "",
@@ -59828,14 +59894,15 @@
    "cond": [
     "Traumatic brain injury",
     "Post-concussive syndrome",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -62460,6 +62527,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "5",
    "issue": "",
    "pages": "",
@@ -62479,15 +62547,15 @@
    "cond": [
     "Traumatic brain injury",
     "PTSD",
-    "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Cognitive problems and memory loss"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -63853,7 +63921,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's Research &amp; Therapy",
+   "journal": "Alzheimer's Research & Therapy",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "6",
    "issue": "5-8",
    "pages": "64",
@@ -63861,7 +63930,7 @@
    "pmid": "25478023",
    "url": "https://doi.org/10.1186/s13195-014-0064-3",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
@@ -63875,14 +63944,14 @@
     "Post-concussive syndrome",
     "PTSD",
     "Headache",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -64423,14 +64492,15 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "10",
    "issue": "4S_Part_18",
    "pages": "",
    "doi": "10.1016/j.jalz.2014.05.1148",
    "pmid": "",
    "url": "https://doi.org/10.1016/j.jalz.2014.05.1148",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -64441,14 +64511,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -64972,7 +65043,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "10",
    "issue": "3S",
    "pages": "",
@@ -64991,17 +65063,17 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Post-concussive syndrome",
-    "PTSD",
-    "Delirium and dementia"
+    "Cognitive problems and memory loss",
+    "PTSD"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -68207,8 +68279,7 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
@@ -68223,7 +68294,7 @@
    ],
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-13",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -69805,14 +69876,15 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "9",
    "issue": "4S_Part_3",
    "pages": "",
    "doi": "10.1016/j.jalz.2013.04.088",
    "pmid": "",
    "url": "https://doi.org/10.1016/j.jalz.2013.04.088",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -69823,14 +69895,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -70025,7 +70098,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "9",
    "issue": "4S_Part_3",
    "pages": "",
@@ -70045,14 +70119,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -71781,6 +71855,7 @@
    ],
    "group": "",
    "journal": "Journal of Alzheimer's Disease",
+   "publisher": "SAGE Publications",
    "volume": "37",
    "issue": "2",
    "pages": "309-323",
@@ -71798,14 +71873,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -73665,7 +73741,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "8",
    "issue": "4S_Part_6",
    "pages": "",
@@ -73676,7 +73753,7 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Animal study",
+   "type": "Case series or case report",
    "population": "",
    "finding": "",
    "organs": [
@@ -73685,14 +73762,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -74494,6 +74571,7 @@
    ],
    "group": "",
    "journal": "Science Translational Medicine",
+   "publisher": "American Association for the Advancement of Science (AAAS)",
    "volume": "4",
    "issue": "134",
    "pages": "",
@@ -74504,7 +74582,7 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Animal study",
+   "type": "Case series or case report",
    "population": "",
    "finding": "",
    "organs": [
@@ -74513,14 +74591,14 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -85507,6 +85585,7 @@
    ],
    "group": "",
    "journal": "Biological Psychiatry",
+   "publisher": "Elsevier BV",
    "volume": "97",
    "issue": "9",
    "pages": "S242",
@@ -85517,21 +85596,21 @@
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "Field study, exposed and control",
+   "type": "Cross-sectional",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -90084,6 +90163,7 @@
    ],
    "group": "",
    "journal": "MOspace Institutional Repository (University of Missouri)",
+   "publisher": "University of Missouri Libraries",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -90103,14 +90183,15 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -90400,6 +90481,7 @@
    ],
    "group": "",
    "journal": "Molecular and Cellular Neuroscience",
+   "publisher": "Elsevier BV",
    "volume": "98",
    "issue": "",
    "pages": "140-154",
@@ -90417,14 +90499,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -92309,6 +92392,7 @@
    ],
    "group": "",
    "journal": "Progress in Neurobiology",
+   "publisher": "Elsevier BV",
    "volume": "158",
    "issue": "",
    "pages": "15-44",
@@ -92327,15 +92411,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Post-concussive syndrome",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Post-concussive syndrome"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -92399,6 +92483,7 @@
    ],
    "group": "",
    "journal": "Traumatic Brain Injury",
+   "publisher": "CRC Press",
    "volume": "",
    "issue": "",
    "pages": "317-332",
@@ -92416,16 +92501,18 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Depressive disorders",
+    "Traumatic brain injury",
+    "Post-concussive syndrome"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -92848,13 +92935,14 @@
    ],
    "group": "",
    "journal": "Free Radical Biology and Medicine",
+   "publisher": "Elsevier BV",
    "volume": "108",
    "issue": "",
    "pages": "627-643",
    "doi": "10.1016/j.freeradbiomed.2017.04.343",
    "pmid": "28438658",
    "url": "https://doi.org/10.1016/j.freeradbiomed.2017.04.343",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -92867,6 +92955,7 @@
    ],
    "cond": [
     "Hearing loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Traumatic brain injury"
    ],
    "preclinical": true,
@@ -92874,7 +92963,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -92953,6 +93042,7 @@
    ],
    "group": "",
    "journal": "Cold Spring Harbor Perspectives in Medicine",
+   "publisher": "Cold Spring Harbor Laboratory",
    "volume": "8",
    "issue": "2",
    "pages": "a024059",
@@ -92970,7 +93060,7 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss"
    ],
    "preclinical": false,
@@ -92978,7 +93068,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -93836,6 +93926,7 @@
    ],
    "group": "",
    "journal": "PLOS ONE",
+   "publisher": "Public Library of Science (PLoS)",
    "volume": "10",
    "issue": "7",
    "pages": "e0131921",
@@ -93854,14 +93945,16 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Vision problems"
+    "Cognitive problems and memory loss",
+    "Vision problems",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -94366,16 +94459,17 @@
    ],
    "group": "",
    "journal": "Current Neurology and Neuroscience Reports",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "13",
    "issue": "12",
    "pages": "407",
    "doi": "10.1007/s11910-013-0407-7",
    "pmid": "24136455",
    "url": "https://doi.org/10.1007/s11910-013-0407-7",
-   "setting": "Military and law enforcement",
-   "exposure": "Blast exposure, multiple definitions",
+   "setting": "Not setting-specific",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
+   "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -94386,15 +94480,15 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Depressive disorders",
-    "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Post-concussive syndrome"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -94629,6 +94723,7 @@
    ],
    "group": "",
    "journal": "Nursing Made Incredibly Easy!",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "11",
    "issue": "6",
    "pages": "26-33",
@@ -94652,11 +94747,12 @@
     "Sleep disturbance",
     "Dizziness, vertigo, and balance",
     "Post-concussive syndrome",
-    "Delirium and dementia",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Depressive disorders",
     "PTSD",
-    "Vision problems",
+    "Hearing loss",
     "Tinnitus",
+    "Vision problems",
     "Fatigue"
    ],
    "preclinical": false,
@@ -94664,7 +94760,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -95678,43 +95774,6 @@
    "focus": [
     "Medical"
    ]
-  },
-  {
-   "no": 1568,
-   "year": 2012,
-   "title": "New Evidence for Neurodegeneration Linked to Blast Injuries in Veterans",
-   "authors": [],
-   "group": "",
-   "journal": "Nurse Educator",
-   "volume": "37",
-   "issue": "5",
-   "pages": "221",
-   "doi": "10.1097/nne.0b013e318262ebc3",
-   "pmid": "",
-   "url": "https://doi.org/10.1097/nne.0b013e318262ebc3",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Delirium and dementia",
-    "PTSD"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 1569,
@@ -99056,6 +99115,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "191",
    "issue": "11-12",
    "pages": "215-221",
@@ -99065,7 +99125,7 @@
    "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
+   "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -99073,8 +99133,7 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Depressive disorders",
     "Anxiety disorders"
    ],
@@ -99083,7 +99142,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -99682,139 +99741,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 1648,
-   "year": 2026,
-   "title": "Proteoform-resolved neoGFAP ™ as a diagnostic and prognostic biomarker across the TBI–MCI–AD continuum in Veterans",
-   "authors": [
-    [
-     "Haskins",
-     "William E."
-    ],
-    [
-     "Wang",
-     "Kevin K."
-    ],
-    [
-     "Cai",
-     "Guangzheng"
-    ],
-    [
-     "Boukholda",
-     "Khadija"
-    ],
-    [
-     "Elbayoumi",
-     "Eman"
-    ],
-    [
-     "Bajpai",
-     "Ruchi"
-    ],
-    [
-     "Jackson",
-     "Devin"
-    ],
-    [
-     "Tehas",
-     "Katie"
-    ],
-    [
-     "Radeker",
-     "Kristy"
-    ],
-    [
-     "DeLizza",
-     "Anthony"
-    ],
-    [
-     "Popper",
-     "Caroline"
-    ],
-    [
-     "Kiendl",
-     "Martin"
-    ],
-    [
-     "Badrnya",
-     "Sigrun"
-    ],
-    [
-     "Miholits",
-     "Markus"
-    ],
-    [
-     "Jellbauer",
-     "Stefan"
-    ],
-    [
-     "Kilbaugh",
-     "Todd"
-    ],
-    [
-     "Okumu",
-     "Franklin"
-    ],
-    [
-     "Puccio",
-     "Ava"
-    ],
-    [
-     "Gardner",
-     "Raquel C."
-    ],
-    [
-     "Manley",
-     "Geoff"
-    ],
-    [
-     "Williamson",
-     "John B."
-    ],
-    [
-     "Waters",
-     "Abigail B."
-    ],
-    [
-     "Li",
-     "Gail Ge"
-    ],
-    [
-     "Peskind",
-     "Elaine R."
-    ]
-   ],
-   "group": "",
-   "journal": "medRxiv",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.64898/2026.09.01.26361845",
-   "pmid": "",
-   "url": "https://doi.org/10.64898/2026.09.01.26361845",
-   "setting": "Military",
-   "exposure": "Occupational proxy",
-   "stream": "Diagnostic accuracy",
-   "category": "Brain injury mechanisms",
-   "type": "Cross-sectional",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Delirium and dementia"
-   ],
-   "preclinical": false,
-   "preprint": true,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
    "no": 1649,
    "year": 2026,
    "title": "On the use of intermediate bulk containers as a rapidly deployable blast wall",
@@ -99989,6 +99915,7 @@
    ],
    "group": "",
    "journal": "Purdue",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -100008,15 +99935,15 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Depressive disorders",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -102528,7 +102455,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "21",
    "issue": "12",
    "pages": "e70947",
@@ -102546,15 +102474,16 @@
     "Brain and nervous system"
    ],
    "cond": [
+    "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Traumatic brain injury"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -104857,6 +104786,7 @@
    ],
    "group": "",
    "journal": "Journal of Psychiatric Research",
+   "publisher": "Elsevier BV",
    "volume": "184",
    "issue": "",
    "pages": "515-521",
@@ -104879,7 +104809,6 @@
     "Anxiety disorders",
     "Adjustment disorder",
     "Bipolar disorder",
-    "Delirium and dementia",
     "Traumatic brain injury"
    ],
    "preclinical": false,
@@ -104887,7 +104816,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -106941,6 +106870,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "41",
    "issue": "15-16",
    "pages": "",
@@ -106958,14 +106888,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -107355,6 +107286,7 @@
    ],
    "group": "",
    "journal": "Neurology",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "102",
    "issue": "7",
    "pages": "e209294",
@@ -107365,7 +107297,7 @@
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
-   "type": "",
+   "type": "Other",
    "population": "",
    "finding": "",
    "organs": [
@@ -107373,14 +107305,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -107727,6 +107659,7 @@
    ],
    "group": "",
    "journal": "Neurology",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "102",
    "issue": "7",
    "pages": "e209197",
@@ -107736,8 +107669,8 @@
    "setting": "Military",
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case-control",
+   "category": "Brain injury mechanisms",
+   "type": "Cross-sectional",
    "population": "",
    "finding": "",
    "organs": [
@@ -107745,14 +107678,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -116943,6 +116877,7 @@
    ],
    "group": "",
    "journal": "Brain Research",
+   "publisher": "Elsevier BV",
    "volume": "1747",
    "issue": "",
    "pages": "147038",
@@ -116951,7 +116886,7 @@
    "url": "https://doi.org/10.1016/j.brainres.2020.147038",
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
    "population": "",
@@ -116961,14 +116896,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -117238,6 +117174,7 @@
    ],
    "group": "",
    "journal": "Seminars in Neurology",
+   "publisher": "Georg Thieme Verlag KG",
    "volume": "40",
    "issue": "04",
    "pages": "370-383",
@@ -117247,7 +117184,7 @@
    "setting": "Not setting-specific",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
+   "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -117255,18 +117192,17 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss",
     "Depressive disorders",
-    "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Anxiety disorders"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -125487,23 +125423,25 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "34",
    "issue": "1_suppl",
    "pages": "",
    "doi": "10.1089/neu.2017.29014.bb",
    "pmid": "28937954",
    "url": "https://doi.org/10.1089/neu.2017.29014.bb",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Other",
+   "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Traumatic brain injury"
    ],
    "preclinical": false,
@@ -125511,7 +125449,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -130115,6 +130053,7 @@
    ],
    "group": "",
    "journal": "Current Neurology and Neuroscience Reports",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "15",
    "issue": "10",
    "pages": "68",
@@ -130122,8 +130061,8 @@
    "pmid": "26299275",
    "url": "https://doi.org/10.1007/s11910-015-0591-8",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Exposure and outcome",
+   "exposure": "High-level and low-level blast",
+   "stream": "Epidemiology",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
@@ -130135,14 +130074,14 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "PTSD",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -133165,6 +133104,7 @@
    ],
    "group": "",
    "journal": "Seminars in Neurology",
+   "publisher": "Georg Thieme Verlag KG",
    "volume": "34",
    "issue": "05",
    "pages": "572-583",
@@ -133184,18 +133124,17 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Headache",
+    "Post-concussive syndrome",
     "Dizziness, vertigo, and balance",
     "PTSD",
-    "Delirium and dementia"
+    "Headache"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -134187,7 +134126,8 @@
     ]
    ],
    "group": "",
-   "journal": "Alzheimer's &amp; Dementia",
+   "journal": "Alzheimer's & Dementia",
+   "publisher": "Wiley",
    "volume": "10",
    "issue": "4S_Part_1",
    "pages": "",
@@ -134195,7 +134135,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1016/j.jalz.2014.04.103",
    "setting": "Not stated in abstract",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Animal study",
@@ -134206,14 +134146,15 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -134925,6 +134866,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "31",
    "issue": "13",
    "pages": "1129-1138",
@@ -134943,15 +134885,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -135813,6 +135754,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Human Neuroscience",
+   "publisher": "Frontiers Media SA",
    "volume": "8",
    "issue": "",
    "pages": "",
@@ -135830,17 +135772,16 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -137689,6 +137630,7 @@
    ],
    "group": "",
    "journal": "Neurological Research",
+   "publisher": "Informa UK Limited",
    "volume": "35",
    "issue": "3",
    "pages": "290-299",
@@ -137696,7 +137638,7 @@
    "pmid": "23485056",
    "url": "https://doi.org/10.1179/1743132813y.0000000177",
    "setting": "Military and law enforcement",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
@@ -137707,14 +137649,14 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -140619,6 +140561,7 @@
    ],
    "group": "",
    "journal": "Science",
+   "publisher": "American Association for the Advancement of Science (AAAS)",
    "volume": "336",
    "issue": "6083",
    "pages": "790-791",
@@ -140636,6 +140579,7 @@
     "Brain and nervous system"
    ],
    "cond": [
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Traumatic brain injury"
    ],
    "preclinical": false,
@@ -140643,7 +140587,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -156013,6 +155957,7 @@
    ],
    "group": "",
    "journal": "Acta Neuropathologica Communications",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "14",
    "issue": "1",
    "pages": "13",
@@ -156030,14 +155975,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -177461,6 +177407,7 @@
    ],
    "group": "",
    "journal": "Neurology Genetics",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "3",
    "issue": "5",
    "pages": "e196",
@@ -177469,7 +177416,7 @@
    "url": "https://doi.org/10.1212/nxg.0000000000000196",
    "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
@@ -177478,14 +177425,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -177558,6 +177506,7 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "34",
    "issue": "1_suppl",
    "pages": "",
@@ -177566,8 +177515,8 @@
    "url": "https://doi.org/10.1089/neu.2017.29013.introduction",
    "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Policy, official reports and surveillance",
+   "stream": "Epidemiology",
+   "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
    "finding": "",
@@ -177575,15 +177524,15 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -178684,6 +178633,7 @@
    ],
    "group": "",
    "journal": "Molecular Psychiatry",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "22",
    "issue": "5",
    "pages": "638-639",
@@ -178691,7 +178641,7 @@
    "pmid": "28070125",
    "url": "https://doi.org/10.1038/mp.2016.236",
    "setting": "Military and law enforcement",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "High-level blast",
    "stream": "Diagnostic accuracy",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
@@ -178701,16 +178651,16 @@
     "Brain and nervous system"
    ],
    "cond": [
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Cognitive problems and memory loss"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -182324,6 +182274,7 @@
    ],
    "group": "",
    "journal": "Brain Pathology",
+   "publisher": "Wiley",
    "volume": "25",
    "issue": "3",
    "pages": "350-364",
@@ -182341,16 +182292,17 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss",
-    "Delirium and dementia"
+    "Depressive disorders",
+    "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -183511,76 +183463,6 @@
     "Cardiovascular"
    ],
    "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 3449,
-   "year": 2014,
-   "title": "Chronic traumatic encephalopathy: clinical‐biomarker correlations and current concepts in pathogenesis",
-   "authors": [
-    [
-     "Gandy",
-     "Sam"
-    ],
-    [
-     "Ikonomovic",
-     "Milos D"
-    ],
-    [
-     "Mitsis",
-     "Effie"
-    ],
-    [
-     "Elder",
-     "Gregory"
-    ],
-    [
-     "Ahlers",
-     "Stephen T"
-    ],
-    [
-     "Barth",
-     "Jeffrey"
-    ],
-    [
-     "Stone",
-     "James R"
-    ],
-    [
-     "DeKosky",
-     "Steven T"
-    ]
-   ],
-   "group": "",
-   "journal": "Molecular Neurodegeneration",
-   "volume": "9",
-   "issue": "1",
-   "pages": "37",
-   "doi": "10.1186/1750-1326-9-37",
-   "pmid": "25231386",
-   "url": "https://doi.org/10.1186/1750-1326-9-37",
-   "setting": "Not setting-specific",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Depressive disorders",
-    "Delirium and dementia"
-   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -187584,6 +187466,7 @@
    ],
    "group": "",
    "journal": "Nature Reviews Neurology",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "9",
    "issue": "4",
    "pages": "192-200",
@@ -187602,16 +187485,17 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
     "Post-concussive syndrome",
-    "Delirium and dementia"
+    "Cognitive problems and memory loss",
+    "Depressive disorders"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -188733,45 +188617,6 @@
    ],
    "cond": [],
    "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 3605,
-   "year": 2012,
-   "title": "Comment on “Chronic Traumatic Encephalopathy in Blast-Exposed Military Veterans and a Blast Neurotrauma Mouse Model”",
-   "authors": [
-    [
-     "Tsao",
-     "Jack W."
-    ]
-   ],
-   "group": "",
-   "journal": "Science Translational Medicine",
-   "volume": "4",
-   "issue": "157",
-   "pages": "",
-   "doi": "10.1126/scitranslmed.3004595",
-   "pmid": "23100624",
-   "url": "https://doi.org/10.1126/scitranslmed.3004595",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Other",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
@@ -191074,6 +190919,7 @@
    ],
    "group": "",
    "journal": "Neurosurgical Focus",
+   "publisher": "Journal of Neurosurgery Publishing Group (JNSPG)",
    "volume": "31",
    "issue": "5",
    "pages": "E3",
@@ -191091,7 +190937,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Post-concussive syndrome",
     "Cognitive problems and memory loss",
     "PTSD",
     "Sleep disturbance",
@@ -191102,7 +190949,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -205240,6 +205087,7 @@
    ],
    "group": "",
    "journal": "Research Square",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -205247,7 +205095,7 @@
    "pmid": "",
    "url": "https://doi.org/10.21203/rs.3.rs-7166620/v1",
    "setting": "Military",
-   "exposure": "Occupational proxy",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Retrospective cohort",
@@ -205267,7 +205115,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -207115,6 +206963,7 @@
    ],
    "group": "",
    "journal": "Brain Research Bulletin",
+   "publisher": "Elsevier BV",
    "volume": "157",
    "issue": "",
    "pages": "149-161",
@@ -207129,18 +206978,20 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Brain and nervous system",
+    "Not stated in abstract"
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -209290,8 +209141,8 @@
    "pmid": "28511279",
    "url": "https://pubmed.ncbi.nlm.nih.gov/28511279/",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Epidemiology",
+   "exposure": "High-level and low-level blast",
+   "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Narrative review",
    "population": "",
@@ -209301,17 +209152,17 @@
    ],
    "cond": [
     "Traumatic brain injury",
+    "Post-concussive syndrome",
     "PTSD",
-    "Cognitive problems and memory loss",
     "Delirium and dementia",
-    "Post-concussive syndrome"
+    "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -212524,7 +212375,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -236639,6 +236490,7 @@
    ],
    "group": "",
    "journal": "Chest",
+   "publisher": "Elsevier BV",
    "volume": "157",
    "issue": "4",
    "pages": "888-897",
@@ -236663,7 +236515,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
