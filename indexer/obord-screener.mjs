@@ -18,7 +18,7 @@
 // Usage:
 //   node indexer/obord-screener.mjs            screen up to SCREEN_MAX pending works (default 2500)
 //   node indexer/obord-screener.mjs --mock     run the pipeline with a stand-in classifier (no API calls to Claude)
-//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi|reports   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI; "reports" = report records and records with a report-repository DOI)
+//   node indexer/obord-screener.mjs --rescreen organ|included|all|excluded|human|every|nodoi|reports|engineering   return earlier decisions to the queue first ("excluded" = model exclusions and holds; "human" = included human records; "every" = all model decisions; "nodoi" = works held by rule for having no DOI or an unresolved DOI; "reports" = report records and records with a report-repository DOI)
 //
 // Needs ANTHROPIC_API_KEY unless --mock. OPENALEX_API_KEY is used if present.
 // Needs Node 18 or later. No packages.
@@ -58,7 +58,7 @@ const V = {
 const SYSTEM = `You screen studies for OBORD, the Occupational Blast Overpressure Research Database, a public registry used by clinicians and researchers. You read one study's title and abstract and apply the registry's inclusion rules exactly. Accuracy matters more than coverage: when the abstract does not establish a point, say so rather than guess.
 
 INCLUSION RULES (PECO)
-Population: people exposed in the course of work in military, law-enforcement, or civilian occupational settings, including repeated occupational exposure; and civilians exposed to explosions, including victims of bombings and terrorist attacks, of explosive weapons in war, and of industrial or accidental explosions. Preclinical work (animal, cadaver or post-mortem human surrogate, cell or tissue, computational or physical head and body models) is also included but must be flagged preclinical=true.
+Population: people exposed in the course of work in military, law-enforcement, or civilian occupational settings, including repeated occupational exposure; and civilians exposed to explosions, including victims of bombings and terrorist attacks, of explosive weapons in war, and of industrial or accidental explosions. Preclinical work (animal, cadaver or post-mortem human surrogate, cell or tissue, and computational models of head and body injury) is also included but must be flagged preclinical=true. Tests of protective equipment (helmets, helmet liners and pads, hearing protection, eyewear, body armor, vehicle seats and floors) and studies of blast exposure measurement (blast gauges and other body-worn sensors, and the pressure fields around weapons, in vehicles, and in training ranges to which people are exposed) are not preclinical, even when they use manikins, headforms, anthropomorphic test devices, surrogates, or computer models: flag them preclinical=false, use the Mitigation stream for protective equipment and the Exposure assessment and monitoring topic for measurement, and tag the setting the equipment or exposure serves (for example Military for combat helmets or weapons training). Studies from the CONQUER and INVICTA programs and studies using B3 blast gauges concern blast exposure of military personnel.
 Exposure: blast overpressure and blast injury, whether a discrete high-level event (improvised explosive devices (IEDs), vehicle-borne IEDs (VBIEDs), explosively formed penetrators (EFPs), mines, bombs, rockets, artillery, or industrial and accidental explosions) or repetitive low-level exposure from weapons fire, explosive breaching, demolition, or training. High-level blast events are never excluded for being combat, attack, or accident events. Studies that use occupational assignment as a proxy for exposure are included and labeled as proxy studies.
 Comparator: an unexposed or lower-exposed group, or the same people before and after exposure; mitigation studies may compare protected and unprotected conditions. Reviews and exposure-measurement studies need no comparator.
 Outcome: traumatic brain injury, cognitive, auditory, vestibular, psychiatric, sleep, headache, or other conditions in the vocabulary; biomarker, imaging, neurocognitive, auditory, or vestibular measures; and blast injury to any other organ system, such as the eye, lungs, heart, abdomen, extremities, or skin. Studies that measure exposure itself (sensor dosimetry, blast gauges, overpressure measurement around weapons or breaching) are included under the exposure-assessment topic without an outcome. Engineering and test studies of protective equipment against blast overpressure are included under mitigation.
@@ -70,7 +70,7 @@ EXCLUDE (decision "exclude"):
 - Editorials, commentary, letters without data, news, errata, and conference announcements.
 
 HOW TO APPLY THE RULES:
-- Preclinical studies never fail the population criterion. An animal, cadaver, cell, tissue, or computational study of blast overpressure with a biological, injury, or protective outcome is included with preclinical=true.
+- Preclinical studies never fail the population criterion. An animal, cadaver, cell, tissue, or computational injury-model study of blast overpressure with a biological or injury outcome is included with preclinical=true. A protective-equipment or exposure-measurement study is included with preclinical=false, as set out above.
 - Reviews (narrative, scoping, systematic, meta-analyses) and clinical guidance on the effects of blast overpressure in military or other occupational groups are included. They need no comparator and need not report new data.
 - Civilian victims of bombings, terrorist attacks, explosive weapons, or industrial or accidental explosions are included, adults and children alike; set setting to "Civilian, non-occupational". Civilians injured by explosions at work are "Civilian occupational".
 - Civilians (setting "Civilian, non-occupational") are included only when they were physically exposed to the blast and the study measures a physical, neurological, auditory, vestibular, or visual outcome, a blast injury, or the treatment and outcome of a blast injury.
@@ -311,6 +311,13 @@ const REPORT_DOI = /^10\.(21236|2172|7249|17226|14339)\//;
 const reportNos = new Set(screened.records.filter(r => r.report || REPORT_DOI.test(r.doi || "")).map(r => r.no));
 if (RS === "reports") for (const i of queue.items)
   if (i.screening === "included" && i.recordNo && reportNos.has(i.recordNo) && i.screenedBy !== "curator") i.screening = "pending";
+// "engineering" returns preclinical records that are protective-equipment or exposure-
+// measurement studies rather than animal, cadaver, or cell work, so the revised rule
+// moves them to the human-relevant index.
+const ANIMAL_TITLE = /\b(rats?|mice|mouse|murine|rodents?|swine|pigs?|porcine|ferrets?|chinchillas?|sheep|primates?|rabbits?|dogs?|whales?|cadaver\w*|post-?mortem|cells?|in vitro|organotypic|tissue cultures?|zebrafish)\b/i;
+const engineeringNos = new Set(screened.records.filter(r => r.preclinical && !r.reportCategory && r.type !== "Animal study" && !ANIMAL_TITLE.test(r.title || "") && (r.stream === "Mitigation" || r.category === "Exposure assessment and monitoring")).map(r => r.no));
+if (RS === "engineering") for (const i of queue.items)
+  if (i.screening === "included" && i.recordNo && engineeringNos.has(i.recordNo) && i.screenedBy !== "curator") i.screening = "pending";
 if (RS === "nodoi") for (const i of queue.items)
   if (i.screening === "held" && i.screenedBy === "rules" && !overrides.exclude?.[(i.doi || "").toLowerCase()]) i.screening = "pending";
 // Holds caused by a lookup that can fail for a moment (an unresolved DOI, a PMID

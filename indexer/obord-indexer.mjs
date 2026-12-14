@@ -35,27 +35,31 @@ const BLAST_PHRASES = ["blast overpressure", "blast over-pressure", "blast expos
   "overpressure exposure", "explosive breaching", "breacher", "breachers", "flash bang", "flashbang",
   "improvised explosive device", "improvised explosive devices", "VBIED", "explosively formed penetrator",
   "explosively formed projectile", "bombing", "bombings", "explosion injury", "explosion injuries", "explosion-related",
-  "explosive injury", "explosive injuries"];
+  "explosive injury", "explosive injuries", "blast gauge", "blast gauges"];
 const OUTCOME_TERMS = ["brain", "neuro*", "traumatic brain", "TBI", "concussion*", "cognit*", "auditory", "hearing", "tinnitus", "vestibular",
   "ocular", "psychiatric", "PTSD", "military", "veteran*", "soldier*", "service member", "service members", "warfighter*", "combat",
   "police", "law enforcement", "occupational", "helmet*", "dosimet*", "biomarker*", "pulmonary", "lung*",
   "injur*", "trauma*", "casualt*", "survivor*", "worker*", "miner*"];
 const NOT_TERMS = ["supernova*", "astrophys*"];
 const ta = t => (/\s/.test(t) ? `TITLE_ABS:"${t}"` : `TITLE_ABS:${t}`);
-const EUROPE_PMC_QUERY = `((${BLAST_PHRASES.map(ta).join(" OR ")}) AND (${OUTCOME_TERMS.map(ta).join(" OR ")}) NOT (${NOT_TERMS.map(ta).join(" OR ")}))`;
+// Named military exposure programs and instruments, searched on their own because their
+// papers may not use the phrases above: the CONQUER and INVICTA studies, and B3 blast gauges.
+const PROGRAM_TERMS = ["CONQUER", "INVICTA", "blast gauge", "blast gauges", "B3 blast gauge", "B3 gauge"];
+const EUROPE_PMC_QUERY = `(((${BLAST_PHRASES.map(ta).join(" OR ")}) AND (${OUTCOME_TERMS.map(ta).join(" OR ")})) OR ((${PROGRAM_TERMS.map(ta).join(" OR ")}) AND (TITLE_ABS:blast OR TITLE_ABS:overpressure))) NOT (${NOT_TERMS.map(ta).join(" OR ")})`;
 // PubMed is searched with the same phrase lists in [tiab] form (title, abstract, and
 // author keywords), plus the exact cowac.org PubMed search, so that nothing that
 // search finds is missed. Preclinical work and preprints are kept, as elsewhere.
 const tiab = t => `"${t}"[tiab]`.replace(/^"([^\s"]+)"\[tiab\]$/, "$1[tiab]");
 const PUBMED_QUERIES = [
+  `(${PROGRAM_TERMS.map(tiab).join(" OR ")}) AND (blast[tiab] OR overpressure[tiab])`,
   `((${BLAST_PHRASES.map(tiab).join(" OR ")}) AND (${OUTCOME_TERMS.map(tiab).join(" OR ")}) NOT (${NOT_TERMS.map(tiab).join(" OR ")}))`,
   `(("blast overpressure"[tiab] OR "blast over-pressure"[tiab] OR "blast exposure"[tiab] OR "blast exposures"[tiab] OR "blast-exposed"[tiab] OR "blast exposed"[tiab] OR "blast-induced"[tiab] OR "blast induced"[tiab] OR "blast injury"[tiab] OR "blast injuries"[tiab] OR "primary blast"[tiab] OR "blast-related"[tiab] OR "blast related"[tiab] OR "blast wave"[tiab] OR "blast waves"[tiab] OR "low-level blast"[tiab] OR "low level blast"[tiab] OR "repetitive blast"[tiab] OR "repeated blast"[tiab] OR "subconcussive blast"[tiab]) AND (brain[tiab] OR neuro*[tiab] OR "traumatic brain"[tiab] OR TBI[tiab] OR concussion*[tiab] OR cognit*[tiab] OR auditory[tiab] OR hearing[tiab] OR tinnitus[tiab] OR vestibular[tiab] OR ocular[tiab] OR psychiatric[tiab] OR PTSD[tiab] OR military[tiab] OR veteran*[tiab] OR soldier*[tiab] OR "service member*"[tiab] OR warfighter*[tiab] OR combat[tiab]))`
 ];
-const CROSSREF_TERMS = ["blast overpressure exposure", "low-level blast", "repeated blast exposure brain", "breacher blast", "blast overpressure hearing", "blast overpressure helmet", "blast-induced traumatic brain injury", "primary blast injury", "terrorist bombing injuries", "improvised explosive device injuries", "industrial explosion injuries"];
-const OPENALEX_TERMS = ["blast overpressure", "low-level blast", "breachers", "blast exposure traumatic brain injury", "blast-induced traumatic brain injury", "primary blast injury", "bombing injuries", "improvised explosive device injuries"];
+const CROSSREF_TERMS = ["blast overpressure exposure", "low-level blast", "repeated blast exposure brain", "breacher blast", "blast overpressure hearing", "blast overpressure helmet", "blast-induced traumatic brain injury", "primary blast injury", "terrorist bombing injuries", "improvised explosive device injuries", "industrial explosion injuries", "blast gauge overpressure", "CONQUER blast overpressure", "INVICTA blast training"];
+const OPENALEX_TERMS = ["blast overpressure", "low-level blast", "breachers", "blast exposure traumatic brain injury", "blast-induced traumatic brain injury", "primary blast injury", "bombing injuries", "improvised explosive device injuries", "blast gauge", "CONQUER blast overpressure", "INVICTA blast"];
 
 // ---- Screening rules ----
-const EXPOSURE = /\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching|improvised explosive devices?|VBIEDs?|explosively formed (penetrators?|projectiles?)|bombings?|explosion[- ](injur(y|ies)|related)|explosive injur(y|ies))\b/i;
+const EXPOSURE = /\b(blast[- ]over-?pressure|blast[- ]exposures?|blast[- ]exposed|blast[- ]induced|blast[- ]injur(y|ies)|primary blast|blast[- ]related|blast[- ]waves?|low[- ]level blasts?|repe(titive|ated) blasts?|subconcussive blasts?|overpressure|breachers?|flash[- ]?bangs?|explosive breaching|improvised explosive devices?|VBIEDs?|explosively formed (penetrators?|projectiles?)|bombings?|explosion[- ](injur(y|ies)|related)|explosive injur(y|ies)|blast gauges?)\b/i;
 const OUTCOME = /\b(brain|neuro\w*|tbi|concuss\w*|cognit\w*|hearing|tinnitus|auditory|vestibul\w*|balance|oculomotor|biomarker\w*|psychiatr\w*|ptsd|sleep|headache|mental health|symptom\w*|dosimet\w*|blast gauges?|helmet\w*|mitigat\w*|protective equipment|occupational|military|service members?|soldiers?|veterans?|police|law enforcement|warfighters?|mortar\w*|artillery|howitzer|weapons?|training|ocular|eyes?|combat|pulmonary|lungs?|injur(y|ies|ed)|trauma\w*|casualt\w*|survivors?|workers?|miners?)\b/i;
 // Checked against the title only. Words common in clinical titles ("novel", "structural" MRI,
 // "underwater" blast, "therapeutic window") and industrial gas and dust explosions are left out of this list,
@@ -66,7 +70,7 @@ const OFF_TOPIC = /\b(concrete|reinforced|steel plates?|sandwich|composite panel
 const CLINICAL_TITLE = /\b(injur(y|ies|ed)|patients?|trauma\w*|wounds?|casualt\w*|victims?|survivors?|tympan\w*|ears?|eyes?|ocular|brain|hearing|lungs?|soldiers?|veterans?|service members?)\b/i;
 const NEEDS_HUMAN_ANCHOR = /^(?!.*\b(blast|breachers?|flash[- ]?bangs?)\b).*\boverpressure\b/is; // "overpressure" alone is ambiguous
 const HUMAN_ANCHOR = /\b(human|participants?|patients?|personnel|service members?|soldiers?|veterans?|military|police|officers?|workers?|operators?|instructors?|trainees?|cohort|occupational)\b/i;
-const PRECLINICAL = /\b(rats?|mice|mouse|murine|rodents?|swine|porcine|pigs?|ferrets?|sheep|primates?|animal models?|in vitro|cell cultures?|organotypic|organoids?|zebrafish|cadavers?|post mortem human surrogates?|PMHS|finite element|in silico|computational model\w*|headforms?)\b/i;
+const PRECLINICAL = /\b(rats?|mice|mouse|murine|rodents?|swine|porcine|pigs?|ferrets?|sheep|primates?|animal models?|in vitro|cell cultures?|organotypic|organoids?|zebrafish|cadavers?|post mortem human surrogates?|PMHS|finite element|in silico|computational model\w*)\b/i;
 
 // ---- HTTP ----
 async function getJSON(url) {
