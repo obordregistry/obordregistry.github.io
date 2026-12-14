@@ -233,6 +233,10 @@
         <h3 id="t2-h">Supported for high-level blast; mixed or absent for low-level exposure</h3>
         <div class="chips" id="chips-2" role="group" aria-labelledby="t2-h"></div>
       </div>
+      <div class="tier">
+        <h3 id="t3-h">Under investigation; evidence mixed for blast exposure</h3>
+        <div class="chips" id="chips-3" role="group" aria-labelledby="t3-h"></div>
+      </div>
     </section>
 
     <div class="layout">
@@ -359,6 +363,7 @@ function obordStart(){
 
   var TIER1=["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder"];
   var TIER2=["Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Vision problems","Syncope","Fatigue"];
+  var TIER3=["Chronic traumatic encephalopathy and neurodegeneration"];
 
   // Bibliographic fields from Crossref registration records. Appraisal fields from abstracts.
   var DATA=(window.OBORD_RECORDS&&window.OBORD_RECORDS.records)||[];
@@ -426,7 +431,7 @@ function obordStart(){
       host.appendChild(b);
     });
   }
-  buildChips(TIER1,$("chips-1")); buildChips(TIER2,$("chips-2"));
+  buildChips(TIER1,$("chips-1")); buildChips(TIER2,$("chips-2")); buildChips(TIER3,$("chips-3"));
 
   // Setting buttons at the top of the page
   function setButtons(){ Array.prototype.forEach.call(document.querySelectorAll(".segchip"),function(b){ b.setAttribute("aria-pressed", b.dataset.k===setState?"true":"false"); }); }

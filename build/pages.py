@@ -141,6 +141,7 @@ PAGES["methods.html"] = ("Methods and AI Disclosure", "How OBORD finds, screens,
       <ul>
         <li><em>Tier 1, supported for both high-level and low-level exposure:</em> traumatic brain injury; cognitive problems and memory loss; headache; tinnitus; hearing loss; sleep disturbance; PTSD; adjustment disorder.</li>
         <li><em>Tier 2, supported for high-level blast and mixed or absent for low-level exposure:</em> depressive disorders; anxiety disorders; bipolar disorder; migraine; dizziness, vertigo, and balance; post-concussive syndrome; delirium and dementia; vision problems; syncope; fatigue.</li>
+        <li><em>Tier 3, under investigation, with mixed evidence for blast exposure:</em> chronic traumatic encephalopathy and neurodegeneration, tagged when a study examines CTE, tau, or other neurodegenerative pathology directly, or interprets its findings in relation to them.</li>
       </ul>
       <p>Terms without a supporting record are held out of the vocabulary until one is found.</p>""",
   S("Auditing and limits", "Every screening decision, with its reason, is logged in OBORD's public repository at <a href=\"https://github.com/obordregistry/obordregistry.github.io\">github.com/obordregistry/obordregistry.github.io</a>. Each run also produces a report listing a random sample of decisions for human review. The operator can exclude a study by its DOI with a stated reason, and the automated screening never reverses that decision. The model works from titles and abstracts alone and can misclassify a study or mistag it. Records can be corrected at any time, and the <a href=\"corrections.html\">Corrections page</a> explains how to report an error."),
@@ -518,7 +519,7 @@ out = HEAD.format(title="Government and NATO reports", desc="Official U.S. gover
 
 # ---- Embed page ----
 EMBED_UPDATED = "December 14, 2026"
-CONDS = ["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Vision problems","Syncope","Fatigue"]
+CONDS = ["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue"]
 cond_opts = "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in CONDS)
 embed_body = "\n".join([
   P("You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block."),
