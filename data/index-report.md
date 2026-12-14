@@ -1,21 +1,25 @@
 # OBORD indexing report
 
-Run 2026-12-14T17:16:14.022Z. Window: works published from 1990-01-01.
+Run 2026-12-14T17:22:16.769Z. Window: works published from 2026-11-30.
 
 ## Totals
 
-- PubMed: 5055 returned
-- Unique after merging sources: 5047
-- Already in the registry: 16
-- Already in the screening queue: 4968
-- Set aside as off topic: 34
-- Added to the queue this run: 29 (human 26, preclinical 3, unclassified 0)
-- Pending screening in total: 29
+- Europe PMC: 10 returned
+- PubMed: 15 returned
+- Crossref: 10307 returned
+- OpenAlex: 842 returned
+- Unique after merging sources: 8444
+- Already in the registry: 0
+- Already in the screening queue: 64
+- Set aside as off topic: 8379
+- Added to the queue this run: 1 (human 1, preclinical 0, unclassified 0)
+- Pending screening in total: 30
 
 ## Added this run, human studies
 
 - 2026 | Abstract Supplement: Biomarkers | Alzheimer's & dementia : the journal of the Alzheimer's Association | https://doi.org/10.1002/alz71966_009648 | PubMed
 - 2026 | Abstract Supplement: Biomarkers | Alzheimer's & dementia : the journal of the Alzheimer's Association | https://doi.org/10.1002/alz71966_001364 | PubMed
+- 2026 | Diagnostic significance of MAPt in closed traumatic brain injury due to blast wave exposure and its role in injury severity stratification | Bulletin Physiology and Pathology of Respiration | https://doi.org/10.36604/1998-5029-2026-102-138-148 | Crossref
 - 2026 | Association between unintentional injuries and suicidal ideation of children and adolescents: a longitudinal study | Frontiers in psychology | https://doi.org/10.3389/fpsyg.2026.1963201 | PubMed
 - 2026 | Hyperbaric Oxygen Therapy for Acute Acoustic Trauma: Blast versus Noise-Induced Hearing Loss | The Israel Medical Association journal : IMAJ | PubMed
 - 2025 | Effects of non-initial radiation exposure on solid cancer mortality risk among Hiroshima A-bomb survivors | Frontiers in public health | https://doi.org/10.3389/fpubh.2025.1651887 | PubMed

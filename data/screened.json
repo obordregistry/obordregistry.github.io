@@ -8202,6 +8202,7 @@
    ],
    "group": "",
    "journal": "Journal of Biomechanics",
+   "publisher": "Elsevier BV",
    "volume": "192",
    "issue": "",
    "pages": "112963",
@@ -8216,16 +8217,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Pulmonary",
-    "Abdominal and gastrointestinal"
+    "Pulmonary"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -10449,6 +10449,7 @@
    ],
    "group": "",
    "journal": "Journal of Engineering and Science in Medical Diagnostics and Therapy",
+   "publisher": "Wiley",
    "volume": "8",
    "issue": "4",
    "pages": "041108",
@@ -10456,22 +10457,22 @@
    "pmid": "",
    "url": "https://doi.org/10.1115/1.4068204",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -12337,6 +12338,7 @@
    ],
    "group": "",
    "journal": "Journal of Visualized Experiments",
+   "publisher": "MyJove Corporation",
    "volume": "",
    "issue": "214",
    "pages": "",
@@ -12354,12 +12356,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -12866,6 +12868,7 @@
    ],
    "group": "",
    "journal": "Journal of Engineering and Science in Medical Diagnostics and Therapy",
+   "publisher": "Wiley",
    "volume": "8",
    "issue": "4",
    "pages": "041101",
@@ -12875,7 +12878,7 @@
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -12888,7 +12891,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -13608,13 +13611,14 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "53",
    "issue": "1",
    "pages": "133-143",
    "doi": "10.1007/s10439-024-03618-6",
    "pmid": "39277548",
    "url": "https://doi.org/10.1007/s10439-024-03618-6",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -13624,15 +13628,13 @@
    "organs": [
     "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -13960,6 +13962,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Bioengineering and Biotechnology",
+   "publisher": "Frontiers Media SA",
    "volume": "12",
    "issue": "",
    "pages": "1455324",
@@ -13976,15 +13979,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -21815,6 +21816,7 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "51",
    "issue": "5",
    "pages": "1106-1118",
@@ -21822,8 +21824,8 @@
    "pmid": "37036617",
    "url": "https://doi.org/10.1007/s10439-023-03200-6",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
@@ -21839,7 +21841,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -23211,6 +23213,7 @@
    ],
    "group": "",
    "journal": "Hearing Research",
+   "publisher": "Elsevier BV",
    "volume": "429",
    "issue": "",
    "pages": "108702",
@@ -23220,7 +23223,7 @@
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -23235,7 +23238,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -23469,6 +23472,7 @@
    ],
    "group": "",
    "journal": "SSRN Electronic Journal",
+   "publisher": "Elsevier BV",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -23485,15 +23489,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -26102,7 +26104,8 @@
     ]
    ],
    "group": "",
-   "journal": "Otology &amp; Neurotology Open",
+   "journal": "Otology & Neurotology Open",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "2",
    "issue": "2",
    "pages": "e010",
@@ -26122,12 +26125,12 @@
    "cond": [
     "Hearing loss"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -27271,13 +27274,14 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "50",
    "issue": "11",
    "pages": "1579-1595",
    "doi": "10.1007/s10439-022-02936-x",
    "pmid": "35296943",
    "url": "https://doi.org/10.1007/s10439-022-02936-x",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -27287,15 +27291,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -29750,6 +29752,7 @@
    ],
    "group": "",
    "journal": "Volume 5: Biomedical and Biotechnology",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V005T05A052",
@@ -29757,22 +29760,22 @@
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2021-73556",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -31128,13 +31131,14 @@
    ],
    "group": "",
    "journal": "Measurement Science and Technology",
+   "publisher": "IOP Publishing",
    "volume": "32",
    "issue": "11",
    "pages": "115902",
    "doi": "10.1088/1361-6501/ac12fc",
    "pmid": "",
    "url": "https://doi.org/10.1088/1361-6501/ac12fc",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -31152,7 +31156,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -31756,6 +31760,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Bioengineering and Biotechnology",
+   "publisher": "Frontiers Media SA",
    "volume": "9",
    "issue": "",
    "pages": "665656",
@@ -31763,7 +31768,7 @@
    "pmid": "34164383",
    "url": "https://doi.org/10.3389/fbioe.2021.665656",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -31773,12 +31778,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -33221,13 +33226,14 @@
    ],
    "group": "",
    "journal": "Hearing Research",
+   "publisher": "Elsevier BV",
    "volume": "403",
    "issue": "",
    "pages": "108177",
    "doi": "10.1016/j.heares.2021.108177",
    "pmid": "33524791",
    "url": "https://doi.org/10.1016/j.heares.2021.108177",
-   "setting": "Military and law enforcement",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Brain injury mechanisms",
@@ -33245,7 +33251,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -33805,6 +33811,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "186",
    "issue": "Supplement_1",
    "pages": "529-536",
@@ -33820,16 +33827,15 @@
    "finding": "",
    "organs": [
     "Brain and nervous system",
-    "Pulmonary",
-    "Not stated in abstract"
+    "Pulmonary"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -33897,6 +33903,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "186",
    "issue": "Supplement_1",
    "pages": "592-600",
@@ -33904,7 +33911,7 @@
    "pmid": "33499501",
    "url": "https://doi.org/10.1093/milmed/usaa240",
    "setting": "Military",
-   "exposure": "Blast exposure, multiple definitions",
+   "exposure": "Repetitive low-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -33916,12 +33923,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -33970,77 +33977,6 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 543,
-   "year": 2021,
-   "title": "Approaches for Monitoring Warfighter Blast-related Exposures in Training to Develop Effective Safety Standards",
-   "authors": [
-    [
-     "Kornguth",
-     "Steven"
-    ],
-    [
-     "Rylander",
-     "Henry G"
-    ],
-    [
-     "Smith",
-     "Spencer"
-    ],
-    [
-     "Campbell",
-     "Julia"
-    ],
-    [
-     "Steffensen",
-     "Steve"
-    ],
-    [
-     "Arnold",
-     "David"
-    ],
-    [
-     "Athey",
-     "Alex"
-    ],
-    [
-     "Rutledge",
-     "J Neal"
-    ]
-   ],
-   "group": "",
-   "journal": "Military Medicine",
-   "volume": "186",
-   "issue": "Supplement_1",
-   "pages": "515-522",
-   "doi": "10.1093/milmed/usaa426",
-   "pmid": "33499537",
-   "url": "https://doi.org/10.1093/milmed/usaa426",
-   "setting": "Military",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system",
-    "Auditory",
-    "Vestibular",
-    "Visual and ocular"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Post-concussive syndrome"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -35887,6 +35823,7 @@
    ],
    "group": "",
    "journal": "Preprints.org",
+   "publisher": "MDPI AG",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -35901,16 +35838,16 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Visual and ocular"
+    "Visual and ocular",
+    "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -36779,14 +36716,15 @@
    ],
    "group": "",
    "journal": "",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.25560/90009",
    "pmid": "",
    "url": "https://doi.org/10.25560/90009",
-   "setting": "Military and law enforcement",
-   "exposure": "Not stated in abstract",
+   "setting": "Military",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -36795,15 +36733,13 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [
-    "Dizziness, vertigo, and balance"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -37676,6 +37612,7 @@
    ],
    "group": "",
    "journal": "Intensive Care Medicine Experimental",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "8",
    "issue": "1",
    "pages": "26",
@@ -37699,7 +37636,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -39161,6 +39098,7 @@
    ],
    "group": "",
    "journal": "PLOS ONE",
+   "publisher": "Public Library of Science (PLoS)",
    "volume": "15",
    "issue": "2",
    "pages": "e0228802",
@@ -39178,12 +39116,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -39956,6 +39894,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "185",
    "issue": "Supplement_1",
    "pages": "227-233",
@@ -39973,12 +39912,12 @@
     "Pulmonary"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -41038,13 +40977,14 @@
    ],
    "group": "",
    "journal": "Symposium on Homeland Security and Public Safety: Research, Applications and Standards",
+   "publisher": "ASTM International",
    "volume": "",
    "issue": "",
    "pages": "216-236",
    "doi": "10.1520/stp161420180045",
    "pmid": "",
    "url": "https://doi.org/10.1520/stp161420180045",
-   "setting": "Civilian occupational",
+   "setting": "Law enforcement",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -41052,16 +40992,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Auditory"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -43442,6 +43381,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "184",
    "issue": "Supplement_1",
    "pages": "251-260",
@@ -43466,7 +43406,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -44949,16 +44889,17 @@
    ],
    "group": "",
    "journal": "IEEE Sensors Journal",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
    "volume": "19",
    "issue": "2",
    "pages": "548-559",
    "doi": "10.1109/jsen.2018.2872392",
    "pmid": "",
    "url": "https://doi.org/10.1109/jsen.2018.2872392",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "category": "Exposure assessment and monitoring",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -44966,12 +44907,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -44990,6 +44931,7 @@
    ],
    "group": "",
    "journal": "Volume 3: Biomedical and Biotechnology Engineering",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V003T04A063",
@@ -45010,12 +44952,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -46293,6 +46235,7 @@
    ],
    "group": "",
    "journal": "Journal of Biomechanical Engineering",
+   "publisher": "Wiley",
    "volume": "140",
    "issue": "7",
    "pages": "071003",
@@ -46310,12 +46253,12 @@
     "Visual and ocular"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -46837,13 +46780,14 @@
    ],
    "group": "",
    "journal": "PLOS ONE",
+   "publisher": "Public Library of Science (PLoS)",
    "volume": "13",
    "issue": "6",
    "pages": "e0198968",
    "doi": "10.1371/journal.pone.0198968",
    "pmid": "29894521",
    "url": "https://doi.org/10.1371/journal.pone.0198968",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -46851,15 +46795,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -50337,6 +50281,7 @@
    ],
    "group": "",
    "journal": "Volume 1C, Symposia: Gas-Liquid Two-Phase Flows; Gas and Liquid-Solid Two-Phase Flows; Numerical Methods for Multiphase Flow; Turbulent Flows: Issues and Perspectives; Flow Applications in Aerospace; Fluid Power; Bio-Inspired Fluid Mechanics; Flow Manipulation and Active Control; Fundamental Issues and Perspectives in Fluid Mechanics; Transport Phenomena in Energy Conversion From Clean and Sustainable Resources; Transport Phenomena in Materials Processing and Manufacturing Processes",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V01CT23A018",
@@ -50354,12 +50299,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -51188,13 +51133,14 @@
    ],
    "group": "",
    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+   "publisher": "Wiley",
    "volume": "33",
    "issue": "12",
    "pages": "e2884",
    "doi": "10.1002/cnm.2884",
    "pmid": "28329435",
    "url": "https://doi.org/10.1002/cnm.2884",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -51207,12 +51153,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -54387,6 +54333,7 @@
    ],
    "group": "",
    "journal": "PLOS ONE",
+   "publisher": "Public Library of Science (PLoS)",
    "volume": "11",
    "issue": "9",
    "pages": "e0161597",
@@ -54409,7 +54356,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -55114,13 +55061,14 @@
    ],
    "group": "",
    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+   "publisher": "Wiley",
    "volume": "33",
    "issue": "1",
    "pages": "e02782",
    "doi": "10.1002/cnm.2782",
    "pmid": "26968860",
    "url": "https://doi.org/10.1002/cnm.2782",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -55130,15 +55078,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -57495,6 +57441,7 @@
    ],
    "group": "",
    "journal": "International Journal of Experimental and Computational Biomechanics",
+   "publisher": "Inderscience Publishers",
    "volume": "4",
    "issue": "1",
    "pages": "13",
@@ -57511,15 +57458,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -57534,6 +57479,7 @@
    ],
    "group": "",
    "journal": "Iowa State University Digital Repository (Iowa State University)",
+   "publisher": "Iowa State University",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -57548,7 +57494,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
    "preclinical": true,
@@ -57556,7 +57502,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -58135,6 +58081,7 @@
    ],
    "group": "",
    "journal": "Volume 3: Biomedical and Biotechnology Engineering",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V003T03A063",
@@ -58144,7 +58091,7 @@
    "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -58160,7 +58107,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -60376,55 +60323,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 957,
-   "year": 2015,
-   "title": "Numerical simulation of armored vehicles subjected to undercarriage landmine blasts",
-   "authors": [
-    [
-     "Erdik",
-     "A."
-    ],
-    [
-     "Kilic",
-     "S. A."
-    ],
-    [
-     "Kilic",
-     "N."
-    ],
-    [
-     "Bedir",
-     "S."
-    ]
-   ],
-   "group": "",
-   "journal": "Shock Waves",
-   "volume": "26",
-   "issue": "4",
-   "pages": "449-464",
-   "doi": "10.1007/s00193-015-0576-1",
-   "pmid": "",
-   "url": "https://doi.org/10.1007/s00193-015-0576-1",
-   "setting": "Military",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 958,
    "year": 2015,
    "title": "Disruption of caudate working memory activation in chronic blast-related traumatic brain injury",
@@ -62604,13 +62502,14 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "5",
    "issue": "",
    "pages": "",
    "doi": "10.3389/fneur.2014.00253",
    "pmid": "25520701",
    "url": "https://doi.org/10.3389/fneur.2014.00253",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -62618,7 +62517,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
    "preclinical": true,
@@ -62626,7 +62525,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -65156,6 +65055,7 @@
    ],
    "group": "",
    "journal": "Journal of Physics: Conference Series",
+   "publisher": "IOP Publishing",
    "volume": "500",
    "issue": "18",
    "pages": "182003",
@@ -65163,22 +65063,22 @@
    "pmid": "",
    "url": "https://doi.org/10.1088/1742-6596/500/18/182003",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -66397,13 +66297,14 @@
    ],
    "group": "",
    "journal": "Computer Methods in Biomechanics and Biomedical Engineering",
+   "publisher": "Informa UK Limited",
    "volume": "18",
    "issue": "6",
    "pages": "635-645",
    "doi": "10.1080/10255842.2013.829460",
    "pmid": "24559088",
    "url": "https://doi.org/10.1080/10255842.2013.829460",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -66416,12 +66317,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -67631,13 +67532,14 @@
    ],
    "group": "",
    "journal": "Volume 3A: Biomedical and Biotechnology Engineering",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V03AT03A008",
    "doi": "10.1115/imece2013-63260",
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2013-63260",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -67648,12 +67550,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -67841,6 +67743,7 @@
    ],
    "group": "",
    "journal": "Volume 3A: Biomedical and Biotechnology Engineering",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V03AT03A007",
@@ -67857,15 +67760,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -69242,6 +69143,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "4",
    "issue": "",
    "pages": "",
@@ -69266,7 +69168,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -72628,6 +72530,7 @@
    ],
    "group": "",
    "journal": "Volume 2: Biomedical and Biotechnology",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "807-819",
@@ -72645,12 +72548,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -73041,13 +72944,14 @@
    ],
    "group": "",
    "journal": "PLoS ONE",
+   "publisher": "Public Library of Science (PLoS)",
    "volume": "7",
    "issue": "9",
    "pages": "",
    "doi": "10.1371/annotation/f1eb267c-5d8d-4e32-af75-462f20353732",
    "pmid": "",
    "url": "https://doi.org/10.1371/annotation/f1eb267c-5d8d-4e32-af75-462f20353732",
-   "setting": "Not stated in abstract",
+   "setting": "Military and law enforcement",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -73058,12 +72962,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -74646,13 +74550,14 @@
    ],
    "group": "",
    "journal": "Injury Prevention",
+   "publisher": "BMJ",
    "volume": "19",
    "issue": "1",
    "pages": "19-25",
    "doi": "10.1136/injuryprev-2011-040277",
    "pmid": "22544830",
    "url": "https://doi.org/10.1136/injuryprev-2011-040277",
-   "setting": "Not stated in abstract",
+   "setting": "Military and law enforcement",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -74660,18 +74565,16 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Pulmonary"
+    "Pulmonary",
+    "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -78761,13 +78664,14 @@
    ],
    "group": "",
    "journal": "Volume 2: Biomedical and Biotechnology Engineering; Nanoengineering for Medicine and Biology",
+   "publisher": "ASMEDC",
    "volume": "",
    "issue": "",
    "pages": "79-88",
    "doi": "10.1115/imece2011-64395",
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2011-64395",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -78775,15 +78679,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Not stated in abstract"
+    "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -79121,6 +79025,7 @@
    ],
    "group": "",
    "journal": "Proceedings of the National Academy of Sciences",
+   "publisher": "National Academy of Sciences",
    "volume": "107",
    "issue": "48",
    "pages": "20703-20708",
@@ -79140,12 +79045,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -79763,6 +79668,7 @@
    ],
    "group": "",
    "journal": "ASME 2010 Summer Bioengineering Conference, Parts A and B",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "799-800",
@@ -79770,7 +79676,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1115/sbc2010-19083",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -79780,12 +79686,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -82879,6 +82785,7 @@
    ],
    "group": "",
    "journal": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+   "publisher": "SAGE Publications",
    "volume": "219",
    "issue": "6",
    "pages": "741-753",
@@ -82893,17 +82800,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Crossref"
   },
   {
@@ -84325,6 +84230,7 @@
    ],
    "group": "",
    "journal": "Military Technical Collection",
+   "publisher": "Hetman Petro Sahaidachnyi National Army Academy",
    "volume": "34",
    "issue": "1",
    "pages": "57-65",
@@ -84342,12 +84248,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -86515,29 +86421,30 @@
    ],
    "group": "",
    "journal": "Acta Mechanica Sinica",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "40",
    "issue": "11",
    "pages": "124011",
    "doi": "10.1007/s10409-024-24011-x",
    "pmid": "",
    "url": "https://doi.org/10.1007/s10409-024-24011-x",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
+   "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -86713,14 +86620,15 @@
    ],
    "group": "",
    "journal": "Shock Waves",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "34",
    "issue": "4",
    "pages": "399-412",
    "doi": "10.1007/s00193-024-01167-4",
    "pmid": "",
    "url": "https://doi.org/10.1007/s00193-024-01167-4",
-   "setting": "Not stated in abstract",
-   "exposure": "High-level and low-level blast",
+   "setting": "Military",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -86730,12 +86638,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -87053,6 +86961,7 @@
    ],
    "group": "",
    "journal": "Thin-Walled Structures",
+   "publisher": "Elsevier BV",
    "volume": "198",
    "issue": "",
    "pages": "111666",
@@ -87070,12 +86979,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -89295,55 +89204,6 @@
    "indexedFrom": "Europe PMC"
   },
   {
-   "no": 1444,
-   "year": 2021,
-   "title": "Comparison of blast mitigation performance between water layers and water droplets",
-   "authors": [
-    [
-     "Tamba",
-     "T."
-    ],
-    [
-     "Sugiyama",
-     "Y."
-    ],
-    [
-     "Ohtani",
-     "K."
-    ],
-    [
-     "Wakabayashi",
-     "K."
-    ]
-   ],
-   "group": "",
-   "journal": "Shock Waves",
-   "volume": "31",
-   "issue": "1",
-   "pages": "89-94",
-   "doi": "10.1007/s00193-021-00990-3",
-   "pmid": "",
-   "url": "https://doi.org/10.1007/s00193-021-00990-3",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex"
-  },
-  {
    "no": 1445,
    "year": 2021,
    "title": "BMP Ligand Trap ALK3-Fc Attenuates Osteogenesis and Heterotopic Ossification in Blast-Related Lower Extremity Trauma",
@@ -89673,6 +89533,7 @@
    ],
    "group": "",
    "journal": "Shock Waves",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "30",
    "issue": "6",
    "pages": "629-644",
@@ -89680,7 +89541,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1007/s00193-020-00960-1",
    "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -89690,12 +89551,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -89947,6 +89808,7 @@
    ],
    "group": "",
    "journal": "Engineering Structures",
+   "publisher": "Elsevier BV",
    "volume": "213",
    "issue": "",
    "pages": "110574",
@@ -89964,12 +89826,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -90651,6 +90513,7 @@
    ],
    "group": "",
    "journal": "International Journal of Impact Engineering",
+   "publisher": "Elsevier BV",
    "volume": "131",
    "issue": "",
    "pages": "238-255",
@@ -90668,12 +90531,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -90704,6 +90567,7 @@
    ],
    "group": "",
    "journal": "31st International Symposium on Shock Waves 2",
+   "publisher": "Springer International Publishing",
    "volume": "",
    "issue": "",
    "pages": "367-374",
@@ -90711,7 +90575,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1007/978-3-319-91017-8_46",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Modeling or simulation",
@@ -90721,12 +90585,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -91028,13 +90892,14 @@
    ],
    "group": "",
    "journal": "Digital Collections of Colorado (Colorado State University)",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.25675/3.018829",
    "pmid": "",
    "url": "https://doi.org/10.25675/3.018829",
-   "setting": "Not setting-specific",
+   "setting": "Civilian, non-occupational",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -91042,18 +90907,17 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Auditory",
-    "Brain and nervous system"
+    "Auditory"
    ],
    "cond": [
     "Hearing loss"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -92093,6 +91957,7 @@
    ],
    "group": "",
    "journal": "Shock Waves",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "27",
    "issue": "6",
    "pages": "849-862",
@@ -92100,7 +91965,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1007/s00193-017-0755-3",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Modeling or simulation",
@@ -92110,12 +91975,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -93263,6 +93128,7 @@
    ],
    "group": "",
    "journal": "Conference Proceedings of the Society for Experimental Mechanics Series",
+   "publisher": "Springer International Publishing",
    "volume": "",
    "issue": "",
    "pages": "101-109",
@@ -93281,12 +93147,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -94376,6 +94242,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "5",
    "issue": "",
    "pages": "",
@@ -94384,7 +94251,7 @@
    "url": "https://doi.org/10.3389/fneur.2014.00128",
    "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
@@ -94400,7 +94267,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -95549,15 +95416,16 @@
    ],
    "group": "",
    "journal": "Korean Journal of Audiology",
+   "publisher": "The Korean Audiological Society",
    "volume": "16",
    "issue": "3",
    "pages": "103",
    "doi": "10.7874/kja.2012.16.3.103",
    "pmid": "24653882",
    "url": "https://doi.org/10.7874/kja.2012.16.3.103",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "setting": "Not stated in abstract",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
@@ -95571,15 +95439,14 @@
     "Hearing loss",
     "Tinnitus",
     "Dizziness, vertigo, and balance",
-    "Headache",
-    "Traumatic brain injury"
+    "Headache"
    ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -96719,6 +96586,7 @@
    ],
    "group": "",
    "journal": "Proceedings of the National Academy of Sciences",
+   "publisher": "National Academy of Sciences",
    "volume": "108",
    "issue": "17",
    "pages": "",
@@ -96726,7 +96594,7 @@
    "pmid": "21502539",
    "url": "https://doi.org/10.1073/pnas.1101671108",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -96743,7 +96611,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -97452,14 +97320,15 @@
     ]
    ],
    "group": "",
-   "journal": "Materials &amp; Design",
+   "journal": "Materials & Design",
+   "publisher": "Elsevier BV",
    "volume": "31",
    "issue": "9",
    "pages": "4050-4065",
    "doi": "10.1016/j.matdes.2010.05.002",
    "pmid": "",
    "url": "https://doi.org/10.1016/j.matdes.2010.05.002",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -97470,12 +97339,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -97817,13 +97686,14 @@
    ],
    "group": "",
    "journal": "IFMBE Proceedings",
+   "publisher": "Springer Berlin Heidelberg",
    "volume": "",
    "issue": "",
    "pages": "1518-1521",
    "doi": "10.1007/978-3-642-14515-5_387",
    "pmid": "",
    "url": "https://doi.org/10.1007/978-3-642-14515-5_387",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -97836,12 +97706,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -98845,13 +98715,14 @@
    ],
    "group": "",
    "journal": "Ballistics 2026",
+   "publisher": "Destech Publications, Inc.",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.12783/ballistics26/37654",
    "pmid": "",
    "url": "https://doi.org/10.12783/ballistics26/37654",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -98859,7 +98730,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Not stated in abstract"
+    "Pulmonary"
    ],
    "cond": [],
    "preclinical": true,
@@ -98867,7 +98738,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -98964,15 +98835,16 @@
    ],
    "group": "",
    "journal": "Optical Trapping and Optical Micromanipulation XXIII",
+   "publisher": "SPIE",
    "volume": "",
    "issue": "",
    "pages": "42",
    "doi": "10.1117/12.3119126",
    "pmid": "",
    "url": "https://doi.org/10.1117/12.3119126",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
@@ -98988,7 +98860,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -99397,6 +99269,7 @@
    ],
    "group": "",
    "journal": "SAE International Journal of Transportation Safety",
+   "publisher": "SAE International",
    "volume": "14",
    "issue": "3",
    "pages": "839-850",
@@ -99414,12 +99287,12 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -100290,23 +100163,23 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.1007/s10439-026-04253-z",
    "pmid": "42390685",
    "url": "https://doi.org/10.1007/s10439-026-04253-z",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Pulmonary",
     "Cardiovascular",
+    "Pulmonary",
     "Abdominal and gastrointestinal",
     "Musculoskeletal and extremity",
     "Skin and burns"
@@ -100317,7 +100190,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -101560,6 +101433,7 @@
    ],
    "group": "",
    "journal": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine",
+   "publisher": "SAGE Publications",
    "volume": "240",
    "issue": "4",
    "pages": "373-385",
@@ -101574,16 +101448,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Pulmonary",
-    "Cardiovascular"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -102988,15 +102861,16 @@
    ],
    "group": "",
    "journal": "Journal of Inflammation Research",
+   "publisher": "Informa UK Limited",
    "volume": "Volume 18",
    "issue": "",
    "pages": "14737-14753",
    "doi": "10.2147/jir.s547454",
    "pmid": "41169455",
    "url": "https://doi.org/10.2147/jir.s547454",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
@@ -103010,7 +102884,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -104026,6 +103900,7 @@
    ],
    "group": "",
    "journal": "Advances in Engineering Software",
+   "publisher": "Elsevier BV",
    "volume": "208",
    "issue": "",
    "pages": "103980",
@@ -104045,12 +103920,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -105660,6 +105535,7 @@
    ],
    "group": "",
    "journal": "Journal of Physics: Conference Series",
+   "publisher": "IOP Publishing",
    "volume": "2891",
    "issue": "6",
    "pages": "062022",
@@ -105679,12 +105555,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -105930,6 +105806,7 @@
    ],
    "group": "",
    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+   "publisher": "Wiley",
    "volume": "40",
    "issue": "12",
    "pages": "e3882",
@@ -105949,12 +105826,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -110510,6 +110387,7 @@
    ],
    "group": "",
    "journal": "Computer Methods in Biomechanics and Biomedical Engineering",
+   "publisher": "Informa UK Limited",
    "volume": "26",
    "issue": "16",
    "pages": "2022-2033",
@@ -110518,14 +110396,14 @@
    "url": "https://doi.org/10.1080/10255842.2022.2163848",
    "setting": "Not stated in abstract",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity",
-    "Pulmonary"
+    "Pulmonary",
+    "Musculoskeletal and extremity"
    ],
    "cond": [],
    "preclinical": true,
@@ -110533,7 +110411,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -111045,7 +110923,8 @@
     ]
    ],
    "group": "",
-   "journal": "Biomedical Physics &amp; Engineering Express",
+   "journal": "Biomedical Physics & Engineering Express",
+   "publisher": "IOP Publishing",
    "volume": "8",
    "issue": "6",
    "pages": "065028",
@@ -111070,7 +110949,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -111949,6 +111828,7 @@
    ],
    "group": "",
    "journal": "Research Square",
+   "publisher": "Research Square Platform LLC",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -111966,12 +111846,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": true,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -113708,21 +113588,23 @@
    ],
    "group": "",
    "journal": "British Journal of Anaesthesia",
+   "publisher": "Elsevier BV",
    "volume": "128",
    "issue": "2",
    "pages": "e151-e157",
    "doi": "10.1016/j.bja.2021.10.012",
    "pmid": "34863511",
    "url": "https://doi.org/10.1016/j.bja.2021.10.012",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Pulmonary"
+    "Pulmonary",
+    "Cardiovascular"
    ],
    "cond": [],
    "preclinical": true,
@@ -113730,7 +113612,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -114656,6 +114538,7 @@
    ],
    "group": "",
    "journal": "BMJ Military Health",
+   "publisher": "BMJ",
    "volume": "168",
    "issue": "5",
    "pages": "395-398",
@@ -114666,19 +114549,19 @@
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -115975,14 +115858,15 @@
    ],
    "group": "",
    "journal": "Journal of Neurotrauma",
+   "publisher": "SAGE Publications",
    "volume": "38",
    "issue": "12",
    "pages": "1717-1729",
    "doi": "10.1089/neu.2020.7394",
    "pmid": "33108952",
    "url": "https://doi.org/10.1089/neu.2020.7394",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Modeling or simulation",
@@ -115992,12 +115876,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -116154,13 +116038,14 @@
    ],
    "group": "",
    "journal": "Technology and Health Care",
+   "publisher": "SAGE Publications",
    "volume": "29",
    "issue": "4",
    "pages": "735-747",
    "doi": "10.3233/thc-202406",
    "pmid": "33522988",
    "url": "https://doi.org/10.3233/thc-202406",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -116171,12 +116056,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -116243,6 +116128,7 @@
    ],
    "group": "State Institution Dnipropetrovsk Medical Academy of the Ministry of Health of Ukraine. 9, Vernadsky St., Dnipro 49044, Ukraine",
    "journal": "Ukraïnsʹkij žurnal medicini, bìologìï ta sportu",
+   "publisher": "Metascience",
    "volume": "5",
    "issue": "6",
    "pages": "66-71",
@@ -116252,14 +116138,15 @@
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system",
     "Abdominal and gastrointestinal",
-    "Pulmonary"
+    "Pulmonary",
+    "Not stated in abstract"
    ],
    "cond": [
     "Traumatic brain injury",
@@ -116270,7 +116157,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -117090,14 +116977,15 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "185",
    "issue": "9-10",
    "pages": "e1536-e1541",
    "doi": "10.1093/milmed/usaa085",
    "pmid": "32426823",
    "url": "https://doi.org/10.1093/milmed/usaa085",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -117107,12 +116995,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -118601,6 +118489,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "11",
    "issue": "",
    "pages": "90",
@@ -118615,17 +118504,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -118909,15 +118796,16 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "185",
    "issue": "Supplement_1",
    "pages": "205-213",
    "doi": "10.1093/milmed/usz228",
    "pmid": "32074306",
    "url": "https://doi.org/10.1093/milmed/usz228",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
@@ -118933,7 +118821,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -119145,13 +119033,14 @@
    ],
    "group": "",
    "journal": "AIP Conference Proceedings",
+   "publisher": "AIP Publishing",
    "volume": "2272",
    "issue": "",
    "pages": "040009",
    "doi": "10.1063/12.0001017",
    "pmid": "",
    "url": "https://doi.org/10.1063/12.0001017",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -119162,12 +119051,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -119347,6 +119236,7 @@
    ],
    "group": "",
    "journal": "",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -119370,7 +119260,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -119787,17 +119677,18 @@
    ],
    "group": "",
    "journal": "31st International Symposium on Ballistics",
+   "publisher": "DEStech Publications, Inc.",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.12783/ballistics2019/33277",
    "pmid": "",
    "url": "https://doi.org/10.12783/ballistics2019/33277",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
+   "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
@@ -119809,7 +119700,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -120178,6 +120069,7 @@
    ],
    "group": "",
    "journal": "Review of Scientific Instruments",
+   "publisher": "AIP Publishing",
    "volume": "90",
    "issue": "7",
    "pages": "075116",
@@ -120185,7 +120077,7 @@
    "pmid": "31370428",
    "url": "https://doi.org/10.1063/1.5099633",
    "setting": "Not setting-specific",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Laboratory or field test",
@@ -120195,12 +120087,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -120235,6 +120127,7 @@
    ],
    "group": "",
    "journal": "2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+   "publisher": "IEEE",
    "volume": "",
    "issue": "",
    "pages": "4965-4968",
@@ -120242,9 +120135,9 @@
    "pmid": "31946974",
    "url": "https://doi.org/10.1109/embc.2019.8857613",
    "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -120257,7 +120150,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -120565,16 +120458,17 @@
    ],
    "group": "",
    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "publisher": "Elsevier BV",
    "volume": "95",
    "issue": "",
    "pages": "180-190",
    "doi": "10.1016/j.jmbbm.2019.04.005",
    "pmid": "31009902",
    "url": "https://doi.org/10.1016/j.jmbbm.2019.04.005",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -120584,12 +120478,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -121880,6 +121774,7 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "47",
    "issue": "1",
    "pages": "306-316",
@@ -121888,8 +121783,8 @@
    "url": "https://doi.org/10.1007/s10439-018-02138-4",
    "setting": "Military",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -121902,7 +121797,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -123819,6 +123714,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "183",
    "issue": "suppl_1",
    "pages": "262-268",
@@ -123826,9 +123722,9 @@
    "pmid": "29635609",
    "url": "https://doi.org/10.1093/milmed/usx226",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -123843,7 +123739,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -124303,6 +124199,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
    "volume": "9",
    "issue": "",
    "pages": "52",
@@ -124310,24 +124207,22 @@
    "pmid": "29467718",
    "url": "https://doi.org/10.3389/fneur.2018.00052",
    "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -124651,6 +124546,7 @@
    ],
    "group": "",
    "journal": "AIP Conference Proceedings",
+   "publisher": "Author(s)",
    "volume": "1979",
    "issue": "",
    "pages": "090001",
@@ -124665,17 +124561,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -124783,13 +124677,14 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "46",
    "issue": "2",
    "pages": "354-364",
    "doi": "10.1007/s10439-017-1953-y",
    "pmid": "29110266",
    "url": "https://doi.org/10.1007/s10439-017-1953-y",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Brain injury mechanisms",
@@ -124807,7 +124702,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -126355,6 +126250,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "182",
    "issue": "S1",
    "pages": "105-113",
@@ -126364,22 +126260,20 @@
    "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -126735,6 +126629,7 @@
    ],
    "group": "",
    "journal": "Military Medicine",
+   "publisher": "Oxford University Press (OUP)",
    "volume": "182",
    "issue": "S1",
    "pages": "226-229",
@@ -126752,12 +126647,12 @@
     "Visual and ocular"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -127294,13 +127189,14 @@
    ],
    "group": "",
    "journal": "Journal of Vibroengineering",
+   "publisher": "JVE International Ltd.",
    "volume": "18",
    "issue": "8",
    "pages": "5462-5472",
    "doi": "10.21595/jve.2016.17477",
    "pmid": "",
    "url": "https://doi.org/10.21595/jve.2016.17477",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -127310,13 +127206,15 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [],
-   "preclinical": true,
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -127612,13 +127510,14 @@
    ],
    "group": "",
    "journal": "Volume 3: Biomedical and Biotechnology Engineering",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V003T04A032",
    "doi": "10.1115/imece2016-67513",
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2016-67513",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Brain injury mechanisms",
@@ -127636,7 +127535,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -128176,6 +128075,7 @@
    ],
    "group": "",
    "journal": "Biomechanics and Modeling in Mechanobiology",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "16",
    "issue": "2",
    "pages": "463-477",
@@ -128184,7 +128084,7 @@
    "url": "https://doi.org/10.1007/s10237-016-0830-1",
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
@@ -128198,7 +128098,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -129233,14 +129133,15 @@
    ],
    "group": "",
    "journal": "Journal of Biomechanics",
+   "publisher": "Elsevier BV",
    "volume": "49",
    "issue": "5",
    "pages": "710-717",
    "doi": "10.1016/j.jbiomech.2016.02.007",
    "pmid": "26924659",
    "url": "https://doi.org/10.1016/j.jbiomech.2016.02.007",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Military",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -129250,12 +129151,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -129464,6 +129365,7 @@
    ],
    "group": "",
    "journal": "Imperial College London",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -129471,7 +129373,7 @@
    "pmid": "",
    "url": "https://doi.org/10.25560/43160",
    "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Laboratory or field test",
@@ -129481,12 +129383,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -131416,13 +131318,14 @@
    ],
    "group": "",
    "journal": "Biomechanics and Modeling in Mechanobiology",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "14",
    "issue": "6",
    "pages": "1227-1237",
    "doi": "10.1007/s10237-015-0667-z",
    "pmid": "25828209",
    "url": "https://doi.org/10.1007/s10237-015-0667-z",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -131432,15 +131335,13 @@
    "organs": [
     "Visual and ocular"
    ],
-   "cond": [
-    "Vision problems"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -132312,6 +132213,7 @@
    ],
    "group": "",
    "journal": "Chinese Journal of Traumatology",
+   "publisher": "Elsevier BV",
    "volume": "18",
    "issue": "4",
    "pages": "187-193",
@@ -132320,7 +132222,7 @@
    "url": "https://doi.org/10.1016/j.cjtee.2015.04.005",
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
@@ -132334,7 +132236,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -133055,13 +132957,14 @@
    ],
    "group": "",
    "journal": "Computer Methods in Biomechanics and Biomedical Engineering",
+   "publisher": "Informa UK Limited",
    "volume": "18",
    "issue": "16",
    "pages": "1846-1855",
    "doi": "10.1080/10255842.2014.977878",
    "pmid": "25413615",
    "url": "https://doi.org/10.1080/10255842.2014.977878",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -133071,15 +132974,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -133310,14 +133211,15 @@
    ],
    "group": "",
    "journal": "Volume 9: Mechanics of Solids, Structures and Fluids",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V009T12A072",
    "doi": "10.1115/imece2014-40262",
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2014-40262",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
+   "setting": "Not stated in abstract",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -133329,12 +133231,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -133498,13 +133400,14 @@
    ],
    "group": "",
    "journal": "Composite Structures",
+   "publisher": "Elsevier BV",
    "volume": "121",
    "issue": "",
    "pages": "211-216",
    "doi": "10.1016/j.compstruct.2014.08.028",
    "pmid": "",
    "url": "https://doi.org/10.1016/j.compstruct.2014.08.028",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -133514,15 +133417,13 @@
    "organs": [
     "Not stated in abstract"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -133748,6 +133649,7 @@
    ],
    "group": "",
    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+   "publisher": "Wiley",
    "volume": "30",
    "issue": "12",
    "pages": "1476-1505",
@@ -133772,7 +133674,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -136462,15 +136364,16 @@
    ],
    "group": "",
    "journal": "Volume 3A: Biomedical and Biotechnology Engineering",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V03AT03A011",
    "doi": "10.1115/imece2013-64587",
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2013-64587",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
@@ -136486,7 +136389,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -137090,6 +136993,7 @@
    ],
    "group": "",
    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "publisher": "Elsevier BV",
    "volume": "28",
    "issue": "",
    "pages": "111-124",
@@ -137097,9 +137001,9 @@
    "pmid": "23973770",
    "url": "https://doi.org/10.1016/j.jmbbm.2013.07.010",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -137107,12 +137011,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -137449,17 +137353,18 @@
    ],
    "group": "",
    "journal": "Volume 1B: Extremity; Fluid Mechanics; Gait; Growth, Remodeling, and Repair; Heart Valves; Injury Biomechanics; Mechanotransduction and Sub-Cellular Biophysics; MultiScale Biotransport; Muscle, Tendon and Ligament; Musculoskeletal Devices; Multiscale Mechanics; Thermal Medicine; Ocular Biomechanics; Pediatric Hemodynamics; Pericellular Phenomena; Tissue Mechanics; Biotransport Design and Devices; Spine; Stent Device Hemodynamics; Vascular Solid Mechanics; Student Paper and Design Competitions",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V01BT55A028",
    "doi": "10.1115/sbc2013-14754",
    "pmid": "",
    "url": "https://doi.org/10.1115/sbc2013-14754",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Laboratory or field test",
+   "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
@@ -137471,7 +137376,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -142972,6 +142877,7 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "40",
    "issue": "1",
    "pages": "203-212",
@@ -142982,7 +142888,7 @@
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
-   "type": "Validation study",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
@@ -142991,12 +142897,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -144646,6 +144552,7 @@
    ],
    "group": "",
    "journal": "Review of Scientific Instruments",
+   "publisher": "AIP Publishing",
    "volume": "81",
    "issue": "12",
    "pages": "126103",
@@ -144654,7 +144561,7 @@
    "url": "https://doi.org/10.1063/1.3518970",
    "setting": "Not setting-specific",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
@@ -144668,7 +144575,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -146884,6 +146791,7 @@
    ],
    "group": "",
    "journal": "The Journal of the Acoustical Society of America",
+   "publisher": "Acoustical Society of America (ASA)",
    "volume": "127",
    "issue": "3_Supplement",
    "pages": "1789-1789",
@@ -146893,7 +146801,7 @@
    "setting": "Military",
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -146903,12 +146811,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -147433,6 +147341,7 @@
    ],
    "group": "",
    "journal": "Volume 2: Biomedical and Biotechnology Engineering",
+   "publisher": "ASMEDC",
    "volume": "",
    "issue": "",
    "pages": "181-183",
@@ -147440,9 +147349,9 @@
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2010-39428",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -147452,12 +147361,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -147634,7 +147543,8 @@
     ]
    ],
    "group": "",
-   "journal": "Journal of Trauma: Injury, Infection &amp; Critical Care",
+   "journal": "Journal of Trauma: Injury, Infection & Critical Care",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "67",
    "issue": "5",
    "pages": "1113-1122",
@@ -147643,7 +147553,7 @@
    "url": "https://doi.org/10.1097/ta.0b013e3181bb8e84",
    "setting": "Military",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
    "type": "Narrative review",
    "population": "",
@@ -147659,7 +147569,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -150361,6 +150271,7 @@
    ],
    "group": "",
    "journal": "Volume 12: Mechanics of Solids, Structures and Fluids",
+   "publisher": "ASMEDC",
    "volume": "",
    "issue": "",
    "pages": "235-244",
@@ -150378,12 +150289,12 @@
     "Pulmonary"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -151965,14 +151876,15 @@
    ],
    "group": "",
    "journal": "Clinical Orthopaedics and Related Research",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
    "volume": "422",
    "issue": "",
    "pages": "97-108",
    "doi": "10.1097/01.blo.0000128295.28666.ee",
    "pmid": "15187840",
    "url": "https://doi.org/10.1097/01.blo.0000128295.28666.ee",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -151987,7 +151899,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Crossref, OpenAlex"
   },
   {
@@ -152938,6 +152850,7 @@
    ],
    "group": "",
    "journal": "Shock Waves",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "36",
    "issue": "3",
    "pages": "35",
@@ -152948,7 +152861,7 @@
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Narrative review",
+   "type": "Systematic review or meta-analysis",
    "population": "",
    "finding": "",
    "organs": [
@@ -152962,7 +152875,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -153373,6 +153286,7 @@
    ],
    "group": "",
    "journal": "BMJ Military Health",
+   "publisher": "BMJ",
    "volume": "172",
    "issue": "5",
    "pages": "465-470",
@@ -153380,22 +153294,22 @@
    "pmid": "40550593",
    "url": "https://doi.org/10.1136/military-2025-003002",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
-    "Abdominal and gastrointestinal"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -154168,6 +154082,7 @@
    ],
    "group": "",
    "journal": "Michigan State University Libraries",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -154178,7 +154093,7 @@
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
-   "type": "Laboratory or field test",
+   "type": "Validation study",
    "population": "",
    "finding": "",
    "organs": [
@@ -154187,12 +154102,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -154324,6 +154239,7 @@
    ],
    "group": "",
    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "publisher": "Elsevier BV",
    "volume": "181",
    "issue": "",
    "pages": "107521",
@@ -154331,7 +154247,7 @@
    "pmid": "42372329",
    "url": "https://doi.org/10.1016/j.jmbbm.2026.107521",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -154346,7 +154262,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -156225,13 +156141,14 @@
    ],
    "group": "",
    "journal": "2025 IEEE 28th International Conference on Intelligent Transportation Systems (ITSC)",
+   "publisher": "IEEE",
    "volume": "",
    "issue": "",
    "pages": "659-664",
    "doi": "10.1109/itsc60802.2025.11423493",
    "pmid": "",
    "url": "https://doi.org/10.1109/itsc60802.2025.11423493",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -156242,12 +156159,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -156323,15 +156240,16 @@
    ],
    "group": "",
    "journal": "Journal of Umm Al-Qura University for Applied Sciences",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.1007/s43994-025-00288-5",
    "pmid": "",
    "url": "https://doi.org/10.1007/s43994-025-00288-5",
-   "setting": "Not setting-specific",
+   "setting": "Civilian, non-occupational",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
@@ -156341,16 +156259,13 @@
     "Auditory",
     "Pulmonary"
    ],
-   "cond": [
-    "Traumatic brain injury",
-    "Hearing loss"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -157847,29 +157762,34 @@
    ],
    "group": "",
    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "publisher": "Elsevier BV",
    "volume": "169",
    "issue": "",
    "pages": "107070",
    "doi": "10.1016/j.jmbbm.2025.107070",
    "pmid": "40435898",
    "url": "https://doi.org/10.1016/j.jmbbm.2025.107070",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Military and law enforcement",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Not stated in abstract"
+    "Skin and burns",
+    "Musculoskeletal and extremity",
+    "Abdominal and gastrointestinal",
+    "Cardiovascular",
+    "Pulmonary"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -158361,47 +158281,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC"
-  },
-  {
-   "no": 2779,
-   "year": 2025,
-   "title": "Blast Pressure Simulation of a Suicide Vest Attack",
-   "authors": [
-    [
-     "Hussein",
-     "Assal"
-    ],
-    [
-     "Heyliger",
-     "Paul"
-    ]
-   ],
-   "group": "",
-   "journal": "Diyala Journal of Engineering Sciences",
-   "volume": "",
-   "issue": "",
-   "pages": "249-258",
-   "doi": "10.24237/djes.2025.18115",
-   "pmid": "",
-   "url": "https://doi.org/10.24237/djes.2025.18115",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
   },
   {
    "no": 2780,
@@ -165841,6 +165720,7 @@
    ],
    "group": "",
    "journal": "Traffic Injury Prevention",
+   "publisher": "Informa UK Limited",
    "volume": "23",
    "issue": "5",
    "pages": "250-254",
@@ -165848,7 +165728,7 @@
    "pmid": "35389297",
    "url": "https://doi.org/10.1080/15389588.2022.2051168",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -165858,12 +165738,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -167125,6 +167005,7 @@
    ],
    "group": "",
    "journal": "Volume 5: Biomedical and Biotechnology",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V005T05A053",
@@ -167134,20 +167015,22 @@
    "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity"
+    "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Traumatic brain injury"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -167549,13 +167432,14 @@
    ],
    "group": "",
    "journal": "Volume 2: Fluid Applications and Systems; Fluid Measurement and Instrumentation",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V002T04A003",
    "doi": "10.1115/fedsm2021-65930",
    "pmid": "",
    "url": "https://doi.org/10.1115/fedsm2021-65930",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -167566,12 +167450,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -167910,6 +167794,7 @@
    ],
    "group": "",
    "journal": "International Journal for Research in Applied Science and Engineering Technology",
+   "publisher": "International Journal for Research in Applied Science and Engineering Technology",
    "volume": "9",
    "issue": "VII",
    "pages": "1929-1935",
@@ -167927,12 +167812,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -169219,29 +169104,30 @@
    ],
    "group": "",
    "journal": "International Journal of Automotive and Mechanical Engineering",
+   "publisher": "Universiti Malaysia Pahang Al-Sultan Abdullah Press (UMPSA Press)",
    "volume": "18",
    "issue": "1",
    "pages": "",
    "doi": "10.15282/ijame.18.1.2021.12.0647",
    "pmid": "",
    "url": "https://doi.org/10.15282/ijame.18.1.2021.12.0647",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Military",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -172011,13 +171897,14 @@
    ],
    "group": "",
    "journal": "Sudebno-meditsinskaya ekspertiza",
+   "publisher": "Media Sphere Publishing House",
    "volume": "63",
    "issue": "5",
    "pages": "13",
    "doi": "10.17116/sudmed20206305113",
    "pmid": "32930528",
    "url": "https://doi.org/10.17116/sudmed20206305113",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -172033,7 +171920,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -172581,29 +172468,30 @@
    ],
    "group": "",
    "journal": "Volume 13: Safety Engineering, Risk, and Reliability Analysis",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "V013T13A002",
    "doi": "10.1115/imece2019-10598",
    "pmid": "",
    "url": "https://doi.org/10.1115/imece2019-10598",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
+   "setting": "Military",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -172626,6 +172514,7 @@
    ],
    "group": "",
    "journal": "SAE Technical Paper Series",
+   "publisher": "SAE International",
    "volume": "",
    "issue": "",
    "pages": "2019-22-0006",
@@ -172643,12 +172532,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -173625,29 +173514,30 @@
    ],
    "group": "",
    "journal": "Journal of Intelligent Material Systems and Structures",
+   "publisher": "SAGE Publications",
    "volume": "30",
    "issue": "11",
    "pages": "1613-1628",
    "doi": "10.1177/1045389x19844009",
    "pmid": "",
    "url": "https://doi.org/10.1177/1045389x19844009",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
-   "type": "Modeling or simulation",
+   "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -174126,6 +174016,7 @@
    ],
    "group": "",
    "journal": "Computer Methods in Biomechanics and Biomedical Engineering",
+   "publisher": "Informa UK Limited",
    "volume": "22",
    "issue": "3",
    "pages": "313-323",
@@ -174133,9 +174024,9 @@
    "pmid": "30621455",
    "url": "https://doi.org/10.1080/10255842.2018.1553238",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -174148,7 +174039,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -174898,6 +174789,7 @@
    ],
    "group": "",
    "journal": "Journal of Biomechanics",
+   "publisher": "Elsevier BV",
    "volume": "81",
    "issue": "",
    "pages": "104-112",
@@ -174920,7 +174812,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -177348,6 +177240,7 @@
    ],
    "group": "",
    "journal": "SAE Technical Paper Series",
+   "publisher": "SAE International",
    "volume": "",
    "issue": "",
    "pages": "2017-22-0007",
@@ -177355,9 +177248,9 @@
    "pmid": "29394439",
    "url": "https://doi.org/10.4271/2017-22-0007",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
    "type": "Modeling or simulation",
    "population": "",
    "finding": "",
@@ -177370,7 +177263,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -178657,6 +178550,7 @@
    ],
    "group": "",
    "journal": "Engineering Transactions",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -178671,8 +178565,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Musculoskeletal and extremity"
+    "Brain and nervous system"
    ],
    "cond": [
     "Traumatic brain injury"
@@ -178682,7 +178575,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -180566,16 +180459,17 @@
    ],
    "group": "",
    "journal": "Journal of Materials Science Research",
+   "publisher": "Canadian Center of Science and Education",
    "volume": "5",
    "issue": "2",
    "pages": "65",
    "doi": "10.5539/jmsr.v5n2p65",
    "pmid": "",
    "url": "https://doi.org/10.5539/jmsr.v5n2p65",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "stream": "Mitigation",
+   "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -180583,12 +180477,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -180797,13 +180691,14 @@
    ],
    "group": "",
    "journal": "Journal of Materials Science Research",
+   "publisher": "Canadian Center of Science and Education",
    "volume": "5",
    "issue": "2",
    "pages": "59",
    "doi": "10.5539/jmsr.v5n2p59",
    "pmid": "",
    "url": "https://doi.org/10.5539/jmsr.v5n2p59",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -180811,15 +180706,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Not stated in abstract"
+    "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -181597,6 +181492,7 @@
    ],
    "group": "",
    "journal": "Journal of KONBiN",
+   "publisher": "Walter de Gruyter GmbH",
    "volume": "33",
    "issue": "1",
    "pages": "113-122",
@@ -181619,7 +181515,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -183041,6 +182937,7 @@
    ],
    "group": "",
    "journal": "Journal of Special Operations Medicine",
+   "publisher": "Breakaway Media, LLC",
    "volume": "15",
    "issue": "2",
    "pages": "42",
@@ -183055,15 +182952,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -185515,6 +185412,7 @@
    ],
    "group": "",
    "journal": "The Australian Nuclear Science and Technology Organisation Institutional Repository (The Australian Nuclear Science and Technology Organisation)",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -185535,12 +185433,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -186305,75 +186203,6 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "OpenAlex"
-  },
-  {
-   "no": 3532,
-   "year": 2013,
-   "title": "Using Augmented Reality as a Clinical Support Tool to Assist Combat Medics in the Treatment of Tension Pneumothoraces",
-   "authors": [
-    [
-     "Wilson",
-     "Kenneth L."
-    ],
-    [
-     "Doswell",
-     "Jayfus T."
-    ],
-    [
-     "Fashola",
-     "Olatokunbo S."
-    ],
-    [
-     "Debeatham",
-     "Wayne"
-    ],
-    [
-     "Darko",
-     "Nii"
-    ],
-    [
-     "Walker",
-     "Travelyan M."
-    ],
-    [
-     "Danner",
-     "Omar K."
-    ],
-    [
-     "Matthews",
-     "Leslie R."
-    ],
-    [
-     "Weaver",
-     "William L."
-    ]
-   ],
-   "group": "",
-   "journal": "Military Medicine",
-   "volume": "178",
-   "issue": "9",
-   "pages": "981-985",
-   "doi": "10.7205/milmed-d-13-00074",
-   "pmid": "24005547",
-   "url": "https://doi.org/10.7205/milmed-d-13-00074",
-   "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Occupational blast and health outcomes",
-   "type": "Field study, exposed and control",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Pulmonary"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
   },
   {
    "no": 3534,
@@ -187415,6 +187244,7 @@
    ],
    "group": "",
    "journal": "",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
@@ -187432,12 +187262,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -187480,14 +187310,15 @@
    ],
    "group": "",
    "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
    "volume": "41",
    "issue": "9",
    "pages": "1957-1967",
    "doi": "10.1007/s10439-013-0814-6",
    "pmid": "23612913",
    "url": "https://doi.org/10.1007/s10439-013-0814-6",
-   "setting": "Not setting-specific",
-   "exposure": "Not stated in abstract",
+   "setting": "Military",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -187502,7 +187333,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -187529,6 +187360,7 @@
    ],
    "group": "",
    "journal": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine",
+   "publisher": "SAGE Publications",
    "volume": "227",
    "issue": "7",
    "pages": "778-787",
@@ -187545,15 +187377,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -188573,13 +188403,14 @@
    ],
    "group": "",
    "journal": "WIT Transactions on State of the Art in Science and Engineering",
+   "publisher": "WIT Press",
    "volume": "",
    "issue": "",
    "pages": "163-175",
    "doi": "10.2495/978-1-84564-750-6/16",
    "pmid": "",
    "url": "https://doi.org/10.2495/978-1-84564-750-6/16",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -188587,16 +188418,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system",
-    "Musculoskeletal and extremity"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -191686,13 +191516,14 @@
    ],
    "group": "",
    "journal": "Computer Methods in Biomechanics and Biomedical Engineering",
+   "publisher": "Informa UK Limited",
    "volume": "15",
    "issue": "11",
    "pages": "1233-1244",
    "doi": "10.1080/10255842.2011.597353",
    "pmid": "21806412",
    "url": "https://doi.org/10.1080/10255842.2011.597353",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -191700,15 +191531,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -191903,6 +191734,7 @@
    ],
    "group": "",
    "journal": "ASME 2011 Summer Bioengineering Conference, Parts A and B",
+   "publisher": "American Society of Mechanical Engineers",
    "volume": "",
    "issue": "",
    "pages": "1029-1030",
@@ -191910,7 +191742,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1115/sbc2011-53269",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
@@ -191920,12 +191752,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -195462,6 +195294,7 @@
    ],
    "group": "",
    "journal": "International Journal of Vehicle Structures and Systems",
+   "publisher": "MAFTREE",
    "volume": "1",
    "issue": "1-3",
    "pages": "",
@@ -195484,7 +195317,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -195644,6 +195477,7 @@
    ],
    "group": "",
    "journal": "WIT Transactions on the Built Environment",
+   "publisher": "WIT Press",
    "volume": "1",
    "issue": "",
    "pages": "341-351",
@@ -195666,7 +195500,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -195689,13 +195523,14 @@
    ],
    "group": "",
    "journal": "WIT Transactions on the Built Environment",
+   "publisher": "WIT Press",
    "volume": "1",
    "issue": "",
    "pages": "459-470",
    "doi": "10.2495/safe090431",
    "pmid": "",
    "url": "https://doi.org/10.2495/safe090431",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -195703,15 +195538,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -196113,6 +195948,7 @@
    ],
    "group": "",
    "journal": "2009 IEEE Symposium on Intelligent Agents",
+   "publisher": "IEEE",
    "volume": "",
    "issue": "",
    "pages": "114-121",
@@ -196121,7 +195957,7 @@
    "url": "https://doi.org/10.1109/ia.2009.4927508",
    "setting": "Civilian, non-occupational",
    "exposure": "High-level blast",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
@@ -196135,7 +195971,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -198875,6 +198711,7 @@
    ],
    "group": "",
    "journal": "Journal of Biomechanics",
+   "publisher": "Elsevier BV",
    "volume": "40",
    "issue": "",
    "pages": "S50",
@@ -198883,7 +198720,7 @@
    "url": "https://doi.org/10.1016/s0021-9290(07)70047-7",
    "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
    "population": "",
@@ -198897,7 +198734,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -201137,6 +200974,7 @@
    ],
    "group": "",
    "journal": "International Journal of Occupational Safety and Ergonomics",
+   "publisher": "Informa UK Limited",
    "volume": "11",
    "issue": "4",
    "pages": "347-361",
@@ -201153,15 +200991,15 @@
    "organs": [
     "Brain and nervous system",
     "Pulmonary",
-    "Cardiovascular"
+    "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC, OpenAlex"
   },
   {
@@ -202628,13 +202466,14 @@
    ],
    "group": "",
    "journal": "41st Aerospace Sciences Meeting and Exhibit",
+   "publisher": "American Institute of Aeronautics and Astronautics",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.2514/6.2003-1142",
    "pmid": "",
    "url": "https://doi.org/10.2514/6.2003-1142",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
@@ -202650,7 +202489,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -205216,6 +205055,7 @@
    ],
    "group": "",
    "journal": "Molecular & Cellular Biomechanics",
+   "publisher": "Sin-Chn Scientific Press Pte. Ltd (Singapore) (Publications)",
    "volume": "22",
    "issue": "4",
    "pages": "1398",
@@ -205235,12 +205075,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -207488,13 +207328,14 @@
    ],
    "group": "",
    "journal": "ERA: Education and Research Archive (University of Alberta)",
+   "publisher": "",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "10.7939/r3-0h1k-jc48",
    "pmid": "",
    "url": "https://doi.org/10.7939/r3-0h1k-jc48",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -207504,15 +207345,13 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
+   "cond": [],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -207610,6 +207449,7 @@
    ],
    "group": "",
    "journal": "IOP Conference Series: Materials Science and Engineering",
+   "publisher": "IOP Publishing",
    "volume": "973",
    "issue": "1",
    "pages": "012010",
@@ -207624,15 +207464,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity"
+    "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -208911,6 +208751,7 @@
    ],
    "group": "",
    "journal": "Journal of Biomechanics",
+   "publisher": "Elsevier BV",
    "volume": "63",
    "issue": "",
    "pages": "74-81",
@@ -208919,7 +208760,7 @@
    "url": "https://doi.org/10.1016/j.jbiomech.2017.08.001",
    "setting": "Not setting-specific",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
+   "stream": "Exposure and outcome",
    "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
@@ -208933,7 +208774,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -208972,6 +208813,7 @@
    ],
    "group": "",
    "journal": "Journal of Sandwich Structures & Materials",
+   "publisher": "SAGE Publications",
    "volume": "21",
    "issue": "7",
    "pages": "2484-2511",
@@ -208991,12 +208833,12 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -211644,10 +211486,10 @@
    "pmid": "25920170",
    "url": "https://pubmed.ncbi.nlm.nih.gov/25920170/",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Occupational blast and health outcomes",
-   "type": "Narrative review",
+   "type": "Animal study",
    "population": "",
    "finding": "",
    "organs": [
@@ -211659,7 +211501,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -211699,12 +211541,12 @@
     "Visual and ocular"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -212110,12 +211952,12 @@
     "Traumatic brain injury",
     "Hearing loss"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Europe PMC"
   },
   {
@@ -213796,15 +213638,17 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Not stated in abstract"
    ],
-   "cond": [],
-   "preclinical": true,
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex"
   },
   {
@@ -235097,6 +234941,7 @@
    ],
    "group": "",
    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "publisher": "Elsevier BV",
    "volume": "165",
    "issue": "",
    "pages": "106936",
@@ -235105,8 +234950,8 @@
    "url": "https://doi.org/10.1016/j.jmbbm.2025.106936",
    "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Blast physics and mitigation engineering",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -235119,7 +234964,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
@@ -235331,6 +235176,7 @@
    ],
    "group": "",
    "journal": "Forensic Medical Expertise",
+   "publisher": "Media Sphere Publishing House",
    "volume": "67",
    "issue": "4",
    "pages": "31",
@@ -235340,11 +235186,12 @@
    "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
-   "category": "Exposure assessment and monitoring",
+   "category": "Blast physics and mitigation engineering",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
    "organs": [
+    "Skin and burns",
     "Not stated in abstract"
    ],
    "cond": [],
@@ -235353,7 +235200,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
@@ -235848,6 +235695,7 @@
    ],
    "group": "",
    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "publisher": "Elsevier BV",
    "volume": "141",
    "issue": "",
    "pages": "105776",
@@ -235856,8 +235704,8 @@
    "url": "https://doi.org/10.1016/j.jmbbm.2023.105776",
    "setting": "Not setting-specific",
    "exposure": "Not stated in abstract",
-   "stream": "Mitigation",
-   "category": "Brain injury mechanisms",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
    "type": "Laboratory or field test",
    "population": "",
    "finding": "",
@@ -235870,7 +235718,7 @@
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
@@ -235988,6 +235836,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Bioengineering and Biotechnology",
+   "publisher": "Frontiers Media SA",
    "volume": "11",
    "issue": "",
    "pages": "918013",
@@ -235995,7 +235844,7 @@
    "pmid": "36815886",
    "url": "https://doi.org/10.3389/fbioe.2023.918013",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
    "type": "Modeling or simulation",
@@ -236005,12 +235854,12 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
@@ -236083,13 +235932,14 @@
    ],
    "group": "",
    "journal": "Hearing Research",
+   "publisher": "Elsevier BV",
    "volume": "428",
    "issue": "",
    "pages": "108669",
    "doi": "10.1016/j.heares.2022.108669",
    "pmid": "36565603",
    "url": "https://doi.org/10.1016/j.heares.2022.108669",
-   "setting": "Not setting-specific",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Mitigation",
    "category": "Blast physics and mitigation engineering",
@@ -236099,13 +235949,15 @@
    "organs": [
     "Auditory"
    ],
-   "cond": [],
-   "preclinical": true,
+   "cond": [
+    "Hearing loss"
+   ],
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
@@ -236590,6 +236442,7 @@
    ],
    "group": "",
    "journal": "Frontiers in Bioengineering and Biotechnology",
+   "publisher": "Frontiers Media SA",
    "volume": "8",
    "issue": "",
    "pages": "744",
@@ -236607,12 +236460,12 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
   },
   {
@@ -239359,15 +239212,530 @@
     "Not stated in abstract"
    ],
    "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4693,
+   "year": 2026,
+   "title": "Macrophage-derived exosomes carrying RAD50 attenuate oxidative DNA damage and p53–p21-dependent S-phase arrest in spermatogenic cells",
+   "authors": [
+    [
+     "Meng",
+     "Jiahua"
+    ],
+    [
+     "Zhang",
+     "Zitong"
+    ],
+    [
+     "Li",
+     "Ning"
+    ],
+    [
+     "Li",
+     "Qiang"
+    ],
+    [
+     "Tian",
+     "Jiaqi"
+    ],
+    [
+     "Song",
+     "Dandan"
+    ],
+    [
+     "Zhang",
+     "Lin"
+    ]
+   ],
+   "group": "",
+   "journal": "Nanomedicine",
+   "publisher": "Informa UK Limited",
+   "volume": "21",
+   "issue": "19",
+   "pages": "2747-2762",
+   "doi": "10.1080/17435889.2026.2735438",
+   "pmid": "42764620",
+   "url": "https://doi.org/10.1080/17435889.2026.2735438",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Animal study",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Not stated in abstract"
+   ],
+   "cond": [],
    "preclinical": true,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-13",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4694,
+   "year": 2026,
+   "title": "Diagnostic significance of MAPt in closed traumatic brain injury due to blast wave exposure and its role in injury severity stratification",
+   "authors": [
+    [
+     "Balakin",
+     "E. I."
+    ],
+    [
+     "Samodumova",
+     "E. V."
+    ],
+    [
+     "Kenda",
+     "A. M."
+    ],
+    [
+     "Pustovoit",
+     "V. I."
+    ]
+   ],
+   "group": "",
+   "journal": "Bulletin Physiology and Pathology of Respiration",
+   "publisher": "Far Eastern Scientific Center Of Physiology and Pathology of Respiration",
+   "volume": "",
+   "issue": "102",
+   "pages": "138-148",
+   "doi": "10.36604/1998-5029-2026-102-138-148",
+   "pmid": "",
+   "url": "https://doi.org/10.36604/1998-5029-2026-102-138-148",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level blast",
+   "stream": "Diagnostic accuracy",
+   "category": "Brain injury mechanisms",
+   "type": "Cross-sectional",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
    "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4695,
+   "year": 2026,
+   "title": "Hyperbaric Oxygen Therapy for Acute Acoustic Trauma: Blast versus Noise-Induced Hearing Loss",
+   "authors": [
+    [
+     "Gur",
+     "Ivan"
+    ],
+    [
+     "Gur",
+     "Inbar"
+    ],
+    [
+     "Jerdev",
+     "Tomer"
+    ],
+    [
+     "Nov",
+     "Yuval"
+    ]
+   ],
+   "group": "",
+   "journal": "The Israel Medical Association journal : IMAJ",
+   "volume": "28",
+   "issue": "6",
+   "pages": "369-375",
+   "doi": "",
+   "pmid": "42345228",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42345228/",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level and low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Field study, exposed and control",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Auditory"
+   ],
+   "cond": [
+    "Hearing loss"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4696,
+   "year": 2021,
+   "title": "Cerebrospinal Fluid MicroRNA Changes in Cognitively Normal Veterans With a History of Deployment-Associated Mild Traumatic Brain Injury",
+   "authors": [
+    [
+     "Lusardi",
+     "Theresa A."
+    ],
+    [
+     "Sandau",
+     "Ursula S."
+    ],
+    [
+     "Sakhanenko",
+     "Nikita A."
+    ],
+    [
+     "Baker",
+     "Sarah Catherine B."
+    ],
+    [
+     "Wiedrick",
+     "Jack T."
+    ],
+    [
+     "Lapidus",
+     "Jodi A."
+    ],
+    [
+     "Raskind",
+     "Murray A."
+    ],
+    [
+     "Li",
+     "Ge"
+    ],
+    [
+     "Peskind",
+     "Elaine R."
+    ],
+    [
+     "Galas",
+     "David J."
+    ],
+    [
+     "Quinn",
+     "Joseph F."
+    ],
+    [
+     "Saugstad",
+     "Julie A."
+    ]
+   ],
+   "group": "",
+   "journal": "Frontiers in Neuroscience",
+   "publisher": "Frontiers Media SA",
+   "volume": "15",
+   "issue": "",
+   "pages": "720778",
+   "doi": "10.3389/fnins.2021.720778",
+   "pmid": "34580583",
+   "url": "https://doi.org/10.3389/fnins.2021.720778",
+   "setting": "Military",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Cross-sectional",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Traumatic brain injury",
+    "Cognitive problems and memory loss"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4697,
+   "year": 2018,
+   "title": "Nebulised recombinant activated factor VII (rFVIIa) does not attenuate the haemorrhagic effects of blast lung injury",
+   "authors": [
+    [
+     "Smith",
+     "Jason E"
+    ],
+    [
+     "Watts",
+     "S"
+    ],
+    [
+     "Spear",
+     "A M"
+    ],
+    [
+     "Wilson",
+     "C"
+    ],
+    [
+     "Kirkman",
+     "E"
+    ]
+   ],
+   "group": "",
+   "journal": "Journal of the Royal Army Medical Corps",
+   "publisher": "BMJ",
+   "volume": "165",
+   "issue": "1",
+   "pages": "51-56",
+   "doi": "10.1136/jramc-2018-001029",
+   "pmid": "30420554",
+   "url": "https://doi.org/10.1136/jramc-2018-001029",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level blast",
+   "stream": "Mitigation",
+   "category": "Brain injury mechanisms",
+   "type": "Animal study",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Pulmonary"
+   ],
+   "cond": [],
+   "preclinical": true,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4698,
+   "year": 2017,
+   "title": "Combat Trousers as Effective Improvised Pelvic Binders A Comparative Cadaveric Study",
+   "authors": [
+    [
+     "Loftus",
+     "Andrew"
+    ],
+    [
+     "Morris",
+     "Rhys"
+    ],
+    [
+     "Friedmann",
+     "Yasmin"
+    ],
+    [
+     "Pallister",
+     "Ian"
+    ],
+    [
+     "Parker",
+     "Paul J"
+    ]
+   ],
+   "group": "",
+   "journal": "Journal of Special Operations Medicine",
+   "publisher": "Breakaway Media, LLC",
+   "volume": "17",
+   "issue": "3",
+   "pages": "35",
+   "doi": "10.55460/1p7e-2ol4",
+   "pmid": "28910465",
+   "url": "https://doi.org/10.55460/1p7e-2ol4",
+   "setting": "Military",
+   "exposure": "High-level blast",
+   "stream": "Mitigation",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Laboratory or field test",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity",
+    "Cardiovascular"
+   ],
+   "cond": [],
+   "preclinical": true,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4699,
+   "year": 2015,
+   "title": "Evaluation of the Effectiveness of a Novel Brain and Vestibular Rehabilitation Treatment Modality in PTSD Patients Who have Suffered Combat-Related Traumatic Brain Injuries",
+   "authors": [
+    [
+     "Carrick",
+     "Frederick R."
+    ],
+    [
+     "McLellan",
+     "Kate"
+    ],
+    [
+     "Brock",
+     "J. Brandon"
+    ],
+    [
+     "Randall",
+     "Cagan"
+    ],
+    [
+     "Oggero",
+     "Elena"
+    ]
+   ],
+   "group": "",
+   "journal": "Frontiers in Public Health",
+   "publisher": "Frontiers Media SA",
+   "volume": "3",
+   "issue": "",
+   "pages": "",
+   "doi": "10.3389/fpubh.2015.00015",
+   "pmid": "25699246",
+   "url": "https://doi.org/10.3389/fpubh.2015.00015",
+   "setting": "Military",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "PTSD",
+    "Traumatic brain injury"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4700,
+   "year": 2012,
+   "title": "Ocular injuries in blast victims",
+   "authors": [
+    [
+     "Alam",
+     "Mumtaz"
+    ],
+    [
+     "Iqbal",
+     "Mustafa"
+    ],
+    [
+     "Khan",
+     "Akbar"
+    ],
+    [
+     "Khan",
+     "Sher Akbar"
+    ]
+   ],
+   "group": "",
+   "journal": "JPMA. The Journal of the Pakistan Medical Association",
+   "volume": "62",
+   "issue": "2",
+   "pages": "138-142",
+   "doi": "",
+   "pmid": "22755375",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22755375/",
+   "setting": "Civilian, non-occupational",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Case series or case report",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Visual and ocular"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4701,
+   "year": 2011,
+   "title": "The comparative behaviour of two combat boots under impact",
+   "authors": [
+    [
+     "Newell",
+     "Nicolas"
+    ],
+    [
+     "Masouros",
+     "Spyros D"
+    ],
+    [
+     "Pullen",
+     "Andy D"
+    ],
+    [
+     "Bull",
+     "Anthony M J"
+    ]
+   ],
+   "group": "",
+   "journal": "Injury Prevention",
+   "publisher": "BMJ",
+   "volume": "18",
+   "issue": "2",
+   "pages": "109-112",
+   "doi": "10.1136/ip.2010.031344",
+   "pmid": "21768614",
+   "url": "https://doi.org/10.1136/ip.2010.031344",
+   "setting": "Military",
+   "exposure": "High-level blast",
+   "stream": "Mitigation",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Laboratory or field test",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-14",
+   "indexedFrom": "PubMed"
   }
  ],
  "updated": "2026-12-14",
- "lastNo": 4692
+ "lastNo": 4701
 }

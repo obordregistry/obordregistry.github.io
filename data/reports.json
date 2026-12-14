@@ -309,8 +309,9 @@
    "note": "Baseline report. DVA also lists Addendum 1, not yet indexed.",
    "urlCheckedOn": "2026-12-13",
    "preclinical": false,
-   "urlFailures": 1,
-   "urlLastFailure": "2026-12-14 timed out"
+   "urlFailures": 2,
+   "urlLastFailure": "2026-12-14 timed out",
+   "withdrawn": true
   }
  ]
 }
