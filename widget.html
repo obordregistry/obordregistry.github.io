@@ -60,7 +60,15 @@
   .rc{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
   .rc label{font-size:.82rem;font-weight:700;color:var(--muted)}
   .rc select{padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;max-width:100%}
-  .vw[hidden],.rc[hidden],.pager[hidden]{display:none}
+  .vw[hidden],.rc[hidden],.pager[hidden],.act[hidden]{display:none}
+  .seg .c{opacity:.75;margin-left:5px;font-variant-numeric:tabular-nums}
+  .seg:disabled{opacity:.45;cursor:default}
+  .act{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}
+  .act .lbl{font-size:.8rem;font-weight:700;color:var(--muted)}
+  .fchip{font:inherit;font-size:.8rem;padding:3px 9px;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);border-radius:999px;cursor:pointer}
+  .fchip span{margin-left:5px;font-weight:700}
+  .lnk{font:inherit;font-size:.8rem;background:none;border:0;padding:3px 4px;color:var(--accent-ink);text-decoration:underline;cursor:pointer}
+  .open{font-size:.84rem;margin:0 0 8px}
   .com{display:block;font-size:.8rem;margin-top:2px}
   .sum{font-size:.84rem;margin:6px 0 0}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -88,7 +96,9 @@
       <div class="row"><label class="chk"><input type="checkbox" id="pcl"> Include preclinical studies</label><button type="button" class="btn ghost" id="reset">Clear filters</button></div>
     </div>
   </details>
+  <div class="act" id="act" role="group" aria-label="Active filters" hidden></div>
   <p class="n" id="n" aria-live="polite" tabindex="-1">Loading studies.</p>
+  <p class="open"><a id="openlink" href="https://obordregistry.org/" target="_blank" rel="noopener">Open this search on OBORD</a></p>
   <ol id="list" aria-label="OBORD studies"></ol>
   <nav class="pager" id="pager" aria-label="Pages" hidden><button type="button" class="btn ghost" id="prev">Previous</button><span id="pg"></span><button type="button" class="btn ghost" id="next">Next</button></nav>
   <p class="foot"><span>Powered by <a href="https://obordregistry.org/" target="_blank" rel="noopener">OBORD</a>, the Occupational Blast Overpressure Research Database</span><span>Data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></p>
@@ -163,7 +173,7 @@
   function segs(host,list,key){
     var h=$(host);
     list.forEach(function(x){
-      var b=document.createElement("button"); b.type="button"; b.className="seg"; b.dataset.k=x[0]; b.textContent=x[1];
+      var b=document.createElement("button"); b.type="button"; b.className="seg"; b.dataset.k=x[0]; b.innerHTML=esc(x[1])+'<span class="c"></span>';
       b.addEventListener("click",function(){ st[key]=x[0]; mark(); page=1; draw(); });
       h.appendChild(b);
     });
@@ -189,27 +199,69 @@
   function hay(d){ return [d.title,authorText(d),d.group,d.journal,(d.cond||[]).join(" "),(d.organs||[]).join(" "),d.setting,d.exposure,d.type,d.year,d.issuer,d.reportNumber,d.commissionedBy,(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),d.summary].join(" ").toLowerCase(); }
   function link(d){ return d.doi?("https://doi.org/"+d.doi):(d.url||(d.pmid?"https://pubmed.ncbi.nlm.nih.gov/"+d.pmid+"/":"https://obordregistry.org/")); }
   function yr(v){ var n=parseInt(v,10); return isNaN(n)?null:n; }
-  function base(d,skipCond){
+  function baseOK(d){
     var term=q.value.trim().toLowerCase(), a=yr(fFrom.value), b=yr(fTo.value);
     if(!fPcl.checked && d.preclinical) return false;
-    if(view==="reports" && fRcat.value && d.reportCategory!==fRcat.value) return false;
-    if(!inSet(d,st.set) || !inExp(d,st.exp)) return false;
     if(a!==null && (d.year||0)<a) return false;
     if(b!==null && (d.year||0)>b) return false;
-    if(!skipCond && fCond.value && (d.cond||[]).indexOf(fCond.value)===-1) return false;
     if(term && d._h.indexOf(term)===-1) return false;
     return true;
   }
+  function fails(d){
+    var f=[];
+    if(!inSet(d,st.set)) f.push("set");
+    if(!inExp(d,st.exp)) f.push("exp");
+    if(fCond.value && (d.cond||[]).indexOf(fCond.value)===-1) f.push("cond");
+    if(view==="reports" && fRcat.value && d.reportCategory!==fRcat.value) f.push("rcat");
+    return f;
+  }
+  function base(d,skipCond){ if(!baseOK(d)) return false; var f=fails(d); return !f.length || (skipCond && f.length===1 && f[0]==="cond"); }
   function score(d,term){ if(!term) return 0; var s=0; if(d.title.toLowerCase().indexOf(term)!==-1) s+=3; if(authorText(d).toLowerCase().indexOf(term)!==-1) s+=2; if((d.cond||[]).join(" ").toLowerCase().indexOf(term)!==-1) s+=1; return s; }
   function condCounts(){
-    var pool=DATA.filter(function(d){ return base(d,true); }), keep=fCond.value;
-    Array.prototype.forEach.call(fCond.options,function(o){
-      if(!o.value){ o.textContent="Any condition ("+pool.length.toLocaleString("en-US")+")"; return; }
-      var n=pool.filter(function(d){ return (d.cond||[]).indexOf(o.value)!==-1; }).length;
-      o.textContent=o.value+" ("+n.toLocaleString("en-US")+")";
+    var keys=["set","exp","cond","rcat"], C={}, T={}; keys.forEach(function(k){ C[k]={}; T[k]=0; });
+    var V={set:function(d){ return SETS.slice(1).filter(function(x){ return inSet(d,x[0]); }).map(function(x){ return x[0]; }); },exp:function(d){ return EXPS.slice(1).filter(function(x){ return inExp(d,x[0]); }).map(function(x){ return x[0]; }); },cond:function(d){ return d.cond||[]; },rcat:function(d){ return [d.reportCategory]; }};
+    DATA.forEach(function(d){
+      if(!baseOK(d)) return; var f=fails(d); if(f.length>1) return;
+      keys.forEach(function(k){ if(f.length===1&&f[0]!==k) return; T[k]++; V[k](d).forEach(function(v){ if(v) C[k][v]=(C[k][v]||0)+1; }); });
     });
+    var fmt=function(n){ return n.toLocaleString("en-US"); }, keep=fCond.value;
+    Array.prototype.forEach.call(fCond.options,function(o){ var n=o.value?(C.cond[o.value]||0):T.cond; o.textContent=(o.value||"Any condition")+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&o.value!==keep; });
     fCond.value=keep;
+    [["g-set","set"],["g-exp","exp"]].forEach(function(x){ Array.prototype.forEach.call(document.querySelectorAll("#"+x[0]+" .seg"),function(b){ var k=b.dataset.k, n=k?(C[x[1]][k]||0):T[x[1]]; b.querySelector(".c").textContent=fmt(n); b.disabled=!!k&&n===0&&st[x[1]]!==k; }); });
+    Array.prototype.forEach.call(fRcat.options,function(o){ if(!o.dataset.label) o.dataset.label=o.textContent; var n=o.value?(C.rcat[o.value]||0):T.rcat; o.textContent=o.dataset.label+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&fRcat.value!==o.value; });
   }
+  // Active filters as removable chips, and a link that opens the same search on obordregistry.org.
+  var SETW={mil:"military",mle:"military and law enforcement",le:"law enforcement",civ:"civilian"}, EXPW={hlb:"high-level blast",llb:"low-level blast",mix:"mixed exposure"};
+  function actives(){
+    var L=[], t=q.value.trim();
+    function add(x,c){ L.push({text:x,clear:c}); }
+    if(t) add('search, "'+t+'"',function(){ q.value=""; });
+    if(view==="reports"&&fRcat.value) add("category, "+fRcat.value,function(){ fRcat.value=""; });
+    if(st.set) add("population, "+SETW[st.set],function(){ st.set=""; mark(); });
+    if(st.exp) add("exposure, "+EXPW[st.exp],function(){ st.exp=""; mark(); });
+    if(fCond.value) add("condition, "+fCond.value.toLowerCase(),function(){ fCond.value=""; });
+    if(fFrom.value||fTo.value) add("years, "+(fFrom.value||"earliest")+" to "+(fTo.value||"latest"),function(){ fFrom.value=""; fTo.value=""; });
+    if(fPcl.checked) add("preclinical included",function(){ fPcl.checked=false; });
+    return L;
+  }
+  function showActive(){
+    var h=$("act"), L=actives(); h.innerHTML=""; h.hidden=!L.length; if(!L.length) return;
+    var l=document.createElement("span"); l.className="lbl"; l.textContent="Filters:"; h.appendChild(l);
+    L.forEach(function(it){ var b=document.createElement("button"); b.type="button"; b.className="fchip"; b.setAttribute("aria-label","Remove filter: "+it.text); b.innerHTML=esc(it.text)+'<span aria-hidden="true">&times;</span>'; b.addEventListener("click",function(){ it.clear(); page=1; draw(); var nx=$("act").querySelector(".fchip"); (nx||q).focus(); }); h.appendChild(b); });
+    var c=document.createElement("button"); c.type="button"; c.className="lnk"; c.textContent="Clear all"; c.addEventListener("click",function(){ $("reset").click(); }); h.appendChild(c);
+  }
+  function openURL(){
+    var p=new URLSearchParams(), t=q.value.trim();
+    if(view==="reports"){
+      if(fRcat.value) p.set("cat",fRcat.value); if(t) p.set("q",t); if(st.exp) p.set("exp",st.exp); if(fSort.value==="old"||fSort.value==="rel") p.set("sort",fSort.value); if(fPcl.checked) p.set("preclinical","1");
+      return "https://obordregistry.org/reports.html"+(p.toString()?"?"+p.toString():"");
+    }
+    if(t) p.set("q",t); if(st.set) p.set("setting",st.set); if(st.exp) p.set("exp",st.exp); if(fCond.value) p.set("cond",fCond.value);
+    if(/^\d{4}$/.test(fFrom.value)) p.set("from",fFrom.value); if(/^\d{4}$/.test(fTo.value)) p.set("to",fTo.value);
+    if(fSort.value==="date") p.set("sort","date"); if(fPcl.checked) p.set("preclinical","1");
+    return "https://obordregistry.org/"+(p.toString()?"?"+p.toString():"");
+  }
+
 
   // Citations, as on obordregistry.org
   function initials(g,sep){ return String(g||"").split(/[\s.]+/).filter(Boolean).map(function(t){ if(t.indexOf("-")>0) return t.split("-").map(function(s){return s.charAt(0)+(sep?".":"");}).join("-"); return t.charAt(0)+(sep?".":""); }).join(sep?" ":""); }
@@ -231,7 +283,7 @@
 
   function draw(){
     var term=q.value.trim().toLowerCase(), mode=fSort.value, per=parseInt(fPer.value,10);
-    condCounts();
+    condCounts(); showActive(); $("openlink").href=openURL();
     var rows=DATA.filter(function(d){ return base(d,false); });
     rows.sort(function(a,b){
       if(mode==="rel" && term){ var s=score(b,term)-score(a,term); if(s) return s; }

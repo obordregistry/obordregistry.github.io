@@ -24,7 +24,7 @@
   <div class="wrap">
     <article class="policy">
       <h1>Government and NATO reports</h1>
-      <p class="updated">Last updated December 12, 2026</p>
+      <p class="updated">Last updated December 14, 2026</p>
       <p>Official reports on blast overpressure and blast injury, kept apart from the academic studies: U.S. government reports, reports to the U.S. Congress, NATO reports, and reports from NATO member countries and allied nations. Each record links to the report on the issuing body's own website, or to its DOI. Reports found by the automated search are tagged automatically. Reports marked <em>appraised</em> were reviewed by the operator against the report itself; those marked <em>indexed, not yet appraised</em> were added by the operator and await that review. Condition and organ tags on a report mean the report addresses that topic.</p>
       <form class="rp-controls" id="rp-form" role="search" onsubmit="return false">
         <div class="rp-row">
@@ -32,13 +32,35 @@
           <div class="rp-fld rp-q"><label for="rp-q">Search</label><input id="rp-q" type="search" placeholder="Title, issuer, report number, topic"></div>
         </div>
         <div class="rp-row">
-          <div class="rp-fld"><label for="rp-type">Publication type</label><select id="rp-type"><option value="">Any type</option></select></div>
-          <div class="rp-fld"><label for="rp-focus">Focus</label><select id="rp-focus"><option value="">Any focus</option></select></div>
           <div class="rp-fld"><label for="rp-exp">Exposure</label><select id="rp-exp"><option value="">Any exposure</option><option value="hlb">High-level blast</option><option value="llb">Low-level blast</option><option value="mix">Mixed exposure</option></select></div>
           <div class="rp-fld"><label for="rp-sort">Sort</label><select id="rp-sort"><option value="date">Newest first</option><option value="old">Oldest first</option><option value="rel">Best match</option></select></div>
           <label class="rp-chk"><input type="checkbox" id="rp-pcl"> Include preclinical reports</label>
         </div>
+        <div class="rp-checks">
+          <fieldset class="rp-cl" id="fs-type"><legend>Publication type</legend><p class="rp-hint">Select one or more.</p>
+            <span class="rp-mode" role="group" aria-label="How to combine publication types"><button type="button" data-mode="any" aria-pressed="true">Match any</button><button type="button" data-mode="all" aria-pressed="false">Match all</button></span><span class="tipwrap"><button type="button" class="tip" aria-label="About Match any and Match all" aria-describedby="tip-mode-type">i</button><span class="tipbox" role="tooltip" id="tip-mode-type" hidden>Match any shows reports with at least one of the ticked types. Match all shows only reports that carry every ticked type.</span></span>
+            <div class="rp-list-cl" id="cl-type"></div>
+          </fieldset>
+          <fieldset class="rp-cl" id="fs-focus"><legend>Focus</legend><p class="rp-hint">Select one or more.</p>
+            <span class="rp-mode" role="group" aria-label="How to combine focus areas"><button type="button" data-mode="any" aria-pressed="true">Match any</button><button type="button" data-mode="all" aria-pressed="false">Match all</button></span><span class="tipwrap"><button type="button" class="tip" aria-label="About Match any and Match all" aria-describedby="tip-mode-focus">i</button><span class="tipbox" role="tooltip" id="tip-mode-focus" hidden>Match any shows reports with at least one of the ticked focus areas. Match all shows only reports that address every ticked focus area.</span></span>
+            <div class="rp-list-cl" id="cl-focus"></div>
+          </fieldset>
+        </div>
       </form>
+      <p class="rp-qual">Tags on reports found by the automated search are assigned by machine. Reports marked appraised were reviewed by the operator. See <a href="methods.html">Methods</a>.</p>
+      <div class="rp-active" id="rp-active" role="group" aria-label="Active filters" hidden></div>
+      <div class="rp-share" role="group" aria-label="Share or cite this search">
+        <button type="button" class="btn" id="sh-link">Copy link</button>
+        <button type="button" class="btn" id="sh-cite" aria-expanded="false" aria-controls="rp-citepanel">Cite this search</button>
+        <button type="button" class="btn" id="sh-csv">Download CSV</button>
+        <span class="rp-st" id="sh-status" role="status"></span>
+      </div>
+      <div class="rp-citepanel" id="rp-citepanel" hidden>
+        <label for="sh-style">Citation style</label> <select id="sh-style"><option value="apa">APA 7</option><option value="mla">MLA 9</option></select>
+        <pre id="sh-text" tabindex="0"></pre>
+        <button type="button" class="btn" id="sh-copy">Copy citation</button> <span class="rp-st" id="sh-cstatus" role="status"></span>
+        <p class="rp-note" id="sh-note"></p>
+      </div>
       <p class="rp-n" id="rp-n" aria-live="polite" tabindex="-1">Loading reports.</p>
       <ol class="rp-list" id="rp-list" aria-label="Government and NATO reports"></ol>
       <nav class="rp-pager" id="rp-pager" aria-label="Pages" hidden><button type="button" class="btn" id="rp-prev">Previous</button><span id="rp-pg"></span><button type="button" class="btn" id="rp-next">Next</button></nav>
@@ -72,9 +94,43 @@
 .rp-fld{display:flex;flex-direction:column;gap:4px}
 .rp-fld label{font-size:.8rem;font-weight:700;color:var(--muted)}
 .rp-fld select,.rp-fld input{padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit;font-size:.92rem}
-.rp-cat select{font-size:1rem;font-weight:600;min-width:280px}
+.rp-cat select{font-size:1rem;font-weight:600;min-width:280px;max-width:100%}
 .rp-q{flex:1;min-width:220px}
 .rp-chk{display:flex;gap:6px;align-items:center;font-size:.9rem}
+.rp-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 24px}
+.rp-cl{border:0;padding:0;margin:0;min-width:0}
+.rp-cl legend{font-size:.8rem;font-weight:700;color:var(--muted);padding:0;margin:0 0 2px}
+.rp-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.rp-mode{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;vertical-align:middle}
+.rp-mode button{font:inherit;font-size:.8rem;padding:4px 10px;border:0;background:var(--bg);color:var(--ink);cursor:pointer}
+.rp-mode button+button{border-left:1px solid var(--line)}
+.rp-mode button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent,#fff);font-weight:600}
+.rp-list-cl{display:grid;gap:4px;margin-top:8px}
+.rp-list-cl .opt{display:flex;gap:6px;align-items:flex-start;font-size:.9rem;line-height:1.3}
+.rp-list-cl .opt label{display:flex;gap:7px;align-items:flex-start;cursor:pointer}
+.rp-list-cl .opt input{margin-top:2px}
+.rp-list-cl .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.rp-list-cl .opt.off label{opacity:.45;cursor:default}
+.tipwrap{position:relative;display:inline-block;vertical-align:middle;margin-left:4px}
+.tip{font:600 .72rem/1 Georgia,serif;font-style:italic;width:18px;height:18px;border-radius:50%;border:1px solid var(--muted);background:var(--bg);color:var(--muted);cursor:pointer;padding:0}
+.tip:hover,.tip[aria-expanded="true"]{border-color:var(--accent);color:var(--accent-ink)}
+.tipbox{position:absolute;z-index:20;top:calc(100% + 6px);left:-8px;width:260px;max-width:72vw;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:.82rem;font-weight:400;font-style:normal;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.tipbox[hidden]{display:none}
+.rp-qual{font-size:.82rem;color:var(--muted);margin:0 0 10px}
+.rp-active{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.rp-active[hidden]{display:none}
+.rp-active .lbl{font-size:.84rem;font-weight:600;color:var(--muted)}
+.fchip{font:inherit;font-size:.84rem;padding:4px 10px;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent,#fff);border-radius:999px;cursor:pointer}
+.fchip span{margin-left:6px;font-weight:700}
+.linkbtn{font:inherit;font-size:.84rem;background:none;border:0;padding:4px 6px;color:var(--accent-ink);text-decoration:underline;cursor:pointer}
+.rp-share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.rp-st{font-size:.84rem;color:var(--muted)}
+.rp-citepanel{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:12px 14px;margin:0 0 12px}
+.rp-citepanel[hidden]{display:none}
+.rp-citepanel label{font-size:.84rem;font-weight:600}
+.rp-citepanel select{font:inherit;font-size:.86rem;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.rp-citepanel pre{white-space:pre-wrap;font-family:inherit;font-size:.9rem;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin:10px 0}
+.rp-note{font-size:.8rem;color:var(--muted);margin:8px 0 0}
 .rp-n{font-size:.9rem;color:var(--muted)}
 article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .rp-item{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:9px;background:var(--surface);padding:12px 14px}
@@ -100,40 +156,187 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
   function $(id){ return document.getElementById(id); }
   var CATS=["U.S. government reports","Reports to Congress","NATO","NATO member-country reports","Allied nation reports"];
   var EXPG={hlb:["High-level blast"],llb:["Repetitive low-level blast","Occupational proxy"],mix:["High-level and low-level blast","High-level blast and occupational proxy","Blast exposure, multiple definitions"]};
-  var DATA=[], BYNO={}, page=1, PER=25;
-  var P=new URLSearchParams(location.search);
+  var EXPNAME={hlb:"high-level blast",llb:"low-level blast",mix:"mixed exposure"};
+  // Plain definitions shown in the tooltips beside each checklist option.
+  var DEF={
+    "Technical report":"A report of research, testing, or analysis issued by a government agency, laboratory, military command, or defence research establishment.",
+    "Report to Congress":"A report an agency submits to the U.S. Congress.",
+    "Testimony":"A statement given before a congressional committee.",
+    "GAO report":"A report by the U.S. Government Accountability Office, the investigative agency of Congress.",
+    "CRS report":"A report by the Congressional Research Service, which advises members of Congress.",
+    "Proceedings":"The record of a conference, workshop, or forum.",
+    "Guideline":"Recommendations for practice or policy, such as exposure limits or safety guidance.",
+    "Evidence synthesis":"A review that gathers and assesses the published evidence on a question.",
+    "Surveillance report":"A report of health surveillance data on a defined population.",
+    "Commissioned study":"A study an outside organization, such as RAND or the National Academies, produced for a government body. The record names the sponsor when the report states it.",
+    "Medical":"Health effects, injury, diagnosis, or treatment.",
+    "Mitigation":"Protection, engineering controls, or equipment that reduce exposure or injury.",
+    "Exposure monitoring":"Measuring blast exposure, including sensors and dosimetry.",
+    "Policy":"Guidance, standards, oversight, or recommendations to decision makers.",
+    "Research agenda":"Research gaps and priorities."
+  };
+  var DATA=[], BYNO={}, page=1, PER=25, lastRows=[], restoring=false, BUILD=null;
+  var sel={type:[],focus:[]}, mode={type:"any",focus:"any"};
   function ent(t){ return String(t||"").replace(/&(amp|lt|gt|quot|#39|apos);/g,function(m,k){ return {amp:"&",lt:"<",gt:">",quot:'"',"#39":"'",apos:"'"}[k]; }); }
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
   function link(d){ return d.url||(d.doi?"https://doi.org/"+d.doi:(d.pmid?"https://pubmed.ncbi.nlm.nih.gov/"+d.pmid+"/":"")); }
   function hay(d){ return [d.title,d.issuer,d.group,d.journal,d.reportNumber,d.commissionedBy,(d.authors||[]).map(function(a){return a.join(" ");}).join(" "),(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),(d.cond||[]).join(" "),d.exposure,d.setting,d.summary,d.year].join(" ").toLowerCase(); }
-  function fill(sel,vals){ vals.forEach(function(v){ var o=document.createElement("option"); o.value=v; o.textContent=v; sel.appendChild(o); }); }
+  function lc(s){ return String(s).split(" ").map(function(w){ return /^[A-Z.]{2,}$/.test(w)?w:w.toLowerCase(); }).join(" "); }
+  function fmt(n){ return n.toLocaleString("en-US"); }
   function citation(d){
     var A=(d.authors&&d.authors.length)?d.authors.map(function(a){return a[1]?a[0]+", "+a[1].split(/[\s.]+/).filter(Boolean).map(function(x){return x.charAt(0)+".";}).join(" "):a[0];}).join(", "):(d.group||d.issuer||"Anonymous");
     return A+(/\.$/.test(A)?"":".")+" ("+(d.year||"n.d.")+"). "+ent(d.title)+(d.reportNumber?" ("+d.reportNumber+")":"")+". "+(d.issuer||d.journal||"")+". "+link(d);
   }
-  function draw(){
-    var term=$("rp-q").value.trim().toLowerCase(), cat=$("rp-cat").value, ty=$("rp-type").value, fo=$("rp-focus").value, ex=$("rp-exp").value, pcl=$("rp-pcl").checked, mode=$("rp-sort").value;
-    var rows=DATA.filter(function(d){
-      if(!pcl&&d.preclinical) return false;
-      if(cat&&d.reportCategory!==cat) return false;
-      if(ty&&(d.pubTypes||[]).indexOf(ty)===-1) return false;
-      if(fo&&(d.focus||[]).indexOf(fo)===-1) return false;
-      if(ex&&EXPG[ex].indexOf(d.exposure)===-1) return false;
-      if(term&&d._h.indexOf(term)===-1) return false;
-      return true;
+
+  // ---- Filters ----
+  function has(list,s,m){ return m==="all"?s.every(function(v){ return list.indexOf(v)!==-1; }):s.some(function(v){ return list.indexOf(v)!==-1; }); }
+  function baseOK(d){
+    var term=$("rp-q").value.trim().toLowerCase();
+    if(!$("rp-pcl").checked && d.preclinical) return false;
+    if(term && d._h.indexOf(term)===-1) return false;
+    return true;
+  }
+  function fails(d){
+    var f=[], cat=$("rp-cat").value, ex=$("rp-exp").value;
+    if(cat && d.reportCategory!==cat) f.push("cat");
+    if(sel.type.length && !has(d.pubTypes,sel.type,mode.type)) f.push("type");
+    if(sel.focus.length && !has(d.focus,sel.focus,mode.focus)) f.push("focus");
+    if(ex && EXPG[ex].indexOf(d.exposure)===-1) f.push("exp");
+    return f;
+  }
+  var FVAL={cat:function(d){ return [d.reportCategory]; },type:function(d){ return d.pubTypes; },focus:function(d){ return d.focus; },exp:function(d){ return Object.keys(EXPG).filter(function(k){ return EXPG[k].indexOf(d.exposure)!==-1; }); }};
+  function updateFacets(){
+    var C={}, T={}; Object.keys(FVAL).forEach(function(k){ C[k]={}; T[k]=0; });
+    DATA.forEach(function(d){
+      if(!baseOK(d)) return; var f=fails(d); if(f.length>1) return;
+      Object.keys(FVAL).forEach(function(k){ if(f.length===1&&f[0]!==k) return; T[k]++; FVAL[k](d).forEach(function(v){ if(v) C[k][v]=(C[k][v]||0)+1; }); });
     });
+    [["rp-cat","cat"],["rp-exp","exp"]].forEach(function(x){
+      var s=$(x[0]);
+      Array.prototype.forEach.call(s.options,function(o){ if(!o.dataset.label) o.dataset.label=o.textContent; var n=o.value?(C[x[1]][o.value]||0):T[x[1]]; o.textContent=o.dataset.label+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&s.value!==o.value; });
+    });
+    ["type","focus"].forEach(function(k){
+      Array.prototype.forEach.call($("cl-"+k).querySelectorAll(".opt"),function(row){
+        var i=row.querySelector("input"), n=C[k][i.value]||0;
+        row.querySelector(".n").textContent="("+fmt(n)+")"; i.disabled=n===0&&!i.checked; row.classList.toggle("off",i.disabled);
+      });
+    });
+  }
+
+  // ---- Checklists with tooltips ----
+  function buildList(k,vals){
+    var host=$("cl-"+k);
+    vals.forEach(function(v,ix){
+      var id="cb-"+k+ix, tid="tip-"+k+ix, row=document.createElement("div"); row.className="opt";
+      row.innerHTML='<label for="'+id+'"><input type="checkbox" id="'+id+'" value="'+esc(v)+'"><span>'+esc(v)+' <span class="n"></span></span></label>'+
+        (DEF[v]?'<span class="tipwrap"><button type="button" class="tip" aria-label="About '+esc(v)+'" aria-describedby="'+tid+'">i</button><span class="tipbox" role="tooltip" id="'+tid+'" hidden>'+esc(DEF[v])+'</span></span>':'');
+      row.querySelector("input").addEventListener("change",function(){ sel[k]=this.checked?sel[k].concat([v]):sel[k].filter(function(x){ return x!==v; }); page=1; draw(); });
+      host.appendChild(row);
+    });
+  }
+  function syncLists(){ ["type","focus"].forEach(function(k){ Array.prototype.forEach.call($("cl-"+k).querySelectorAll("input"),function(i){ i.checked=sel[k].indexOf(i.value)!==-1; }); setMode(k,mode[k]); }); }
+  function setMode(k,m){ mode[k]=m; Array.prototype.forEach.call($("fs-"+k).querySelectorAll(".rp-mode button"),function(b){ b.setAttribute("aria-pressed",String(b.dataset.mode===m)); }); }
+  ["type","focus"].forEach(function(k){ Array.prototype.forEach.call($("fs-"+k).querySelectorAll(".rp-mode button"),function(b){ b.addEventListener("click",function(){ setMode(k,b.dataset.mode); page=1; draw(); }); }); });
+  // Tooltips open on hover, keyboard focus, or a tap, and close with Escape or a click elsewhere.
+  var openTip=null;
+  function showTip(btn){ hideTip(); var box=btn.nextElementSibling; box.hidden=false; btn.setAttribute("aria-expanded","true"); openTip=btn; box.style.left="-8px"; var r=box.getBoundingClientRect(), vw=document.documentElement.clientWidth; if(r.right>vw-8) box.style.left=(-8-(r.right-vw+8))+"px"; }
+  function hideTip(){ if(!openTip) return; openTip.nextElementSibling.hidden=true; openTip.setAttribute("aria-expanded","false"); openTip=null; }
+  document.addEventListener("mouseover",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b) showTip(b); });
+  document.addEventListener("mouseout",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b&&b===openTip&&document.activeElement!==b) hideTip(); });
+  document.addEventListener("focusin",function(e){ if(e.target.classList&&e.target.classList.contains("tip")) showTip(e.target); });
+  document.addEventListener("focusout",function(e){ if(e.target===openTip) hideTip(); });
+  document.addEventListener("click",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b){ e.preventDefault(); if(openTip===b&&document.activeElement!==b) hideTip(); else showTip(b); return; } if(openTip&&!e.target.closest(".tipwrap")) hideTip(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") hideTip(); });
+
+  // ---- Address, chips, citation, CSV ----
+  function stateParams(){
+    var p=new URLSearchParams(), q=$("rp-q").value.trim();
+    if($("rp-cat").value) p.set("cat",$("rp-cat").value);
+    if(q) p.set("q",q);
+    sel.type.forEach(function(v){ p.append("type",v); }); if(sel.type.length>1&&mode.type==="all") p.set("typemode","all");
+    sel.focus.forEach(function(v){ p.append("focus",v); }); if(sel.focus.length>1&&mode.focus==="all") p.set("focusmode","all");
+    if($("rp-exp").value) p.set("exp",$("rp-exp").value);
+    if($("rp-sort").value!=="date") p.set("sort",$("rp-sort").value);
+    if($("rp-pcl").checked) p.set("preclinical","1");
+    return p;
+  }
+  function shareURL(){ var s=stateParams().toString(); return "https://obordregistry.org/reports.html"+(s?"?"+s:""); }
+  function writeURL(){ if(restoring||!history.replaceState) return; var s=stateParams().toString(); try{ history.replaceState(null,"",location.pathname+(s?"?"+s:"")); }catch(e){} if(!$("rp-citepanel").hidden) showCite(); }
+  function readURL(){
+    var P=new URLSearchParams(location.search); restoring=true;
+    var cat=P.get("cat")||P.get("rcat"); if(CATS.indexOf(cat)!==-1) $("rp-cat").value=cat;
+    if(P.get("q")) $("rp-q").value=P.get("q");
+    sel.type=P.getAll("type").filter(function(v){ return $("cl-type").querySelector('input[value="'+v.replace(/"/g,'')+'"]'); });
+    sel.focus=P.getAll("focus").filter(function(v){ return $("cl-focus").querySelector('input[value="'+v.replace(/"/g,'')+'"]'); });
+    if(P.get("typemode")==="all") mode.type="all"; if(P.get("focusmode")==="all") mode.focus="all";
+    if(EXPG[P.get("exp")]) $("rp-exp").value=P.get("exp");
+    if(["old","rel"].indexOf(P.get("sort"))!==-1) $("rp-sort").value=P.get("sort");
+    if(P.get("preclinical")==="1") $("rp-pcl").checked=true;
+    syncLists(); restoring=false;
+  }
+  function activeFilters(){
+    var L=[], q=$("rp-q").value.trim();
+    function add(t,c){ L.push({text:t,clear:c}); }
+    if(q) add('search, "'+q+'"',function(){ $("rp-q").value=""; });
+    if($("rp-cat").value) add("category, "+$("rp-cat").value,function(){ $("rp-cat").value=""; });
+    sel.type.forEach(function(v,i){ add((i===0?"publication type, ":(mode.type==="all"?"and ":"or "))+lc(v),function(){ sel.type=sel.type.filter(function(x){ return x!==v; }); syncLists(); }); });
+    sel.focus.forEach(function(v,i){ add((i===0?"focus, ":(mode.focus==="all"?"and ":"or "))+lc(v),function(){ sel.focus=sel.focus.filter(function(x){ return x!==v; }); syncLists(); }); });
+    if($("rp-exp").value) add("exposure, "+EXPNAME[$("rp-exp").value],function(){ $("rp-exp").value=""; });
+    if($("rp-pcl").checked) add("preclinical reports included",function(){ $("rp-pcl").checked=false; });
+    return L;
+  }
+  function describe(){ var L=activeFilters(); if(!L.length) return "all government and NATO reports"; return L.map(function(x){ return x.text; }).reduce(function(a,t){ return a+(/^(or|and) /.test(t)?" ":"; ")+t; }); }
+  function clearAll(){ $("rp-q").value=""; $("rp-cat").value=""; $("rp-exp").value=""; $("rp-sort").value="date"; $("rp-pcl").checked=false; sel.type=[]; sel.focus=[]; mode.type="any"; mode.focus="any"; syncLists(); page=1; draw(); }
+  function showActive(){
+    var host=$("rp-active"), items=activeFilters(); host.innerHTML=""; host.hidden=!items.length; if(!items.length) return;
+    var l=document.createElement("span"); l.className="lbl"; l.textContent="Filters:"; host.appendChild(l);
+    items.forEach(function(it){ var b=document.createElement("button"); b.type="button"; b.className="fchip"; b.setAttribute("aria-label","Remove filter: "+it.text); b.innerHTML=esc(it.text)+'<span aria-hidden="true">&times;</span>'; b.addEventListener("click",function(){ it.clear(); page=1; draw(); var nx=$("rp-active").querySelector(".fchip"); (nx||$("rp-q")).focus(); }); host.appendChild(b); });
+    var c=document.createElement("button"); c.type="button"; c.className="linkbtn"; c.textContent="Clear all"; c.addEventListener("click",clearAll); host.appendChild(c);
+  }
+  var MON=["Jan.","Feb.","Mar.","Apr.","May","June","July","Aug.","Sept.","Oct.","Nov.","Dec."], MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function ucTitle(s){ return s.replace(/(^|[\s;,("\-])([a-z])/g,function(m,a,b){ return a+b.toUpperCase(); }).replace(/\b(And|Or|Of|The|In|To|For|On)\b/g,function(w,x,i){ return i?w.toLowerCase():w; }); }
+  function citeText(style){
+    var now=new Date(), n=lastRows.length, rec=n===1?"report":"reports", url=shareURL(), desc=describe();
+    if(style==="mla") return '"Search Results: '+ucTitle(desc)+'." OBORD: Occupational Blast Overpressure Research Database, created by Timothy J. Grossman, '+(BUILD?"catalog version "+BUILD.commit.slice(0,7)+", ":"")+now.getFullYear()+", "+url+". Accessed "+now.getDate()+" "+MON[now.getMonth()]+" "+now.getFullYear()+". "+fmt(n)+" "+rec+".";
+    return "OBORD. ("+now.getFullYear()+"). Search results: "+desc+" ("+fmt(n)+" "+rec+") [Data set query]. In T. J. Grossman, OBORD: Occupational Blast Overpressure Research Database. Retrieved "+MONL[now.getMonth()]+" "+now.getDate()+", "+now.getFullYear()+", from "+url+(BUILD?". Catalog version "+BUILD.commit.slice(0,7)+".":".")+" https://doi.org/10.5281/zenodo.25135939";
+  }
+  function showCite(){
+    $("sh-text").textContent=citeText($("sh-style").value);
+    $("sh-note").innerHTML="Italicize the title of the database (APA) or the database name (MLA) when you paste the citation. The live catalog changes with each indexing run. "+(BUILD?'The catalog version identifies the data exactly as it stood when you searched: <a href="https://github.com/obordregistry/obordregistry.github.io/tree/'+BUILD.commit+'/data" target="_blank" rel="noopener">view the data at version '+BUILD.commit.slice(0,7)+'</a>.':"");
+  }
+  function flash(id,msg){ $(id).textContent=msg; setTimeout(function(){ if($(id).textContent===msg) $(id).textContent=""; },4000); }
+  function fallbackCopy(t,cb){ try{ var ta=document.createElement("textarea"); ta.value=t; ta.setAttribute("readonly",""); ta.style.position="absolute"; ta.style.left="-9999px"; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); cb(); }catch(e){} }
+  function copyText(t,id,ok){ if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ flash(id,ok); },function(){ fallbackCopy(t,function(){ flash(id,ok); }); }); else fallbackCopy(t,function(){ flash(id,ok); }); }
+  $("sh-link").addEventListener("click",function(){ copyText(shareURL(),"sh-status","Link copied."); });
+  $("sh-cite").addEventListener("click",function(){ var p=$("rp-citepanel"); p.hidden=!p.hidden; this.setAttribute("aria-expanded",String(!p.hidden)); if(!p.hidden){ showCite(); $("sh-text").focus(); } });
+  $("sh-style").addEventListener("change",showCite);
+  $("sh-copy").addEventListener("click",function(){ copyText($("sh-text").textContent,"sh-cstatus","Citation copied."); });
+  function cell(v){ v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
+  $("sh-csv").addEventListener("click",function(){
+    var today=new Date().toISOString().slice(0,10), ver=BUILD?BUILD.commit.slice(0,7):"", url=shareURL();
+    var lines=[["record_no","title","authors","issuer","report_number","date","year","category","publication_types","focus","commissioned_by","exposure","setting","conditions","status","doi","link","search","retrieved","catalog_version"].join(",")];
+    lastRows.forEach(function(d){ lines.push([d.no,d.title,(d.authors||[]).map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.issuer||d.journal||"",d.reportNumber||"",d.date||"",d.year||"",d.reportCategory,d.pubTypes.join("; "),d.focus.join("; "),d.commissionedBy||"",d.exposure||"",d.setting||"",(d.cond||[]).join("; "),d.status||"",d.doi||"",link(d),url,today,ver].map(cell).join(",")); });
+    var blob=new Blob(["﻿"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}), a=document.createElement("a");
+    a.href=URL.createObjectURL(blob); a.download="obord-reports-"+today+".csv"; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1000);
+    flash("sh-status","Downloaded "+fmt(lastRows.length)+" "+(lastRows.length===1?"report":"reports")+".");
+  });
+
+  function draw(){
+    var term=$("rp-q").value.trim().toLowerCase(), m=$("rp-sort").value;
+    var rows=DATA.filter(function(d){ return baseOK(d) && !fails(d).length; });
     rows.sort(function(a,b){
-      if(mode==="rel"&&term){ var sa=(a.title.toLowerCase().indexOf(term)!==-1?2:0)+((a.issuer||"").toLowerCase().indexOf(term)!==-1?1:0), sb=(b.title.toLowerCase().indexOf(term)!==-1?2:0)+((b.issuer||"").toLowerCase().indexOf(term)!==-1?1:0); if(sb!==sa) return sb-sa; }
-      if(mode==="old") return (a.year||0)-(b.year||0)||a.no-b.no;
+      if(m==="rel"&&term){ var sa=(a.title.toLowerCase().indexOf(term)!==-1?2:0)+((a.issuer||"").toLowerCase().indexOf(term)!==-1?1:0), sb=(b.title.toLowerCase().indexOf(term)!==-1?2:0)+((b.issuer||"").toLowerCase().indexOf(term)!==-1?1:0); if(sb!==sa) return sb-sa; }
+      if(m==="old") return (a.year||0)-(b.year||0)||a.no-b.no;
       return (b.year||0)-(a.year||0)||String(b.date||"").localeCompare(String(a.date||""))||b.no-a.no;
     });
+    lastRows=rows; writeURL(); updateFacets(); showActive();
     var pages=Math.max(1,Math.ceil(rows.length/PER)); if(page>pages) page=pages;
     var start=(page-1)*PER, slice=rows.slice(start,start+PER);
-    $("rp-n").textContent=rows.length?("Showing "+(start+1)+" to "+(start+slice.length)+" of "+rows.length+" reports."):"No reports match. Clear a filter or the search to see more.";
+    $("rp-n").textContent=rows.length?("Showing "+(start+1)+" to "+(start+slice.length)+" of "+fmt(rows.length)+" "+(rows.length===1?"report":"reports")+"."):"No reports match. Clear a filter or the search to see more.";
     var L=$("rp-list"); L.innerHTML="";
     slice.forEach(function(d){
       var meta=[d.issuer&&d.issuer!==d.journal?d.issuer:d.journal,d.reportNumber,d.date&&d.date.length>4?d.date:d.year].filter(Boolean).join(" · ");
-      var tags=['<span class="c">'+esc(d.reportCategory)+'</span>'].concat((d.pubTypes||[]).map(function(t){return '<span>'+esc(t)+'</span>';})).concat((d.focus||[]).map(function(t){return '<span class="f">'+esc(t)+'</span>';}));
+      var tags=['<span class="c">'+esc(d.reportCategory)+'</span>'].concat(d.pubTypes.map(function(t){return '<span>'+esc(t)+'</span>';})).concat(d.focus.map(function(t){return '<span class="f">'+esc(t)+'</span>';}));
       if(d.exposure&&d.exposure!=="Not stated in abstract") tags.push('<span class="e">'+esc(d.exposure)+'</span>');
       (d.cond||[]).slice(0,4).forEach(function(t){ tags.push('<span>'+esc(t)+'</span>'); });
       if(d.preclinical) tags.push('<span>Preclinical</span>');
@@ -154,20 +357,20 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     var cb=e.target.closest(".rp-cb"); if(cb){ var p=cb.closest("li").querySelector(".rp-cite"); p.hidden=!p.hidden; cb.setAttribute("aria-expanded",String(!p.hidden)); return; }
     var cc=e.target.closest(".rp-cc"); if(cc){ var t=$("rc"+cc.dataset.no).textContent, s=$("rcs"+cc.dataset.no); if(navigator.clipboard) navigator.clipboard.writeText(t).then(function(){ s.textContent="Copied."; },function(){ s.textContent="Select the citation and copy it."; }); else s.textContent="Select the citation and copy it."; }
   });
-  ["rp-cat","rp-type","rp-focus","rp-exp","rp-sort","rp-pcl"].forEach(function(id){ $(id).addEventListener("change",function(){ page=1; draw(); }); });
+  ["rp-cat","rp-exp","rp-sort","rp-pcl"].forEach(function(id){ $(id).addEventListener("change",function(){ page=1; draw(); }); });
   $("rp-q").addEventListener("input",function(){ page=1; draw(); });
   $("rp-prev").addEventListener("click",function(){ page--; draw(); $("rp-n").focus(); });
   $("rp-next").addEventListener("click",function(){ page++; draw(); $("rp-n").focus(); });
   function get(u){ return fetch(u,{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
+  get("data/build.json").then(function(j){ if(j&&/^[0-9a-f]{7,40}$/.test(j.commit||"")) BUILD=j; if(!$("rp-citepanel").hidden) showCite(); }).catch(function(){});
   Promise.all([get("data/reports.json").catch(function(){return {records:[]};}),get("data/screened.json").catch(function(){return {records:[]};}),get("data/records.json").catch(function(){return {records:[]};})]).then(function(v){
     function isRep(d){ return d.reportCategory && !d.withdrawn; }
     DATA=(v[0].records||[]).filter(isRep).concat((v[1].records||[]).filter(isRep),(v[2].records||[]).filter(isRep));
     DATA.forEach(function(d){ d.title=ent(d.title); d.journal=ent(d.journal); d.issuer=ent(d.issuer); d.cond=d.cond||[]; d.pubTypes=d.pubTypes||[]; d.focus=d.focus||[]; d._h=hay(d); BYNO[d.no]=d; });
-    fill($("rp-cat"),CATS);
-    var types={}, foc={}; DATA.forEach(function(d){ (d.pubTypes||[]).forEach(function(t){types[t]=1;}); (d.focus||[]).forEach(function(t){foc[t]=1;}); });
-    fill($("rp-type"),Object.keys(types).sort()); fill($("rp-focus"),Object.keys(foc).sort());
-    if(CATS.indexOf(P.get("cat"))!==-1) $("rp-cat").value=P.get("cat");
-    draw();
+    CATS.forEach(function(c){ var o=document.createElement("option"); o.value=c; o.textContent=c; $("rp-cat").appendChild(o); });
+    var types={}, foc={}; DATA.forEach(function(d){ d.pubTypes.forEach(function(t){types[t]=1;}); d.focus.forEach(function(t){foc[t]=1;}); });
+    buildList("type",Object.keys(types).sort()); buildList("focus",Object.keys(foc).sort());
+    readURL(); draw();
   }).catch(function(){ $("rp-n").textContent="The reports could not be loaded. Refresh the page to try again."; });
 })();
 </script>

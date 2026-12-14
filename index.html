@@ -735,6 +735,7 @@ function obordStart(){
       var seen={}, out=[];
       merged.forEach(function(it){
         if(!it.title) return;
+        if(/^OBORD: Occupational Blast Overpressure Research Database/i.test(it.title)) return; // OBORD's own Zenodo dataset record
         var key=it.doi?("doi:"+it.doi):("t:"+normTitle(it.title));
         if(seen[key]) return; seen[key]=1; out.push(it);
       });

@@ -264,6 +264,8 @@ for (const w of merged.values()) {
   if (inQueue.has(k) || titleInQueue.has("t:" + norm(w.title))) { counts.alreadyQueued++; const q = inQueue.get(k); if (q) q.lastSeen = now; continue; }
   // PubMed's [tiab] field also covers author keywords, so they count toward the match.
   const text = w.title + " " + w.abstract + " " + (w.kw || "");
+  // OBORD's own dataset record on Zenodo is not a study.
+  if (/^OBORD: Occupational Blast Overpressure Research Database/i.test(w.title || "")) { counts.offTopic++; continue; }
   if ((w.doi && overrides.exclude?.[w.doi]) || (OFF_TOPIC.test(w.title) && !CLINICAL_TITLE.test(w.title)) || !EXPOSURE.test(text) || !OUTCOME.test(text) || (NEEDS_HUMAN_ANCHOR.test(text) && !HUMAN_ANCHOR.test(text))) { counts.offTopic++; continue; }
   const lane = PRECLINICAL.test(text) ? "preclinical" : (w.abstract ? "human" : "unclassified");
   counts.added++; counts[lane === "human" ? "addedHuman" : lane === "preclinical" ? "addedPreclinical" : "addedUnclear"]++;
