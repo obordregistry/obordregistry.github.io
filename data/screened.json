@@ -3772,7 +3772,7 @@
    "pmid": "42270145",
    "url": "https://doi.org/10.1136/bcr-2025-271980",
    "setting": "Military",
-   "exposure": "Occupational proxy",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Case series or case report",
@@ -3786,6 +3786,7 @@
    "cond": [
     "Traumatic brain injury",
     "Headache",
+    "Migraine",
     "Tinnitus",
     "Dizziness, vertigo, and balance"
    ],
@@ -3795,7 +3796,8 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "correctedBy": "curator"
   },
   {
    "no": 74,
@@ -33980,6 +33982,78 @@
    "indexedFrom": "Europe PMC"
   },
   {
+   "no": 543,
+   "year": 2021,
+   "title": "Approaches for Monitoring Warfighter Blast-related Exposures in Training to Develop Effective Safety Standards",
+   "authors": [
+    [
+     "Kornguth",
+     "Steven"
+    ],
+    [
+     "Rylander",
+     "Henry G"
+    ],
+    [
+     "Smith",
+     "Spencer"
+    ],
+    [
+     "Campbell",
+     "Julia"
+    ],
+    [
+     "Steffensen",
+     "Steve"
+    ],
+    [
+     "Arnold",
+     "David"
+    ],
+    [
+     "Athey",
+     "Alex"
+    ],
+    [
+     "Rutledge",
+     "J Neal"
+    ]
+   ],
+   "group": "",
+   "journal": "Military Medicine",
+   "volume": "186",
+   "issue": "Supplement_1",
+   "pages": "515-522",
+   "doi": "10.1093/milmed/usaa426",
+   "pmid": "33499537",
+   "url": "https://doi.org/10.1093/milmed/usaa426",
+   "setting": "Military",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Exposure assessment and monitoring",
+   "type": "Laboratory or field test",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system",
+    "Auditory",
+    "Vestibular",
+    "Visual and ocular"
+   ],
+   "cond": [
+    "Traumatic brain injury",
+    "Post-concussive syndrome"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-08",
+   "indexedFrom": "Europe PMC",
+   "correctedBy": "curator"
+  },
+  {
    "no": 544,
    "year": 2020,
    "title": "Effects of Signal Type and Noise Background on Auditory Evoked Potential N1, P2, and P3 Measurements in Blast-Exposed Veterans",
@@ -43401,13 +43475,14 @@
    "cond": [
     "Hearing loss"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "correctedBy": "curator"
   },
   {
    "no": 691,
@@ -105690,13 +105765,14 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 1760,
@@ -127530,13 +127606,14 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 2136,
@@ -128472,13 +128549,14 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC, OpenAlex"
+   "indexedFrom": "Europe PMC, OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 2155,
@@ -152870,13 +152948,14 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 2641,
@@ -167025,13 +167104,14 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 3016,
@@ -178570,13 +178650,14 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 3317,
@@ -181510,13 +181591,14 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 3393,
@@ -187378,13 +187460,14 @@
     "Brain and nervous system"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "correctedBy": "curator"
   },
   {
    "no": 3568,
@@ -195312,13 +195395,14 @@
     "Musculoskeletal and extremity"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 3805,
@@ -195495,13 +195579,14 @@
     "Not stated in abstract"
    ],
    "cond": [],
-   "preclinical": true,
+   "preclinical": false,
    "preprint": false,
    "report": false,
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
-   "indexedFrom": "OpenAlex"
+   "indexedFrom": "OpenAlex",
+   "correctedBy": "curator"
   },
   {
    "no": 3809,

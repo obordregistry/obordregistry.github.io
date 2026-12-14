@@ -290,6 +290,18 @@ for (const i of queue.items) {
   if (i.recordNo) { const k = screened.records.findIndex(r => r.no === i.recordNo); if (k >= 0) { screened.records.splice(k, 1); curatorRemoved++; } i.recordNo = undefined; }
   i.screening = "excluded"; i.screenedBy = "curator"; i.screenReason = why; i.screenedOn = i.screenedOn || today();
 }
+// Curator corrections ("records" in overrides.json) mark the work as the curator's, so
+// no --rescreen mode returns it to the model; "include" restores a work the model
+// excluded, provided its record is in data/screened.json. The corrected fields are
+// written onto the record after screening, on every run.
+const corrections = overrides.records || {};
+for (const i of queue.items) {
+  const fix = i.doi && corrections[i.doi.toLowerCase()];
+  if (!fix) continue;
+  const rec = i.recordNo ? screened.records.find(r => r.no === i.recordNo) : screened.records.find(r => (r.doi || "").toLowerCase() === i.doi.toLowerCase());
+  if (!rec) { if (fix.include) console.log(`Curator include for ${i.doi} has no record in data/screened.json; restore it by hand.`); continue; }
+  i.recordNo = rec.no; i.screening = "included"; i.screenedBy = "curator"; i.screenReason = "Curator correction: " + fix.reason;
+}
 
 // --rescreen returns earlier model decisions to the queue: "organ" for exclusions
 // that cited organ scope, "included" for model-included works (to refresh tags).
@@ -380,6 +392,15 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     const c = todo[idx++]; await screenOne(c);
   }
 }));
+
+let corrected = 0;
+for (const r of screened.records) {
+  const fix = r.doi && corrections[r.doi.toLowerCase()];
+  if (!fix) continue;
+  const { include, reason, ...fields } = fix;
+  Object.assign(r, fields); r.correctedBy = "curator"; corrected++;
+}
+if (corrected) console.log(`Curator corrections applied: ${corrected}`);
 
 screened.updated = now;
 screened.lastNo = Math.max(screened.lastNo || 0, nextNo - 1);

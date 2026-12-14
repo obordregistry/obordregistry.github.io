@@ -72,7 +72,7 @@
   },
   {
    "key": "doi:10.1002/alz71966_009648",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "Abstract Supplement: Biomarkers",
    "year": 2026,
@@ -94,7 +94,7 @@
   },
   {
    "key": "doi:10.1002/alz71966_001364",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "Abstract Supplement: Biomarkers",
    "year": 2026,
@@ -2020,8 +2020,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "A review of experimental blast-protection studies using headforms, PMHS and military helmets against blast overpressure and blast-related TBI from IEDs, which is a preclinical review of protective equipment testing in a military-relevant setting.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Headform protection review. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 2640
   },
@@ -5915,8 +5915,8 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Case report of an Army veteran with blast-related mild TBI treated with cryoneurolysis for otalgia, measuring otalgia, dizziness, tinnitus and headache outcomes after treatment, which meets the military blast-injury population and outcome criteria.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: December 2026 audit: the abstract reports blast-related mild TBI and a vestibular migraine diagnosis; Occupational proxy was wrong and Migraine was missing.",
    "abstractSeen": true,
    "recordNo": 73
   },
@@ -10302,7 +10302,7 @@
   },
   {
    "key": "doi:10.22038/ijorl.2026.93174.4098",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "Blast-Induced Auditory Injury: From Peripheral Pathology to Central Neurodegeneration.",
    "year": 2026,
@@ -20969,8 +20969,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a numerical and experimental study of blast overpressure underwash effects on blast-induced traumatic brain injury, which is a preclinical physical/computational study with an injury-related outcome; no abstract is available so unstated tags are marked as such.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Helmet underwash study. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": false,
    "recordNo": 1759
   },
@@ -38304,7 +38304,7 @@
   },
   {
    "key": "doi:10.1093/milmed/usab372",
-   "screening": "held",
+   "screening": "pending",
    "lane": "preclinical",
    "title": "Delayed-Onset Neuropathological Complications From a Foramen Magnum and Occipital Crest-Focused Traumatic Brain Injury of the Vietnam War and Other Conflicts: Part II, Research Analysis.",
    "year": 2022,
@@ -42841,7 +42841,7 @@
   },
   {
    "key": "doi:10.3760/cma.j.cn121430-20210809-01154",
-   "screening": "held",
+   "screening": "pending",
    "lane": "preclinical",
    "title": "[Changes of arterial blood gas indexes of free-field primary blast lung injury of pigs and its application value].",
    "year": 2021,
@@ -43660,8 +43660,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "A finite element human body model study of underbody blast loading on a seated soldier with and without PPE, measuring spinal forces and moments, is a preclinical computational injury model with a biological/injury outcome and protective-equipment purpose.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Personal protective equipment. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 3015
   },
@@ -50069,7 +50069,7 @@
   },
   {
    "key": "doi:10.1093/milmed/usaa426",
-   "screening": "excluded",
+   "screening": "included",
    "lane": "human",
    "title": "Approaches for Monitoring Warfighter Blast-related Exposures in Training to Develop Effective Safety Standards.",
    "year": 2021,
@@ -50086,9 +50086,10 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The abstract studies TBI-S from rapid deceleration (simulation), AEP, OKN and OCT with no blast overpressure exposure; the title's warfighter blast exposure is not substantiated by the abstract's methods, which focus on deceleration and sports/military TBI generally.",
-   "abstractSeen": true
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: The title states the purpose, monitoring warfighter blast-related exposures in training; the model excluded it because the abstract's methods do not name blast. Restored at the curator's direction, December 14, 2026.",
+   "abstractSeen": true,
+   "recordNo": 543
   },
   {
    "key": "doi:10.1097/aud.0000000000000906",
@@ -63070,8 +63071,8 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study tests earplug protection against blast overpressure using human cadaver ears and an FE ear model, a protective-equipment test for military hearing protection, so it is included as preclinical mitigation work.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Hearing protection devices. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 690
   },
@@ -64935,7 +64936,7 @@
   },
   {
    "key": "doi:10.3760/cma.j.issn.2095-4352.2018.012.018",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "[The features and treatment of Xixia \"May 17th\" explosion accident].",
    "year": 2018,
@@ -66333,7 +66334,7 @@
   },
   {
    "key": "doi:3023",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "Improvised Laparostomy Pack to Manage Laparostomy for Injuries due to Improvised Explosive Devices (IEDs).",
    "year": 2018,
@@ -69282,7 +69283,7 @@
   },
   {
    "key": "doi:10.11604/pamj.2018.30.28.14610",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "[Management of medical assistance to the victims of terrorist attacks in Mali].",
    "year": 2018,
@@ -80127,8 +80128,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Computational (MADYMO) model study of soldier injury from under-vehicle IED blast, examining how carried equipment affects head and neck injury risk, meeting the preclinical computational-model and military protective-purpose criteria.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Soldier equipment in a vehicle under IED blast. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 3315
   },
@@ -80902,8 +80903,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Finite element computational model of head exposed to blast shockwaves from multiple directions, with and without head protection (faceshield), measuring brain tissue and kinematic responses; this is a preclinical computational injury model with protective-equipment testing, so it is included with preclinical=true under mitigation.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Head protection. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 2135
   },
@@ -83812,8 +83813,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "A computational fluid dynamics study of blast shockwave underwash around a military helmet on a head model, addressing a proposed mechanism of blast-induced TBI, meets the preclinical population and blast overpressure exposure criteria with a biological injury-relevant outcome.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Helmet underwash study. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 2153
   },
@@ -90382,8 +90383,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Computational study of IED detonation under a military vehicle assessing soldier neck/spine injury from blast-induced vehicle and occupant accelerations, which is a protective-equipment (vehicle seat/occupant protection) engineering and injury-model study for military personnel.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Vehicle occupant protection. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 3391
   },
@@ -91897,7 +91898,7 @@
   },
   {
    "key": "doi:10.5505/1304.7361.2015.25993",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "Demographic Properties of Civilians with Blast Injuries in Southeastern Anatolia Region.",
    "year": 2015,
@@ -109500,8 +109501,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Finite element study of occupant head response (acceleration and intracranial pressure) to blast loading inside an infantry vehicle using a Hybrid-III dummy with a validated head model, which is a computational injury model of blast overpressure with protective-design (vehicle seat and interior) purpose, so it is included as preclinical with mitigation focus.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Vehicle occupant protection. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 3567
   },
@@ -134199,8 +134200,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "A computational LS-DYNA study of mine-blast floor loading on a HYBRID III occupant under an infantry vehicle, assessing lower-extremity injury and protective structure design, meets the preclinical computational injury-model and protective-design criteria.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Vehicle occupant protection. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 3804
   },
@@ -134647,8 +134648,8 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-14",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The paper models blast, fragment and acceleration loads from IED detonation on vehicle inhabitants to predict injury, which fits the computational injury-model (preclinical) and protective-design scope for occupant blast overpressure in a vehicle.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: Vehicle occupant protection. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026).",
    "abstractSeen": true,
    "recordNo": 3808
   },
@@ -150013,7 +150014,7 @@
   },
   {
    "key": "doi:10.1016/s0196064403007492",
-   "screening": "held",
+   "screening": "pending",
    "lane": "human",
    "title": "Testicular dislocation: an uncommon and easily overlooked complication of blunt abdominal trauma.",
    "year": 2004,
