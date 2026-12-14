@@ -16153,8 +16153,8 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Longitudinal study of U.S. service members with combat-related mild TBI (blast and blunt impact) versus noninjured deployed controls, measuring gross and fine motor function, meets population, exposure (blast-related mild TBI), comparator, and outcome criteria.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: December 2026 audit: the abstract concerns combat blast-related mild TBI against blunt-impact TBI and uninjured controls; no low-level blast exposure is described.",
    "abstractSeen": true,
    "recordNo": 165
   },

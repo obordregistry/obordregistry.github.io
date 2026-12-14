@@ -127,6 +127,10 @@
   "10.2495/safe090321": {
    "preclinical": false,
    "reason": "Vehicle occupant protection. Protective-equipment or vehicle-occupant protection study; kept with the human studies under the revised preclinical rule (December 14, 2026)."
+  },
+  "10.1093/milmed/usae400": {
+   "exposure": "High-level blast",
+   "reason": "December 2026 audit: the abstract concerns combat blast-related mild TBI against blunt-impact TBI and uninjured controls; no low-level blast exposure is described."
   }
  }
 }

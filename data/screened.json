@@ -9797,7 +9797,7 @@
    "pmid": "39276312",
    "url": "https://doi.org/10.1093/milmed/usae400",
    "setting": "Military",
-   "exposure": "High-level and low-level blast",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Prospective cohort",
@@ -9816,7 +9816,8 @@
    "status": "screened",
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC"
+   "indexedFrom": "Europe PMC",
+   "correctedBy": "curator"
   },
   {
    "no": 166,
