@@ -297,8 +297,8 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
   function ucTitle(s){ return s.replace(/(^|[\s;,("\-])([a-z])/g,function(m,a,b){ return a+b.toUpperCase(); }).replace(/\b(And|Or|Of|The|In|To|For|On)\b/g,function(w,x,i){ return i?w.toLowerCase():w; }); }
   function citeText(style){
     var now=new Date(), n=lastRows.length, rec=n===1?"report":"reports", url=shareURL(), desc=describe();
-    if(style==="mla") return '"Search Results: '+ucTitle(desc)+'." OBORD: Occupational Blast Overpressure Research Database, created by Timothy J. Grossman, '+(BUILD?"catalog version "+BUILD.commit.slice(0,7)+", ":"")+now.getFullYear()+", "+url+". Accessed "+now.getDate()+" "+MON[now.getMonth()]+" "+now.getFullYear()+". "+fmt(n)+" "+rec+".";
-    return "OBORD. ("+now.getFullYear()+"). Search results: "+desc+" ("+fmt(n)+" "+rec+") [Data set query]. In T. J. Grossman, OBORD: Occupational Blast Overpressure Research Database. Retrieved "+MONL[now.getMonth()]+" "+now.getDate()+", "+now.getFullYear()+", from "+url+(BUILD?". Catalog version "+BUILD.commit.slice(0,7)+".":".")+" https://doi.org/10.5281/zenodo.25135939";
+    if(style==="mla") return '"Search Results: '+ucTitle(desc)+'." OBORD: Occupational Blast Overpressure Research Database, '+(BUILD?"catalog version "+BUILD.commit.slice(0,7)+", ":"")+now.getFullYear()+", "+url+". Accessed "+now.getDate()+" "+MON[now.getMonth()]+" "+now.getFullYear()+". "+fmt(n)+" "+rec+".";
+    return "OBORD. ("+now.getFullYear()+"). Search results: "+desc+" ("+fmt(n)+" "+rec+") [Data set query]. In OBORD: Occupational Blast Overpressure Research Database. Retrieved "+MONL[now.getMonth()]+" "+now.getDate()+", "+now.getFullYear()+", from "+url+(BUILD?". Catalog version "+BUILD.commit.slice(0,7)+".":".")+" https://doi.org/10.5281/zenodo.25135939";
   }
   function showCite(){
     $("sh-text").textContent=citeText($("sh-style").value);
