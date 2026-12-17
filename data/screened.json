@@ -239672,8 +239672,270 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-14",
    "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4702,
+   "year": 2026,
+   "title": "Explosive Weapons Trauma Care Collective Blast Injury Clinical Practice Guideline: Extremity Crush and Compartment Syndrome",
+   "authors": [
+    [
+     "Omasreiter",
+     "Markus"
+    ],
+    [
+     "Deininger",
+     "Christian"
+    ],
+    [
+     "Marko",
+     "Patrick"
+    ],
+    [
+     "Parajuli",
+     "Bikash"
+    ],
+    [
+     "Benavides",
+     "Jerome"
+    ],
+    [
+     "Bala",
+     "Miklosh"
+    ],
+    [
+     "Lozhkin",
+     "Igor"
+    ],
+    [
+     "Mwaka",
+     "Erisa"
+    ],
+    [
+     "Wichlas",
+     "Florian"
+    ]
+   ],
+   "group": "the EXTRACCT Clinical Practice Guidelines Collaboration",
+   "journal": "World Journal of Surgery",
+   "publisher": "Wiley",
+   "volume": "",
+   "issue": "",
+   "pages": "wjs.70678",
+   "doi": "10.1002/wjs.70678",
+   "pmid": "43190389",
+   "url": "https://doi.org/10.1002/wjs.70678",
+   "setting": "Not stated in abstract",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Narrative review",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity",
+    "Cardiovascular",
+    "Pulmonary"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-17",
+   "indexedFrom": "PubMed, Crossref, OpenAlex"
+  },
+  {
+   "no": 4703,
+   "year": 2026,
+   "title": "EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management",
+   "authors": [
+    [
+     "Türkoğlu",
+     "Baki"
+    ],
+    [
+     "Ünlü",
+     "Mustafa Girayhan"
+    ],
+    [
+     "Balogh",
+     "Zsolt J."
+    ],
+    [
+     "Benavides",
+     "Jerome"
+    ],
+    [
+     "Demirkiran",
+     "Tuna"
+    ],
+    [
+     "Hetzler",
+     "Michael"
+    ],
+    [
+     "Mokhallalati",
+     "Ahmed"
+    ],
+    [
+     "Wild",
+     "Hannah B."
+    ]
+   ],
+   "group": "EXTRACCT Clinical Practice Guidelines collaboration",
+   "journal": "World Journal of Surgery",
+   "publisher": "Wiley",
+   "volume": "",
+   "issue": "",
+   "pages": "wjs.70721",
+   "doi": "10.1002/wjs.70721",
+   "pmid": "",
+   "url": "https://doi.org/10.1002/wjs.70721",
+   "setting": "Military and law enforcement",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Narrative review",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity",
+    "Skin and burns"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-17",
+   "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4704,
+   "year": 2026,
+   "title": "Transcriptomics characterizes alterations in white matter fiber tracts and oligodendrocytes after blast-induced traumatic brain injury",
+   "authors": [
+    [
+     "Bao",
+     "Yun-Yu"
+    ],
+    [
+     "Jiang",
+     "Jin-Nan"
+    ],
+    [
+     "Liu",
+     "Dong"
+    ],
+    [
+     "Qiu",
+     "Jin-Long"
+    ],
+    [
+     "Xin",
+     "Jia-Yan"
+    ],
+    [
+     "Zhang",
+     "An-Qiang"
+    ],
+    [
+     "Wang",
+     "Yan-Jiang"
+    ],
+    [
+     "Bu",
+     "Xian-Le"
+    ]
+   ],
+   "group": "",
+   "journal": "Communications Biology",
+   "publisher": "Springer Science and Business Media LLC",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s42003-026-11453-9",
+   "pmid": "",
+   "url": "https://doi.org/10.1038/s42003-026-11453-9",
+   "setting": "Not stated in abstract",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Animal study",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "preclinical": true,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-17",
+   "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4705,
+   "year": 2026,
+   "title": "Injury to the Upper Extremity and Neck from Annealed Glass Energized by Blast",
+   "authors": [
+    [
+     "Bass",
+     "Cameron R."
+    ],
+    [
+     "Salzar",
+     "Robert S."
+    ],
+    [
+     "Davis",
+     "Martin B."
+    ],
+    [
+     "Pang",
+     "Derek Y."
+    ],
+    [
+     "Young",
+     "Leanne R."
+    ]
+   ],
+   "group": "",
+   "journal": "Annals of Biomedical Engineering",
+   "publisher": "Springer Science and Business Media LLC",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1007/s10439-026-04435-9",
+   "pmid": "43187914",
+   "url": "https://doi.org/10.1007/s10439-026-04435-9",
+   "setting": "Not stated in abstract",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity",
+    "Not stated in abstract"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-17",
+   "indexedFrom": "PubMed, Crossref"
   }
  ],
- "updated": "2026-12-14",
- "lastNo": 4701
+ "updated": "2026-12-17",
+ "lastNo": 4705
 }

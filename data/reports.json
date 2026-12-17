@@ -56,7 +56,7 @@
    "appraisedOn": "2026-12-12",
    "urlCheckedOn": "2026-12-12",
    "reportCategory": "NATO",
-   "urlAutoCheck": "refused by the site 2026-12-14 (403); checked by hand"
+   "urlAutoCheck": "refused by the site 2026-12-17 (403); checked by hand"
   },
   {
    "no": 4685,
@@ -83,7 +83,7 @@
    "exposure": "Repetitive low-level blast",
    "url": "https://www.gao.gov/products/gao-26-107829",
    "access": "Public",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -113,7 +113,7 @@
    "exposure": "Repetitive low-level blast",
    "url": "https://www.denix.osd.mil/soh/denix-files/sites/21/2024/04/Interim-Safety-Guidance-For-Managing-Brain-Health-Risk-From-Blast-Overpressure-3.pdf",
    "note": "The document states that its views do not necessarily represent the official policy or position of the Defense Health Agency or the Department of Defense.",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -143,7 +143,7 @@
    "exposure": "Repetitive low-level blast",
    "url": "https://health.mil/Reference-Center/Publications/2024/06/03/DOD-Blast-Overpressure-Guide",
    "note": "Funding source stated in the guide: OASD Health Affairs/USUHS.",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -173,7 +173,7 @@
    "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "url": "https://doi.org/10.7249/RR2350",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -200,7 +200,7 @@
    "focus": [],
    "url": "https://blastinjuryresearch.health.mil/assets/docs/newsHighlights/facilitating_collaboration/IFBIC_2022_Report_Final.pdf",
    "note": "Forum held 9 to 11 May 2022. Sponsors named in the preface: Defense Health Agency, USD(R&E), USAMRDC, DoD BIRCO, and the National Defense Medical College, Ministry of Defense, Japan.",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -227,7 +227,7 @@
    "focus": [],
    "url": "https://blastinjuryresearch.health.mil/assets/docs/newsHighlights/facilitating_collaboration/IFBIC_2024_Report_Jan-2025.pdf",
    "note": "Forum held 1 to 3 May 2024. Joint sponsors named in the preface: Defense Health Agency, USD(R&E), USAMRDC, DoD BIRCO, and the National Defense Medical College, Ministry of Defense, Japan.",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -263,7 +263,7 @@
    "exposure": "Repetitive low-level blast",
    "url": "https://www.ffi.no/en/publications-archive/trykkbelastning-pa-personell-ved-bruk-av-84-mm-carl-gustaf-rekylfri-kanon",
    "language": "Norwegian",
-   "urlCheckedOn": "2026-12-14",
+   "urlCheckedOn": "2026-12-17",
    "preclinical": false,
    "urlFailures": 0
   },
@@ -310,7 +310,7 @@
    "urlCheckedOn": "2026-12-14",
    "preclinical": false,
    "urlFailures": 0,
-   "urlAutoCheck": "refused by the site 2026-12-14 (timed out); checked by hand"
+   "urlAutoCheck": "refused by the site 2026-12-17 (403); checked by hand"
   }
  ]
 }
