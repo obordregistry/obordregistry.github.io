@@ -239934,8 +239934,201 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-17",
    "indexedFrom": "PubMed, Crossref"
+  },
+  {
+   "no": 4706,
+   "year": 2026,
+   "title": "X-ray endovascular treatment of patients with posttraumatic aneurysms of the internal carotid artery",
+   "authors": [
+    [
+     "Frantzevich",
+     "A.M."
+    ],
+    [
+     "Zatevakhin",
+     "I.I."
+    ],
+    [
+     "Ivashkin",
+     "A.N."
+    ],
+    [
+     "Shipovskiy",
+     "V.N."
+    ],
+    [
+     "Zolkin",
+     "V.N."
+    ],
+    [
+     "Atamanyuk",
+     "E.R."
+    ],
+    [
+     "Korzunov",
+     "S.S."
+    ],
+    [
+     "Omelchuk",
+     "A.M."
+    ],
+    [
+     "Davidovich",
+     "A.A."
+    ]
+   ],
+   "group": "",
+   "journal": "Angiology and Vascular Surgery",
+   "publisher": "Geotar-Media Publishing Group",
+   "volume": "32",
+   "issue": "3",
+   "pages": "126-131",
+   "doi": "10.33029/1027-6661-2026-32-3-126-131",
+   "pmid": "43204720",
+   "url": "https://doi.org/10.33029/1027-6661-2026-32-3-126-131",
+   "setting": "Military",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Case series or case report",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Cardiovascular"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-21",
+   "indexedFrom": "PubMed"
+  },
+  {
+   "no": 4707,
+   "year": 2026,
+   "title": "Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers",
+   "authors": [
+    [
+     "Yitong",
+     "Guo"
+    ],
+    [
+     "Xinyi",
+     "Yan"
+    ],
+    [
+     "Jie",
+     "Jin"
+    ],
+    [
+     "Yanmei",
+     "Zhao"
+    ]
+   ],
+   "group": "",
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "publisher": "Elsevier BV",
+   "volume": "",
+   "issue": "",
+   "pages": "107154",
+   "doi": "10.1016/j.neubiorev.2026.107154",
+   "pmid": "43216731",
+   "url": "https://doi.org/10.1016/j.neubiorev.2026.107154",
+   "setting": "Not setting-specific",
+   "exposure": "Blast exposure, multiple definitions",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Narrative review",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Traumatic brain injury",
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Post-concussive syndrome"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-21",
+   "indexedFrom": "Europe PMC, PubMed"
+  },
+  {
+   "no": 4708,
+   "year": 2026,
+   "title": "SURGICAL MANAGEMENT OF GUNSHOT AND MINE-BLAST INJURIES TO THE CENTRAL AND PERIPHERAL NERVOUS SYSTEM (BASED ON THE SPECIAL MILITARY OPERATION). PART 1: GENERAL CHARACTERISTICS OF NEUROTRAUMA AND SURGERY FOR PENETRATING CRANIOCEREBRAL WOUNDS",
+   "authors": [
+    [
+     "Khokhlenko",
+     "Gleb"
+    ],
+    [
+     "Kelzin",
+     "A."
+    ],
+    [
+     "Kazantsev",
+     "Anton"
+    ],
+    [
+     "Radchenko",
+     "Igor"
+    ],
+    [
+     "Medaliyev",
+     "Khamzet"
+    ],
+    [
+     "Yusupov",
+     "Mahach"
+    ],
+    [
+     "Ionov",
+     "M."
+    ],
+    [
+     "Pogorelov",
+     "M."
+    ]
+   ],
+   "group": "",
+   "journal": "Bulletin of the Medical Institute of Continuing Education",
+   "publisher": "Russian Biotechnological University (ROSBIOTECH)",
+   "volume": "6",
+   "issue": "5",
+   "pages": "8-14",
+   "doi": "10.36107/2782-1714_2026-6-5-8-14",
+   "pmid": "",
+   "url": "https://doi.org/10.36107/2782-1714_2026-6-5-8-14",
+   "setting": "Military",
+   "exposure": "Blast exposure, multiple definitions",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Systematic review or meta-analysis",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-21",
+   "indexedFrom": "Crossref"
   }
  ],
- "updated": "2026-12-17",
- "lastNo": 4705
+ "updated": "2026-12-21",
+ "lastNo": 4708
 }
