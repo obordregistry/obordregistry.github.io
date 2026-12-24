@@ -240127,8 +240127,200 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-21",
    "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4709,
+   "year": 2026,
+   "title": "Analysis of the results of treatment of mine-explosive traumas using various surgical treatment methods: immunomorphological aspects of the study",
+   "authors": [
+    [
+     "Shkitak",
+     "Ya. Ya."
+    ],
+    [
+     "Korpusenko",
+     "I. V."
+    ],
+    [
+     "Shponka",
+     "I. S."
+    ],
+    [
+     "Poslavska",
+     "O. V."
+    ]
+   ],
+   "group": "",
+   "journal": "Pathologia",
+   "publisher": "Zaporizhzhia State Medical and Pharmaceutical University",
+   "volume": "23",
+   "issue": "3",
+   "pages": "179-187",
+   "doi": "10.14739/2310-1237.2026.3.372843",
+   "pmid": "",
+   "url": "https://doi.org/10.14739/2310-1237.2026.3.372843",
+   "setting": "Military",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Field study, exposed and control",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity",
+    "Skin and burns"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-24",
+   "indexedFrom": "OpenAlex"
+  },
+  {
+   "no": 4710,
+   "year": 2026,
+   "title": "Combined Orbitozygomatic Craniotomy for a High-Pressure Industrial Grease Gun Orbital Injury with Preserved Vision: A Case Report",
+   "authors": [
+    [
+     "Sargolzaeimoghaddam",
+     "Mohammad"
+    ],
+    [
+     "Sargolzaeimoghaddam",
+     "Maral"
+    ],
+    [
+     "Asik",
+     "Senay"
+    ],
+    [
+     "Ozbek",
+     "Muhammet Arif"
+    ]
+   ],
+   "group": "",
+   "journal": "Beyoglu Eye Journal",
+   "publisher": "Kare Publishing",
+   "volume": "11",
+   "issue": "4",
+   "pages": "420-430",
+   "doi": "10.14744/bej.2026.97957",
+   "pmid": "43229852",
+   "url": "https://doi.org/10.14744/bej.2026.97957",
+   "setting": "Civilian occupational",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Case series or case report",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Visual and ocular",
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Vision problems"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-24",
+   "indexedFrom": "Europe PMC, PubMed"
+  },
+  {
+   "no": 4711,
+   "year": 2026,
+   "title": "Machine learning-based estimation of blast overpressure for safety assessment in confined breaching operations: A feasibility study",
+   "authors": [
+    [
+     "Schunck",
+     "Therese"
+    ],
+    [
+     "Eckenfels",
+     "Dominique"
+    ]
+   ],
+   "group": "",
+   "journal": "International Journal of Protective Structures",
+   "publisher": "SAGE Publications",
+   "volume": "",
+   "issue": "",
+   "pages": "20414196261519400",
+   "doi": "10.1177/20414196261519400",
+   "pmid": "",
+   "url": "https://doi.org/10.1177/20414196261519400",
+   "setting": "Military and law enforcement",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Exposure assessment and monitoring",
+   "type": "Modeling or simulation",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Not stated in abstract"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-24",
+   "indexedFrom": "Crossref, OpenAlex"
+  },
+  {
+   "no": 4712,
+   "year": 2026,
+   "title": "MODERN APPROACHES TO THE FORENSIC MEDICAL EXAMINATION OF BLAST INJURIES USING ARTIFICIAL INTELLIGENCE ALGORITHMS",
+   "authors": [
+    [
+     "Savka",
+     "Ivan"
+    ],
+    [
+     "Korobko",
+     "Ihor"
+    ],
+    [
+     "Savka",
+     "Vitalii"
+    ]
+   ],
+   "group": "",
+   "journal": "Forensic-medical examination",
+   "publisher": "Higher State Educational Establishment of Ukraine Bukovinian State Medical University",
+   "volume": "",
+   "issue": "2",
+   "pages": "14-20",
+   "doi": "10.24061/2707-8728.2.2026.2",
+   "pmid": "",
+   "url": "https://doi.org/10.24061/2707-8728.2.2026.2",
+   "setting": "Not stated in abstract",
+   "exposure": "Not stated in abstract",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Narrative review",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Not stated in abstract"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-24",
+   "indexedFrom": "Crossref"
   }
  ],
- "updated": "2026-12-21",
- "lastNo": 4708
+ "updated": "2026-12-24",
+ "lastNo": 4712
 }

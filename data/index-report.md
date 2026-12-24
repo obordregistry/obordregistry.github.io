@@ -1,26 +1,27 @@
 # OBORD indexing report
 
-Run 2026-12-21T08:33:55.036Z. Window: works published from 2026-12-03.
+Run 2026-12-24T08:27:28.721Z. Window: works published from 2026-12-07.
 
 ## Totals
 
-- Europe PMC: 16 returned
-- PubMed: 18 returned
-- Crossref: 9854 returned
-- OpenAlex: 907 returned
-- Unique after merging sources: 8308
+- Europe PMC: 20 returned
+- PubMed: 16 returned
+- Crossref: 9482 returned
+- OpenAlex: 980 returned
+- Unique after merging sources: 8095
 - Already in the registry: 0
-- Already in the screening queue: 76
-- Set aside as off topic: 8228
-- Added to the queue this run: 4 (human 4, preclinical 0, unclassified 0)
-- Pending screening in total: 4
+- Already in the screening queue: 72
+- Set aside as off topic: 8018
+- Added to the queue this run: 5 (human 5, preclinical 0, unclassified 0)
+- Pending screening in total: 5
 
 ## Added this run, human studies
 
-- 2026 | Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers. | Neuroscience and biobehavioral reviews | https://doi.org/10.1016/j.neubiorev.2026.107154 | Europe PMC, PubMed
-- 2026 | [X-ray endovascular treatment of patients with posttraumatic aneurysms of the internal carotid artery] | Angiologiia i sosudistaia khirurgiia = Angiology and vascular surgery | https://doi.org/10.33029/1027-6661-2026-32-3-126-131 | PubMed
-- 2026 | Modulating regulated cell death: the therapeutic potential of propofol in neurological disease | Frontiers in Pharmacology | https://doi.org/10.3389/fphar.2026.2000443 | OpenAlex
-- 2026 | SURGICAL MANAGEMENT OF GUNSHOT AND MINE-BLAST INJURIES TO THE CENTRAL AND PERIPHERAL NERVOUS SYSTEM (BASED ON THE SPECIAL MILITARY OPERATION). PART 1: GENERAL CHARACTERISTICS OF NEUROTRAUMA AND SURGERY FOR PENETRATING CRANIOCEREBRAL WOUNDS | Bulletin of the Medical Institute of Continuing Education | https://doi.org/10.36107/2782-1714_2026-6-5-8-14 | Crossref
+- 2026 | Machine learning-based estimation of blast overpressure for safety assessment in confined breaching operations: A feasibility study | International Journal of Protective Structures | https://doi.org/10.1177/20414196261519400 | Crossref, OpenAlex
+- 2026 | MODERN APPROACHES TO THE FORENSIC MEDICAL EXAMINATION OF BLAST INJURIES USING ARTIFICIAL INTELLIGENCE ALGORITHMS | Forensic-medical examination | https://doi.org/10.24061/2707-8728.2.2026.2 | Crossref
+- 2026 | Analysis of the results of treatment of mine-explosive traumas using various surgical treatment methods: immunomorphological aspects of the study | Scientific periodicals of Ukraine | OpenAlex
+- 2026 | Analysis of the results of treatment of mine-explosive traumas using various surgical treatment methods: immunomorphological aspects of the study | Pathologia | https://doi.org/10.14739/2310-1237.2026.3.372843 | OpenAlex
+- 2026 | Combined Orbitozygomatic Craniotomy for a High-Pressure Industrial Grease Gun Orbital Injury with Preserved Vision: A Case Report. | Beyoglu eye journal | https://doi.org/10.14744/bej.2026.97957 | Europe PMC, PubMed
 
 ## Added this run, unclassified (no abstract)
 
