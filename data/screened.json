@@ -240319,8 +240319,241 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-24",
    "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4713,
+   "year": 2026,
+   "title": "Calculation-based substantiation of minimum safe distances for placing passive protection means of hazardous facilities",
+   "authors": [
+    [
+     "Savchenko",
+     "Alexander"
+    ],
+    [
+     "Harbuz",
+     "Serhii"
+    ],
+    [
+     "Myhalenko",
+     "Oleksii"
+    ],
+    [
+     "Ivanenko",
+     "Oleksandr"
+    ],
+    [
+     "Bileka",
+     "Alina"
+    ]
+   ],
+   "group": "",
+   "journal": "Problems of Emergency Situations",
+   "publisher": "National University of Civil Protection of Ukraine",
+   "volume": "",
+   "issue": "",
+   "pages": "350",
+   "doi": "10.52363/2524-0226-2026-44-22",
+   "pmid": "",
+   "url": "https://doi.org/10.52363/2524-0226-2026-44-22",
+   "setting": "Military",
+   "exposure": "High-level blast",
+   "stream": "Mitigation",
+   "category": "Blast physics and mitigation engineering",
+   "type": "Modeling or simulation",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Not stated in abstract"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-28",
+   "indexedFrom": "OpenAlex"
+  },
+  {
+   "no": 4714,
+   "year": 2026,
+   "title": "BLAST-RELATED ACOUSTIC TRAUMA AS A POTENTIAL FACTOR IN THE DEVELOPMENT OF CARDIAC ARRHYTHMIAS IN MILITARY PERSONNEL: CURRENT STATE OF KNOWLEDGE",
+   "authors": [
+    [
+     "Zalipskyi",
+     "Yaroslav V."
+    ],
+    [
+     "Belikova",
+     "Juliia O."
+    ]
+   ],
+   "group": "",
+   "journal": "The Ukrainian Scientific Medical Youth Journal",
+   "publisher": "Bogomolets National Medical University",
+   "volume": "165",
+   "issue": "4",
+   "pages": "132-137",
+   "doi": "10.32345/usmyj.4(165).2026.132-137",
+   "pmid": "",
+   "url": "https://doi.org/10.32345/usmyj.4(165).2026.132-137",
+   "setting": "Military",
+   "exposure": "High-level and low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Narrative review",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Auditory",
+    "Vestibular",
+    "Cardiovascular",
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Hearing loss",
+    "Tinnitus",
+    "Dizziness, vertigo, and balance",
+    "Traumatic brain injury",
+    "Sleep disturbance",
+    "PTSD"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-28",
+   "indexedFrom": "Crossref"
+  },
+  {
+   "no": 4715,
+   "year": 2026,
+   "title": "Identifying candidate measures for occupational blast overpressure surveillance: results from a prospective military phase 1 study",
+   "authors": [
+    [
+     "Sutherland",
+     "Antony"
+    ],
+    [
+     "Jenkins",
+     "Zoe"
+    ],
+    [
+     "Palling",
+     "Jessica"
+    ],
+    [
+     "Kitcher",
+     "Michael"
+    ],
+    [
+     "Coleman",
+     "Jemma"
+    ],
+    [
+     "Mudie",
+     "Kurt"
+    ]
+   ],
+   "group": "",
+   "journal": "Frontiers in Neurology",
+   "publisher": "Frontiers Media SA",
+   "volume": "17",
+   "issue": "",
+   "pages": "1984442",
+   "doi": "10.3389/fneur.2026.1984442",
+   "pmid": "",
+   "url": "https://doi.org/10.3389/fneur.2026.1984442",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Exposure assessment and monitoring",
+   "type": "Prospective cohort",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system",
+    "Vestibular"
+   ],
+   "cond": [
+    "Cognitive problems and memory loss",
+    "Dizziness, vertigo, and balance",
+    "Sleep disturbance",
+    "Headache",
+    "Depressive disorders",
+    "Anxiety disorders",
+    "Vision problems"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-28",
+   "indexedFrom": "Crossref, OpenAlex"
+  },
+  {
+   "no": 4716,
+   "year": 2026,
+   "title": "Blast-Induced Hearing Loss and Cochlear Synaptopathy in Mice: Model Development and Application to Therapeutic Research",
+   "authors": [
+    [
+     "Koizumi",
+     "Yutaka"
+    ],
+    [
+     "Remenschneider",
+     "Aaron"
+    ],
+    [
+     "Cheng",
+     "Jeffrey"
+    ],
+    [
+     "Smalt",
+     "Christopher"
+    ],
+    [
+     "Mizutari",
+     "Kunio"
+    ],
+    [
+     "Kakehata",
+     "Seiji"
+    ]
+   ],
+   "group": "",
+   "journal": "Research Square",
+   "publisher": "Springer Science and Business Media LLC",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.21203/rs.3.rs-12019241/v1",
+   "pmid": "",
+   "url": "https://doi.org/10.21203/rs.3.rs-12019241/v1",
+   "setting": "Not setting-specific",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Animal study",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Auditory"
+   ],
+   "cond": [
+    "Hearing loss"
+   ],
+   "preclinical": true,
+   "preprint": true,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-28",
+   "indexedFrom": "Europe PMC"
   }
  ],
- "updated": "2026-12-24",
- "lastNo": 4712
+ "updated": "2026-12-28",
+ "lastNo": 4716
 }
