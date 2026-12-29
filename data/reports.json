@@ -311,6 +311,37 @@
    "preclinical": false,
    "urlFailures": 0,
    "urlAutoCheck": "refused by the site 2026-12-28 (403); checked by hand"
+  },
+  {
+   "no": 4717,
+   "doi": "",
+   "status": "indexed",
+   "addedOn": "2026-12-29",
+   "summary": "",
+   "cond": [],
+   "organs": [],
+   "title": "Department of Defense Requirements for Managing Brain Health Risks from Blast Overpressure",
+   "year": 2024,
+   "date": "2024-08-08",
+   "issuer": "Deputy Secretary of Defense",
+   "journal": "U.S. Department of Defense",
+   "reportNumber": "",
+   "reportCategory": "U.S. government reports",
+   "pubTypes": [
+    "Guideline"
+   ],
+   "focus": [
+    "Policy",
+    "Mitigation",
+    "Exposure monitoring"
+   ],
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "url": "https://media.defense.gov/2024/Aug/09/2003521276/-1/-1/1/DEPARTMENT-OF-DEFENSE-REQUIREMENTS-FOR-MANAGING-BRAIN-HEALTH-RISKS-FROM-BLAST-OVERPRESSURE-OSD005281-24-RES-FINAL.PDF",
+   "note": "Memorandum for senior Pentagon leadership, combatant commanders, and defense agency and field activity directors. Sets an interim blast overpressure exposure safety guideline of 4 psi and rescinds the Assistant Secretary of Defense for Readiness interim guidance of November 4, 2022.",
+   "urlCheckedOn": "2026-12-29",
+   "preclinical": false,
+   "urlFailures": 0
   }
  ]
 }
