@@ -240552,8 +240552,142 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-28",
    "indexedFrom": "Europe PMC"
+  },
+  {
+   "no": 4718,
+   "year": 2026,
+   "title": "Pediatric Fireworks-Related Hand Blast Injury Managed With Primary Transradial Amputation: A Case Report",
+   "authors": [
+    [
+     "Figueroa",
+     "Arnaldo"
+    ],
+    [
+     "Berríos Cordero",
+     "Juan"
+    ],
+    [
+     "Dávila",
+     "Priscilla"
+    ],
+    [
+     "Figueroa-Martínez",
+     "Gabriel"
+    ],
+    [
+     "Barbosa-Ruiz",
+     "Ariel E"
+    ],
+    [
+     "Rodriguez-Reyes",
+     "Derick"
+    ],
+    [
+     "Arrieta-Alicea",
+     "Antonio"
+    ],
+    [
+     "Velez-Ramos",
+     "Natalia"
+    ]
+   ],
+   "group": "",
+   "journal": "Cureus",
+   "publisher": "Springer Science and Business Media LLC",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.7759/cureus.121859",
+   "pmid": "",
+   "url": "https://doi.org/10.7759/cureus.121859",
+   "setting": "Civilian, non-occupational",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Case series or case report",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-29",
+   "indexedFrom": "Crossref, OpenAlex"
+  },
+  {
+   "no": 4719,
+   "year": 2026,
+   "title": "Functional Brain Networks and Subconcussive Blast Exposure Influence Long-Term Symptoms in Veterans",
+   "authors": [
+    [
+     "Rowland",
+     "Jared A."
+    ],
+    [
+     "Stapleton-Kotloski",
+     "Jennifer R."
+    ],
+    [
+     "Hamilton",
+     "Craig A."
+    ],
+    [
+     "Izadysadr",
+     "Aqil"
+    ],
+    [
+     "Bagherzadeh",
+     "Hamideh S."
+    ],
+    [
+     "Godwin",
+     "Dwayne W."
+    ],
+    [
+     "Martindale",
+     "Sarah L."
+    ]
+   ],
+   "group": "",
+   "journal": "Journal of Head Trauma Rehabilitation",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1097/htr.0000000000001242",
+   "pmid": "43251592",
+   "url": "https://doi.org/10.1097/htr.0000000000001242",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Cross-sectional",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Cognitive problems and memory loss",
+    "PTSD",
+    "Depressive disorders",
+    "Post-concussive syndrome",
+    "Sleep disturbance"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-29",
+   "indexedFrom": "PubMed, Crossref"
   }
  ],
- "updated": "2026-12-28",
- "lastNo": 4716
+ "updated": "2026-12-29",
+ "lastNo": 4719
 }

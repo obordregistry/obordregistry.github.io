@@ -1,32 +1,31 @@
 # OBORD indexing report
 
-Run 2026-12-28T08:41:51.049Z. Window: works published from 2026-12-10.
+Run 2026-12-29T19:30:52.754Z. Window: works published from 2026-12-14.
 
 ## Totals
 
-- Europe PMC: 20 returned
-- PubMed: 14 returned
-- Crossref: 9642 returned
-- OpenAlex: 973 returned
-- Unique after merging sources: 8269
+- Europe PMC: 17 returned
+- PubMed: 12 returned
+- Crossref: 9855 returned
+- OpenAlex: 840 returned
+- Unique after merging sources: 8174
 - Already in the registry: 0
-- Already in the screening queue: 101
-- Set aside as off topic: 8162
-- Added to the queue this run: 6 (human 4, preclinical 2, unclassified 0)
-- Pending screening in total: 6
+- Already in the screening queue: 99
+- Set aside as off topic: 8070
+- Added to the queue this run: 5 (human 2, preclinical 1, unclassified 2)
+- Pending screening in total: 5
 
 ## Added this run, human studies
 
-- 2026 | Corrective Tibial Osteotomy and Ilizarov Circular External Fixation for Lower-Limb Deformity in a Child and an Adolescent: Monostotic Fibrous Dysplasia and Blast-Related Malunion | SAR Journal of Surgery | https://doi.org/10.36346/sarjs.2026.v07i06.006 | Crossref
-- 2026 | Calculation-based substantiation of minimum safe distances for placing passive protection means of hazardous facilities | Problems of Emergency Situations | https://doi.org/10.52363/2524-0226-2026-44-22 | OpenAlex
-- 2026 | Identifying candidate measures for occupational blast overpressure surveillance: results from a prospective military phase 1 study | Frontiers in Neurology | https://doi.org/10.3389/fneur.2026.1984442 | Crossref, OpenAlex
-- 2026 | The Silent Second Front: Multidrug-Resistant Trauma Infections in Collapsed Health Systems. | Infection and drug resistance | https://doi.org/10.2147/idr.s646623 | Europe PMC, PubMed
+- 2026 | Functional Brain Networks and Subconcussive Blast Exposure Influence Long-Term Symptoms in Veterans | The Journal of head trauma rehabilitation | https://doi.org/10.1097/htr.0000000000001242 | PubMed, Crossref
+- 2026 | Determining a standard test battery for the assessment of auditory-vestibular impairments in adults with traumatic brain injury: e-Delphi survey | Frontiers in neurology | https://doi.org/10.3389/fneur.2026.1908540 | PubMed
 
 ## Added this run, unclassified (no abstract)
 
+- 2026 | Pediatric Fireworks-Related Hand Blast Injury Managed With Primary Transradial Amputation: A Case Report | Cureus | https://doi.org/10.7759/cureus.121859 | Crossref, OpenAlex
+- 2026 | Retained Environmental Mineral Debris as a Late Complication of Landmine Blast Injury: A Case Report | Panamerican Journal of Trauma, Critical Care &amp; Emergency Surgery | https://doi.org/10.5005/jp-journals-10030-1522 | Crossref
 
 ## Added this run, preclinical
 
-- 2026 | BLAST-RELATED ACOUSTIC TRAUMA AS A POTENTIAL FACTOR IN THE DEVELOPMENT OF CARDIAC ARRHYTHMIAS IN MILITARY PERSONNEL: CURRENT STATE OF KNOWLEDGE | The Ukrainian Scientific Medical Youth Journal | https://doi.org/10.32345/usmyj.4(165).2026.132-137 | Crossref
-- 2026 | Blast-Induced Hearing Loss and Cochlear Synaptopathy in Mice: Model Development and Application to Therapeutic Research | Research Square | https://doi.org/10.21203/rs.3.rs-12019241/v1 | Europe PMC | preprint
+- 2026 | Evaluation of the effect of the blast wave by numerical modeling in the ANSYS-system | Naukovyi Visnyk Natsionalnoho Hirnychoho Universytetu | https://doi.org/10.33271/nvngu/2026-6/174 | Crossref
 
