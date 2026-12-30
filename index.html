@@ -102,6 +102,12 @@
   .orgfs .mode{margin:0 0 4px}
   .orgnote{font-size:.82rem;color:var(--muted);margin:0 0 6px}
   .methsub{margin-top:8px}
+  .methrow{display:flex;align-items:flex-start}
+  .tipwrap{position:relative;display:inline-block;vertical-align:middle;margin-left:4px}
+  .tip{font:600 .72rem/1 Georgia,serif;font-style:italic;width:18px;height:18px;border-radius:50%;border:1px solid var(--muted);background:var(--bg);color:var(--muted);cursor:pointer;padding:0}
+  .tip:hover,.tip[aria-expanded="true"]{border-color:var(--accent);color:var(--accent-ink)}
+  .tipbox{position:absolute;z-index:20;top:calc(100% + 6px);left:-8px;width:240px;max-width:72vw;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:.82rem;font-weight:400;font-style:normal;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+  .tipbox[hidden]{display:none}
   .active{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-4px 0 12px}
   .active[hidden]{display:none}
   .active .lbl{font-size:.84rem;font-weight:600;color:var(--muted);margin-right:2px}
@@ -278,7 +284,7 @@
           <div class="field"><label for="f-stream">Evidence stream</label><select id="f-stream"><option value="">All streams</option></select></div>
           <div class="field"><label for="f-topic">Topic</label><select id="f-topic"><option value="">All topics</option></select></div>
           <div class="field"><label for="f-type">Study type</label><select id="f-type"><option value="">All study types</option></select></div>
-          <fieldset class="field orgfs" id="f-meth-fs"><legend>Methodology</legend><p class="orgnote" id="ma-l">Approach</p><div class="orglist" id="f-approach" role="group" aria-labelledby="ma-l"></div><p class="orgnote methsub" id="mt-l">Timing</p><div class="orglist" id="f-timing" role="group" aria-labelledby="mt-l"></div></fieldset>
+          <fieldset class="field orgfs" id="f-meth-fs"><legend>Methodology</legend><p class="orgnote" id="ma-h"><span id="ma-l">Approach</span><span class="tipwrap"><button type="button" class="tip" aria-label="About approach" aria-describedby="tip-ma">i</button><span class="tipbox" role="tooltip" id="tip-ma" hidden>Reviews, modeling studies, guidelines, and reports of individual patients carry no methodology label.</span></span></p><div class="orglist" id="f-approach" role="group" aria-labelledby="ma-l"></div><p class="orgnote methsub"><span id="mt-l">Timing</span><span class="tipwrap"><button type="button" class="tip" aria-label="About timing" aria-describedby="tip-mt">i</button><span class="tipbox" role="tooltip" id="tip-mt" hidden>Timing describes studies of people. It is not applied to animal, cell, laboratory, or field-measurement work.</span></span></p><div class="orglist" id="f-timing" role="group" aria-labelledby="mt-l"></div></fieldset>
           <fieldset class="field orgfs" id="f-organ-fs"><legend>Organ system</legend><p class="orgnote">Select one or more organ systems.</p><span class="mode" id="organ-mode" role="group" aria-label="How to combine organ systems"><button type="button" data-mode="any" aria-pressed="true">Match any</button><button type="button" data-mode="all" aria-pressed="false">Match all</button></span><div class="orglist" id="f-organ"></div></fieldset>
         </div>
 
@@ -416,14 +422,27 @@ function obordStart(){
   // Methodology: approach and timing. A study has one of each, so choices within a group widen
   // the search and the two groups narrow each other.
   var METH={approach:["Quantitative","Qualitative","Mixed methods"],timing:["Longitudinal","Cross-sectional"]};
+  var METHDEF={"Quantitative":"Collects or analyzes numerical data.","Qualitative":"Analyzes words or observations, such as interviews or focus groups.","Mixed methods":"Combines qualitative and quantitative components.","Longitudinal":"Measures the same participants at two or more points in time, or follows them over time.","Cross-sectional":"Measures participants at one point in time."};
   function methText(d){ return ["approach","timing"].map(function(k){ return METH[k].indexOf(d[k])!==-1?d[k]:""; }).filter(Boolean).map(function(v,i){ return i?v.toLowerCase():v; }).join(", "); }
   Object.keys(METH).forEach(function(k){
     METH[k].forEach(function(v,i){
       var l=document.createElement("label"); l.innerHTML='<input type="checkbox" value="'+esc(v)+'" id="mt-'+k+i+'"><span>'+esc(v)+' <span class="n"></span></span>';
       l.querySelector("input").addEventListener("change",function(){ methSel[k]=this.checked?methSel[k].concat([v]):methSel[k].filter(function(x){ return x!==v; }); render(); });
-      $("f-"+k).appendChild(l);
+      var row=document.createElement("div"); row.className="methrow"; row.appendChild(l);
+      row.insertAdjacentHTML("beforeend",'<span class="tipwrap"><button type="button" class="tip" aria-label="About '+esc(v)+'" aria-describedby="tip-'+k+i+'">i</button><span class="tipbox" role="tooltip" id="tip-'+k+i+'" hidden>'+esc(METHDEF[v])+'</span></span>');
+      $("f-"+k).appendChild(row);
     });
   });
+  // Tooltips open on hover, keyboard focus, or a tap, and close with Escape or a click elsewhere.
+  var openTip=null;
+  function showTip(btn){ hideTip(); var box=btn.nextElementSibling; box.hidden=false; btn.setAttribute("aria-expanded","true"); openTip=btn; box.style.left="-8px"; var r=box.getBoundingClientRect(), vw=document.documentElement.clientWidth; if(r.right>vw-8) box.style.left=(-8-(r.right-vw+8))+"px"; }
+  function hideTip(){ if(!openTip) return; openTip.nextElementSibling.hidden=true; openTip.setAttribute("aria-expanded","false"); openTip=null; }
+  document.addEventListener("mouseover",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b) showTip(b); });
+  document.addEventListener("mouseout",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b&&b===openTip&&document.activeElement!==b) hideTip(); });
+  document.addEventListener("focusin",function(e){ if(e.target.classList&&e.target.classList.contains("tip")) showTip(e.target); });
+  document.addEventListener("focusout",function(e){ if(e.target===openTip) hideTip(); });
+  document.addEventListener("click",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b){ e.preventDefault(); if(openTip===b&&document.activeElement!==b) hideTip(); else showTip(b); return; } if(openTip&&!e.target.closest(".tipwrap")) hideTip(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") hideTip(); });
   function syncMeth(){ Object.keys(METH).forEach(function(k){ Array.prototype.forEach.call($("f-"+k).querySelectorAll("input"),function(i){ i.checked=methSel[k].indexOf(i.value)!==-1; }); }); }
   function syncOrgans(){ Array.prototype.forEach.call(fOrganBox.querySelectorAll("input"),function(i){ i.checked=organSel.indexOf(i.value)!==-1; }); }
   function syncConds(){ allChips().forEach(function(ch){ ch.setAttribute("aria-pressed", condSel.indexOf(ch.dataset.cond)!==-1?"true":"false"); }); }

@@ -75,6 +75,9 @@ jobs:
       - name: Sort government and NATO reports and check report addresses
         if: always()
         run: node indexer/obord-reports.mjs
+      - name: Publish the AI instructions in readable form
+        if: always()
+        run: node indexer/obord-prompts.mjs
       - name: Update the summary counts
         if: always()
         run: node indexer/obord-summary.mjs

@@ -211,8 +211,8 @@ reports_body = """      <p>Official reports on blast overpressure and blast inju
             <div class="rp-list-cl" id="cl-focus"></div>
           </fieldset>
           <fieldset class="rp-cl" id="fs-meth"><legend>Methodology</legend>
-            <p class="rp-hint" id="ma-l">Approach</p><div class="rp-list-cl rp-tight" id="cl-approach" role="group" aria-labelledby="ma-l"></div>
-            <p class="rp-hint rp-sub" id="mt-l">Timing</p><div class="rp-list-cl rp-tight" id="cl-timing" role="group" aria-labelledby="mt-l"></div>
+            <p class="rp-hint"><span id="ma-l">Approach</span><span class="tipwrap"><button type="button" class="tip" aria-label="About approach" aria-describedby="tip-ma">i</button><span class="tipbox" role="tooltip" id="tip-ma" hidden>Reviews, modeling studies, guidelines, and reports of individual patients carry no methodology label.</span></span></p><div class="rp-list-cl rp-tight" id="cl-approach" role="group" aria-labelledby="ma-l"></div>
+            <p class="rp-hint rp-sub"><span id="mt-l">Timing</span><span class="tipwrap"><button type="button" class="tip" aria-label="About timing" aria-describedby="tip-mt">i</button><span class="tipbox" role="tooltip" id="tip-mt" hidden>Timing describes studies of people. It is not applied to animal, cell, laboratory, or field-measurement work.</span></span></p><div class="rp-list-cl rp-tight" id="cl-timing" role="group" aria-labelledby="mt-l"></div>
           </fieldset>
         </div>
       </form>
@@ -635,3 +635,11 @@ embed_script = """<script>
 </script>"""
 out = HEAD.format(title="Embed OBORD", fname="embed.html", desc="Place an OBORD search on your own website.", updated=EMBED_UPDATED, body=embed_body, footer=footer(), extra=embed_script)
 (ROOT / "embed.html").write_text(out, encoding="utf-8"); print("wrote embed.html", len(out))
+
+# ---- Sitemap: every public page, with the date each was last revised ----
+import datetime
+def iso(d): return datetime.datetime.strptime(d, "%B %d, %Y").date().isoformat()
+rows = ["  <url><loc>https://obordregistry.org/</loc></url>"]
+for f, d in [(f, DATES.get(f, UPDATED)) for f in PAGES] + [("reports.html", REPORTS_UPDATED), ("embed.html", EMBED_UPDATED)]:
+    rows.append(f"  <url><loc>https://obordregistry.org/{f}</loc><lastmod>{iso(d)}</lastmod></url>")
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8"); print("wrote sitemap.xml", len(rows))

@@ -32,6 +32,11 @@
   .seg{padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-size:.82rem;cursor:pointer}
   .seg[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
   .row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end}
+  .tipwrap{position:relative;display:inline-block;vertical-align:middle;margin-left:4px}
+  .tip{font:600 .72rem/1 Georgia,serif;font-style:italic;width:18px;height:18px;border-radius:50%;border:1px solid var(--muted);background:var(--bg);color:var(--muted);cursor:pointer;padding:0}
+  .tip:hover,.tip[aria-expanded="true"]{border-color:var(--accent);color:var(--accent-ink)}
+  .tipbox{position:absolute;z-index:20;top:calc(100% + 6px);left:-8px;width:240px;max-width:72vw;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:.82rem;font-weight:400;font-style:normal;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+  .tipbox[hidden]{display:none}
   .fld{display:flex;flex-direction:column;gap:3px;min-width:0;max-width:100%}
   .fld label{font-size:.78rem;font-weight:700;color:var(--muted)}
   .fld select,.fld input{padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit;font-size:.86rem}
@@ -88,8 +93,8 @@
       <div class="grp" role="group" aria-labelledby="gl-exp"><span class="glabel" id="gl-exp">Exposure</span><span id="g-exp"></span></div>
       <div class="row">
         <div class="fld"><label for="cond">Condition</label><select id="cond"><option value="">Any condition</option></select></div>
-        <div class="fld"><label for="approach">Approach</label><select id="approach"><option value="">Any approach</option></select></div>
-        <div class="fld"><label for="timing">Timing</label><select id="timing"><option value="">Any timing</option></select></div>
+        <div class="fld"><span class="lt"><label for="approach">Approach</label><span class="tipwrap"><button type="button" class="tip" aria-label="About approach" aria-describedby="tip-ap">i</button><span class="tipbox" role="tooltip" id="tip-ap" hidden>Quantitative studies collect or analyze numerical data. Qualitative studies analyze words or observations, such as interviews. Mixed methods combines the two. Reviews, modeling studies, guidelines, and reports of individual patients carry no label.</span></span></span><select id="approach"><option value="">Any approach</option></select></div>
+        <div class="fld"><span class="lt"><label for="timing">Timing</label><span class="tipwrap"><button type="button" class="tip" aria-label="About timing" aria-describedby="tip-ti">i</button><span class="tipbox" role="tooltip" id="tip-ti" hidden>Longitudinal studies measure the same participants at two or more points in time or follow them over time. Cross-sectional studies measure participants at one point in time. Animal, laboratory, and field-measurement work carries no timing.</span></span></span><select id="timing"><option value="">Any timing</option></select></div>
         <div class="fld"><label for="yf">From year</label><input type="number" id="yf" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div class="fld"><label for="yt">To year</label><input type="number" id="yt" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div class="fld"><label for="sort">Sort</label><select id="sort"><option value="date">Newest first</option><option value="rel">Best match</option><option value="old">Oldest first</option></select></div>
@@ -275,6 +280,17 @@
     return "https://obordregistry.org/"+(p.toString()?"?"+p.toString():"");
   }
 
+
+  // Tooltips open on hover, keyboard focus, or a tap, and close with Escape or a click elsewhere.
+  var openTip=null;
+  function showTip(btn){ hideTip(); var box=btn.nextElementSibling; box.hidden=false; btn.setAttribute("aria-expanded","true"); openTip=btn; box.style.left="-8px"; var r=box.getBoundingClientRect(), vw=document.documentElement.clientWidth; if(r.right>vw-8) box.style.left=(-8-(r.right-vw+8))+"px"; }
+  function hideTip(){ if(!openTip) return; openTip.nextElementSibling.hidden=true; openTip.setAttribute("aria-expanded","false"); openTip=null; }
+  document.addEventListener("mouseover",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b) showTip(b); });
+  document.addEventListener("mouseout",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b&&b===openTip&&document.activeElement!==b) hideTip(); });
+  document.addEventListener("focusin",function(e){ if(e.target.classList&&e.target.classList.contains("tip")) showTip(e.target); });
+  document.addEventListener("focusout",function(e){ if(e.target===openTip) hideTip(); });
+  document.addEventListener("click",function(e){ var b=e.target.closest&&e.target.closest(".tip"); if(b){ e.preventDefault(); if(openTip===b&&document.activeElement!==b) hideTip(); else showTip(b); return; } if(openTip&&!e.target.closest(".tipwrap")) hideTip(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") hideTip(); });
 
   // Citations, as on obordregistry.org
   function initials(g,sep){ return String(g||"").split(/[\s.]+/).filter(Boolean).map(function(t){ if(t.indexOf("-")>0) return t.split("-").map(function(s){return s.charAt(0)+(sep?".":"");}).join("-"); return t.charAt(0)+(sep?".":""); }).join(sep?" ":""); }
