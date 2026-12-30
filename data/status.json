@@ -1,43 +1,43 @@
 {
- "lastRun": "2026-12-29T19:30:52.754Z",
- "since": "2026-12-14",
+ "lastRun": "2026-12-30T05:00:16.839Z",
+ "since": "2026-12-15",
  "fetched": {
-  "Europe PMC": 17,
-  "PubMed": 12,
-  "Crossref": 9855,
-  "OpenAlex": 840
+  "Europe PMC": 16,
+  "PubMed": 13,
+  "Crossref": 9830,
+  "OpenAlex": 762
  },
  "errors": {},
  "counts": {
-  "unique": 8174,
+  "unique": 8079,
   "alreadyInRegistry": 0,
-  "alreadyQueued": 99,
-  "offTopic": 8070,
-  "added": 5,
+  "alreadyQueued": 102,
+  "offTopic": 7975,
+  "added": 2,
   "addedHuman": 2,
-  "addedPreclinical": 1,
-  "addedUnclear": 2
+  "addedPreclinical": 0,
+  "addedUnclear": 0
  },
  "pending": 0,
  "records": 17,
  "held": 615,
- "screened": 4167,
+ "screened": 4169,
  "lastScreen": {
-  "at": "2026-12-29T19:30:57.645Z",
+  "at": "2026-12-30T05:00:20.905Z",
   "model": "claude-haiku-5-5",
-  "screened": 5,
+  "screened": 2,
   "included": 2,
   "includedPreclinical": 0,
-  "excluded": 2,
-  "held": 1,
+  "excluded": 0,
+  "held": 0,
   "withdrawn": 0,
   "noDoi": 0,
   "doiUnresolved": 10,
   "pmidUnresolved": 0,
   "errors": 0,
   "tokens": {
-   "input": 27327,
-   "output": 1868
+   "input": 9976,
+   "output": 840
   }
  }
 }

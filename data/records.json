@@ -560,7 +560,9 @@
     "Overpressure",
     "Low-level Blast",
     "Injury - Head Trauma"
-   ]
+   ],
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 11,
@@ -597,7 +599,9 @@
     "Autoregulation",
     "Blood–brain Barrier",
     "Blast Overpressure"
-   ]
+   ],
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 12,
@@ -655,7 +659,9 @@
     "Military Brain Health",
     "Occupational Neurotrauma",
     "Sub-concussive Brain Injury"
-   ]
+   ],
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 13,
