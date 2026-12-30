@@ -80,7 +80,9 @@
     "Veteran Affairs",
     "Blast Induced Neurotrauma",
     "Low Level Blast"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 2,
@@ -139,7 +141,9 @@
    "focus": [
     "Policy"
    ],
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 3,
@@ -188,7 +192,9 @@
     "Overpressure",
     "Low-level Blast",
     "High-level Blast"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 4,
@@ -250,7 +256,9 @@
    "finding": "Mortarmen showed a high prevalence of mTBI-like symptoms and smaller, slower pupillary light reflex responses than controls.",
    "cond": [],
    "status": "appraised",
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Cross-sectional"
   },
   {
    "no": 5,
@@ -294,7 +302,9 @@
     "Dizziness, vertigo, and balance"
    ],
    "status": "appraised",
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 6,
@@ -338,7 +348,9 @@
     "Oculomotor",
     "Smooth-pursuit Eye Movements",
     "Spem"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Cross-sectional"
   },
   {
    "no": 7,
@@ -412,7 +424,9 @@
    "finding": "Adjusting body position and standoff reduced measured peak overpressure, by 79% for a det linear breaching charge and 35% for a 120 mm mortar.",
    "cond": [],
    "status": "appraised",
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Not applicable"
   },
   {
    "no": 8,
@@ -459,7 +473,9 @@
     "Military",
     "Veteran",
     "Military Occupational Specialty"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Cross-sectional"
   },
   {
    "no": 9,
@@ -497,7 +513,9 @@
     "Neurotrauma",
     "Veteran",
     "Blast (Explosion) Wave-Induced Neurotrauma"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Not stated in abstract"
   },
   {
    "no": 10,
@@ -717,7 +735,9 @@
    "organs": [],
    "appraisedFrom": "abstract",
    "appraisedOn": "2026-12-12",
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Cross-sectional"
   },
   {
    "no": 14,
@@ -771,7 +791,9 @@
    ],
    "appraisedFrom": "abstract",
    "appraisedOn": "2026-12-12",
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 15,
@@ -822,7 +844,9 @@
     "Traumatic brain injury",
     "Peripheral nerve injury",
     "Military Injury"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 16,
@@ -882,7 +906,9 @@
    ],
    "appraisedFrom": "abstract",
    "appraisedOn": "2026-12-12",
-   "keywords": []
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   },
   {
    "no": 17,
@@ -939,7 +965,9 @@
     "Quality of life",
     "Posttraumatic Stress",
     "Neurobehavioral Symptoms"
-   ]
+   ],
+   "approach": "Quantitative",
+   "timing": "Cross-sectional"
   }
  ]
 }

@@ -310,7 +310,7 @@
    "urlCheckedOn": "2026-12-14",
    "preclinical": false,
    "urlFailures": 0,
-   "urlAutoCheck": "refused by the site 2026-12-30 (403); checked by hand"
+   "urlAutoCheck": "refused by the site 2026-12-30 (timed out); checked by hand"
   },
   {
    "no": 4717,
