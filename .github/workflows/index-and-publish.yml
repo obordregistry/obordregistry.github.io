@@ -13,6 +13,12 @@ on:
       rescreen:
         description: "Re-screen earlier decisions first: organ, included, all, excluded, human, every, nodoi, reports, engineering, or cte. Leave blank for none."
         required: false
+      method_max:
+        description: "Most records to read for methodology in this run. Leave blank for all that are missing it."
+        required: false
+      redo_method:
+        description: "Type yes to clear and re-read methodology on every record, except curator corrections."
+        required: false
 
 permissions:
   contents: write
@@ -56,6 +62,16 @@ jobs:
       - name: Remove duplicates and non-study documents
         if: always()
         run: node indexer/obord-dedupe.mjs
+      - name: Add author keywords and methodology
+        if: always()
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          METHOD_MAX: ${{ github.event.inputs.method_max }}
+          REDO: ${{ github.event.inputs.redo_method }}
+        run: |
+          if [ "$REDO" = "yes" ]; then node indexer/obord-enrich.mjs --redo-method; else node indexer/obord-enrich.mjs; fi
       - name: Sort government and NATO reports and check report addresses
         if: always()
         run: node indexer/obord-reports.mjs

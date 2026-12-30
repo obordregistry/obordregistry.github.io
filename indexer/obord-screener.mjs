@@ -385,6 +385,8 @@ async function screenOne(c) {
     ...(x.report ? reportFields(x) : {}),
     status: "screened", screenedBy: c.screenedBy, screenedOn: now, indexedFrom: (c.sources || []).join(", ")
   };
+  // Author keywords and methodology are filled by obord-enrich.mjs; a re-screen keeps them.
+  if (prev >= 0) for (const k of ["keywords", "approach", "timing"]) if (screened.records[prev][k] !== undefined) rec[k] = screened.records[prev][k];
   c.recordNo = rec.no;
   if (prev >= 0) screened.records[prev] = rec; else screened.records.push(rec);
   have.add(idKey);

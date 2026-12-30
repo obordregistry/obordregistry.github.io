@@ -70,7 +70,17 @@
     "Syncope",
     "Fatigue"
    ],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "BLAST",
+    "Traumatic brain injury",
+    "Military",
+    "Veteran",
+    "Psychiatric Diagnoses",
+    "Veteran Affairs",
+    "Blast Induced Neurotrauma",
+    "Low Level Blast"
+   ]
   },
   {
    "no": 2,
@@ -128,7 +138,8 @@
    "issuer": "Armed Forces Health Surveillance Division",
    "focus": [
     "Policy"
-   ]
+   ],
+   "keywords": []
   },
   {
    "no": 3,
@@ -168,7 +179,16 @@
     "PTSD",
     "Hearing loss"
    ],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Diagnosis",
+    "BLAST",
+    "OCCUPATIONAL HEALTH",
+    "Military",
+    "Overpressure",
+    "Low-level Blast",
+    "High-level Blast"
+   ]
   },
   {
    "no": 4,
@@ -229,7 +249,8 @@
    "population": "U.S. Army Ranger mortarmen (n = 11) and controls (n = 4); 81 mm and 120 mm mortar training",
    "finding": "Mortarmen showed a high prevalence of mTBI-like symptoms and smaller, slower pupillary light reflex responses than controls.",
    "cond": [],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": []
   },
   {
    "no": 5,
@@ -272,7 +293,8 @@
    "cond": [
     "Dizziness, vertigo, and balance"
    ],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": []
   },
   {
    "no": 6,
@@ -309,7 +331,14 @@
    "population": "26 members of an elite military unit, exposed and control groups",
    "finding": "Smooth pursuit, saccades, and fixations differed significantly between exposed and control groups, and poorer oculomotor performance correlated with higher symptom severity.",
    "cond": [],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Military",
+    "Tbi",
+    "Oculomotor",
+    "Smooth-pursuit Eye Movements",
+    "Spem"
+   ]
   },
   {
    "no": 7,
@@ -382,7 +411,8 @@
    "population": "Service members in training with breaching charges, a shoulder-fired weapon, and a 120 mm mortar",
    "finding": "Adjusting body position and standoff reduced measured peak overpressure, by 79% for a det linear breaching charge and 35% for a 120 mm mortar.",
    "cond": [],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": []
   },
   {
    "no": 8,
@@ -421,7 +451,15 @@
    "cond": [
     "Traumatic brain injury"
    ],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Measurement",
+    "BLAST",
+    "Traumatic brain injury",
+    "Military",
+    "Veteran",
+    "Military Occupational Specialty"
+   ]
   },
   {
    "no": 9,
@@ -452,7 +490,14 @@
    "cond": [
     "Cognitive problems and memory loss"
    ],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Assessment",
+    "Traumatic brain injury",
+    "Neurotrauma",
+    "Veteran",
+    "Blast (Explosion) Wave-Induced Neurotrauma"
+   ]
   },
   {
    "no": 10,
@@ -505,7 +550,17 @@
    "population": "3,215 blast-relevant articles, 2000 to 2019; 51 on low-level blast",
    "finding": "Findings on low-level blast are mixed, and more research is needed. Human low-level blast studies were mostly in military and law-enforcement training.",
    "cond": [],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Injury",
+    "BLAST",
+    "Explosives",
+    "Military",
+    "Tbi",
+    "Overpressure",
+    "Low-level Blast",
+    "Injury - Head Trauma"
+   ]
   },
   {
    "no": 11,
@@ -534,7 +589,15 @@
    "population": "Review; no sample",
    "finding": "Reviews neuroimaging of cerebral blood flow after low-level blast and proposes cerebrovascular imaging to improve diagnosis and treatment.",
    "cond": [],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Traumatic brain injury",
+    "Neurovascular Unit",
+    "Vasospasm",
+    "Autoregulation",
+    "Blood–brain Barrier",
+    "Blast Overpressure"
+   ]
   },
   {
    "no": 12,
@@ -584,7 +647,15 @@
     "Hearing loss",
     "Headache"
    ],
-   "status": "appraised"
+   "status": "appraised",
+   "keywords": [
+    "Neuroimaging",
+    "Blast Biomarkers",
+    "Low-level Blast Overpressure",
+    "Military Brain Health",
+    "Occupational Neurotrauma",
+    "Sub-concussive Brain Injury"
+   ]
   },
   {
    "no": 13,
@@ -639,7 +710,8 @@
    ],
    "organs": [],
    "appraisedFrom": "abstract",
-   "appraisedOn": "2026-12-12"
+   "appraisedOn": "2026-12-12",
+   "keywords": []
   },
   {
    "no": 14,
@@ -692,7 +764,8 @@
     "Brain and nervous system"
    ],
    "appraisedFrom": "abstract",
-   "appraisedOn": "2026-12-12"
+   "appraisedOn": "2026-12-12",
+   "keywords": []
   },
   {
    "no": 15,
@@ -738,7 +811,12 @@
     "Vestibular"
    ],
    "appraisedFrom": "abstract",
-   "appraisedOn": "2026-12-12"
+   "appraisedOn": "2026-12-12",
+   "keywords": [
+    "Traumatic brain injury",
+    "Peripheral nerve injury",
+    "Military Injury"
+   ]
   },
   {
    "no": 16,
@@ -797,7 +875,8 @@
     "Abdominal and gastrointestinal"
    ],
    "appraisedFrom": "abstract",
-   "appraisedOn": "2026-12-12"
+   "appraisedOn": "2026-12-12",
+   "keywords": []
   },
   {
    "no": 17,
@@ -846,7 +925,15 @@
     "Brain and nervous system"
    ],
    "appraisedFrom": "abstract",
-   "appraisedOn": "2026-12-12"
+   "appraisedOn": "2026-12-12",
+   "keywords": [
+    "Sleep",
+    "Depression",
+    "Traumatic brain injury",
+    "Quality of life",
+    "Posttraumatic Stress",
+    "Neurobehavioral Symptoms"
+   ]
   }
  ]
 }
