@@ -11,7 +11,9 @@
 //   approach  Quantitative, Qualitative, Mixed methods, Not applicable, or Not
 //   timing    stated in abstract; and Longitudinal, Cross-sectional, Not applicable,
 //             or Not stated in abstract. Reviews and modeling studies are set to Not
-//             applicable by rule. Every other record is read by Claude from its title
+//             applicable by rule, and timing, which describes studies of people, is
+//             Not applicable to animal, cell, laboratory, and field-measurement work.
+//             With no abstract, timing is set only when the title names it. Every other record is read by Claude from its title
 //             and abstract. No other tag is touched and no record is ever removed.
 //
 // Usage:
@@ -121,6 +123,10 @@ const APPROACH = ["Quantitative", "Qualitative", "Mixed methods", "Not applicabl
 const TIMING = ["Longitudinal", "Cross-sectional", "Not applicable", "Not stated in abstract"];
 const RULE_NA = new Set(["Narrative review", "Scoping review", "Systematic review or meta-analysis", "Modeling or simulation"]);
 
+// Timing describes how people were followed, so it is not applied to bench, field-measurement, or preclinical work.
+const TIMING_NA = new Set(["Animal study", "Laboratory or field test", "Field exposure measurement"]);
+const NAMES_TIMING = /longitudinal|cross-?sectional|follow-?up|cohort|case-?control|prevalence|survey|prospective|pre-? ?and ?post/i;
+
 if (process.argv.includes("--redo-method")) for (const r of all) { if (!("approach" in fixed(r))) delete r.approach; if (!("timing" in fixed(r))) delete r.timing; }
 let byRule = 0;
 for (const r of all) if (r.approach === undefined && RULE_NA.has(r.type)) { r.approach = "Not applicable"; r.timing = "Not applicable"; byRule++; }
@@ -129,14 +135,14 @@ const SYSTEM = `You label the research methodology of one blast-exposure study f
 
 APPROACH
 - Quantitative: the study collects or analyzes numerical data. This includes cohort, case-control, cross-sectional, and registry studies, trials, surveys scored numerically, imaging, biomarker, audiometric, and physical measurement studies, laboratory and field tests, animal and cell experiments, and case series that report counts, rates, or summary statistics for a group.
-- Qualitative: the data are words or observations analyzed for meaning or themes, for example interviews, focus groups, open-ended responses, or ethnography, with no numerical analysis as a main component.
+- Qualitative: the data are words or observations analyzed for meaning or themes, for example interviews, focus groups, open-ended responses, or ethnography, with no numerical analysis as a main component. A clinical report describing a few patients' injuries and care is never Qualitative; it is Not applicable.
 - Mixed methods: the study deliberately combines a qualitative component (such as interviews or focus groups) with a quantitative one. Using several kinds of measurement is not mixed methods.
 - Not applicable: reviews, guidelines, consensus statements, policy documents, commentaries, descriptions of a program, device, protocol, or method with no results, purely computational or theoretical models, and reports of one or a few individual patients.
 
 TIMING
-- Longitudinal: the same participants or animals are measured at two or more points in time or followed over time. This includes prospective and retrospective cohorts with follow-up, before-and-after studies, trials with follow-up, and record studies that trace later outcomes in the same people.
-- Cross-sectional: each participant contributes data from one point in time, or groups are compared at one time, including one-time surveys, prevalence studies, case-control comparisons, and descriptive series of injuries or admissions with no follow-up. Measuring people once, years after exposure, is cross-sectional.
-- Not applicable: everything whose approach is Not applicable; laboratory, bench, field, and equipment tests; cell experiments; and animal experiments in which separate groups are examined at each time point or examined once. An animal study is Longitudinal only when the same animals are measured repeatedly.
+- Longitudinal: the same participants are measured at two or more points in time or followed over time. This includes prospective and retrospective cohorts with follow-up, before-and-after studies, trials with follow-up, and record studies that trace later outcomes in the same people.
+- Cross-sectional: each participant contributes data from one point in time, or groups are compared at one time, including one-time surveys, prevalence studies, case-control comparisons, and retrospective descriptions of the injuries, treatment, or hospital course of a group of patients with no follow-up after discharge. Measuring people once, years after exposure, is cross-sectional.
+- Not applicable: everything whose approach is Not applicable; laboratory, bench, field, and equipment tests; and animal and cell experiments.
 - When the study is observational but the abstract does not show whether people were followed, answer "Not stated in abstract".`;
 const TOOL = { name: "record_methodology", description: "Record the methodology labels for one study.", input_schema: { type: "object", properties: { approach: { type: "string", enum: APPROACH }, timing: { type: "string", enum: TIMING } }, required: ["approach", "timing"] } };
 
@@ -177,7 +183,9 @@ async function label(r, abstract) {
     usage.input += d.usage?.input_tokens || 0; usage.output += d.usage?.output_tokens || 0;
     const x = (d.content || []).find(c => c.type === "tool_use")?.input;
     if (!x || !APPROACH.includes(x.approach) || !TIMING.includes(x.timing)) throw new Error("no usable label");
-    r.approach = x.approach; r.timing = x.approach === "Not applicable" ? "Not applicable" : x.timing; done++;
+    r.approach = x.approach;
+    r.timing = x.approach === "Not applicable" || r.preclinical || TIMING_NA.has(r.type) ? "Not applicable" : !abstract && !NAMES_TIMING.test(r.title) ? "Not stated in abstract" : x.timing;
+    done++;
     return;
   }
   throw new Error("rate limit");
