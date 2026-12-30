@@ -101,6 +101,7 @@
   .rail .field.orgfs legend{padding:0;margin:0 0 6px;font-weight:600;font-size:.82rem;text-transform:none;letter-spacing:0;color:var(--ink)}
   .orgfs .mode{margin:0 0 4px}
   .orgnote{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+  .methsub{margin-top:8px}
   .active{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-4px 0 12px}
   .active[hidden]{display:none}
   .active .lbl{font-size:.84rem;font-weight:600;color:var(--muted);margin-right:2px}
@@ -153,7 +154,9 @@
   .citepanel pre{white-space:pre-wrap;font-family:inherit;font-size:.9rem;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin:10px 0}
   .citepanel .note{font-size:.8rem;color:var(--muted);margin:8px 0 0}
 
-  ol.results{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  ol.results{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+  .entry>div{min-width:0;overflow-wrap:anywhere}
+  .entry>.recno{overflow-wrap:normal}
   .entry{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:14px}
   .recno{font-variant-numeric:tabular-nums;font-weight:700;color:var(--muted);font-size:.82rem;white-space:nowrap;padding-top:2px}
   .entry h3{margin:0 0 6px;font-size:1.04rem;line-height:1.3}
@@ -201,7 +204,7 @@
   footer h2{font-size:1rem;margin:0 0 8px}
   footer p{margin:0 0 10px;font-size:.88rem;color:var(--muted);max-width:72ch}
 
-  @media (max-width:760px){ .layout{grid-template-columns:1fr;gap:18px} .rail{position:static} }
+  @media (max-width:760px){ .layout{grid-template-columns:minmax(0,1fr);gap:18px} .rail{position:static} }
   @media (max-width:520px){ .entry{grid-template-columns:1fr;gap:6px} .recno{padding-top:0} }
 </style>
 </head>
@@ -275,6 +278,7 @@
           <div class="field"><label for="f-stream">Evidence stream</label><select id="f-stream"><option value="">All streams</option></select></div>
           <div class="field"><label for="f-topic">Topic</label><select id="f-topic"><option value="">All topics</option></select></div>
           <div class="field"><label for="f-type">Study type</label><select id="f-type"><option value="">All study types</option></select></div>
+          <fieldset class="field orgfs" id="f-meth-fs"><legend>Methodology</legend><p class="orgnote" id="ma-l">Approach</p><div class="orglist" id="f-approach" role="group" aria-labelledby="ma-l"></div><p class="orgnote methsub" id="mt-l">Timing</p><div class="orglist" id="f-timing" role="group" aria-labelledby="mt-l"></div></fieldset>
           <fieldset class="field orgfs" id="f-organ-fs"><legend>Organ system</legend><p class="orgnote">Select one or more organ systems.</p><span class="mode" id="organ-mode" role="group" aria-label="How to combine organ systems"><button type="button" data-mode="any" aria-pressed="true">Match any</button><button type="button" data-mode="all" aria-pressed="false">Match all</button></span><div class="orglist" id="f-organ"></div></fieldset>
         </div>
 
@@ -295,7 +299,7 @@
         <div class="results-head">
           <div class="searchbox">
             <label for="q">Search the registry</label>
-            <input type="search" id="q" autocomplete="off" placeholder="Author, title, exposure, outcome, or finding">
+            <input type="search" id="q" autocomplete="off" placeholder="Author, title, keyword, exposure, or outcome">
           </div>
           <p class="count" id="count" aria-live="polite"><span id="count-n">0</span> records</p>
           <div class="field pagesize"><label for="per-page">Show</label><select id="per-page"><option value="25" selected>25</option><option value="50">50</option><option value="100">100</option></select><span aria-hidden="true">per page</span></div>
@@ -373,11 +377,11 @@ function obordStart(){
     d.title=ent(d.title); d.journal=ent(d.journal);
     d.status=d.status||"appraised";
     ["setting","exposure","stream","category","type","population","finding"].forEach(function(k){ if(d[k]==null) d[k]=""; });
-    d.cond=d.cond||[]; d.organs=d.organs||[];
+    d.cond=d.cond||[]; d.organs=d.organs||[]; d.keywords=d.keywords||[]; d.approach=d.approach||""; d.timing=d.timing||"";
   });
 
   var byNo={}; DATA.forEach(function(d){ byNo[d.no]=d; });
-  var condSel=[], condMode="any", organSel=[], organMode="any", pclOnly=false, repOnly=false, setState="", expState="";
+  var condSel=[], condMode="any", organSel=[], organMode="any", methSel={approach:[],timing:[]}, pclOnly=false, repOnly=false, setState="", expState="";
   // Exposure groups for the catalog headings. An occupational proxy stands for low-level exposure.
   var EXPG={
     hlb:["High-level blast"],
@@ -409,6 +413,18 @@ function obordStart(){
     l.querySelector("input").addEventListener("change",function(){ var v=this.value; organSel=this.checked?organSel.concat([v]):organSel.filter(function(x){ return x!==v; }); render(); });
     fOrganBox.appendChild(l);
   });
+  // Methodology: approach and timing. A study has one of each, so choices within a group widen
+  // the search and the two groups narrow each other.
+  var METH={approach:["Quantitative","Qualitative","Mixed methods"],timing:["Longitudinal","Cross-sectional"]};
+  function methText(d){ return ["approach","timing"].map(function(k){ return METH[k].indexOf(d[k])!==-1?d[k]:""; }).filter(Boolean).map(function(v,i){ return i?v.toLowerCase():v; }).join(", "); }
+  Object.keys(METH).forEach(function(k){
+    METH[k].forEach(function(v,i){
+      var l=document.createElement("label"); l.innerHTML='<input type="checkbox" value="'+esc(v)+'" id="mt-'+k+i+'"><span>'+esc(v)+' <span class="n"></span></span>';
+      l.querySelector("input").addEventListener("change",function(){ methSel[k]=this.checked?methSel[k].concat([v]):methSel[k].filter(function(x){ return x!==v; }); render(); });
+      $("f-"+k).appendChild(l);
+    });
+  });
+  function syncMeth(){ Object.keys(METH).forEach(function(k){ Array.prototype.forEach.call($("f-"+k).querySelectorAll("input"),function(i){ i.checked=methSel[k].indexOf(i.value)!==-1; }); }); }
   function syncOrgans(){ Array.prototype.forEach.call(fOrganBox.querySelectorAll("input"),function(i){ i.checked=organSel.indexOf(i.value)!==-1; }); }
   function syncConds(){ allChips().forEach(function(ch){ ch.setAttribute("aria-pressed", condSel.indexOf(ch.dataset.cond)!==-1?"true":"false"); }); }
   function setMode(host,mode){ Array.prototype.forEach.call(host.querySelectorAll("button"),function(b){ b.setAttribute("aria-pressed",String(b.dataset.mode===mode)); }); }
@@ -462,7 +478,7 @@ function obordStart(){
     return d.year>=parseInt(t,10);
   }
   function authorText(d){ return d.authors.map(function(a){return a[0]+" "+a[1];}).join(" "); }
-  function hay(d){ return (d.title+" "+authorText(d)+" "+d.journal+" "+d.setting+" "+d.exposure+" "+d.stream+" "+d.category+" "+d.type+" "+d.population+" "+d.finding+" "+(d.cond||[]).join(" ")+" "+d.organs.join(" ")+" "+d.year).toLowerCase(); }
+  function hay(d){ return (d.title+" "+authorText(d)+" "+d.journal+" "+d.setting+" "+d.exposure+" "+d.stream+" "+d.category+" "+d.type+" "+d.population+" "+d.finding+" "+(d.cond||[]).join(" ")+" "+d.organs.join(" ")+" "+d.keywords.join(" ")+" "+methText(d)+" "+d.year).toLowerCase(); }
   // Filters that are not facets: a record failing one of these is out of every count.
   function baseOK(d){
     var term=q.value.trim().toLowerCase();
@@ -485,6 +501,8 @@ function obordStart(){
     if(fType.value && d.type!==fType.value) f.push("type");
     if(organSel.length && !has(d.organs,organSel,organMode)) f.push("organ");
     if(condSel.length && !has(d.cond||[],condSel,condMode)) f.push("cond");
+    if(methSel.approach.length && methSel.approach.indexOf(d.approach)===-1) f.push("approach");
+    if(methSel.timing.length && methSel.timing.indexOf(d.timing)===-1) f.push("timing");
     if(!inSet(d,setState)) f.push("pop");
     if(!inExp(d,expState)) f.push("expg");
     return f;
@@ -499,6 +517,7 @@ function obordStart(){
     if(!term) return 0; var s=0;
     if(d.title.toLowerCase().indexOf(term)!==-1) s+=3;
     if(authorText(d).toLowerCase().indexOf(term)!==-1) s+=2;
+    if(d.keywords.join(" ").toLowerCase().indexOf(term)!==-1) s+=1;
     if(d.finding.toLowerCase().indexOf(term)!==-1) s+=1;
     return s;
   }
@@ -606,6 +625,8 @@ function obordStart(){
           '<p class="byline">'+esc(by)+'</p>'+
           '<p class="venue">'+esc(d.journal)+', '+d.year+(loc?', '+esc(loc):'')+(d.category?' &middot; '+esc(d.category):'')+'</p>'+
           (orgs.length?'<p class="venue">Organ systems: '+esc(orgs.join(", "))+'</p>':'')+
+          (methText(d)?'<p class="venue">Methodology: '+esc(methText(d))+'</p>':'')+
+          (d.keywords.length?'<p class="venue">Author keywords: '+esc(d.keywords.join("; "))+'</p>':'')+
           (appraised?'<div class="facts"><span><b>Population:</b> '+esc(d.population)+'</span></div><p class="finding">'+esc(d.finding)+'</p>':'')+
           (conds?'<div class="tags">'+conds+'</div>':'')+
           '<div class="actions">'+
@@ -664,7 +685,7 @@ function obordStart(){
   $("yr-apply").addEventListener("click",function(){ $("t-custom").checked=true; render(); });
   [yrFrom,yrTo].forEach(function(el){ el.addEventListener("input",function(){ if(timeVal()==="custom") render(); }); });
   $("clear").addEventListener("click",function(){
-    q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType].forEach(function(s){ s.value=""; }); organSel=[]; organMode="any"; syncOrgans(); setMode($("organ-mode"),"any"); condMode="any"; setMode($(".condbar")||document.querySelector(".condbar"),"any");
+    q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType].forEach(function(s){ s.value=""; }); organSel=[]; organMode="any"; syncOrgans(); methSel={approach:[],timing:[]}; syncMeth(); setMode($("organ-mode"),"any"); condMode="any"; setMode($(".condbar")||document.querySelector(".condbar"),"any");
     incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; repOnly=false; setState=""; expState=""; setButtons(); yrFrom.value=""; yrTo.value="";
     $("t-any").checked=true; $("s-rel").checked=true; $("alert-note").textContent="";
     condSel=[]; syncConds();
@@ -804,6 +825,7 @@ function obordStart(){
     if(expState) p.set("exp",expState);
     condSel.forEach(function(c){ p.append("cond",c); }); if(condSel.length>1&&condMode==="all") p.set("condmode","all");
     organSel.forEach(function(g){ p.append("organ",g); }); if(organSel.length>1&&organMode==="all") p.set("organmode","all");
+    ["approach","timing"].forEach(function(k){ methSel[k].forEach(function(v){ p.append(k,v); }); });
     FIELDS.forEach(function(f){ var v=el(f[1]).value; if(v) p.set(f[0],v); });
     if(PRESETS.indexOf(t)!==-1) p.set("from",t);
     if(t==="custom"){ if(/^\d{4}$/.test(yrFrom.value)) p.set("from",yrFrom.value); if(/^\d{4}$/.test(yrTo.value)) p.set("to",yrTo.value); }
@@ -830,6 +852,7 @@ function obordStart(){
     if(p.get("condmode")==="all"){ condMode="all"; setMode(document.querySelector(".condbar"),"all"); }
     organSel=p.getAll("organ").filter(function(g){ return ORGANS.indexOf(g)!==-1; }); syncOrgans();
     if(p.get("organmode")==="all"){ organMode="all"; setMode($("organ-mode"),"all"); }
+    ["approach","timing"].forEach(function(k){ methSel[k]=p.getAll(k).filter(function(v){ return METH[k].indexOf(v)!==-1; }); }); syncMeth();
     FIELDS.forEach(function(f){ var v=p.get(f[0]), s=el(f[1]); if(v && Array.prototype.some.call(s.options,function(o){ return o.value===v; })) s.value=v; });
     var from=p.get("from"), to=p.get("to");
     if(from && !to && PRESETS.indexOf(from)!==-1) $("t-"+from).checked=true;
@@ -858,6 +881,7 @@ function obordStart(){
     if(fStream.value) add("evidence stream, "+fStream.value.toLowerCase(),function(){ fStream.value=""; });
     if(fTopic.value) add("topic, "+fTopic.value.toLowerCase(),function(){ fTopic.value=""; });
     if(fType.value) add("study type, "+fType.value.toLowerCase(),function(){ fType.value=""; });
+    ["approach","timing"].forEach(function(k){ methSel[k].forEach(function(v,i){ add((i===0?(k==="approach"?"methodology, ":"timing, "):"or ")+v.toLowerCase(),function(){ methSel[k]=methSel[k].filter(function(x){ return x!==v; }); syncMeth(); }); }); });
     if($("f-status").value) add("status, "+($("f-status").selectedOptions[0].dataset.label||$("f-status").selectedOptions[0].textContent).toLowerCase(),function(){ $("f-status").value=""; });
     if(PRESETS.indexOf(t)!==-1) add("years, "+t+" onward",function(){ $("t-any").checked=true; });
     if(t==="custom" && (yrFrom.value||yrTo.value)) add("years, "+(yrFrom.value||"earliest")+" to "+(yrTo.value||"latest"),function(){ $("t-any").checked=true; yrFrom.value=""; yrTo.value=""; });
@@ -896,10 +920,10 @@ function obordStart(){
   function csvCell(v){ v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
   $("sh-csv").addEventListener("click",function(){
     var today=new Date().toISOString().slice(0,10), ver=BUILD?BUILD.commit.slice(0,7):"";
-    var head=["record_no","title","authors","year","journal","doi","pmid","link","setting","exposure","evidence_stream","topic","study_type","organ_systems","conditions","preprint","preclinical","search","retrieved","catalog_version"];
+    var head=["record_no","title","authors","year","journal","doi","pmid","link","setting","exposure","evidence_stream","topic","study_type","approach","timing","organ_systems","conditions","author_keywords","preprint","preclinical","search","retrieved","catalog_version"];
     var lines=[head.join(",")], desc=describe(), url=shareURL();
     lastRows.forEach(function(d){
-      lines.push([d.no,d.title,d.authors.map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.year,d.journal,d.doi||"",d.pmid||"",link(d),d.setting,d.exposure,d.stream,d.category,d.type,d.organs.join("; "),(d.cond||[]).join("; "),d.preprint?"yes":"no",d.preclinical?"yes":"no",url,today,ver].map(csvCell).join(","));
+      lines.push([d.no,d.title,d.authors.map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.year,d.journal,d.doi||"",d.pmid||"",link(d),d.setting,d.exposure,d.stream,d.category,d.type,d.approach,d.timing,d.organs.join("; "),(d.cond||[]).join("; "),d.keywords.join("; "),d.preprint?"yes":"no",d.preclinical?"yes":"no",url,today,ver].map(csvCell).join(","));
     });
     var blob=new Blob(["\ufeff"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}), a=document.createElement("a");
     a.href=URL.createObjectURL(blob); a.download="obord-search-"+today+".csv"; document.body.appendChild(a); a.click();
@@ -909,7 +933,7 @@ function obordStart(){
 
   // ---- Live facet counts ----
   var SELECTS={status:$("f-status"),setting:fSetting,exposure:fExp,stream:fStream,topic:fTopic,type:fType};
-  var FVAL={status:function(d){return [d.status];},setting:function(d){return [d.setting];},exposure:function(d){return [d.exposure];},stream:function(d){return [d.stream];},topic:function(d){return [d.category];},type:function(d){return [d.type];},organ:function(d){return d.organs;},cond:function(d){return d.cond||[];},pop:function(d){ return SETS.slice(1).filter(function(x){ return inSet(d,x[0]); }).map(function(x){ return x[0]; }); }};
+  var FVAL={status:function(d){return [d.status];},setting:function(d){return [d.setting];},exposure:function(d){return [d.exposure];},stream:function(d){return [d.stream];},topic:function(d){return [d.category];},type:function(d){return [d.type];},organ:function(d){return d.organs;},approach:function(d){return [d.approach];},timing:function(d){return [d.timing];},cond:function(d){return d.cond||[];},pop:function(d){ return SETS.slice(1).filter(function(x){ return inSet(d,x[0]); }).map(function(x){ return x[0]; }); }};
   Object.keys(SELECTS).forEach(function(k){ Array.prototype.forEach.call(SELECTS[k].options,function(o){ o.dataset.label=o.textContent; }); });
   function updateFacets(){
     var keys=Object.keys(FVAL), C={}, T={};
@@ -939,6 +963,12 @@ function obordStart(){
     Array.prototype.forEach.call(fOrganBox.querySelectorAll("label"),function(l){
       var i=l.querySelector("input"), n=C.organ[i.value]||0;
       l.querySelector(".n").textContent="("+fmt(n)+")"; i.disabled=n===0 && !i.checked; l.classList.toggle("off",i.disabled);
+    });
+    ["approach","timing"].forEach(function(k){
+      Array.prototype.forEach.call($("f-"+k).querySelectorAll("label"),function(l){
+        var i=l.querySelector("input"), n=C[k][i.value]||0;
+        l.querySelector(".n").textContent="("+fmt(n)+")"; i.disabled=n===0 && !i.checked; l.classList.toggle("off",i.disabled);
+      });
     });
     Array.prototype.forEach.call(document.querySelectorAll(".segchip"),function(b){
       var n=b.dataset.k?(C.pop[b.dataset.k]||0):T.pop, on=b.dataset.k===setState;

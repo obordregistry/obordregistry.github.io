@@ -25,14 +25,14 @@
   .btn[disabled]{opacity:.45;cursor:default}
   details.f{border:1px solid var(--line);border-radius:9px;background:var(--surface);margin:0 0 10px}
   details.f summary{cursor:pointer;padding:8px 12px;font-weight:600;font-size:.9rem}
-  .fb{padding:2px 12px 12px;display:grid;gap:10px}
+  .fb{padding:2px 12px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
   .grp{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
   #g-set,#g-exp{display:flex;flex-wrap:wrap;gap:6px}
   .glabel{font-size:.78rem;font-weight:700;color:var(--muted);min-width:84px}
   .seg{padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-size:.82rem;cursor:pointer}
   .seg[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
   .row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end}
-  .fld{display:flex;flex-direction:column;gap:3px}
+  .fld{display:flex;flex-direction:column;gap:3px;min-width:0;max-width:100%}
   .fld label{font-size:.78rem;font-weight:700;color:var(--muted)}
   .fld select,.fld input{padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit;font-size:.86rem}
   .fld input[type=number]{width:6.2em}
@@ -80,7 +80,7 @@
   <div class="top" id="top"><h1><a href="https://obordregistry.org/" target="_blank" rel="noopener">OBORD research index</a></h1></div>
   <div class="vw" id="vw" role="group" aria-label="What to show" hidden><button type="button" data-v="studies" aria-pressed="true">Studies</button><button type="button" data-v="reports" aria-pressed="false">Government and NATO reports</button></div>
   <div class="rc" id="rc" hidden><label for="rcat">Report category</label><select id="rcat"><option value="">All government and NATO reports</option></select></div>
-  <form class="sb" id="f" role="search" hidden><label class="sr" for="q">Search OBORD</label><input type="search" id="q" placeholder="Search titles, authors, journals, conditions"><button type="submit" class="btn">Search</button></form>
+  <form class="sb" id="f" role="search" hidden><label class="sr" for="q">Search OBORD</label><input type="search" id="q" placeholder="Search titles, authors, keywords, conditions"><button type="submit" class="btn">Search</button></form>
   <details class="f" id="fx" open hidden>
     <summary>Filters and sorting</summary>
     <div class="fb">
@@ -88,6 +88,8 @@
       <div class="grp" role="group" aria-labelledby="gl-exp"><span class="glabel" id="gl-exp">Exposure</span><span id="g-exp"></span></div>
       <div class="row">
         <div class="fld"><label for="cond">Condition</label><select id="cond"><option value="">Any condition</option></select></div>
+        <div class="fld"><label for="approach">Approach</label><select id="approach"><option value="">Any approach</option></select></div>
+        <div class="fld"><label for="timing">Timing</label><select id="timing"><option value="">Any timing</option></select></div>
         <div class="fld"><label for="yf">From year</label><input type="number" id="yf" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div class="fld"><label for="yt">To year</label><input type="number" id="yt" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div class="fld"><label for="sort">Sort</label><select id="sort"><option value="date">Newest first</option><option value="rel">Best match</option><option value="old">Oldest first</option></select></div>
@@ -124,6 +126,8 @@
   var EXPS=[["","All"],["hlb","High-level blast"],["llb","Low-level blast"],["mix","Mixed exposure"]];
   var EXPG={hlb:["High-level blast"],llb:["Repetitive low-level blast","Occupational proxy"],mix:["High-level and low-level blast","High-level blast and occupational proxy","Blast exposure, multiple definitions"]};
   var CONDS=["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue"];
+  var METH={approach:["Quantitative","Qualitative","Mixed methods"],timing:["Longitudinal","Cross-sectional"]};
+  function methText(d){ return ["approach","timing"].map(function(k){ return METH[k].indexOf(d[k])!==-1?d[k]:""; }).filter(Boolean).map(function(v,i){ return i?v.toLowerCase():v; }).join(", "); }
   function inSet(d,k){
     if(!k) return true;
     if(k==="mil") return d.setting==="Military";
@@ -141,6 +145,8 @@
     set:pick(P.get("setting")||"",["","mil","mle","le","civ"],""),
     exp:pick(P.get("exp")||"",["","hlb","llb","mix"],""),
     cond:pick(P.get("cond")||"",CONDS,""),
+    approach:pick(P.get("approach")||"",METH.approach,""),
+    timing:pick(P.get("timing")||"",METH.timing,""),
     from:/^\d{4}$/.test(P.get("from")||"")?P.get("from"):"",
     to:/^\d{4}$/.test(P.get("to")||"")?P.get("to"):"",
     sort:pick(P.get("sort")||"",["date","rel","old"],"date"),
@@ -159,13 +165,13 @@
     view=v; DATA=v==="reports"?REPORTS:STUDIES;
     Array.prototype.forEach.call(document.querySelectorAll("#vw button"),function(b){ b.setAttribute("aria-pressed",String(b.dataset.v===v)); });
     $("rc").hidden=v!=="reports";
-    $("q").placeholder=v==="reports"?"Search titles, issuers, report numbers, topics":"Search titles, authors, journals, conditions";
+    $("q").placeholder=v==="reports"?"Search titles, issuers, report numbers, topics":"Search titles, authors, keywords, conditions";
     $("pcl").parentNode.lastChild.textContent=v==="reports"?" Include preclinical reports":" Include preclinical studies";
     $("list").setAttribute("aria-label",v==="reports"?"OBORD government and NATO reports":"OBORD studies");
     page=1; draw();
   }
   var st={set:DEF.set,exp:DEF.exp}, page=1;
-  var q=$("q"), fCond=$("cond"), fFrom=$("yf"), fTo=$("yt"), fSort=$("sort"), fPer=$("per"), fPcl=$("pcl");
+  var q=$("q"), fCond=$("cond"), fFrom=$("yf"), fTo=$("yt"), fSort=$("sort"), fPer=$("per"), fPcl=$("pcl"), fMeth={approach:$("approach"),timing:$("timing")};
   if(P.get("search")!=="0") $("f").hidden=false;
   if(P.get("filters")!=="0") $("fx").hidden=false;
   if(P.get("filters")==="closed") $("fx").open=false;
@@ -184,7 +190,9 @@
   }
   segs("g-set",SETS,"set"); segs("g-exp",EXPS,"exp");
   CONDS.forEach(function(c){ var o=document.createElement("option"); o.value=c; o.textContent=c; fCond.appendChild(o); });
+  ["approach","timing"].forEach(function(k){ METH[k].forEach(function(v){ var o=document.createElement("option"); o.value=v; o.textContent=v; fMeth[k].appendChild(o); }); });
   function applyDefaults(){
+    fMeth.approach.value=DEF.approach; fMeth.timing.value=DEF.timing;
     q.value=DEF.q; st.set=DEF.set; st.exp=DEF.exp; fCond.value=DEF.cond; fFrom.value=DEF.from; fTo.value=DEF.to;
     fSort.value=DEF.sort; fPer.value=DEF.per; fPcl.checked=DEF.pcl; page=1; mark();
   }
@@ -196,7 +204,7 @@
   Array.prototype.forEach.call(document.querySelectorAll("#vw button"),function(b){ b.addEventListener("click",function(){ if(b.dataset.v!==view) setView(b.dataset.v); }); });
   fRcat.addEventListener("change",function(){ page=1; draw(); });
   function authorText(d){ return (d.authors||[]).map(function(a){return a[0]+" "+a[1];}).join(" "); }
-  function hay(d){ return [d.title,authorText(d),d.group,d.journal,(d.cond||[]).join(" "),(d.organs||[]).join(" "),d.setting,d.exposure,d.type,d.year,d.issuer,d.reportNumber,d.commissionedBy,(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),d.summary].join(" ").toLowerCase(); }
+  function hay(d){ return [d.title,authorText(d),d.group,d.journal,(d.cond||[]).join(" "),(d.organs||[]).join(" "),d.setting,d.exposure,d.type,d.year,d.issuer,d.reportNumber,d.commissionedBy,(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),(d.keywords||[]).join(" "),methText(d),d.summary].join(" ").toLowerCase(); }
   function link(d){ return d.doi?("https://doi.org/"+d.doi):(d.url||(d.pmid?"https://pubmed.ncbi.nlm.nih.gov/"+d.pmid+"/":"https://obordregistry.org/")); }
   function yr(v){ var n=parseInt(v,10); return isNaN(n)?null:n; }
   function baseOK(d){
@@ -212,14 +220,15 @@
     if(!inSet(d,st.set)) f.push("set");
     if(!inExp(d,st.exp)) f.push("exp");
     if(fCond.value && (d.cond||[]).indexOf(fCond.value)===-1) f.push("cond");
+    ["approach","timing"].forEach(function(k){ if(fMeth[k].value && d[k]!==fMeth[k].value) f.push(k); });
     if(view==="reports" && fRcat.value && d.reportCategory!==fRcat.value) f.push("rcat");
     return f;
   }
   function base(d,skipCond){ if(!baseOK(d)) return false; var f=fails(d); return !f.length || (skipCond && f.length===1 && f[0]==="cond"); }
   function score(d,term){ if(!term) return 0; var s=0; if(d.title.toLowerCase().indexOf(term)!==-1) s+=3; if(authorText(d).toLowerCase().indexOf(term)!==-1) s+=2; if((d.cond||[]).join(" ").toLowerCase().indexOf(term)!==-1) s+=1; return s; }
   function condCounts(){
-    var keys=["set","exp","cond","rcat"], C={}, T={}; keys.forEach(function(k){ C[k]={}; T[k]=0; });
-    var V={set:function(d){ return SETS.slice(1).filter(function(x){ return inSet(d,x[0]); }).map(function(x){ return x[0]; }); },exp:function(d){ return EXPS.slice(1).filter(function(x){ return inExp(d,x[0]); }).map(function(x){ return x[0]; }); },cond:function(d){ return d.cond||[]; },rcat:function(d){ return [d.reportCategory]; }};
+    var keys=["set","exp","cond","rcat","approach","timing"], C={}, T={}; keys.forEach(function(k){ C[k]={}; T[k]=0; });
+    var V={set:function(d){ return SETS.slice(1).filter(function(x){ return inSet(d,x[0]); }).map(function(x){ return x[0]; }); },exp:function(d){ return EXPS.slice(1).filter(function(x){ return inExp(d,x[0]); }).map(function(x){ return x[0]; }); },cond:function(d){ return d.cond||[]; },rcat:function(d){ return [d.reportCategory]; },approach:function(d){ return [d.approach]; },timing:function(d){ return [d.timing]; }};
     DATA.forEach(function(d){
       if(!baseOK(d)) return; var f=fails(d); if(f.length>1) return;
       keys.forEach(function(k){ if(f.length===1&&f[0]!==k) return; T[k]++; V[k](d).forEach(function(v){ if(v) C[k][v]=(C[k][v]||0)+1; }); });
@@ -227,6 +236,7 @@
     var fmt=function(n){ return n.toLocaleString("en-US"); }, keep=fCond.value;
     Array.prototype.forEach.call(fCond.options,function(o){ var n=o.value?(C.cond[o.value]||0):T.cond; o.textContent=(o.value||"Any condition")+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&o.value!==keep; });
     fCond.value=keep;
+    ["approach","timing"].forEach(function(k){ var s=fMeth[k], kv=s.value; Array.prototype.forEach.call(s.options,function(o){ var n=o.value?(C[k][o.value]||0):T[k]; o.textContent=(o.value||"Any "+k)+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&o.value!==kv; }); });
     [["g-set","set"],["g-exp","exp"]].forEach(function(x){ Array.prototype.forEach.call(document.querySelectorAll("#"+x[0]+" .seg"),function(b){ var k=b.dataset.k, n=k?(C[x[1]][k]||0):T[x[1]]; b.querySelector(".c").textContent=fmt(n); b.disabled=!!k&&n===0&&st[x[1]]!==k; }); });
     Array.prototype.forEach.call(fRcat.options,function(o){ if(!o.dataset.label) o.dataset.label=o.textContent; var n=o.value?(C.rcat[o.value]||0):T.rcat; o.textContent=o.dataset.label+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&fRcat.value!==o.value; });
   }
@@ -240,6 +250,8 @@
     if(st.set) add("population, "+SETW[st.set],function(){ st.set=""; mark(); });
     if(st.exp) add("exposure, "+EXPW[st.exp],function(){ st.exp=""; mark(); });
     if(fCond.value) add("condition, "+fCond.value.toLowerCase(),function(){ fCond.value=""; });
+    if(fMeth.approach.value) add("methodology, "+fMeth.approach.value.toLowerCase(),function(){ fMeth.approach.value=""; });
+    if(fMeth.timing.value) add("timing, "+fMeth.timing.value.toLowerCase(),function(){ fMeth.timing.value=""; });
     if(fFrom.value||fTo.value) add("years, "+(fFrom.value||"earliest")+" to "+(fTo.value||"latest"),function(){ fFrom.value=""; fTo.value=""; });
     if(fPcl.checked) add("preclinical included",function(){ fPcl.checked=false; });
     return L;
@@ -252,6 +264,7 @@
   }
   function openURL(){
     var p=new URLSearchParams(), t=q.value.trim();
+    ["approach","timing"].forEach(function(k){ if(fMeth[k].value) p.set(k,fMeth[k].value); });
     if(view==="reports"){
       if(fRcat.value) p.set("cat",fRcat.value); if(t) p.set("q",t); if(st.exp) p.set("exp",st.exp); if(fSort.value==="old"||fSort.value==="rel") p.set("sort",fSort.value); if(fPcl.checked) p.set("preclinical","1");
       return "https://obordregistry.org/reports.html"+(p.toString()?"?"+p.toString():"");
@@ -310,7 +323,7 @@
       }
       var li=document.createElement("li"); li.className="it";
       li.innerHTML='<a class="t" href="'+esc(link(d))+'" target="_blank" rel="noopener">'+esc(d.title)+'</a>'+
-        '<span class="s">'+esc(meta.filter(Boolean).join(" · "))+'</span>'+extra+
+        '<span class="s">'+esc(meta.filter(Boolean).join(" · "))+'</span>'+(methText(d)?'<span class="s">Methodology: '+esc(methText(d))+'</span>':'')+extra+
         (tags.length?'<div class="tags">'+tags.map(function(t){return '<span>'+esc(t)+'</span>';}).join("")+'</div>':'')+
         '<div class="acts"><button type="button" class="btn ghost cb" aria-expanded="false" data-no="'+d.no+'">Cite</button>'+
         '<a href="'+esc(link(d))+'" target="_blank" rel="noopener">'+(d.doi?"DOI "+esc(d.doi):(d.pmid?"PubMed "+esc(d.pmid):(d.reportCategory?"View on issuer's site":"View source")))+'</a></div>'+
@@ -337,9 +350,9 @@
   $("next").addEventListener("click",function(){ turn(1); });
   $("f").addEventListener("submit",function(e){ e.preventDefault(); if(q.value.trim()) fSort.value="rel"; page=1; draw(); });
   q.addEventListener("search",function(){ if(!q.value){ page=1; draw(); } });
-  [fCond,fSort,fPer,fPcl].forEach(function(el){ el.addEventListener("change",function(){ page=1; draw(); }); });
+  [fCond,fMeth.approach,fMeth.timing,fSort,fPer,fPcl].forEach(function(el){ el.addEventListener("change",function(){ page=1; draw(); }); });
   [fFrom,fTo].forEach(function(el){ el.addEventListener("change",function(){ page=1; draw(); }); });
-  $("reset").addEventListener("click",function(){ applyDefaults(); q.value=""; st.set=""; st.exp=""; fCond.value=""; fFrom.value=""; fTo.value=""; fRcat.value=""; mark(); draw(); });
+  $("reset").addEventListener("click",function(){ applyDefaults(); q.value=""; st.set=""; st.exp=""; fCond.value=""; fMeth.approach.value=""; fMeth.timing.value=""; fFrom.value=""; fTo.value=""; fRcat.value=""; mark(); draw(); });
   $("fx").addEventListener("toggle",sendHeight);
 
   // Lets the host page size the frame to its content (see the Embed page).

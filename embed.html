@@ -24,14 +24,16 @@
   <div class="wrap">
     <article class="policy">
       <h1>Embed OBORD</h1>
-      <p class="updated">Last updated December 14, 2026</p>
-      <p>You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block.</p>
+      <p class="updated">Last updated December 30, 2026</p>
+      <p>You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, methodology, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block.</p>
       <h2>Build your embed</h2>
       <form class="embed-form" id="eb" onsubmit="return false">
         <div><label for="eb-q">Starting search term</label><input id="eb-q" type="text" placeholder="Optional, for example breacher"></div>
         <div><label for="eb-set">Population</label><select id="eb-set"><option value="">All populations</option><option value="mil">Military</option><option value="mle">Military and law enforcement</option><option value="le">Law enforcement</option><option value="civ">Civilian</option></select></div>
         <div><label for="eb-exp">Exposure</label><select id="eb-exp"><option value="">All exposures</option><option value="hlb">High-level blast</option><option value="llb">Low-level blast</option><option value="mix">Mixed exposure</option></select></div>
         <div><label for="eb-cond">Condition</label><select id="eb-cond"><option value="">Any condition</option><option value="Traumatic brain injury">Traumatic brain injury</option><option value="Cognitive problems and memory loss">Cognitive problems and memory loss</option><option value="Headache">Headache</option><option value="Tinnitus">Tinnitus</option><option value="Hearing loss">Hearing loss</option><option value="Sleep disturbance">Sleep disturbance</option><option value="PTSD">PTSD</option><option value="Adjustment disorder">Adjustment disorder</option><option value="Depressive disorders">Depressive disorders</option><option value="Anxiety disorders">Anxiety disorders</option><option value="Bipolar disorder">Bipolar disorder</option><option value="Migraine">Migraine</option><option value="Dizziness, vertigo, and balance">Dizziness, vertigo, and balance</option><option value="Post-concussive syndrome">Post-concussive syndrome</option><option value="Delirium and dementia">Delirium and dementia</option><option value="Chronic traumatic encephalopathy and neurodegeneration">Chronic traumatic encephalopathy and neurodegeneration</option><option value="Vision problems">Vision problems</option><option value="Syncope">Syncope</option><option value="Fatigue">Fatigue</option></select></div>
+        <div><label for="eb-approach">Methodology, approach</label><select id="eb-approach"><option value="">Any approach</option><option>Quantitative</option><option>Qualitative</option><option>Mixed methods</option></select></div>
+        <div><label for="eb-timing">Methodology, timing</label><select id="eb-timing"><option value="">Any timing</option><option>Longitudinal</option><option>Cross-sectional</option></select></div>
         <div><label for="eb-from">From year</label><input id="eb-from" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div><label for="eb-to">To year</label><input id="eb-to" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div><label for="eb-sort">Sort</label><select id="eb-sort"><option value="date">Newest first</option><option value="rel">Best match</option><option value="old">Oldest first</option></select></div>
@@ -89,7 +91,7 @@
 <script>
 (function(){
   var BASE="https://obordregistry.org/widget.html";
-  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-rep","eb-view","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
+  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-approach","eb-timing","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-rep","eb-view","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
   function v(id){ return document.getElementById(id).value.trim(); }
   function hx(id){ var x=v(id).replace(/^#/,""); return /^[0-9a-fA-F]{6}$/.test(x)?x.toLowerCase():""; }
   function params(){
@@ -98,6 +100,8 @@
     if(v("eb-set")) p.set("setting",v("eb-set"));
     if(v("eb-exp")) p.set("exp",v("eb-exp"));
     if(v("eb-cond")) p.set("cond",v("eb-cond"));
+    if(v("eb-approach")) p.set("approach",v("eb-approach"));
+    if(v("eb-timing")) p.set("timing",v("eb-timing"));
     if(/^\d{4}$/.test(v("eb-from"))) p.set("from",v("eb-from"));
     if(/^\d{4}$/.test(v("eb-to"))) p.set("to",v("eb-to"));
     if(v("eb-sort")!=="date") p.set("sort",v("eb-sort"));

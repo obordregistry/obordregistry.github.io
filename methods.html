@@ -24,7 +24,7 @@
   <div class="wrap">
     <article class="policy">
       <h1>Methods and AI Disclosure</h1>
-      <p class="updated">Last updated December 15, 2026</p>
+      <p class="updated">Last updated December 30, 2026</p>
       <h2>Scope</h2>
       <p>OBORD indexes research on blast overpressure and blast injury among people exposed at work, in military, law-enforcement, and civilian occupational settings, and among civilians physically exposed to explosions, including victims of bombings and terrorist attacks, of explosive weapons in war, and of industrial or accidental explosions. Eligibility follows a PECO framework (population, exposure, comparator, outcome), the frame developed for questions about exposures. Four evidence streams are covered: exposure and outcome, diagnostic accuracy, mitigation, and epidemiology.</p>
       <h2>Finding studies</h2>
@@ -44,7 +44,9 @@
         <li>The abstract is retrieved from Europe PMC, OpenAlex, or Crossref. Abstracts are read for screening only and are never stored or published by OBORD.</li>
         <li>An AI language model, Anthropic's Claude Haiku 5.5, reads the title and abstract and applies OBORD's published inclusion rules. It decides whether to include, exclude, or hold the work, and gives a one-sentence reason.</li>
       </ol>
-      <p>For included works, the model assigns tags for setting, exposure type, evidence stream, topic, study design, organ systems examined, and conditions measured. It can only choose from the fixed vocabulary set out below. It is instructed to mark a point "Not stated in abstract" rather than infer it, and to tag a condition only when the study measured it as an outcome.</p>
+      <p>For included works, the model assigns tags for setting, exposure type, evidence stream, topic, study design, methodology, organ systems examined, and conditions measured. It can only choose from the fixed vocabulary set out below. It is instructed to mark a point "Not stated in abstract" rather than infer it, and to tag a condition only when the study measured it as an outcome.</p>
+      <p>Methodology has two parts. Approach is quantitative, qualitative, or mixed methods. Timing is longitudinal when a study measures the same participants at two or more points in time or follows them over time, and cross-sectional when it measures participants at one point in time. Timing describes studies of people and is not applied to animal, cell, laboratory, or field-measurement work. Reviews, modeling studies, guidelines, and reports of individual patients carry no methodology label.</p>
+      <p>Author keywords are the authors' own, taken from PubMed, PubMed Central, or Europe PMC. OBORD adds none, and a record whose source supplies none is shown without them.</p>
       <p>Each month the operator reviews a random sample of records, drawn from new and existing entries, against their abstracts. Tags found in error are corrected. When the errors point to a gap in the inclusion rules or the tagging instructions, the rules are revised and the affected records are screened again under the revised rules. Works the operator finds to be outside OBORD&#39;s scope are excluded and stay excluded on every later run.</p>
       <p>Each study appears once. Peer-review reports and decision letters are removed. When the same work is found more than once, by a shared DOI or PubMed ID, or by the same title and first author within two years where one copy is a preprint, a repository or media copy, or a PubMed-only record, OBORD keeps one record, the published version where there is one. Record numbers of removed copies are never reused. Every indexing run is kept in the public repository's history, and each published catalog carries a version code, so any past state of the registry can be recovered.</p>
       <h2>What is included and excluded</h2>

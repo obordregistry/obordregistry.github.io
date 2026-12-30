@@ -132,7 +132,9 @@ PAGES["methods.html"] = ("Methods and AI Disclosure", "How OBORD finds, screens,
         <li>The abstract is retrieved from Europe PMC, OpenAlex, or Crossref. Abstracts are read for screening only and are never stored or published by OBORD.</li>
         <li>An AI language model, Anthropic's Claude Haiku 5.5, reads the title and abstract and applies OBORD's published inclusion rules. It decides whether to include, exclude, or hold the work, and gives a one-sentence reason.</li>
       </ol>
-      <p>For included works, the model assigns tags for setting, exposure type, evidence stream, topic, study design, organ systems examined, and conditions measured. It can only choose from the fixed vocabulary set out below. It is instructed to mark a point "Not stated in abstract" rather than infer it, and to tag a condition only when the study measured it as an outcome.</p>
+      <p>For included works, the model assigns tags for setting, exposure type, evidence stream, topic, study design, methodology, organ systems examined, and conditions measured. It can only choose from the fixed vocabulary set out below. It is instructed to mark a point "Not stated in abstract" rather than infer it, and to tag a condition only when the study measured it as an outcome.</p>
+      <p>Methodology has two parts. Approach is quantitative, qualitative, or mixed methods. Timing is longitudinal when a study measures the same participants at two or more points in time or follows them over time, and cross-sectional when it measures participants at one point in time. Timing describes studies of people and is not applied to animal, cell, laboratory, or field-measurement work. Reviews, modeling studies, guidelines, and reports of individual patients carry no methodology label.</p>
+      <p>Author keywords are the authors' own, taken from PubMed, PubMed Central, or Europe PMC. OBORD adds none, and a record whose source supplies none is shown without them.</p>
       <p>Each month the operator reviews a random sample of records, drawn from new and existing entries, against their abstracts. Tags found in error are corrected. When the errors point to a gap in the inclusion rules or the tagging instructions, the rules are revised and the affected records are screened again under the revised rules. Works the operator finds to be outside OBORD&#39;s scope are excluded and stay excluded on every later run.</p>
       <p>Each study appears once. Peer-review reports and decision letters are removed. When the same work is found more than once, by a shared DOI or PubMed ID, or by the same title and first author within two years where one copy is a preprint, a repository or media copy, or a PubMed-only record, OBORD keeps one record, the published version where there is one. Record numbers of removed copies are never reused. Every indexing run is kept in the public repository's history, and each published catalog carries a version code, so any past state of the registry can be recovered.</p>""",
   S("What is included and excluded", "High-level blast events, such as improvised explosive devices (IEDs), vehicle-borne IEDs (VBIEDs), explosively formed penetrators (EFPs), mines, bombs, and industrial or accidental explosions, are included, as is repetitive low-level exposure from weapons fire, breaching, demolition, and training. Blast injury to any organ system is included, and each record is tagged by the organ systems it examined. Animal, cadaver, cell, and computational injury-model studies are included in a separate preclinical group, hidden from search by default. Tests of protective equipment and of exposure measurement, including those on manikins and headforms, are kept with the human studies under mitigation and exposure assessment. Civilian victims are included when they were physically exposed to the blast and the study measures a physical, neurological, auditory, vestibular, or visual outcome, a blast injury, or its treatment. Mental-health studies of survivors, witnesses, or responders are excluded unless the study establishes physical blast exposure and measures it as the exposure, because the psychological trauma of an attack is not blast exposure. For every population, studies of care delivery, triage, logistics, preparedness, public health planning, or media coverage, in which blast is only the cause of injury, are excluded. Also excluded are works that are not about blast overpressure or blast injury, and editorials, commentary, and news."),
@@ -180,14 +182,14 @@ PAGES["corrections.html"] = ("Corrections and Contact", "How to report an error,
 def footer(): return FOOTER.replace("THEMEATTR", "data-theme-toggle")
 
 # Pages revised after the common date carry their own.
-DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 15, 2026", "methods.html": "December 15, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
+DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 15, 2026", "methods.html": "December 30, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
 for fname, (title, desc, body) in PAGES.items():
     out = HEAD.format(title=html.escape(title), desc=html.escape(desc), fname=fname, updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
     (ROOT / fname).write_text(out, encoding="utf-8")
     print("wrote", fname, len(out))
 
 # ---- Government and NATO reports page ----
-REPORTS_UPDATED = "December 14, 2026"
+REPORTS_UPDATED = "December 30, 2026"
 reports_body = """      <p>Official reports on blast overpressure and blast injury, kept apart from the academic studies: U.S. government reports, reports to the U.S. Congress, NATO reports, and reports from NATO member countries and allied nations. Each record links to the report on the issuing body's own website, or to its DOI. Reports found by the automated search are tagged automatically. Condition and organ tags on a report mean the report addresses that topic.</p>
       <form class="rp-controls" id="rp-form" role="search" onsubmit="return false">
         <div class="rp-row">
@@ -207,6 +209,10 @@ reports_body = """      <p>Official reports on blast overpressure and blast inju
           <fieldset class="rp-cl" id="fs-focus"><legend>Focus</legend><p class="rp-hint">Select one or more.</p>
             <span class="rp-mode" role="group" aria-label="How to combine focus areas"><button type="button" data-mode="any" aria-pressed="true">Match any</button><button type="button" data-mode="all" aria-pressed="false">Match all</button></span><span class="tipwrap"><button type="button" class="tip" aria-label="About Match any and Match all" aria-describedby="tip-mode-focus">i</button><span class="tipbox" role="tooltip" id="tip-mode-focus" hidden>Match any shows reports with at least one of the ticked focus areas. Match all shows only reports that address every ticked focus area.</span></span>
             <div class="rp-list-cl" id="cl-focus"></div>
+          </fieldset>
+          <fieldset class="rp-cl" id="fs-meth"><legend>Methodology</legend>
+            <p class="rp-hint" id="ma-l">Approach</p><div class="rp-list-cl rp-tight" id="cl-approach" role="group" aria-labelledby="ma-l"></div>
+            <p class="rp-hint rp-sub" id="mt-l">Timing</p><div class="rp-list-cl rp-tight" id="cl-timing" role="group" aria-labelledby="mt-l"></div>
           </fieldset>
         </div>
       </form>
@@ -246,6 +252,8 @@ reports_script = r"""<style>
 .rp-mode button+button{border-left:1px solid var(--line)}
 .rp-mode button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent,#fff);font-weight:600}
 .rp-list-cl{display:grid;gap:4px;margin-top:8px}
+.rp-tight{margin-top:0}
+.rp-hint.rp-sub{margin-top:8px}
 .rp-list-cl .opt{display:flex;gap:6px;align-items:flex-start;font-size:.9rem;line-height:1.3}
 .rp-list-cl .opt label{display:flex;gap:7px;align-items:flex-start;cursor:pointer}
 .rp-list-cl .opt input{margin-top:2px}
@@ -313,14 +321,21 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     "Mitigation":"Protection, engineering controls, or equipment that reduce exposure or injury.",
     "Exposure monitoring":"Measuring blast exposure, including sensors and dosimetry.",
     "Policy":"Guidance, standards, oversight, or recommendations to decision makers.",
-    "Research agenda":"Research gaps and priorities."
+    "Research agenda":"Research gaps and priorities.",
+    "Quantitative":"Collects or analyzes numerical data.",
+    "Qualitative":"Analyzes words or observations, such as interviews or focus groups.",
+    "Mixed methods":"Combines qualitative and quantitative components.",
+    "Longitudinal":"Measures the same participants at two or more points in time, or follows them over time.",
+    "Cross-sectional":"Measures participants at one point in time."
   };
   var DATA=[], BYNO={}, page=1, PER=25, lastRows=[], restoring=false, BUILD=null;
-  var sel={type:[],focus:[]}, mode={type:"any",focus:"any"};
+  var METH={approach:["Quantitative","Qualitative","Mixed methods"],timing:["Longitudinal","Cross-sectional"]}, LISTS=["type","focus","approach","timing"];
+  var sel={type:[],focus:[],approach:[],timing:[]}, mode={type:"any",focus:"any"};
   function ent(t){ return String(t||"").replace(/&(amp|lt|gt|quot|#39|apos);/g,function(m,k){ return {amp:"&",lt:"<",gt:">",quot:'"',"#39":"'",apos:"'"}[k]; }); }
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
   function link(d){ return d.url||(d.doi?"https://doi.org/"+d.doi:(d.pmid?"https://pubmed.ncbi.nlm.nih.gov/"+d.pmid+"/":"")); }
-  function hay(d){ return [d.title,d.issuer,d.group,d.journal,d.reportNumber,d.commissionedBy,(d.authors||[]).map(function(a){return a.join(" ");}).join(" "),(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),(d.cond||[]).join(" "),d.exposure,d.setting,d.summary,d.year].join(" ").toLowerCase(); }
+  function hay(d){ return [d.title,d.issuer,d.group,d.journal,d.reportNumber,d.commissionedBy,(d.authors||[]).map(function(a){return a.join(" ");}).join(" "),(d.pubTypes||[]).join(" "),(d.focus||[]).join(" "),(d.cond||[]).join(" "),(d.keywords||[]).join(" "),methText(d),d.exposure,d.setting,d.summary,d.year].join(" ").toLowerCase(); }
+  function methText(d){ return ["approach","timing"].map(function(k){ return METH[k].indexOf(d[k])!==-1?d[k]:""; }).filter(Boolean).map(function(v,i){ return i?v.toLowerCase():v; }).join(", "); }
   function lc(s){ return String(s).split(" ").map(function(w){ return /^[A-Z.]{2,}$/.test(w)?w:w.toLowerCase(); }).join(" "); }
   function fmt(n){ return n.toLocaleString("en-US"); }
   function citation(d){
@@ -341,10 +356,11 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     if(cat && d.reportCategory!==cat) f.push("cat");
     if(sel.type.length && !has(d.pubTypes,sel.type,mode.type)) f.push("type");
     if(sel.focus.length && !has(d.focus,sel.focus,mode.focus)) f.push("focus");
+    ["approach","timing"].forEach(function(k){ if(sel[k].length && sel[k].indexOf(d[k])===-1) f.push(k); });
     if(ex && EXPG[ex].indexOf(d.exposure)===-1) f.push("exp");
     return f;
   }
-  var FVAL={cat:function(d){ return [d.reportCategory]; },type:function(d){ return d.pubTypes; },focus:function(d){ return d.focus; },exp:function(d){ return Object.keys(EXPG).filter(function(k){ return EXPG[k].indexOf(d.exposure)!==-1; }); }};
+  var FVAL={cat:function(d){ return [d.reportCategory]; },type:function(d){ return d.pubTypes; },focus:function(d){ return d.focus; },approach:function(d){ return [d.approach]; },timing:function(d){ return [d.timing]; },exp:function(d){ return Object.keys(EXPG).filter(function(k){ return EXPG[k].indexOf(d.exposure)!==-1; }); }};
   function updateFacets(){
     var C={}, T={}; Object.keys(FVAL).forEach(function(k){ C[k]={}; T[k]=0; });
     DATA.forEach(function(d){
@@ -355,7 +371,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
       var s=$(x[0]);
       Array.prototype.forEach.call(s.options,function(o){ if(!o.dataset.label) o.dataset.label=o.textContent; var n=o.value?(C[x[1]][o.value]||0):T[x[1]]; o.textContent=o.dataset.label+" ("+fmt(n)+")"; o.disabled=!!o.value&&n===0&&s.value!==o.value; });
     });
-    ["type","focus"].forEach(function(k){
+    LISTS.forEach(function(k){
       Array.prototype.forEach.call($("cl-"+k).querySelectorAll(".opt"),function(row){
         var i=row.querySelector("input"), n=C[k][i.value]||0;
         row.querySelector(".n").textContent="("+fmt(n)+")"; i.disabled=n===0&&!i.checked; row.classList.toggle("off",i.disabled);
@@ -374,7 +390,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
       host.appendChild(row);
     });
   }
-  function syncLists(){ ["type","focus"].forEach(function(k){ Array.prototype.forEach.call($("cl-"+k).querySelectorAll("input"),function(i){ i.checked=sel[k].indexOf(i.value)!==-1; }); setMode(k,mode[k]); }); }
+  function syncLists(){ LISTS.forEach(function(k){ Array.prototype.forEach.call($("cl-"+k).querySelectorAll("input"),function(i){ i.checked=sel[k].indexOf(i.value)!==-1; }); if(mode[k]) setMode(k,mode[k]); }); }
   function setMode(k,m){ mode[k]=m; Array.prototype.forEach.call($("fs-"+k).querySelectorAll(".rp-mode button"),function(b){ b.setAttribute("aria-pressed",String(b.dataset.mode===m)); }); }
   ["type","focus"].forEach(function(k){ Array.prototype.forEach.call($("fs-"+k).querySelectorAll(".rp-mode button"),function(b){ b.addEventListener("click",function(){ setMode(k,b.dataset.mode); page=1; draw(); }); }); });
   // Tooltips open on hover, keyboard focus, or a tap, and close with Escape or a click elsewhere.
@@ -395,6 +411,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     if(q) p.set("q",q);
     sel.type.forEach(function(v){ p.append("type",v); }); if(sel.type.length>1&&mode.type==="all") p.set("typemode","all");
     sel.focus.forEach(function(v){ p.append("focus",v); }); if(sel.focus.length>1&&mode.focus==="all") p.set("focusmode","all");
+    ["approach","timing"].forEach(function(k){ sel[k].forEach(function(v){ p.append(k,v); }); });
     if($("rp-exp").value) p.set("exp",$("rp-exp").value);
     if($("rp-sort").value!=="date") p.set("sort",$("rp-sort").value);
     if($("rp-pcl").checked) p.set("preclinical","1");
@@ -408,6 +425,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     if(P.get("q")) $("rp-q").value=P.get("q");
     sel.type=P.getAll("type").filter(function(v){ return $("cl-type").querySelector('input[value="'+v.replace(/"/g,'')+'"]'); });
     sel.focus=P.getAll("focus").filter(function(v){ return $("cl-focus").querySelector('input[value="'+v.replace(/"/g,'')+'"]'); });
+    ["approach","timing"].forEach(function(k){ sel[k]=P.getAll(k).filter(function(v){ return METH[k].indexOf(v)!==-1; }); });
     if(P.get("typemode")==="all") mode.type="all"; if(P.get("focusmode")==="all") mode.focus="all";
     if(EXPG[P.get("exp")]) $("rp-exp").value=P.get("exp");
     if(["old","rel"].indexOf(P.get("sort"))!==-1) $("rp-sort").value=P.get("sort");
@@ -421,12 +439,13 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     if($("rp-cat").value) add("category, "+$("rp-cat").value,function(){ $("rp-cat").value=""; });
     sel.type.forEach(function(v,i){ add((i===0?"publication type, ":(mode.type==="all"?"and ":"or "))+lc(v),function(){ sel.type=sel.type.filter(function(x){ return x!==v; }); syncLists(); }); });
     sel.focus.forEach(function(v,i){ add((i===0?"focus, ":(mode.focus==="all"?"and ":"or "))+lc(v),function(){ sel.focus=sel.focus.filter(function(x){ return x!==v; }); syncLists(); }); });
+    ["approach","timing"].forEach(function(k){ sel[k].forEach(function(v,i){ add((i===0?(k==="approach"?"methodology, ":"timing, "):"or ")+lc(v),function(){ sel[k]=sel[k].filter(function(x){ return x!==v; }); syncLists(); }); }); });
     if($("rp-exp").value) add("exposure, "+EXPNAME[$("rp-exp").value],function(){ $("rp-exp").value=""; });
     if($("rp-pcl").checked) add("preclinical reports included",function(){ $("rp-pcl").checked=false; });
     return L;
   }
   function describe(){ var L=activeFilters(); if(!L.length) return "all government and NATO reports"; return L.map(function(x){ return x.text; }).reduce(function(a,t){ return a+(/^(or|and) /.test(t)?" ":"; ")+t; }); }
-  function clearAll(){ $("rp-q").value=""; $("rp-cat").value=""; $("rp-exp").value=""; $("rp-sort").value="date"; $("rp-pcl").checked=false; sel.type=[]; sel.focus=[]; mode.type="any"; mode.focus="any"; syncLists(); page=1; draw(); }
+  function clearAll(){ $("rp-q").value=""; $("rp-cat").value=""; $("rp-exp").value=""; $("rp-sort").value="date"; $("rp-pcl").checked=false; sel.type=[]; sel.focus=[]; sel.approach=[]; sel.timing=[]; mode.type="any"; mode.focus="any"; syncLists(); page=1; draw(); }
   function showActive(){
     var host=$("rp-active"), items=activeFilters(); host.innerHTML=""; host.hidden=!items.length; if(!items.length) return;
     var l=document.createElement("span"); l.className="lbl"; l.textContent="Filters:"; host.appendChild(l);
@@ -454,8 +473,8 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
   function cell(v){ v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
   $("sh-csv").addEventListener("click",function(){
     var today=new Date().toISOString().slice(0,10), ver=BUILD?BUILD.commit.slice(0,7):"", url=shareURL();
-    var lines=[["record_no","title","authors","issuer","report_number","date","year","category","publication_types","focus","commissioned_by","exposure","setting","conditions","doi","link","search","retrieved","catalog_version"].join(",")];
-    lastRows.forEach(function(d){ lines.push([d.no,d.title,(d.authors||[]).map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.issuer||d.journal||"",d.reportNumber||"",d.date||"",d.year||"",d.reportCategory,d.pubTypes.join("; "),d.focus.join("; "),d.commissionedBy||"",d.exposure||"",d.setting||"",(d.cond||[]).join("; "),d.doi||"",link(d),url,today,ver].map(cell).join(",")); });
+    var lines=[["record_no","title","authors","issuer","report_number","date","year","category","publication_types","focus","approach","timing","commissioned_by","exposure","setting","conditions","author_keywords","doi","link","search","retrieved","catalog_version"].join(",")];
+    lastRows.forEach(function(d){ lines.push([d.no,d.title,(d.authors||[]).map(function(a){ return a[1]?a[0]+", "+a[1]:a[0]; }).join("; ")||d.group||"",d.issuer||d.journal||"",d.reportNumber||"",d.date||"",d.year||"",d.reportCategory,d.pubTypes.join("; "),d.focus.join("; "),d.approach||"",d.timing||"",d.commissionedBy||"",d.exposure||"",d.setting||"",(d.cond||[]).join("; "),(d.keywords||[]).join("; "),d.doi||"",link(d),url,today,ver].map(cell).join(",")); });
     var blob=new Blob(["﻿"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}), a=document.createElement("a");
     a.href=URL.createObjectURL(blob); a.download="obord-reports-"+today+".csv"; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1000);
     flash("sh-status","Downloaded "+fmt(lastRows.length)+" "+(lastRows.length===1?"report":"reports")+".");
@@ -484,6 +503,8 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
       li.innerHTML='<a class="t" href="'+esc(link(d))+'" target="_blank" rel="noopener">'+esc(ent(d.title))+'</a>'+
         '<span class="rp-meta">No. '+d.no+(meta?' · '+esc(meta):'')+'</span>'+
         (d.commissionedBy?'<span class="rp-comm">Commissioned by '+esc(d.commissionedBy)+'</span>':'')+
+        (methText(d)?'<span class="rp-meta">Methodology: '+esc(methText(d))+'</span>':'')+
+        ((d.keywords||[]).length?'<span class="rp-meta">Author keywords: '+esc(d.keywords.join("; "))+'</span>':'')+
         (d.summary?'<p class="rp-sum">'+esc(d.summary)+'</p>':'')+
         '<div class="rp-tags">'+tags.join("")+'</div>'+
         '<div class="rp-acts"><button type="button" class="btn rp-cb" aria-expanded="false" data-no="'+d.no+'">Cite</button><a href="'+esc(link(d))+'" target="_blank" rel="noopener">'+(d.doi?"DOI "+esc(d.doi):d.url&&!/doi\.org|pubmed/.test(d.url)?"View on issuer's site":"View source")+'</a></div>'+
@@ -508,7 +529,7 @@ article.policy ol.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10
     DATA.forEach(function(d){ d.title=ent(d.title); d.journal=ent(d.journal); d.issuer=ent(d.issuer); d.cond=d.cond||[]; d.pubTypes=d.pubTypes||[]; d.focus=d.focus||[]; d._h=hay(d); BYNO[d.no]=d; });
     CATS.forEach(function(c){ var o=document.createElement("option"); o.value=c; o.textContent=c; $("rp-cat").appendChild(o); });
     var types={}, foc={}; DATA.forEach(function(d){ d.pubTypes.forEach(function(t){types[t]=1;}); d.focus.forEach(function(t){foc[t]=1;}); });
-    buildList("type",Object.keys(types).sort()); buildList("focus",Object.keys(foc).sort());
+    buildList("type",Object.keys(types).sort()); buildList("focus",Object.keys(foc).sort()); buildList("approach",METH.approach); buildList("timing",METH.timing);
     readURL(); draw();
   }).catch(function(){ $("rp-n").textContent="The reports could not be loaded. Refresh the page to try again."; });
 })();
@@ -518,17 +539,19 @@ out = HEAD.format(title="Government and NATO reports", desc="Official U.S. gover
 (ROOT / "reports.html").write_text(out, encoding="utf-8"); print("wrote reports.html", len(out))
 
 # ---- Embed page ----
-EMBED_UPDATED = "December 14, 2026"
+EMBED_UPDATED = "December 30, 2026"
 CONDS = ["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue"]
 cond_opts = "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in CONDS)
 embed_body = "\n".join([
-  P("You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block."),
+  P("You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, methodology, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block."),
   f"""      <h2>Build your embed</h2>
       <form class="embed-form" id="eb" onsubmit="return false">
         <div><label for="eb-q">Starting search term</label><input id="eb-q" type="text" placeholder="Optional, for example breacher"></div>
         <div><label for="eb-set">Population</label><select id="eb-set"><option value="">All populations</option><option value="mil">Military</option><option value="mle">Military and law enforcement</option><option value="le">Law enforcement</option><option value="civ">Civilian</option></select></div>
         <div><label for="eb-exp">Exposure</label><select id="eb-exp"><option value="">All exposures</option><option value="hlb">High-level blast</option><option value="llb">Low-level blast</option><option value="mix">Mixed exposure</option></select></div>
         <div><label for="eb-cond">Condition</label><select id="eb-cond"><option value="">Any condition</option>{cond_opts}</select></div>
+        <div><label for="eb-approach">Methodology, approach</label><select id="eb-approach"><option value="">Any approach</option><option>Quantitative</option><option>Qualitative</option><option>Mixed methods</option></select></div>
+        <div><label for="eb-timing">Methodology, timing</label><select id="eb-timing"><option value="">Any timing</option><option>Longitudinal</option><option>Cross-sectional</option></select></div>
         <div><label for="eb-from">From year</label><input id="eb-from" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div><label for="eb-to">To year</label><input id="eb-to" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
         <div><label for="eb-sort">Sort</label><select id="eb-sort"><option value="date">Newest first</option><option value="rel">Best match</option><option value="old">Oldest first</option></select></div>
@@ -560,7 +583,7 @@ embed_body = "\n".join([
 embed_script = """<script>
 (function(){
   var BASE="https://obordregistry.org/widget.html";
-  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-rep","eb-view","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
+  var ids=["eb-q","eb-set","eb-exp","eb-cond","eb-approach","eb-timing","eb-from","eb-to","eb-sort","eb-n","eb-search","eb-filters","eb-rep","eb-view","eb-head","eb-pcl","eb-theme","eb-bg","eb-ink","eb-acc","eb-font","eb-auto"];
   function v(id){ return document.getElementById(id).value.trim(); }
   function hx(id){ var x=v(id).replace(/^#/,""); return /^[0-9a-fA-F]{6}$/.test(x)?x.toLowerCase():""; }
   function params(){
@@ -569,6 +592,8 @@ embed_script = """<script>
     if(v("eb-set")) p.set("setting",v("eb-set"));
     if(v("eb-exp")) p.set("exp",v("eb-exp"));
     if(v("eb-cond")) p.set("cond",v("eb-cond"));
+    if(v("eb-approach")) p.set("approach",v("eb-approach"));
+    if(v("eb-timing")) p.set("timing",v("eb-timing"));
     if(/^\\d{4}$/.test(v("eb-from"))) p.set("from",v("eb-from"));
     if(/^\\d{4}$/.test(v("eb-to"))) p.set("to",v("eb-to"));
     if(v("eb-sort")!=="date") p.set("sort",v("eb-sort"));
