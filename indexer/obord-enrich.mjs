@@ -131,6 +131,14 @@ if (process.argv.includes("--redo-method")) for (const r of all) { if (!("approa
 let byRule = 0;
 for (const r of all) if (r.approach === undefined && RULE_NA.has(r.type)) { r.approach = "Not applicable"; r.timing = "Not applicable"; byRule++; }
 
+// Animal, bench, and field-measurement work is never qualitative or mixed methods, whatever the model answers.
+const BENCH = r => r.preclinical || TIMING_NA.has(r.type);
+function settle(r) {
+  if (BENCH(r) && ["Qualitative", "Mixed methods"].includes(r.approach) && !("approach" in fixed(r))) r.approach = "Quantitative";
+  if ((r.approach === "Not applicable" || BENCH(r)) && r.timing !== undefined && !("timing" in fixed(r))) r.timing = "Not applicable";
+}
+all.forEach(settle);
+
 const SYSTEM = `You label the research methodology of one blast-exposure study for OBORD, a public registry used by clinicians and researchers. You read the title and abstract and record two labels. Accuracy matters more than coverage: when the title and abstract do not establish a label, answer "Not stated in abstract" rather than guess.
 
 APPROACH
@@ -184,8 +192,8 @@ async function label(r, abstract) {
     const x = (d.content || []).find(c => c.type === "tool_use")?.input;
     if (!x || !APPROACH.includes(x.approach) || !TIMING.includes(x.timing)) throw new Error("no usable label");
     r.approach = x.approach;
-    r.timing = x.approach === "Not applicable" || r.preclinical || TIMING_NA.has(r.type) ? "Not applicable" : !abstract && !NAMES_TIMING.test(r.title) ? "Not stated in abstract" : x.timing;
-    done++;
+    r.timing = !abstract && !NAMES_TIMING.test(r.title) ? "Not stated in abstract" : x.timing;
+    settle(r); done++;
     return;
   }
   throw new Error("rate limit");

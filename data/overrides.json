@@ -138,6 +138,19 @@
     "Chronic traumatic encephalopathy and neurodegeneration"
    ],
    "reason": "December 2026 audit: the authors list chronic traumatic encephalopathy as a keyword and interpret the volume loss, white matter lesions and enlarged Virchow-Robin spaces as a possible neurodegenerative process on the spectrum of CTE (full text, Discussion)."
+  },
+  "10.55460/nh9n-b5la": {
+   "approach": "Not applicable",
+   "timing": "Not applicable",
+   "reason": "Methodology check, December 30, 2026: a clinical experience report with no qualitative component."
+  },
+  "10.21203/rs.3.rs-6148002/v1": {
+   "approach": "Quantitative",
+   "reason": "Methodology check, December 30, 2026: injury mapping and modeling of 28 victims; no qualitative component."
+  },
+  "10.25560/65758": {
+   "approach": "Quantitative",
+   "reason": "Methodology check, December 30, 2026: a thesis comparing the literature with casualty data; no qualitative component."
   }
  }
 }

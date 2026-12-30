@@ -81800,7 +81800,7 @@
    "screenedOn": "2026-12-14",
    "indexedFrom": "OpenAlex",
    "keywords": [],
-   "approach": "Mixed methods",
+   "approach": "Quantitative",
    "timing": "Not applicable"
   },
   {
@@ -95793,7 +95793,7 @@
     "Histopathological bone sample analysis",
     "Post-blast histological changes in bones"
    ],
-   "approach": "Qualitative",
+   "approach": "Quantitative",
    "timing": "Not applicable"
   },
   {
@@ -124651,7 +124651,7 @@
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC",
    "keywords": [],
-   "approach": "Mixed methods",
+   "approach": "Quantitative",
    "timing": "Not applicable"
   },
   {
@@ -136919,8 +136919,9 @@
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC",
    "keywords": [],
-   "approach": "Mixed methods",
-   "timing": "Cross-sectional"
+   "approach": "Not applicable",
+   "timing": "Not applicable",
+   "correctedBy": "curator"
   },
   {
    "no": 2078,
@@ -153526,7 +153527,7 @@
     "Medical"
    ],
    "keywords": [],
-   "approach": "Mixed methods",
+   "approach": "Quantitative",
    "timing": "Not applicable"
   },
   {
@@ -173887,8 +173888,9 @@
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC",
    "keywords": [],
-   "approach": "Mixed methods",
-   "timing": "Cross-sectional"
+   "approach": "Quantitative",
+   "timing": "Cross-sectional",
+   "correctedBy": "curator"
   },
   {
    "no": 2774,
@@ -198952,8 +198954,9 @@
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
-   "approach": "Mixed methods",
-   "timing": "Not stated in abstract"
+   "approach": "Quantitative",
+   "timing": "Not stated in abstract",
+   "correctedBy": "curator"
   },
   {
    "no": 3373,
@@ -209376,7 +209379,7 @@
    "screenedOn": "2026-12-13",
    "indexedFrom": "OpenAlex",
    "keywords": [],
-   "approach": "Qualitative",
+   "approach": "Quantitative",
    "timing": "Not applicable"
   },
   {

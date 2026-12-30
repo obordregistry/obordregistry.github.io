@@ -56,7 +56,9 @@
    "appraisedOn": "2026-12-12",
    "urlCheckedOn": "2026-12-12",
    "reportCategory": "NATO",
-   "urlAutoCheck": "refused by the site 2026-12-30 (403); checked by hand"
+   "urlAutoCheck": "refused by the site 2026-12-30 (403); checked by hand",
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4685,
@@ -85,7 +87,9 @@
    "access": "Public",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4686,
@@ -115,7 +119,9 @@
    "note": "The document states that its views do not necessarily represent the official policy or position of the Defense Health Agency or the Department of Defense.",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4687,
@@ -145,7 +151,9 @@
    "note": "Funding source stated in the guide: OASD Health Affairs/USUHS.",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4688,
@@ -175,7 +183,9 @@
    "url": "https://doi.org/10.7249/RR2350",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4689,
@@ -202,7 +212,9 @@
    "note": "Forum held 9 to 11 May 2022. Sponsors named in the preface: Defense Health Agency, USD(R&E), USAMRDC, DoD BIRCO, and the National Defense Medical College, Ministry of Defense, Japan.",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4690,
@@ -229,7 +241,9 @@
    "note": "Forum held 1 to 3 May 2024. Joint sponsors named in the preface: Defense Health Agency, USD(R&E), USAMRDC, DoD BIRCO, and the National Defense Medical College, Ministry of Defense, Japan.",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4691,
@@ -265,7 +279,9 @@
    "language": "Norwegian",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Quantitative",
+   "timing": "Not applicable"
   },
   {
    "no": 4692,
@@ -310,7 +326,9 @@
    "urlCheckedOn": "2026-12-14",
    "preclinical": false,
    "urlFailures": 0,
-   "urlAutoCheck": "refused by the site 2026-12-30 (timed out); checked by hand"
+   "urlAutoCheck": "refused by the site 2026-12-30 (timed out); checked by hand",
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   },
   {
    "no": 4717,
@@ -341,7 +359,9 @@
    "note": "Memorandum for senior Pentagon leadership, combatant commanders, and defense agency and field activity directors. Sets an interim blast overpressure exposure safety guideline of 4 psi and rescinds the Assistant Secretary of Defense for Readiness interim guidance of November 4, 2022.",
    "urlCheckedOn": "2026-12-30",
    "preclinical": false,
-   "urlFailures": 0
+   "urlFailures": 0,
+   "approach": "Not applicable",
+   "timing": "Not applicable"
   }
  ]
 }
