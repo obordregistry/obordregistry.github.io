@@ -1,5 +1,5 @@
 {
- "note": "Curator overrides. A DOI listed under exclude is kept out of the registry and is never re-screened. Give the reason in one sentence. A DOI listed under records has its tags corrected by the curator: the fields given replace the machine-assigned ones on every run, include restores a work the model excluded, and the work is never re-screened.",
+ "note": "Curator overrides. A DOI listed under exclude is kept out of the registry and is never re-screened. Give the reason in one sentence. A DOI (or pmid:<PMID> for a work without one) listed under records has its tags corrected by the curator: the fields given replace the machine-assigned ones on every run, include restores a work the model excluded, and the work is never re-screened.",
  "exclude": {
   "10.1109/mercon55799.2022.9906182": "Structural study of glass facades under blast load with no link to protecting people.",
   "10.1109/cive.2009.4926318": "Simulation of insurgent attacks for a therapy setting; it does not examine blast exposure or its effects on exposed people.",
@@ -15,7 +15,10 @@
   "10.5055/ajdm.2007.0005": "Same article as No. 3896, republished in a second journal.",
   "10.1227/01.neu.0000045984.56852.28": "Second DOI for the article indexed as No. 3946.",
   "10.1097/00005392-200205000-00050": "Second DOI for the article indexed as No. 3958.",
-  "10.5603/imh.109922": "A review of dangerous fishing practices in general, outside OBORD's scope."
+  "10.5603/imh.109922": "A review of dangerous fishing practices in general, outside OBORD's scope.",
+  "10.1016/j.envint.2021.107014": "Concerns injury to marine mammals themselves, with no stated relation to human injury. Excluded at the curator's direction, December 31, 2026.",
+  "10.1002/ar.24033": "Concerns injury to marine mammals themselves, with no stated relation to human injury. Excluded at the curator's direction, December 31, 2026.",
+  "10.1016/s0168-0102(03)00101-9": "Concerns injury to marine mammals themselves, with no stated relation to human injury. Excluded at the curator's direction, December 31, 2026."
  },
  "notDuplicates": [
   [
@@ -151,6 +154,10 @@
   "10.25560/65758": {
    "approach": "Quantitative",
    "reason": "Methodology check, December 30, 2026: a thesis comparing the literature with casualty data; no qualitative component."
+  },
+  "pmid:9435931": {
+   "exposure": "High-level blast",
+   "reason": "December 2026 audit: every person in the study was injured by an explosion; the exposure had been left as not stated."
   }
  }
 }

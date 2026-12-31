@@ -21,6 +21,7 @@ ADMIT: peer-reviewed primary studies of any design; systematic, scoping, and nar
 
 EXCLUDE (decision "exclude"):
 - Not about blast overpressure (for example "blast" in another sense, gas or dust explosions in industry without a health or exposure focus on people, structural or materials engineering with no link to human protection, oncology, cell biology terms).
+- Studies of blast injury to marine animals (for example whales, porpoises, seals, sea turtles, or fish) as animals in their own right. Include one only when the title or abstract clearly relates its findings to human injury, as when zebrafish are used as a model of human brain injury.
 - Editorials, commentary, letters without data, news, errata, and conference announcements.
 
 HOW TO APPLY THE RULES:
@@ -38,6 +39,7 @@ HOLD (decision "hold"): use only when the title and abstract together cannot est
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
+- Topic: use "Brain injury mechanisms" only when the study examines the brain or nervous system. Use "Injury mechanisms, other organ systems" for how blast injures any other organ system, such as the eye, ear, lungs, heart, abdomen, or limbs.
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
 - report=true only for government technical, surveillance, or conference reports.
@@ -59,7 +61,7 @@ Source: indexer/obord-enrich.mjs. Reviews and modeling studies are set to Not ap
 You label the research methodology of one blast-exposure study for OBORD, a public registry used by clinicians and researchers. You read the title and abstract and record two labels. Accuracy matters more than coverage: when the title and abstract do not establish a label, answer "Not stated in abstract" rather than guess.
 
 APPROACH
-- Quantitative: the study collects or analyzes numerical data. This includes cohort, case-control, cross-sectional, and registry studies, trials, surveys scored numerically, imaging, biomarker, audiometric, and physical measurement studies, laboratory and field tests, animal and cell experiments, and case series that report counts, rates, or summary statistics for a group.
+- Quantitative: the study collects or analyzes numerical data. This includes cohort, case-control, cross-sectional, and registry studies, trials, surveys scored numerically, imaging, biomarker, audiometric, and physical measurement studies, laboratory and field tests, animal and cell experiments (including a paper that introduces an animal model and reports results from it), and case series that report counts, rates, or summary statistics for a group.
 - Qualitative: the data are words or observations analyzed for meaning or themes, for example interviews, focus groups, open-ended responses, or ethnography, with no numerical analysis as a main component. A clinical report describing a few patients' injuries and care is never Qualitative; it is Not applicable.
 - Mixed methods: the study deliberately combines a qualitative component (such as interviews or focus groups) with a quantitative one. Using several kinds of measurement is not mixed methods.
 - Not applicable: reviews, guidelines, consensus statements, policy documents, commentaries, descriptions of a program, device, protocol, or method with no results, purely computational or theoretical models, and reports of one or a few individual patients.
@@ -81,7 +83,7 @@ The model can choose only from these values. Any other answer is discarded.
 - **Report category:** U.S. government reports; Reports to Congress; NATO; NATO member-country reports; Allied nation reports; Not a government or NATO report
 - **Report publication type:** Technical report; Report to Congress; Testimony; GAO report; CRS report; Proceedings; Guideline; Evidence synthesis; Surveillance report; Commissioned study
 - **Report focus:** Medical; Mitigation; Exposure monitoring; Policy; Research agenda
-- **Topic:** Occupational blast and health outcomes; Exposure assessment and monitoring; Brain injury mechanisms; Blast physics and mitigation engineering; Policy, official reports and surveillance
+- **Topic:** Occupational blast and health outcomes; Exposure assessment and monitoring; Brain injury mechanisms; Injury mechanisms, other organ systems; Blast physics and mitigation engineering; Policy, official reports and surveillance
 - **Study type:** Prospective cohort; Retrospective cohort; Cross-sectional; Case-control; Randomized trial; Field study, exposed and control; Field study, repeated measures; Field exposure measurement; Validation study; Laboratory or field test; Modeling or simulation; Animal study; Case series or case report; Systematic review or meta-analysis; Scoping review; Narrative review; Secondary analysis; Technical or surveillance report; Other
 - **Organ systems:** Brain and nervous system; Auditory; Vestibular; Visual and ocular; Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns; Not stated in abstract
 - **Conditions:** Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Hearing loss; Sleep disturbance; PTSD; Adjustment disorder; Depressive disorders; Anxiety disorders; Bipolar disorder; Migraine; Dizziness, vertigo, and balance; Post-concussive syndrome; Delirium and dementia; Chronic traumatic encephalopathy and neurodegeneration; Vision problems; Syncope; Fatigue

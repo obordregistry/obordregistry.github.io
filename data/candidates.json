@@ -43420,7 +43420,7 @@
   },
   {
    "key": "doi:10.1016/j.envint.2021.107014",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Blast injury on harbour porpoises (Phocoena phocoena) from the Baltic Sea after explosions of deposits of World War II ammunition.",
    "year": 2022,
@@ -43436,11 +43436,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Post-mortem examination of 24 harbour porpoises after blasting of WWII ground mines examines blast injury outcomes (middle ear, lungs, GI tract, brain, acoustic organs), and the cadaver/post-mortem surrogate study is preclinical.",
+   "screenedOn": "2026-12-31",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Concerns injury to marine mammals themselves, with no stated relation to human injury. Excluded at the curator's direction, December 31, 2026.",
    "abstractSeen": true,
-   "recordNo": 3003
+   "removedRecordNo": 3003
   },
   {
    "key": "doi:10.1080/20008198.2021.1959116",
@@ -65443,7 +65443,7 @@
   },
   {
    "key": "doi:10.1002/ar.24033",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Marine Mammal Lung Dynamics when Exposed to Underwater Explosion Impulse.",
    "year": 2019,
@@ -65459,11 +65459,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
-   "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Computational fluid-structure model of underwater explosion shock wave loading on a cetacean thorax and air-filled lungs, examining primary blast injury susceptibility, meets the preclinical computational-model criterion for blast overpressure with an injury outcome.",
+   "screenedOn": "2026-12-31",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Concerns injury to marine mammals themselves, with no stated relation to human injury. Excluded at the curator's direction, December 31, 2026.",
    "abstractSeen": true,
-   "recordNo": 4056
+   "removedRecordNo": 4056
   },
   {
    "key": "doi:10.2105/ajph.2018.304773",
@@ -152118,7 +152118,7 @@
   },
   {
    "key": "doi:10.1016/s0168-0102(03)00101-9",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Blast-induced neurotrauma in whales",
    "year": 2003,
@@ -152134,11 +152134,11 @@
    "hasAbstract": false,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Post-mortem neuropathology of 37 minke whales after intra-body penthrite grenade detonation examines brain trauma caused by blast pressure waves, which is a preclinical animal study of blast neurotrauma.",
+   "screenedOn": "2026-12-31",
+   "screenedBy": "rules",
+   "screenReason": "Curator exclusion: Concerns injury to marine mammals themselves, with no stated relation to human injury. Excluded at the curator's direction, December 31, 2026.",
    "abstractSeen": true,
-   "recordNo": 3942
+   "removedRecordNo": 3942
   },
   {
    "key": "doi:10.1046/j.1469-8137.2003.00787.x",

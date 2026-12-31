@@ -62,7 +62,7 @@ const docs = files.map(f => JSON.parse(readFileSync(P(f), "utf8")));
 const all = docs.flatMap(d => d.records);
 const save = () => docs.forEach((d, i) => writeFileSync(P(files[i]), JSON.stringify(d, null, 1) + "\n"));
 const overrides = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")).records || {} : {};
-const fixed = r => (r.doi && overrides[r.doi.toLowerCase()]) || {};
+const fixed = r => (r.doi ? overrides[r.doi.toLowerCase()] : r.pmid ? overrides["pmid:" + r.pmid] : null) || {};
 
 // ---- Author keywords ----
 function tidy(list) {
@@ -142,7 +142,7 @@ all.forEach(settle);
 const SYSTEM = `You label the research methodology of one blast-exposure study for OBORD, a public registry used by clinicians and researchers. You read the title and abstract and record two labels. Accuracy matters more than coverage: when the title and abstract do not establish a label, answer "Not stated in abstract" rather than guess.
 
 APPROACH
-- Quantitative: the study collects or analyzes numerical data. This includes cohort, case-control, cross-sectional, and registry studies, trials, surveys scored numerically, imaging, biomarker, audiometric, and physical measurement studies, laboratory and field tests, animal and cell experiments, and case series that report counts, rates, or summary statistics for a group.
+- Quantitative: the study collects or analyzes numerical data. This includes cohort, case-control, cross-sectional, and registry studies, trials, surveys scored numerically, imaging, biomarker, audiometric, and physical measurement studies, laboratory and field tests, animal and cell experiments (including a paper that introduces an animal model and reports results from it), and case series that report counts, rates, or summary statistics for a group.
 - Qualitative: the data are words or observations analyzed for meaning or themes, for example interviews, focus groups, open-ended responses, or ethnography, with no numerical analysis as a main component. A clinical report describing a few patients' injuries and care is never Qualitative; it is Not applicable.
 - Mixed methods: the study deliberately combines a qualitative component (such as interviews or focus groups) with a quantitative one. Using several kinds of measurement is not mixed methods.
 - Not applicable: reviews, guidelines, consensus statements, policy documents, commentaries, descriptions of a program, device, protocol, or method with no results, purely computational or theoretical models, and reports of one or a few individual patients.

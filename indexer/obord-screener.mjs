@@ -48,7 +48,7 @@ const V = {
   reportCategory: ["U.S. government reports", "Reports to Congress", "NATO", "NATO member-country reports", "Allied nation reports", "Not a government or NATO report"],
   pubType: ["Technical report", "Report to Congress", "Testimony", "GAO report", "CRS report", "Proceedings", "Guideline", "Evidence synthesis", "Surveillance report", "Commissioned study"],
   focus: ["Medical", "Mitigation", "Exposure monitoring", "Policy", "Research agenda"],
-  category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
+  category: ["Occupational blast and health outcomes", "Exposure assessment and monitoring", "Brain injury mechanisms", "Injury mechanisms, other organ systems", "Blast physics and mitigation engineering", "Policy, official reports and surveillance"],
   type: ["Prospective cohort", "Retrospective cohort", "Cross-sectional", "Case-control", "Randomized trial", "Field study, exposed and control", "Field study, repeated measures", "Field exposure measurement", "Validation study", "Laboratory or field test", "Modeling or simulation", "Animal study", "Case series or case report", "Systematic review or meta-analysis", "Scoping review", "Narrative review", "Secondary analysis", "Technical or surveillance report", "Other"],
   organ: ["Brain and nervous system", "Auditory", "Vestibular", "Visual and ocular", "Pulmonary", "Cardiovascular", "Abdominal and gastrointestinal", "Musculoskeletal and extremity", "Skin and burns", "Not stated in abstract"],
   cond: ["Traumatic brain injury", "Cognitive problems and memory loss", "Headache", "Tinnitus", "Hearing loss", "Sleep disturbance", "PTSD", "Adjustment disorder",
@@ -67,6 +67,7 @@ ADMIT: peer-reviewed primary studies of any design; systematic, scoping, and nar
 
 EXCLUDE (decision "exclude"):
 - Not about blast overpressure (for example "blast" in another sense, gas or dust explosions in industry without a health or exposure focus on people, structural or materials engineering with no link to human protection, oncology, cell biology terms).
+- Studies of blast injury to marine animals (for example whales, porpoises, seals, sea turtles, or fish) as animals in their own right. Include one only when the title or abstract clearly relates its findings to human injury, as when zebrafish are used as a model of human brain injury.
 - Editorials, commentary, letters without data, news, errata, and conference announcements.
 
 HOW TO APPLY THE RULES:
@@ -84,6 +85,7 @@ HOLD (decision "hold"): use only when the title and abstract together cannot est
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
+- Topic: use "Brain injury mechanisms" only when the study examines the brain or nervous system. Use "Injury mechanisms, other organ systems" for how blast injures any other organ system, such as the eye, ear, lungs, heart, abdomen, or limbs.
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
 - report=true only for government technical, surveillance, or conference reports.
@@ -239,7 +241,7 @@ async function classify(c, b, abstract) {
 // Keep tags inside the vocabulary whatever comes back.
 function clean(x) {
   const pick = (k, v) => (V[k].includes(v) ? v : "");
-  return {
+  return topicForOrgans({
     decision: ["include", "exclude", "hold"].includes(x.decision) ? x.decision : "hold",
     reason: strip(x.reason).slice(0, 400),
     preclinical: !!x.preclinical, report: !!x.report,
@@ -252,7 +254,15 @@ function clean(x) {
     commissionedBy: x.report ? strip(x.commissionedBy).slice(0, 200) : "",
     pubTypes: x.report ? [...new Set((x.pubTypes || []).filter(c => V.pubType.includes(c)))] : [],
     focus: x.report ? [...new Set((x.focus || []).filter(c => V.focus.includes(c)))] : []
-  };
+  });
+}
+
+// "Brain injury mechanisms" is kept for work on the brain or nervous system. A study tagged
+// only with other organ systems takes the matching topic, whatever the model answers.
+function topicForOrgans(r) {
+  const named = (r.organs || []).filter(o => o !== "Not stated in abstract");
+  if (r.category === "Brain injury mechanisms" && named.length && !named.includes("Brain and nervous system")) r.category = "Injury mechanisms, other organ systems";
+  return r;
 }
 
 // A report the model places in a category goes to reports.html; one it judges not to be
@@ -295,10 +305,12 @@ for (const i of queue.items) {
 // excluded, provided its record is in data/screened.json. The corrected fields are
 // written onto the record after screening, on every run.
 const corrections = overrides.records || {};
+// Keyed by lower-case DOI, or by "pmid:<PMID>" for a work without a DOI.
+const correctionFor = w => (w.doi ? corrections[w.doi.toLowerCase()] : w.pmid ? corrections["pmid:" + w.pmid] : undefined);
 for (const i of queue.items) {
-  const fix = i.doi && corrections[i.doi.toLowerCase()];
+  const fix = correctionFor(i);
   if (!fix) continue;
-  const rec = i.recordNo ? screened.records.find(r => r.no === i.recordNo) : screened.records.find(r => (r.doi || "").toLowerCase() === i.doi.toLowerCase());
+  const rec = i.recordNo ? screened.records.find(r => r.no === i.recordNo) : screened.records.find(r => i.doi ? (r.doi || "").toLowerCase() === i.doi.toLowerCase() : r.pmid === i.pmid);
   if (!rec) { if (fix.include) console.log(`Curator include for ${i.doi} has no record in data/screened.json; restore it by hand.`); continue; }
   i.recordNo = rec.no; i.screening = "included"; i.screenedBy = "curator"; i.screenReason = "Curator correction: " + fix.reason;
 }
@@ -403,7 +415,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
 
 let corrected = 0;
 for (const r of screened.records) {
-  const fix = r.doi && corrections[r.doi.toLowerCase()];
+  const fix = correctionFor(r);
   if (!fix) continue;
   const { include, reason, ...fields } = fix;
   Object.assign(r, fields); r.correctedBy = "curator"; corrected++;
