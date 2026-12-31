@@ -276,7 +276,7 @@
     }
     if(t) p.set("q",t); if(st.set) p.set("setting",st.set); if(st.exp) p.set("exp",st.exp); if(fCond.value) p.set("cond",fCond.value);
     if(/^\d{4}$/.test(fFrom.value)) p.set("from",fFrom.value); if(/^\d{4}$/.test(fTo.value)) p.set("to",fTo.value);
-    if(fSort.value==="date") p.set("sort","date"); if(fPcl.checked) p.set("preclinical","1");
+    if(fSort.value==="date") p.set("sort","date"); if(!fPcl.checked) p.set("preclinical","0");
     return "https://obordregistry.org/"+(p.toString()?"?"+p.toString():"");
   }
 

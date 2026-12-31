@@ -133,6 +133,21 @@
   .rail select{width:100%;padding:8px 9px;font-size:.9rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
   .rail .field{margin:0 0 10px}
   .rail .field label{display:block;font-weight:600;font-size:.82rem;margin:0 0 4px}
+  .yrbox{margin:4px 0 12px}
+  .yrout{font-size:.88rem;margin:0 0 6px} .yrout b{font-variant-numeric:tabular-nums}
+  .yrhist{display:block;width:100%;height:56px} .yrhist rect{fill:var(--line)} .yrhist rect.on{fill:var(--accent)}
+  .yrs{position:relative;height:28px;margin:0 -1px}
+  .yrs:before{content:"";position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:var(--line)}
+  .yrfill{position:absolute;top:12px;height:4px;border-radius:2px;background:var(--accent)}
+  .yrs input{position:absolute;left:0;top:0;width:100%;height:28px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+  .yrs input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);cursor:grab}
+  .yrs input::-moz-range-thumb{pointer-events:auto;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);cursor:grab}
+  .yrs input::-webkit-slider-runnable-track{background:none} .yrs input::-moz-range-track{background:none}
+  .yrs input:focus-visible{outline:none} .yrs input:focus-visible::-webkit-slider-thumb{outline:2px solid var(--focus);outline-offset:2px} .yrs input:focus-visible::-moz-range-thumb{outline:2px solid var(--focus);outline-offset:2px}
+  .yrends{display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted)}
+  .showseg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 10px}
+  .showseg button{flex:1;font:inherit;font-size:.82rem;padding:8px 4px;border:0;border-right:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer} .showseg button:last-child{border-right:0}
+  .showseg button[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink)}
   .range{display:flex;align-items:center;gap:6px;margin:8px 0 0}
   .range input{width:100%;padding:7px 8px;font-size:.86rem;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink)}
   .range span{color:var(--muted)}
@@ -254,18 +269,31 @@
         <div class="grp">
           <fieldset>
             <legend>Time</legend>
+            <div class="yrbox">
+              <p class="yrout" aria-live="polite"><b id="yr-label"></b><br><span id="yr-n"></span></p>
+              <svg class="yrhist" id="yr-hist" preserveAspectRatio="none" role="img" aria-label="Studies per year"></svg>
+              <div class="yrs"><span class="yrfill" id="yr-fill"></span><input type="range" id="yr-lo" aria-label="Earliest year"><input type="range" id="yr-hi" aria-label="Latest year"></div>
+              <div class="yrends" aria-hidden="true"><span id="yr-min"></span><span id="yr-max"></span></div>
+            </div>
             <div class="opt"><input type="radio" id="t-any" name="time" value="any" checked><label for="t-any">Any time</label></div>
             <div class="opt"><input type="radio" id="t-2026" name="time" value="2026"><label for="t-2026">Since 2026</label></div>
             <div class="opt"><input type="radio" id="t-2024" name="time" value="2024"><label for="t-2024">Since 2024</label></div>
             <div class="opt"><input type="radio" id="t-2017" name="time" value="2017"><label for="t-2017">Since 2017</label></div>
-            <div class="opt"><input type="radio" id="t-custom" name="time" value="custom"><label for="t-custom">Custom range</label></div>
+            <input type="radio" id="t-custom" name="time" value="custom" hidden>
             <div class="range">
-              <input type="number" id="yr-from" inputmode="numeric" placeholder="From" aria-label="Custom range from year" min="1950" max="2100">
+              <input type="number" id="yr-from" inputmode="numeric" placeholder="From" aria-label="Custom range from year" min="1900" max="2100">
               <span aria-hidden="true">to</span>
-              <input type="number" id="yr-to" inputmode="numeric" placeholder="To" aria-label="Custom range to year" min="1950" max="2100">
+              <input type="number" id="yr-to" inputmode="numeric" placeholder="To" aria-label="Custom range to year" min="1900" max="2100">
             </div>
-            <div class="range" style="margin-top:8px"><button type="button" class="btn" id="yr-apply">Apply range</button></div>
           </fieldset>
+        </div>
+
+        <div class="grp">
+          <p class="glabel">Show</p>
+          <div class="showseg" id="showseg" role="group" aria-label="Which studies to show"><button type="button" data-s="all">All</button><button type="button" data-s="hum">Human</button><button type="button" data-s="pcl">Preclinical</button></div>
+          <div class="opt"><input type="checkbox" id="inc-pre" checked><label for="inc-pre">Preprints</label></div>
+          <input type="checkbox" id="inc-rep" checked hidden>
+          <input type="checkbox" id="inc-pcl" checked hidden>
         </div>
 
         <div class="grp">
@@ -286,13 +314,6 @@
           <div class="field"><label for="f-type">Study type</label><select id="f-type"><option value="">All study types</option></select></div>
           <fieldset class="field orgfs" id="f-meth-fs"><legend>Methodology</legend><p class="orgnote" id="ma-h"><span id="ma-l">Approach</span><span class="tipwrap"><button type="button" class="tip" aria-label="About approach" aria-describedby="tip-ma">i</button><span class="tipbox" role="tooltip" id="tip-ma" hidden>Reviews, modeling studies, guidelines, and reports of individual patients carry no methodology label.</span></span></p><div class="orglist" id="f-approach" role="group" aria-labelledby="ma-l"></div><p class="orgnote methsub"><span id="mt-l">Timing</span><span class="tipwrap"><button type="button" class="tip" aria-label="About timing" aria-describedby="tip-mt">i</button><span class="tipbox" role="tooltip" id="tip-mt" hidden>Timing describes studies of people. It is not applied to animal, cell, laboratory, or field-measurement work.</span></span></p><div class="orglist" id="f-timing" role="group" aria-labelledby="mt-l"></div></fieldset>
           <fieldset class="field orgfs" id="f-organ-fs"><legend>Organ system</legend><p class="orgnote">Select one or more organ systems.</p><span class="mode" id="organ-mode" role="group" aria-label="How to combine organ systems"><button type="button" data-mode="any" aria-pressed="true">Match any</button><button type="button" data-mode="all" aria-pressed="false">Match all</button></span><div class="orglist" id="f-organ"></div></fieldset>
-        </div>
-
-        <div class="grp">
-          <p class="glabel">Include</p>
-          <div class="opt"><input type="checkbox" id="inc-pre" checked><label for="inc-pre">Preprints</label></div>
-          <input type="checkbox" id="inc-rep" checked hidden>
-          <div class="opt"><input type="checkbox" id="inc-pcl"><label for="inc-pcl">Preclinical studies</label></div>
         </div>
 
         <div class="grp">
@@ -483,6 +504,36 @@ function obordStart(){
     setButtons();
   })();
 
+  // Studies per year for the current search, with a slider over them.
+  var Y0=Infinity,Y1=-Infinity; DATA.forEach(function(d){ if(d.year){ if(d.year<Y0) Y0=d.year; if(d.year>Y1) Y1=d.year; } });
+  var yLo=$("yr-lo"), yHi=$("yr-hi"), yrQueued=false;
+  [yLo,yHi].forEach(function(i){ i.min=Y0; i.max=Y1; i.step=1; }); yLo.value=Y0; yHi.value=Y1; $("yr-min").textContent=Y0; $("yr-max").textContent=Y1;
+  function yrRange(){
+    var t=timeVal(), a=Y0, b=Y1;
+    if(t==="custom"){ a=parseInt(yrFrom.value,10)||Y0; b=parseInt(yrTo.value,10)||Y1; } else if(t!=="any") a=parseInt(t,10);
+    return [Math.max(Y0,Math.min(a,Y1)),Math.min(Y1,Math.max(b,Y0))];
+  }
+  function drawYears(){
+    var c={}, top=1, R=yrRange(), n=0, w=Y1-Y0+1, h="";
+    DATA.forEach(function(d){ if(!d.year||!baseOK(d,true)||fails(d).length) return; c[d.year]=(c[d.year]||0)+1; if(c[d.year]>top) top=c[d.year]; if(d.year>=R[0]&&d.year<=R[1]) n++; });
+    for(var y=Y0;y<=Y1;y++) if(c[y]){ var k=Math.max(1.5,c[y]/top*54); h+='<rect x="'+(y-Y0+.08)+'" y="'+(56-k)+'" width=".84" height="'+k+'"'+(y>=R[0]&&y<=R[1]?' class="on"':'')+'><title>'+y+': '+c[y]+'</title></rect>'; }
+    var g=$("yr-hist"); g.setAttribute("viewBox","0 0 "+w+" 56"); g.innerHTML=h;
+    yLo.value=R[0]; yHi.value=R[1]; yLo.style.zIndex=R[0]>(Y0+Y1)/2?2:1; yHi.style.zIndex=R[0]>(Y0+Y1)/2?1:2;
+    yLo.setAttribute("aria-valuetext",R[0]+", "+n+" studies"); yHi.setAttribute("aria-valuetext",R[1]+", "+n+" studies");
+    $("yr-fill").style.left=(R[0]-Y0)/(Y1-Y0)*100+"%"; $("yr-fill").style.right=(Y1-R[1])/(Y1-Y0)*100+"%";
+    $("yr-label").textContent=R[0]+" to "+R[1]; $("yr-n").textContent=n.toLocaleString("en-US")+(n===1?" study":" studies");
+  }
+  function slide(e){
+    var a=+yLo.value, b=+yHi.value; if(a>b){ if(e.target===yLo) a=b; else b=a; yLo.value=a; yHi.value=b; }
+    yrFrom.value=a>Y0?a:""; yrTo.value=b<Y1?b:""; $(a>Y0||b<Y1?"t-custom":"t-any").checked=true;
+    if(yrQueued) return; yrQueued=true; requestAnimationFrame(function(){ yrQueued=false; render(); });
+  }
+  yLo.addEventListener("input",slide); yHi.addEventListener("input",slide);
+  document.querySelectorAll("#t-any,#t-2026,#t-2024,#t-2017").forEach(function(i){ i.addEventListener("change",function(){ yrFrom.value=""; yrTo.value=""; }); });
+  // All, human, or preclinical studies
+  function syncShow(){ var v=pclOnly?"pcl":incPcl.checked?"all":"hum"; Array.prototype.forEach.call($("showseg").children,function(b){ b.setAttribute("aria-pressed",String(b.dataset.s===v)); }); }
+  Array.prototype.forEach.call($("showseg").children,function(b){ b.addEventListener("click",function(){ pclOnly=b.dataset.s==="pcl"; incPcl.checked=b.dataset.s!=="hum"; render(); }); });
+
   function timeVal(){ var r=document.querySelector('input[name="time"]:checked'); return r?r.value:"any"; }
   function sortVal(){ var r=document.querySelector('input[name="sort"]:checked'); return r?r.value:"rel"; }
   function yearOK(d){
@@ -499,10 +550,10 @@ function obordStart(){
   function authorText(d){ return d.authors.map(function(a){return a[0]+" "+a[1];}).join(" "); }
   function hay(d){ return (d.title+" "+authorText(d)+" "+d.journal+" "+d.setting+" "+d.exposure+" "+d.stream+" "+d.category+" "+d.type+" "+d.population+" "+d.finding+" "+(d.cond||[]).join(" ")+" "+d.organs.join(" ")+" "+d.keywords.join(" ")+" "+methText(d)+" "+d.year).toLowerCase(); }
   // Filters that are not facets: a record failing one of these is out of every count.
-  function baseOK(d){
+  function baseOK(d,skipYear){
     var term=q.value.trim().toLowerCase();
     if(term && (d._h||(d._h=hay(d))).indexOf(term)===-1) return false;
-    if(!yearOK(d)) return false;
+    if(!skipYear && !yearOK(d)) return false;
     if(!incPre.checked && d.preprint) return false;
     if(!incPcl.checked && d.preclinical) return false;
     if(pclOnly && !d.preclinical) return false;
@@ -610,7 +661,7 @@ function obordStart(){
   }
 
   var page=1, keepPage=false, lastRows=[];
-  function render(){
+  function render(){ drawYears(); syncShow();
     var all=sortRows(DATA.filter(matches));
     var size=parseInt($("per-page").value,10)||25, pages=Math.max(1,Math.ceil(all.length/size));
     if(!keepPage) page=1; keepPage=false; if(page>pages) page=pages;
@@ -701,11 +752,10 @@ function obordStart(){
   incPcl.addEventListener("change",function(){ if(!incPcl.checked) pclOnly=false; render(); });
   incRep.addEventListener("change",function(){ if(!incRep.checked) repOnly=false; render(); });
   document.querySelectorAll('input[name="time"],input[name="sort"]').forEach(function(el){ el.addEventListener("change",render); });
-  $("yr-apply").addEventListener("click",function(){ $("t-custom").checked=true; render(); });
-  [yrFrom,yrTo].forEach(function(el){ el.addEventListener("input",function(){ if(timeVal()==="custom") render(); }); });
+  [yrFrom,yrTo].forEach(function(el){ el.addEventListener("change",function(){ $(yrFrom.value||yrTo.value?"t-custom":"t-any").checked=true; render(); }); });
   $("clear").addEventListener("click",function(){
     q.value=""; [$("f-status"),fSetting,fExp,fStream,fTopic,fType].forEach(function(s){ s.value=""; }); organSel=[]; organMode="any"; syncOrgans(); methSel={approach:[],timing:[]}; syncMeth(); setMode($("organ-mode"),"any"); condMode="any"; setMode($(".condbar")||document.querySelector(".condbar"),"any");
-    incPre.checked=true; incRep.checked=true; incPcl.checked=false; pclOnly=false; repOnly=false; setState=""; expState=""; setButtons(); yrFrom.value=""; yrTo.value="";
+    incPre.checked=true; incRep.checked=true; incPcl.checked=true; pclOnly=false; repOnly=false; setState=""; expState=""; setButtons(); yrFrom.value=""; yrTo.value="";
     $("t-any").checked=true; $("s-rel").checked=true; $("alert-note").textContent="";
     condSel=[]; syncConds();
     render(); q.focus();
@@ -806,8 +856,9 @@ function obordStart(){
   var CATALOG_AS_OF=fmtDate(window.OBORD_RECORDS&&window.OBORD_RECORDS.updated);
   function showStatus(v){
     $("clear").click();
-    if(v==="preclinical"){ incPcl.checked=true; pclOnly=true; }
-    else if(v==="rep"){ incRep.checked=true; repOnly=true; }
+    // The catalog headings count human studies, so each opens that same set.
+    if(v==="preclinical"){ pclOnly=true; } else incPcl.checked=false;
+    if(v==="rep"){ incRep.checked=true; repOnly=true; }
     else if(v==="civ"){ setState="civ"; setButtons(); }
     else if(EXPG[v]){ expState=v; }
     else if(v){ $("f-status").value=v; }
@@ -850,7 +901,7 @@ function obordStart(){
     if(t==="custom"){ if(/^\d{4}$/.test(yrFrom.value)) p.set("from",yrFrom.value); if(/^\d{4}$/.test(yrTo.value)) p.set("to",yrTo.value); }
     if(sortVal()==="date") p.set("sort","date");
     if(!incPre.checked) p.set("preprints","0");
-    if(pclOnly) p.set("preclinical","only"); else if(incPcl.checked) p.set("preclinical","1");
+    if(pclOnly) p.set("preclinical","only"); else if(!incPcl.checked) p.set("preclinical","0");
     if($("per-page").value!=="25") p.set("per",$("per-page").value);
     return p;
   }
@@ -878,7 +929,7 @@ function obordStart(){
     else if(/^\d{4}$/.test(from||"")||/^\d{4}$/.test(to||"")){ $("t-custom").checked=true; if(/^\d{4}$/.test(from||"")) yrFrom.value=from; if(/^\d{4}$/.test(to||"")) yrTo.value=to; }
     if(p.get("sort")==="date") $("s-date").checked=true;
     if(p.get("preprints")==="0") incPre.checked=false;
-    if(p.get("preclinical")==="1"){ incPcl.checked=true; }
+    if(p.get("preclinical")==="0"){ incPcl.checked=false; }
     if(p.get("preclinical")==="only"){ incPcl.checked=true; pclOnly=true; }
     if(["25","50","100"].indexOf(p.get("per"))!==-1) $("per-page").value=p.get("per");
     restoring=false;
@@ -905,11 +956,11 @@ function obordStart(){
     if(PRESETS.indexOf(t)!==-1) add("years, "+t+" onward",function(){ $("t-any").checked=true; });
     if(t==="custom" && (yrFrom.value||yrTo.value)) add("years, "+(yrFrom.value||"earliest")+" to "+(yrTo.value||"latest"),function(){ $("t-any").checked=true; yrFrom.value=""; yrTo.value=""; });
     if(!incPre.checked) add("preprints excluded",function(){ incPre.checked=true; });
-    if(pclOnly) add("preclinical studies only",function(){ pclOnly=false; incPcl.checked=false; });
-    else if(incPcl.checked) add("preclinical studies included",function(){ incPcl.checked=false; });
+    if(pclOnly) add("preclinical studies only",function(){ pclOnly=false; });
+    else if(!incPcl.checked) add("human studies only",function(){ incPcl.checked=true; });
     return L;
   }
-  function describe(){ var L=activeFilters(); if(!L.length) return "all human studies"; return L.map(function(x){ return x.text; }).reduce(function(acc,t){ return acc+(/^(or|and) /.test(t)?" ":"; ")+t; }); }
+  function describe(){ var L=activeFilters(); if(!L.length) return "all studies"; return L.map(function(x){ return x.text; }).reduce(function(acc,t){ return acc+(/^(or|and) /.test(t)?" ":"; ")+t; }); }
   var BUILD=null;
   fetch("data/build.json",{cache:"no-cache"}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(j&&/^[0-9a-f]{7,40}$/.test(j.commit||"")) BUILD=j; if(!$("citepanel").hidden) showCite(); }).catch(function(){});
   var MON=["Jan.","Feb.","Mar.","Apr.","May","June","July","Aug.","Sept.","Oct.","Nov.","Dec."], MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];

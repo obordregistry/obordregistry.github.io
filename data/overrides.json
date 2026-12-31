@@ -158,6 +158,40 @@
   "pmid:9435931": {
    "exposure": "High-level blast",
    "reason": "December 2026 audit: every person in the study was injured by an explosion; the exposure had been left as not stated."
+  },
+  "10.1016/j.apmr.2011.09.020": {
+   "setting": "Military",
+   "keywords": [
+    "Case report",
+    "Dizziness",
+    "Rehabilitation",
+    "Semicircular canals",
+    "Vertigo"
+   ],
+   "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the abstract does not mention law enforcement. Author keywords entered from the publisher's page."
+  },
+  "10.1016/j.pmr.2024.02.008": {
+   "cond": [
+    "Traumatic brain injury"
+   ],
+   "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the title and abstract name no other condition."
+  },
+  "10.1016/j.spinee.2013.06.098": {
+   "organs": [
+    "Musculoskeletal and extremity"
+   ],
+   "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the study examines spine fractures and amputation, not the brain or nervous system."
+  },
+  "10.1016/s0020-1383(03)00021-4": {
+   "cond": [],
+   "organs": [
+    "Musculoskeletal and extremity"
+   ],
+   "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the abstract reports head and facial injury and hand amputation; it does not report a brain injury."
+  },
+  "10.1016/s1474-4422(16)30057-6": {
+   "type": "Case series or case report",
+   "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the title and abstract describe a post-mortem case series."
   }
  }
 }

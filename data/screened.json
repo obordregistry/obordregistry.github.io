@@ -61551,7 +61551,7 @@
    "exposure": "High-level and low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
-   "type": "Cross-sectional",
+   "type": "Case series or case report",
    "population": "",
    "finding": "",
    "organs": [
@@ -61571,7 +61571,8 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "correctedBy": "curator"
   },
   {
    "no": 875,
@@ -106311,7 +106312,7 @@
    "doi": "10.1016/j.apmr.2011.09.020",
    "pmid": "22218137",
    "url": "https://doi.org/10.1016/j.apmr.2011.09.020",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -106332,9 +106333,16 @@
    "screenedBy": "claude-haiku-5-5",
    "screenedOn": "2026-12-08",
    "indexedFrom": "Europe PMC",
-   "keywords": [],
+   "keywords": [
+    "Case report",
+    "Dizziness",
+    "Rehabilitation",
+    "Semicircular canals",
+    "Vertigo"
+   ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "correctedBy": "curator"
   },
   {
    "no": 1582,
@@ -118689,11 +118697,7 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury",
-    "Post-concussive syndrome",
-    "PTSD",
-    "Headache",
-    "Depressive disorders"
+    "Traumatic brain injury"
    ],
    "preclinical": false,
    "preprint": false,
@@ -118709,7 +118713,8 @@
     "Traumatic brain injury"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "correctedBy": "curator"
   },
   {
    "no": 1793,
@@ -204587,8 +204592,7 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity",
-    "Brain and nervous system"
+    "Musculoskeletal and extremity"
    ],
    "cond": [],
    "preclinical": false,
@@ -204606,7 +204610,8 @@
     "Spine fractures"
    ],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "correctedBy": "curator"
   },
   {
    "no": 3530,
@@ -221250,12 +221255,9 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Musculoskeletal and extremity",
-    "Brain and nervous system"
+    "Musculoskeletal and extremity"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -221265,7 +221267,8 @@
    "indexedFrom": "Europe PMC, Crossref, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "correctedBy": "curator"
   },
   {
    "no": 3933,
