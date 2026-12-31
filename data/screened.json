@@ -40105,7 +40105,7 @@
    "doi": "10.3389/fneur.2020.541630",
    "pmid": "33041992",
    "url": "https://doi.org/10.3389/fneur.2020.541630",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -40138,7 +40138,8 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 577,
@@ -71995,7 +71996,7 @@
    "doi": "10.1016/j.nicl.2014.06.004",
    "pmid": "25009772",
    "url": "https://doi.org/10.1016/j.nicl.2014.06.004",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Diagnostic accuracy",
    "category": "Brain injury mechanisms",
@@ -72027,7 +72028,8 @@
    ],
    "approach": "Quantitative",
    "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 1026,
@@ -84260,7 +84262,7 @@
    "doi": "10.3389/fneur.2012.00107",
    "pmid": "22783223",
    "url": "https://doi.org/10.3389/fneur.2012.00107",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "High-level and low-level blast",
    "stream": "Diagnostic accuracy",
    "category": "Brain injury mechanisms",
@@ -84292,7 +84294,8 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 1205,
@@ -93097,7 +93100,7 @@
    "doi": "10.1121/10.0044264",
    "pmid": "42439523",
    "url": "https://doi.org/10.1121/10.0044264",
-   "setting": "Law enforcement",
+   "setting": "Military and law enforcement",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -93339,7 +93342,7 @@
    "doi": "10.3390/ijms27114669",
    "pmid": "42278209",
    "url": "https://doi.org/10.3390/ijms27114669",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -93371,7 +93374,8 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 1356,
@@ -149882,7 +149886,7 @@
    "doi": "10.1682/jrrd.2013.01.0008",
    "pmid": "24805895",
    "url": "https://doi.org/10.1682/jrrd.2013.01.0008",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -149921,7 +149925,8 @@
    ],
    "approach": "Quantitative",
    "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "abstract"
   },
   {
    "no": 2291,
@@ -150606,7 +150611,7 @@
    "doi": "10.3389/fneur.2013.00119",
    "pmid": "23966976",
    "url": "https://doi.org/10.3389/fneur.2013.00119",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -150629,7 +150634,8 @@
    "keywords": [],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 2303,
@@ -195667,7 +195673,7 @@
    "doi": "10.1016/j.sdentj.2017.08.002",
    "pmid": "30166879",
    "url": "https://doi.org/10.1016/j.sdentj.2017.08.002",
-   "setting": "Not stated in abstract",
+   "setting": "Civilian occupational",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -195695,7 +195701,8 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 3290,
@@ -196938,7 +196945,7 @@
    "doi": "10.1089/pho.2015.4037",
    "pmid": "28001756",
    "url": "https://doi.org/10.1089/pho.2015.4037",
-   "setting": "Military",
+   "setting": "Not setting-specific",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Mitigation",
    "category": "",
@@ -196977,7 +196984,6 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingFrom": "abstract",
    "settingRead": "2026-12-31"
   },
   {
@@ -206480,7 +206486,7 @@
    "doi": "10.4046/trd.2013.74.3.134",
    "pmid": "23579787",
    "url": "https://doi.org/10.4046/trd.2013.74.3.134",
-   "setting": "Not stated in abstract",
+   "setting": "Civilian occupational",
    "exposure": "High-level blast",
    "stream": "Diagnostic accuracy",
    "category": "Occupational blast and health outcomes",
@@ -206506,7 +206512,8 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "settingFrom": "full text"
   },
   {
    "no": 3575,
@@ -210732,7 +210739,7 @@
    "doi": "10.1007/s00106-011-2349-1",
    "pmid": "21732148",
    "url": "https://doi.org/10.1007/s00106-011-2349-1",
-   "setting": "Civilian, non-occupational",
+   "setting": "Not setting-specific",
    "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -210757,7 +210764,6 @@
    "keywords": [],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingFrom": "abstract",
    "settingRead": "2026-12-31"
   },
   {
@@ -212927,7 +212933,7 @@
    "doi": "10.1001/dmp.v4n2.hra10003",
    "pmid": "20526138",
    "url": "https://doi.org/10.1001/dmp.v4n2.hra10003",
-   "setting": "Civilian, non-occupational",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -212950,7 +212956,6 @@
    "keywords": [],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingFrom": "abstract",
    "settingRead": "2026-12-31"
   },
   {
