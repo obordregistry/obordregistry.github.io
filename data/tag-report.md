@@ -1,95 +1,4220 @@
 # OBORD tag check
 
-Run 2026-12-31T20:12:08.509Z. Model: claude-haiku-5-5. Trial: no record was changed.
+Run 2026-12-31T20:22:45.384Z. Model: claude-haiku-5-5. Trial: no record was changed.
 
-- Records read: 60
-- With at least one tag to change: 28
+- Records read: 4059
+- With at least one tag to change: 1576
   - Group: 0
-  - Setting: 2
-  - Exposure: 7
-  - Study type: 1
-  - Organ systems: 7
-  - Conditions: 19
-- Errors, to be read next run: 0
-- Tokens: 196136 in, 22141 out
+  - Setting: 190
+  - Exposure: 252
+  - Study type: 75
+  - Organ systems: 401
+  - Conditions: 1004
+- Errors, to be read next run: 22
+- Tokens: 13129821 in, 1449840 out
 
 ## Changes
 
+- No. 20 | Real-time Detection of Blast Overpressure Effects on Human Brain Function Using Portable Electroencephalography | https://doi.org/10.64898/2026.11.25.26369003
+  - Setting: Military and law enforcement to Law enforcement
+- No. 22 | Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury | https://doi.org/10.3389/fneur.2026.1935479
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 23 | Auditory Symptom Severity: Contributions of Noise Exposure Symptoms and Blast History in Normal-Hearing Service Members | https://pubmed.ncbi.nlm.nih.gov/43055756/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 24 | Deterioration of auditory function and cochlear histopathology in blast-induced perilymphatic fistula in mice | https://pubmed.ncbi.nlm.nih.gov/43056998/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 25 | Mechanosensitive cardiac responses to repeated low-level blast exposure: Mechanisms and cardiovascular consequences | https://doi.org/10.36922/ejmo025430444
+  - Conditions: Fatigue to none
+- No. 26 | Repetitive blast TBI drives chronic sex-dependent paroxysmal motor behaviors and sleep disruption | https://pubmed.ncbi.nlm.nih.gov/42988305/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level blast
+- No. 28 | A narrative review of advances in experimental models of bTBI and neurobehavioral outcome measures | https://pubmed.ncbi.nlm.nih.gov/43022400/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 30 | Neurological and cognitive-behavioral consequences of mild blast-induced traumatic brain injury in an experimental model | https://doi.org/10.26565/2312-5675-2026-37-06
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; PTSD; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Anxiety disorders
+- No. 31 | Repetitive low-level blast exposure and brain health: State-of-the-science and clinical priorities in 2026 | https://pubmed.ncbi.nlm.nih.gov/42945592/
+  - Conditions: Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome; Traumatic brain injury to Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Traumatic brain injury
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Traumatic brain injury
+- No. 34 | Chronic post-traumatic stress disorder-related behavioral traits develop in female rats exposed to repetitive low-level blast injury and are reversible with (2R,6R)-hydroxynorketamine | https://pubmed.ncbi.nlm.nih.gov/42908602/
+  - Conditions: Cognitive problems and memory loss; PTSD; Anxiety disorders to Cognitive problems and memory loss; PTSD; Traumatic brain injury
+- No. 36 | Neurotrauma During Military Training: Results of the INVestigating traIning assoCiated blasT pAthology (INVICTA) Study | https://pubmed.ncbi.nlm.nih.gov/42817759/
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular to Brain and nervous system; Auditory; Visual and ocular
+  - For the operator: condition may be background only: Vision problems; exposure may be: High-level and low-level blast
+- No. 39 | PDE5 inhibition restores mitochondrial function and improves neurobehavioral outcomes after repeated mild blast TBI | https://pubmed.ncbi.nlm.nih.gov/42759178/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; PTSD to Traumatic brain injury; Anxiety disorders
+  - Setting: Not setting-specific to Military
+- No. 40 | Effects of Repetitive Low-Level Blast Exposure on Mental Health in Veterans | https://doi.org/10.48550/arxiv.2609.25279
+  - Exposure: Occupational proxy to Low-level blast
+  - For the operator: condition may be missing: Traumatic brain injury; condition may be missing: Cognitive problems and memory loss; condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 41 | Early Detection of Blast-Induced Hidden Hearing Loss in Military Personnel Using an Extended Audiological Battery | https://pubmed.ncbi.nlm.nih.gov/42793771/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training
+- No. 42 | Suicidality, care access, and knowledge deficits lead priorities on blast overpressure/mTBI in an Australian special operations forces survey and their implications for evolving U.S. Warfighter brain health initiatives | https://pubmed.ncbi.nlm.nih.gov/42781398/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders
+- No. 43 | Depression and cognitive performance in post-9/11 veterans accounting for trauma-related clinical burden | https://pubmed.ncbi.nlm.nih.gov/42806365/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; PTSD; Traumatic brain injury to Cognitive problems and memory loss; Depressive disorders; Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 47 | Utility of the Brain Gauge in Traumatic Brain Injury: Results of the Al Asad Missile Exposure Traumatic Brain Injury and Health Implications Study | https://pubmed.ncbi.nlm.nih.gov/41445223/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury
+- No. 52 | Exploring the Relationship Between Hearing Status, Cognitive Function, and Neurological Symptom Burden: The Impact of Hearing Aids on Veteran Health | https://pubmed.ncbi.nlm.nih.gov/42560200/
+  - Conditions: Hearing loss; Dizziness, vertigo, and balance; Cognitive problems and memory loss; Post-concussive syndrome to Hearing loss; Dizziness, vertigo, and balance; Cognitive problems and memory loss
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 55 | Non-invasive Vagal Nerve Stimulation as a Potential Treatment for Repetitive Blast Trauma | https://doi.org/10.64898/2026.07.13.737563
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal to Brain and nervous system
+  - For the operator: condition may be background only: Post-concussive syndrome; exposure may be: High-level blast
+- No. 60 | Concussion Clinical Subtypes and Modifiers: A Framework for Longitudinal Study of Low-Level Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/42429612/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Dizziness, vertigo, and balance; Sleep disturbance; Anxiety disorders; Depressive disorders; Cognitive problems and memory loss to Traumatic brain injury; Headache; Dizziness, vertigo, and balance; Sleep disturbance; Anxiety disorders; Depressive disorders; Cognitive problems and memory loss
+  - For the operator: condition may be missing: Vision problems; condition may be background only: Depressive disorders; condition may be background only: Cognitive problems and memory loss; exposure may be: Blast exposure, multiple definitions
+- No. 61 | Head Injuries and Mental Health in Law Enforcement and Corrections Officers: Results From a Statewide Survey | https://pubmed.ncbi.nlm.nih.gov/42415247/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Depressive disorders; PTSD to Traumatic brain injury; Depressive disorders; PTSD
+- No. 64 | Occupational Risk of Low-Level Blast Exposure and Health Outcomes: A Longitudinal Study of Postdeployment Army Enlisted Active Duty Soldiers | https://pubmed.ncbi.nlm.nih.gov/42440265/
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Brain and nervous system
+- No. 67 | Some Characteristics of the Long-Term Consequences of Traumatic Brain Injuries Sustained in Combat Conditions | https://doi.org/10.61788/njn.v1i29.01
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Sleep disturbance; PTSD; Post-concussive syndrome; Dizziness, vertigo, and balance; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Tinnitus; Sleep disturbance; PTSD; Post-concussive syndrome; Dizziness, vertigo, and balance
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 70 | Rapid Intracellular Delivery of Human Heat Shock Protein 72 Prevents Memory Loss and Inhibits Neurodegeneration up to 9 Days After a Blast Injury | https://doi.org/10.64898/2026.06.11.726712
+  - Setting: Not setting-specific to Military
+- No. 79 | Respiratory symptoms and pulmonary physiologic outcomes among post-9/11 veterans with blast exposure | https://pubmed.ncbi.nlm.nih.gov/42205445/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 83 | Using the Modified Vestibular/Ocular Motor Screening Tool to Identify Blast Exposure Effects in Military Service Members | https://pubmed.ncbi.nlm.nih.gov/41206909/
+  - Conditions: Dizziness, vertigo, and balance; Headache; Post-concussive syndrome; Traumatic brain injury to Dizziness, vertigo, and balance; Headache; Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 84 | Blast Exposure Does Not Increase Blood Biomarkers of Neurodegeneration in Service Members and Veterans with and Without Uncomplicated Mild TBI | https://pubmed.ncbi.nlm.nih.gov/42032849/
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 85 | Characterizing Auditory Deficits in Veterans With Traumatic Brain Injury: A Principal Component Analysis Approach | https://pubmed.ncbi.nlm.nih.gov/42043317/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Hearing loss; Tinnitus to Traumatic brain injury; Cognitive problems and memory loss; Hearing loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 86 | Auditory deficits and brain injury (Koerner et al., 2026) | https://doi.org/10.23641/asha.32060232
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Hearing loss; Tinnitus; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Hearing loss; Post-concussive syndrome
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 89 | Convergent Validity and Test-Retest Reliability of the Blast Exposure Threshold Survey Among Army Special Operations Forces | https://pubmed.ncbi.nlm.nih.gov/41774836/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 90 | Brain MRI Analysis of Cumulative Blast Exposure and Intracranial Aneurysms in Special Operations Forces | https://pubmed.ncbi.nlm.nih.gov/41979463/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 91 | Effect of Traumatic Brain Injury on Sensorimotor Gating | https://pubmed.ncbi.nlm.nih.gov/41905475/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Hearing loss to Traumatic brain injury; Hearing loss
+  - For the operator: condition may be missing: Cognitive problems and memory loss; condition may be missing: PTSD; condition may be missing: Depressive disorders; condition may be background only: Hearing loss
+- No. 94 | Post-traumatic stress disorder: pathogenesis, epidemiological characteristics, animal models, and potential therapeutic strategies | https://pubmed.ncbi.nlm.nih.gov/41953056/
+  - Conditions: Traumatic brain injury; PTSD; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Sleep disturbance to Traumatic brain injury; PTSD; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders
+  - For the operator: exposure may be: High-level blast; group may be: Human
+- No. 95 | Signs of cognitive deficit in military personnel with brain injury | https://doi.org/10.17721/1728-2217.2026.65.20-25
+  - Exposure: Not stated in abstract to High-level blast
+- No. 96 | Pontine pathology mediates common symptoms of blast-induced chronic mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/41884602/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Sleep disturbance; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome; Sleep disturbance
+  - For the operator: group may be: Human; study type may be: Field study, exposed and control
+- No. 100 | Concussion pathophysiology: From biomechanical insult to clinical phenotype – or is injury truly the beginning? | https://pubmed.ncbi.nlm.nih.gov/42264871/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; Post-concussive syndrome; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; Post-concussive syndrome
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 104 | Identification of immune cell subsets involved in retinal ganglion cell damage following blast exposure | https://pubmed.ncbi.nlm.nih.gov/41794317/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 109 | Electroencephalographic findings and 5‐year risk of posttraumatic epilepsy after mild traumatic brain injury: Insights from Second Karabakh War veterans | https://pubmed.ncbi.nlm.nih.gov/41642101/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 112 | Evaluating the efficacy of a personalised sub-symptomatic exercise treatment programme for rehabilitation of military service members with persistent symptoms following mild traumatic brain injury: a randomised controlled trial | https://pubmed.ncbi.nlm.nih.gov/41626582/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Fatigue to Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 114 | Integrated Blood Biomarker and Neurobehavioural Signatures of Latent Neuroinjury in Experienced Military Breachers Exposed to Repetitive Low-Intensity Blast | https://pubmed.ncbi.nlm.nih.gov/41596245/
+  - Conditions: Post-concussive syndrome; Cognitive problems and memory loss to Post-concussive syndrome; Cognitive problems and memory loss; Traumatic brain injury
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 115 | Genetic Diversity Influences Response and Outcome to Blast Traumatic Brain Injury in a Murine Model | https://pubmed.ncbi.nlm.nih.gov/42756452/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance to Traumatic brain injury
+- No. 116 | Physiological Signatures in Blast Overpressure: Implications for Wearable Monitoring | https://doi.org/10.54941/ahfe1008215
+  - Conditions: Cognitive problems and memory loss; Dizziness, vertigo, and balance to Dizziness, vertigo, and balance
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Scoping review
+- No. 118 | Beyond the Single Event: Blast-Related Traumatic Brain Injury as an Acute and Cumulative Neurological Continuum: An Interpretive Narrative Review | https://doi.org/10.2139/ssrn.7269020
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Sleep disturbance; Headache; Dizziness, vertigo, and balance to Traumatic brain injury; PTSD; Sleep disturbance; Dizziness, vertigo, and balance
+  - For the operator: condition may be background only: Dizziness, vertigo, and balance; exposure may be: Blast exposure, multiple definitions
+- No. 121 | Assessment of the estrous cycle in rats after experimental blast-induced brain injury | https://doi.org/10.26641/1997-9665.2025.4.36-41
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal to Brain and nervous system
+- No. 122 | Repetitive Blast Exposure Drives Chronic Pain in Female Rats | https://pubmed.ncbi.nlm.nih.gov/41411066/
+  - Conditions: Traumatic brain injury; Headache; Anxiety disorders; Depressive disorders to Traumatic brain injury; Anxiety disorders; Depressive disorders
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 123 | The Impact of Mild Traumatic Brain Injury Sustained with Blast or Nonblast Mechanism During Combat or Noncombat Deployment on Community Reintegration | https://pubmed.ncbi.nlm.nih.gov/41334709/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; PTSD; Depressive disorders
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be background only: Depressive disorders
+- No. 125 | Minocycline partially reverses established PTSD-related behavioral traits in rats exposed to repetitive low-level blast injury | https://pubmed.ncbi.nlm.nih.gov/41409221/
+  - Conditions: Cognitive problems and memory loss; Anxiety disorders; PTSD to Cognitive problems and memory loss; Anxiety disorders; PTSD; Traumatic brain injury
+  - Setting: Not setting-specific to Military
+- No. 126 | Long-Term Postdeployment Clinical Subtypes of Risk and Resiliency in Brain Injury and Neurodegeneration | https://pubmed.ncbi.nlm.nih.gov/41370079/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; PTSD; Post-concussive syndrome; Chronic traumatic encephalopathy and neurodegeneration to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be missing: Delirium and dementia; condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 131 | The impact of repetitive exposure to low-level blast on neurocognitive function in Canadian Armed Forces’ breachers, snipers, and military controls | https://pubmed.ncbi.nlm.nih.gov/41215664/
+  - Conditions: Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders to Cognitive problems and memory loss; PTSD
+- No. 133 | Shockwaves of War: Neurobehavioral Symptom Analysis Post-Al Asad Missile Strike, 2020 | https://pubmed.ncbi.nlm.nih.gov/40504679/
+  - Conditions: Cognitive problems and memory loss; Headache; Sleep disturbance; Anxiety disorders; Post-concussive syndrome to Headache; Sleep disturbance; Anxiety disorders; Post-concussive syndrome
+- No. 136 | Blast Overpressure-Induced Neuroinflammation and Axonal Injury in the Spinal Cord of Ferrets | https://pubmed.ncbi.nlm.nih.gov/41154146/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast
+- No. 137 | Wartime blast induced mild traumatic brain injury in the military, damage to white matter tracts, and neuropsychological symptoms: a systematic review | https://pubmed.ncbi.nlm.nih.gov/40996480/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: exposure may be: High-level blast
+- No. 141 | BLAST-RELATED TRAUMATIC BRAIN INJURY: A COMPREHENSIVE ASSESSMENT OF RISK FACTORS AND REHABILITATION PERSPECTIVES (review of the literature) | https://doi.org/10.36927/2079-0325-v33-is3-2025-4
+  - Conditions: Traumatic brain injury; PTSD; Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome; Sleep disturbance to Traumatic brain injury; PTSD; Chronic traumatic encephalopathy and neurodegeneration; Sleep disturbance
+  - For the operator: condition may be background only: Sleep disturbance; study type may be: Systematic review or meta-analysis
+- No. 142 | Blast-Related Mild Traumatic Brain Injury: Case Report Highlighting the Long-Term Neurocognitive Sequelae Following Blast Exposure in Veterans | https://pubmed.ncbi.nlm.nih.gov/40964462/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance
+- No. 143 | Finite Element Modeling of Viscoelastic Cochlear Components Under Acoustic and Blast Wave Transmission | https://pubmed.ncbi.nlm.nih.gov/40984157/
+  - Conditions: none to Hearing loss
+  - For the operator: condition may be missing: Tinnitus; exposure may be: Blast exposure, multiple definitions
+- No. 148 | Characterization of a Ferret Model of Traumatic Brain Injury due to Under‐Vehicle Blast, Controlled Cortical Impact, or Blast Plus Impact | https://pubmed.ncbi.nlm.nih.gov/40948389/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Depressive disorders
+- No. 154 | Relationship between hearing loss and body injuries caused by various firearms at a war site: A retrospective study | https://pubmed.ncbi.nlm.nih.gov/40765190/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - Organ systems: Auditory; Brain and nervous system; Visual and ocular; Musculoskeletal and extremity to Auditory; Visual and ocular; Musculoskeletal and extremity
+- No. 156 | Alterations in topology, cost, and dynamics of gamma-band EEG functional networks in a preclinical model of traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/41132686/
+  - Organ systems: Brain and nervous system; Auditory to Brain and nervous system
+  - For the operator: condition may be missing: Cognitive problems and memory loss
+- No. 157 | Effect of blast exposure on sensorimotor gating and fear memory | https://pubmed.ncbi.nlm.nih.gov/40659104/
+  - Conditions: Cognitive problems and memory loss to Cognitive problems and memory loss; Traumatic brain injury
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 160 | Identification of Serum Biomarkers for Blast-induced Traumatic Brain Injuries: Low vs . High-intensity Exposure in a Rat Model | https://pubmed.ncbi.nlm.nih.gov/40578980/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal to Brain and nervous system
+- No. 161 | Serotonin 5-HT2A receptor expression is chronically decreased in the anterior cerebral cortex of male rats following repetitive low-level blast exposure | https://pubmed.ncbi.nlm.nih.gov/40635716/
+  - Conditions: Cognitive problems and memory loss; PTSD to Cognitive problems and memory loss; PTSD; Traumatic brain injury
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Depressive disorders
+- No. 163 | Blast injury syndrome. Migraine of vestibular origin | https://doi.org/10.22141/2224-0713.21.4.2025.1189
+  - Conditions: Traumatic brain injury; Headache; Migraine; Dizziness, vertigo, and balance; Cognitive problems and memory loss; Anxiety disorders; Sleep disturbance to Traumatic brain injury; Headache; Migraine; Dizziness, vertigo, and balance; Cognitive problems and memory loss
+  - For the operator: study type may be: Cross-sectional
+- No. 171 | Blast-induced mild-traumatic brain injury : identifying molecular biosignatures associated with post-traumatic deficits and disease progression | https://doi.org/10.32469/10355/110069
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Depressive disorders; PTSD to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss; exposure may be: High-level and low-level blast
+- No. 173 | 1289 Presence and Impact of Blast-induced Traumatic Brain Injury on Sleep Health in post-9/11 Veterans | https://doi.org/10.1093/sleep/zsaf090.1289
+  - Exposure: Occupational proxy to Blast exposure, multiple definitions
+- No. 176 | Temporal Dynamics of Retinal Inflammation Following Blast Exposure in a Ferret Model | https://pubmed.ncbi.nlm.nih.gov/40309160/
+  - Conditions: none to Vision problems
+- No. 181 | Distinct Functional MRI Connectivity Patterns and Cortical Volume Variations Associated with Repetitive Blast Exposure in Special Operations Forces Members | https://pubmed.ncbi.nlm.nih.gov/40167438/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD to Traumatic brain injury
+- No. 182 | Dysregulation of Retinal Melatonin Biosynthetic Pathway and Differential Expression of Retina-Specific Genes Following Blast-Induced Ocular Injury in Ferrets | https://pubmed.ncbi.nlm.nih.gov/40137463/
+  - Conditions: none to Vision problems
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 193 | Comparative lipid profiling reveals the differential response of distinct lipid subclasses in blast and blunt-induced mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/39788308/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders to Traumatic brain injury; Anxiety disorders
+- No. 195 | Evaluation of Test Methods on Personal Protective Equipment for Blast Overpressure | https://doi.org/10.52202/078352-0044
+  - Organ systems: Visual and ocular; Pulmonary; Cardiovascular to Visual and ocular; Pulmonary
+  - For the operator: group may be: Preclinical
+- No. 196 | Myelin Quantification Using Ultrashort Echo Time Magnetization Transfer Ratio in a Mouse Model of Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/39994838/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: condition may be missing: Anxiety disorders; exposure may be: Low-level blast
+- No. 202 | A review of long-term outcomes of repetitive concussive and subconcussive blast exposures in the military and limitations of the literature | https://pubmed.ncbi.nlm.nih.gov/39718244/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; PTSD; Post-concussive syndrome; Headache to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 203 | 3D Computational Modeling of Blast Transmission through the Fluid-Filled Cochlea and Hair Cells | https://pubmed.ncbi.nlm.nih.gov/39648244/
+  - Setting: Not stated in abstract to Military
+- No. 207 | EEG hyperexcitability and hyperconnectivity linked to GABAergic inhibitory interneuron loss following traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/39605970/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 211 | Blast Exposure, Tinnitus, Hearing Loss, and Postdeployment Quality of Life in U.S. Veterans: A Longitudinal Analysis | https://pubmed.ncbi.nlm.nih.gov/39439050/
+  - Organ systems: Auditory; Not stated in abstract to Auditory
+- No. 215 | microRNA Profile Changes in Brain, Cerebrospinal Fluid, and Blood Following Low-Level Repeated Blast Exposure in a Rat Model | https://pubmed.ncbi.nlm.nih.gov/39535039/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss
+- No. 216 | Repetitive subconcussion results in disrupted neural activity independent of concussion history | https://pubmed.ncbi.nlm.nih.gov/39440300/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Fatigue; Sleep disturbance; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 219 | Temporal differential effects of post-injury alcohol consumption in a mouse model of blast-induced traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/39369945/
+  - Setting: Not stated in abstract to Military
+- No. 220 | Alterations in Endogenous Stem Cell Populations in the Acute Phase of Blast-Induced Spinal Cord Injury | https://pubmed.ncbi.nlm.nih.gov/39473160/
+  - Conditions: Anxiety disorders; Dizziness, vertigo, and balance to Anxiety disorders
+  - Setting: Not setting-specific to Military
+- No. 223 | The Functional Connectome and Long-Term Symptom Presentation Associated With Mild Traumatic Brain Injury and Blast Exposure in Combat Veterans | https://pubmed.ncbi.nlm.nih.gov/39150013/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 224 | Characterization of an Advanced Blast Simulator for Investigation of Large Scale Blast Traumatic Brain Injury Studies | https://pubmed.ncbi.nlm.nih.gov/39277548/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: group may be: Preclinical
+- No. 227 | The effect of dietary omega-6 fatty acid enrichment in rodent models of military-relevant acute traumatic psychological stress and traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/41853505/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal to Brain and nervous system
+- No. 228 | Systemic inflammation following traumatic injury and its impact on neuroinflammatory gene expression in the rodent brain | https://pubmed.ncbi.nlm.nih.gov/39198925/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Brain and nervous system; Musculoskeletal and extremity; Skin and burns
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 231 | Anxiety-like Characteristics, Forepaw Thermal Sensitivity Changes and Glial Alterations 1 Month After Repetitive Blast Traumatic Brain Injury in Male Rats | https://pubmed.ncbi.nlm.nih.gov/39544640/
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Brain and nervous system
+- No. 232 | MicroRNA-based engineered mesenchymal stem cell extracellular vesicles to treat visual deficits after blast-induced trauma | https://pubmed.ncbi.nlm.nih.gov/39128668/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Vision problems
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 234 | Cumulative Blast Impulse Is Predictive for Changes in Chronic Neurobehavioral Symptoms Following Low Level Blast Exposure during Military Training | https://pubmed.ncbi.nlm.nih.gov/38553989/
+  - Conditions: Cognitive problems and memory loss; Post-concussive syndrome; Headache; Sleep disturbance; Dizziness, vertigo, and balance; Anxiety disorders; Depressive disorders; PTSD to Post-concussive syndrome
+  - For the operator: condition may be background only: Post-concussive syndrome; exposure may be: High-level and low-level blast; group may be: Human
+- No. 235 | 3D Computational Modeling of Blast Wave Transmission in Human Ear From External Ear to Cochlear Hair Cells: A Preliminary Study | https://pubmed.ncbi.nlm.nih.gov/39160868/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Tinnitus; condition may be background only: Hearing loss
+- No. 237 | Blast Exposure Associations With Hearing Loss and Self‐Reported Hearing Difficulty | https://pubmed.ncbi.nlm.nih.gov/38984918/
+  - Conditions: Hearing loss to Hearing loss; Tinnitus
 - No. 241 | Effects of Blast- and Impact-Related Concussion on Persistent Sleep Problems | https://pubmed.ncbi.nlm.nih.gov/38916404/
   - Conditions: Traumatic brain injury; Sleep disturbance; PTSD; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; Sleep disturbance; PTSD; Depressive disorders
-  - For the operator: exposure may be: High-level blast and occupational proxy
+- No. 242 | Multifunctional redox modulator prevents blast-induced loss of cochlear and vestibular hair cells and auditory spiral ganglion neurons | https://pubmed.ncbi.nlm.nih.gov/38961203/
+  - Setting: Not setting-specific to Military
+- No. 243 | Individualized high-resolution analysis to categorize diverse learning and memory deficits in tau rTg4510 mice exposed to low-intensity blast | https://pubmed.ncbi.nlm.nih.gov/38948027/
+  - Conditions: Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration to Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Traumatic brain injury
+  - For the operator: condition may be missing: Delirium and dementia; condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 245 | Macroscopic changes in aquaporin-4 underlie blast traumatic brain injury-related impairment in glymphatic function | https://pubmed.ncbi.nlm.nih.gov/38802114/
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; group may be: Human; study type may be: Field study, exposed and control
+- No. 247 | Blast Traumatic Brain Injury Induces Long-Term Alterations in Inflammatory Gene Expression in Chinchilla Brains | https://doi.org/10.1101/2024.05.24.595770
+  - Setting: Not setting-specific to Military
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be missing: Cognitive problems and memory loss; condition may be missing: PTSD; condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 251 | Increased [ 18 F]Fluorodeoxyglucose Uptake in the Left Pallidum in Military Veterans with Blast-Related Mild Traumatic Brain Injury: Potential as an Imaging Biomarker and Mediation with Executive Dysfunction and Cognitive Impairment | https://pubmed.ncbi.nlm.nih.gov/38661540/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome
+  - For the operator: exposure may be: High-level blast; study type may be: Cross-sectional
+- No. 255 | Blast injury: Impact to the cornea | https://pubmed.ncbi.nlm.nih.gov/38677709/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Vision problems
+- No. 256 | Impact of repeated blast exposure on active-duty United States Special Operations Forces | https://pubmed.ncbi.nlm.nih.gov/38648470/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; PTSD; Headache; Traumatic brain injury to Cognitive problems and memory loss; Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury; study type may be: Prospective cohort
+- No. 257 | Blast Exposure Alters Synaptic Connectivity in the Mouse Auditory Cortex | https://pubmed.ncbi.nlm.nih.gov/38047526/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+- No. 258 | Quantitative proteomic profiling in brain subregions of mice exposed to open-field low-intensity blast reveals position-dependent blast effects | https://pubmed.ncbi.nlm.nih.gov/41834845/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Low-level blast
+- No. 260 | Traumatic brain injury and occupational risk of low-level blast exposure on adverse career outcomes: an examination of administrative and medical separations from Service (2005–2015) | https://pubmed.ncbi.nlm.nih.gov/38689879/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Migraine; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders; Adjustment disorder to Traumatic brain injury; Cognitive problems and memory loss; Headache; Migraine; Post-concussive syndrome
+- No. 261 | Study protocol: Identifying transcriptional regulatory alterations of chronic effects of blast and disturbed sleep in United States Veterans | https://pubmed.ncbi.nlm.nih.gov/38536869/
+  - Conditions: Sleep disturbance; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders; Headache; Traumatic brain injury to Sleep disturbance; Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Blast exposure, multiple definitions; study type may be: Other
+- No. 263 | Lifetime blast exposure is not related to cognitive performance or psychiatric symptoms in US military personnel | https://pubmed.ncbi.nlm.nih.gov/38494345/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; PTSD; Post-concussive syndrome; Traumatic brain injury to Cognitive problems and memory loss; PTSD; Traumatic brain injury
+- No. 264 | Association of Blast Exposure in Military Breaching with Intestinal Permeability Blood Biomarkers Associated with Leaky Gut | https://pubmed.ncbi.nlm.nih.gov/38542520/
+  - Conditions: Headache; Dizziness, vertigo, and balance; Cognitive problems and memory loss; Post-concussive syndrome; Traumatic brain injury to Headache; Dizziness, vertigo, and balance; Cognitive problems and memory loss; Traumatic brain injury
+- No. 265 | Changes of rat’s brain vesseles after air shock wave exposure | https://doi.org/10.31393/morphology-journal-2024-30(1)-07
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss
+- No. 267 | Twenty Years of Blast-Induced Neurotrauma: Current State of Knowledge | https://pubmed.ncbi.nlm.nih.gov/38515548/
+  - Setting: Military and law enforcement to Military
+  - For the operator: group may be: Human
+- No. 268 | Longitudinal Biochemical and Behavioral Alterations in a Gyrencephalic Model of Blast-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/38515547/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD to Traumatic brain injury; PTSD
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: PTSD
+- No. 269 | Prevalence of dual sensory impairment in veterans: a rapid systematic review | https://pubmed.ncbi.nlm.nih.gov/38496779/
+  - Conditions: Hearing loss; Vision problems; Traumatic brain injury to Traumatic brain injury
+  - Organ systems: Auditory; Visual and ocular; Brain and nervous system to Brain and nervous system
+- No. 270 | Abstract 2149 Cell-specific differential gene expression analysis by snRNA-seq after repetitive weaponry-type blast-induced traumatic brain injury | https://doi.org/10.1016/j.jbc.2024.106653
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be missing: Sleep disturbance
+- No. 274 | MCC950 Attenuates Microglial NLRP3-Mediated Chronic Neuroinflammation and Memory Impairment in a Rat Model of Repeated Low-Level Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/38269433/
+  - Conditions: Cognitive problems and memory loss; Anxiety disorders; Sleep disturbance to Cognitive problems and memory loss; Anxiety disorders; Sleep disturbance; Traumatic brain injury
+  - Setting: Not setting-specific to Military and law enforcement
+  - For the operator: condition may be background only: Sleep disturbance
+- No. 277 | Combat Deployed Service Members by Blast TBI and Service Separation Status 5-years Post-deployment: Comparison of Cognitive, Neurobehavioral, and Psychological Profiles of Those Who Left vs. Those Still Serving | https://pubmed.ncbi.nlm.nih.gov/37756615/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders; Sleep disturbance to Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders
+- No. 278 | Cumulative Blast Exposure During a Military Career Negatively Impacts Recovery from Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/37675903/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD; Post-concussive syndrome
+  - For the operator: condition may be background only: Post-concussive syndrome; exposure may be: Blast exposure, multiple definitions
 - No. 280 | Exposure to Low-Intensity Blast Increases Clearance of Brain Amyloid Beta | https://pubmed.ncbi.nlm.nih.gov/38183627/
-  - Conditions: none to Traumatic brain injury
+  - Conditions: none to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
   - Setting: Not stated in abstract to Military
-  - For the operator: exposure may be: Low-level blast
+  - Exposure: High-level blast to Low-level blast
+- No. 281 | Perivascular Space Burden and Cerebrospinal Fluid Biomarkers in US Veterans With Blast-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/38185848/
+  - Exposure: Occupational proxy to High-level blast
+- No. 286 | Blast-related mild TBI: LIMBIC-CENC focused review with implications commentary | https://pubmed.ncbi.nlm.nih.gov/39093081/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders; Anxiety disorders; Chronic traumatic encephalopathy and neurodegeneration to Traumatic brain injury; Cognitive problems and memory loss; Headache
+- No. 287 | Neurotrauma: 2024 update. | https://pubmed.ncbi.nlm.nih.gov/39450188/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 289 | Metabotropic Glutamate Receptor 2 Expression Is Chronically Elevated in Male Rats With Post-Traumatic Stress Disorder Related Behavioral Traits Following Repetitive Low-Level Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/37917117/
+  - Conditions: Cognitive problems and memory loss; PTSD to Cognitive problems and memory loss; PTSD; Traumatic brain injury
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Depressive disorders
+- No. 291 | Lifetime Blast Exposure Is Not Related to White Matter Integrity in Service Members and Veterans With and Without Uncomplicated Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/38156076/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be missing: PTSD; study type may be: Cross-sectional
+- No. 295 | Model matters: Differential outcomes in traumatic optic neuropathy pathophysiology between blunt and blast-wave mediated head injuries | https://pubmed.ncbi.nlm.nih.gov/37995952/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 296 | Changes in Eye Tracking Features Across Periods of Overpressure Exposure | https://pubmed.ncbi.nlm.nih.gov/37192128/
+  - Conditions: Cognitive problems and memory loss to none
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 299 | Acute Hearing Deficits associated with Weapons Exposure in Section 734 Blast Overpressure Study (BOS) | https://pubmed.ncbi.nlm.nih.gov/37948283/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 302 | [Neurobehavioral effects of explosion exposure on acute and chronic traumatic brain injury in rats]. | https://pubmed.ncbi.nlm.nih.gov/38073206/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 303 | Comparison of Biomechanical Outcome Measures From Characteristically Different Blast Simulators and the Influence of Exposure Location | https://pubmed.ncbi.nlm.nih.gov/37948259/
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular to Brain and nervous system; Pulmonary
 - No. 304 | 57 Olfaction in Veterans with a History of Deployment-Related Mild Traumatic Brain Injury | https://doi.org/10.1017/s1355617723002618
   - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders to Traumatic brain injury; Headache; PTSD; Depressive disorders
+- No. 305 | 43 Chronic Neurobehavioral and Cognitive Symptoms in Combat Deployed Military Service Personnel With and Without History of Blast-Related Mild Traumatic Brain Injury | https://doi.org/10.1017/s1355617723002473
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Cross-sectional
+- No. 311 | High Lifetime Blast Exposure Using the Blast Exposure Threshold Survey Is Associated With Worse Warfighter Brain Health Following Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/37650835/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Post-concussive syndrome; Fatigue to Traumatic brain injury; Sleep disturbance; PTSD; Post-concussive syndrome; Fatigue
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 317 | Low-intensity open-field blast exposure effects on neurovascular unit ultrastructure in mice | https://pubmed.ncbi.nlm.nih.gov/37674234/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Low-level blast
+- No. 319 | Repetitive, but Not Single, Mild Blast TBI Causes Persistent Neurological Impairments and Selective Cortical Neuronal Loss in Rats | https://pubmed.ncbi.nlm.nih.gov/37759899/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 325 | Neuroinflammation Profiling of Brain Cytokines Following Repeated Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/37628746/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast
+- No. 326 | Clinical Gaps-in-Noise Measures in Blast-Exposed Veterans: Associations with Electrophysiological and Behavioral Responses | https://pubmed.ncbi.nlm.nih.gov/38370515/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Hearing loss
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be background only: Traumatic brain injury; study type may be: Field study, exposed and control
+- No. 327 | Cerebrospinal Fluid Levels of Lysophosphatidic Acids Can Provide Suitable Biomarkers of Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/37279302/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 328 | Long-term resting EEG correlates of repetitive mild traumatic brain injury and loss of consciousness: alterations in alpha-beta power | https://pubmed.ncbi.nlm.nih.gov/37706009/
+  - Setting: Military and law enforcement to Military
+- No. 329 | Retinal gliosis and phenotypic diversity of intermediate filament induction and remodeling upon acoustic blast overpressure (ABO) exposure to the rat eye | https://pubmed.ncbi.nlm.nih.gov/37481225/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+- No. 331 | Systemic inflammation induced from remote extremity trauma is a critical driver of secondary brain injury | https://pubmed.ncbi.nlm.nih.gov/37451414/
+  - Conditions: none to Traumatic brain injury
+- No. 336 | Influence of age, education, and blast exposure on the Test of Memory Malingering in an active-duty military sample | https://pubmed.ncbi.nlm.nih.gov/37358239/
+  - Conditions: Cognitive problems and memory loss to Cognitive problems and memory loss; Traumatic brain injury
+  - For the operator: study type may be: Secondary analysis
+- No. 343 | A closed-body preclinical model to investigate blast-induced spinal cord injury | https://pubmed.ncbi.nlm.nih.gov/37383427/
+  - Conditions: Traumatic brain injury; Anxiety disorders to Anxiety disorders
+  - For the operator: condition may be background only: Anxiety disorders
+- No. 344 | Distress tolerance mitigates effects of posttraumatic stress, traumatic brain injury, and blast exposure on psychiatric and health outcomes. | https://pubmed.ncbi.nlm.nih.gov/37213175/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Cognitive problems and memory loss; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; PTSD; Depressive disorders; Sleep disturbance
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 345 | Late chronic local inflammation, synaptic alterations, vascular remodeling and arteriovenous malformations in the brains of male rats exposed to repetitive low-level blast overpressures | https://pubmed.ncbi.nlm.nih.gov/37173747/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders to Cognitive problems and memory loss; Anxiety disorders; Depressive disorders
+  - Organ systems: Brain and nervous system; Vestibular to Brain and nervous system
+  - For the operator: condition may be missing: PTSD; condition may be missing: Sleep disturbance; organ system may be missing: Cardiovascular; exposure may be: High-level and low-level blast
+- No. 346 | The 8 January 2020 theatre ballistic missile attack on US soldiers stationed at Al Asad Air Base, Iraq: case series using a concussion subtypes framework to approach a real-world, chaotic blast-related TBI mass casualty event | https://pubmed.ncbi.nlm.nih.gov/37265548/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Post-concussive syndrome; Headache; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders; Dizziness, vertigo, and balance; Vision problems; Migraine
+  - For the operator: condition may be background only: Post-concussive syndrome; condition may be background only: Vision problems
+- No. 348 | Early Brain Amyloid Accumulation at PET in Military Instructors Exposed to Subconcussive Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/37158720/
+  - Conditions: Cognitive problems and memory loss to Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+- No. 350 | Immunopathological Alterations after Blast Injury and Hemorrhage in a Swine Model of Prolonged Damage Control Resuscitation | https://pubmed.ncbi.nlm.nih.gov/37108656/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Cardiovascular; Abdominal and gastrointestinal; Pulmonary to Brain and nervous system; Cardiovascular
+- No. 351 | 0285 Sleep health in veteran population with and without mild traumatic brain injury | https://doi.org/10.1093/sleep/zsad077.0285
+  - Conditions: Traumatic brain injury; Sleep disturbance; Fatigue to Traumatic brain injury; Sleep disturbance
+  - For the operator: exposure may be: High-level blast
+- No. 355 | (2R,6R)-Hydroxynorketamine Treatment of Rats Exposed to Repetitive Low-Level Blast Injury | https://pubmed.ncbi.nlm.nih.gov/37020715/
+  - Conditions: Cognitive problems and memory loss; Anxiety disorders; PTSD to Cognitive problems and memory loss; Anxiety disorders; PTSD; Traumatic brain injury
+  - Setting: Not setting-specific to Military
+  - For the operator: organ system may be missing: Auditory
+- No. 356 | Acute Treatment with the M-Channel (Kv7, KCNQ) Opener Retigabine Reduces the Long-Term Effects of Repetitive Blast Traumatic Brain Injuries | https://pubmed.ncbi.nlm.nih.gov/36976493/
+  - Conditions: Traumatic brain injury; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; Sleep disturbance; Chronic traumatic encephalopathy and neurodegeneration
+- No. 357 | Two‐dimensional correlated spectroscopy records reduced neurotransmission in blast‐exposed artillery soldiers after live fire training | https://pubmed.ncbi.nlm.nih.gov/36940008/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 358 | The Impact of Blast Exposure—With or Without Traumatic Brain Injury—on Metabolic Abnormalities in Post-9/11 Veterans | https://pubmed.ncbi.nlm.nih.gov/36951458/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 359 | Soft-armor Vest Effectiveness and Intrathoracic Biomechanics in Rodents Exposed to Primary Blast | https://pubmed.ncbi.nlm.nih.gov/36913085/
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 361 | Tourniquet-induced ischemia creates increased risk of organ dysfunction and mortality following delayed limb amputation | https://pubmed.ncbi.nlm.nih.gov/36906480/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Cardiovascular; Not stated in abstract to Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity
+  - Setting: Not setting-specific to Military
+- No. 363 | Development of a Minipig Model of BINT From Blast Exposure Using a Repeatable Mobile Shock Expansion Tube | https://pubmed.ncbi.nlm.nih.gov/34677612/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Cognitive problems and memory loss
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 364 | The Application of Machine Learning to Identify Large Animal Blast Exposure Thresholds | https://pubmed.ncbi.nlm.nih.gov/34677603/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Cognitive problems and memory loss
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; condition may be background only: Cognitive problems and memory loss; study type may be: Modeling or simulation
+- No. 367 | Military Exposures Predict Mental Health Symptoms in Explosives Personnel but Not Always as Expected | https://pubmed.ncbi.nlm.nih.gov/34520546/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 368 | Enhanced Targeted Delivery of Minocycline via Transferrin Conjugated Albumin Nanoparticle Improves Neuroprotection in a Blast Traumatic Brain Injury Model | https://pubmed.ncbi.nlm.nih.gov/36979212/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 371 | Hearing protection and damage mitigation in Chinchillas exposed to repeated low-intensity blasts | https://pubmed.ncbi.nlm.nih.gov/36680874/
+  - Setting: Not setting-specific to Military
+- No. 374 | The Imbalance of Astrocytic Mitochondrial Dynamics Following Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/36830865/
+  - Setting: Not setting-specific to Military
+- No. 376 | Inhibition of cyclooxygenase and EP3 receptor improved long term potentiation in a rat organotypic hippocampal model of repeated blast traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/36599378/
+  - Setting: Not stated in abstract to Military
+- No. 378 | A pilot study of olfactory function in veterans with a history of deployment-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/36576237/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders; Dizziness, vertigo, and balance to Traumatic brain injury; Headache; PTSD; Depressive disorders
+  - Organ systems: Brain and nervous system; Auditory; Vestibular to Brain and nervous system; Auditory
+- No. 380 | Methodology of the INVestigating traIning assoCiated blasT pAthology (INVICTA) study | https://pubmed.ncbi.nlm.nih.gov/36513998/
+  - Conditions: Cognitive problems and memory loss; Dizziness, vertigo, and balance to Dizziness, vertigo, and balance; Traumatic brain injury
+  - For the operator: condition may be missing: Hearing loss; condition may be missing: Vision problems; exposure may be: Blast exposure, multiple definitions
+- No. 383 | Progressive Transcriptional Changes in the Amygdala Implicate Neuroinflammation in the Effects of Repetitive Low-Level Blast Exposure in Male Rats | https://pubmed.ncbi.nlm.nih.gov/36262047/
+  - Conditions: Cognitive problems and memory loss; PTSD to Cognitive problems and memory loss; PTSD; Traumatic brain injury
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 384 | The dynorphin/kappa opioid receptor mediates adverse immunological and behavioral outcomes induced by repetitive blast trauma | https://pubmed.ncbi.nlm.nih.gov/36463243/
+  - Conditions: PTSD; Anxiety disorders to PTSD; Anxiety disorders; Traumatic brain injury
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 391 | Timing matters: Sex differences in acute and chronic outcomes following repetitive blast mild traumatic brain injury | https://doi.org/10.1101/2022.10.11.511013
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: High-level blast
+- No. 392 | Partial Depletion of Microglia Attenuates Long-Term Potentiation Deficits following Repeated Blast Traumatic Brain Injury in Organotypic Hippocampal Slice Cultures | https://pubmed.ncbi.nlm.nih.gov/36508265/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Animal study
+- No. 394 | Open-field blast (OFB) model in mice v1 | https://doi.org/10.17504/protocols.io.yxmvm2kwog3p/v1
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Low-level blast
+- No. 397 | Effect of minocycline and its nano-formulation on central auditory system in blast-induced hearing loss rat model | https://pubmed.ncbi.nlm.nih.gov/36820161/
+  - Setting: Not setting-specific to Military
+- No. 399 | Can mild traumatic brain injury alter cognition chronically? A LIMBIC-CENC multicenter study. | https://pubmed.ncbi.nlm.nih.gov/36174184/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 401 | Vestibular and balance function in veterans with chronic dizziness associated with mild traumatic brain injury and blast exposure | https://pubmed.ncbi.nlm.nih.gov/36119708/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance; Post-concussive syndrome to Traumatic brain injury; Dizziness, vertigo, and balance
+- No. 402 | Cumulative Blast Exposure Estimate Model for Special Operations Forces Combat Soldiers | https://pubmed.ncbi.nlm.nih.gov/35934872/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: condition may be missing: Cognitive problems and memory loss; condition may be missing: Delirium and dementia; condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; exposure may be: High-level and low-level blast
+- No. 403 | Tourniquet use following blast-associated complex lower limb injury and traumatic amputation promotes end organ dysfunction and amplified heterotopic ossification formation | https://pubmed.ncbi.nlm.nih.gov/36123728/
+  - Conditions: Traumatic brain injury to none
+- No. 404 | A biomechanical-based approach to scale blast-induced molecular changes in the brain | https://pubmed.ncbi.nlm.nih.gov/36028539/
+  - Conditions: Traumatic brain injury to none
+- No. 405 | Self-reported respiratory outcomes associated with blast exposure in post 9/11 veterans | https://pubmed.ncbi.nlm.nih.gov/36108488/
+  - Conditions: Cognitive problems and memory loss; Traumatic brain injury to Traumatic brain injury
+- No. 406 | Blast effects on post-concussive and mental health outcomes: Data from Canadian Armed Forces breachers and snipers | https://doi.org/10.3138/jmvfh-2021-0122
+  - Conditions: Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders to Post-concussive syndrome; PTSD
+  - For the operator: condition may be background only: Post-concussive syndrome; condition may be background only: PTSD
+- No. 407 | A-15 Impact of Lifetime Blast Exposure on Cognitive and Psychiatric Functioning of Warfighters | https://doi.org/10.1093/arclin/acac060.015
+  - Conditions: Cognitive problems and memory loss; Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders to Cognitive problems and memory loss; Traumatic brain injury; PTSD
+- No. 416 | Limbic Responses Following Shock Wave Exposure in Male and Female Mice | https://pubmed.ncbi.nlm.nih.gov/35747840/
+  - Setting: Not setting-specific to Military
+- No. 419 | Chronic Traumatic Encephalopathy in the Brains of Military Personnel | https://pubmed.ncbi.nlm.nih.gov/35675177/
+  - Conditions: Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Depressive disorders to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss; study type may be: Cross-sectional
+- No. 421 | Military Traumatic Brain Injury: The History, Impact, and Future | https://pubmed.ncbi.nlm.nih.gov/35451333/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD to Traumatic brain injury; PTSD
+- No. 426 | Relationship Between Headache Characteristics and a Remote History of TBI in Veterans | https://pubmed.ncbi.nlm.nih.gov/35470141/
+  - Conditions: Traumatic brain injury; Headache; Migraine; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Headache; Migraine
+- No. 428 | Investigation of the Relationship Between Frequency of Blast Exposure, mTBI History, and Post-traumatic Stress Symptoms | https://pubmed.ncbi.nlm.nih.gov/34114019/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders; Sleep disturbance
+- No. 430 | Factors associated with recovery from posttraumatic stress disorder in combat veterans: The role of deployment mild traumatic brain injury (mTBI). | https://pubmed.ncbi.nlm.nih.gov/35420867/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Sleep disturbance
+- No. 431 | Elevations in Tumor Necrosis Factor Alpha and Interleukin 6 From Neuronal-Derived Extracellular Vesicles in Repeated Low-Level Blast Exposed Personnel | https://pubmed.ncbi.nlm.nih.gov/35528741/
+  - Conditions: Cognitive problems and memory loss; Headache; Sleep disturbance; Post-concussive syndrome to Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss; study type may be: Case-control
+- No. 432 | Interface astrogliosis in contact sport head impacts and military blast exposure | https://pubmed.ncbi.nlm.nih.gov/35418116/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be missing: Cognitive problems and memory loss; condition may be background only: Traumatic brain injury; group may be: Human
+- No. 433 | Detection of Chronic Blast-Related Mild Traumatic Brain Injury with Diffusion Tensor Imaging and Support Vector Machines | https://pubmed.ncbi.nlm.nih.gov/35454035/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: exposure has no supporting words: Occupational proxy; study type may be: Case-control
+- No. 434 | A Distinct Metabolite Signature in Military Personnel Exposed to Repetitive Low-Level Blasts | https://pubmed.ncbi.nlm.nih.gov/35463119/
+  - Conditions: Post-concussive syndrome to Post-concussive syndrome; Traumatic brain injury
+  - For the operator: exposure may be: High-level and low-level blast; study type may be: Cross-sectional
+- No. 438 | A Pilot Study of Whole-Blood Transcriptomic Analysis to Identify Genes Associated with Repetitive Low-Level Blast Exposure in Career Breachers | https://pubmed.ncbi.nlm.nih.gov/35327492/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: study type may be: Field study, exposed and control
+- No. 440 | Global Disability Trajectories Over the First Decade Following Combat Concussion | https://pubmed.ncbi.nlm.nih.gov/35258037/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 442 | Semiquantitative Chest Computed Tomography Assessment Identifies Expiratory Central Airway Collapse in Symptomatic Military Personnel Deployed to Iraq and Afghanistan | https://pubmed.ncbi.nlm.nih.gov/34121086/
+  - Conditions: Cognitive problems and memory loss to none
+  - Organ systems: Pulmonary; Not stated in abstract to Pulmonary
+  - For the operator: condition may be missing: Sleep disturbance
+- No. 443 | Plasma biomarkers associated with deployment trauma and its consequences in post-9/11 era veterans: initial findings from the TRACTS longitudinal cohort | https://pubmed.ncbi.nlm.nih.gov/35217643/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury
+- No. 444 | Correlation of Blast-Induced Tympanic Membrane Perforation with Peripheral Cochlear Synaptopathy | https://pubmed.ncbi.nlm.nih.gov/35243914/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 448 | Clinical research findings from the long-term impact of military-relevant brain injury consortium-Chronic Effects of Neurotrauma Consortium (LIMBIC-CENC) 2013-2021 | https://pubmed.ncbi.nlm.nih.gov/35080997/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; Dizziness, vertigo, and balance; Post-concussive syndrome; Chronic traumatic encephalopathy and neurodegeneration; Depressive disorders; Delirium and dementia to Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; Chronic traumatic encephalopathy and neurodegeneration; Delirium and dementia
+  - Organ systems: Brain and nervous system; Auditory; Vestibular to Brain and nervous system
+  - For the operator: study type may be: Scoping review
+- No. 449 | Review of blast noise and the auditory system | https://pubmed.ncbi.nlm.nih.gov/35181171/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: exposure may be: High-level blast; study type may be: Scoping review
+- No. 450 | Clinical utility of PTSD, resilience, sleep, and blast as risk factors to predict poor neurobehavioral functioning following traumatic brain injury: A longitudinal study in U.S. military service members | https://pubmed.ncbi.nlm.nih.gov/35076825/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Depressive disorders; Fatigue; Post-concussive syndrome to Traumatic brain injury; Sleep disturbance; PTSD; Depressive disorders; Fatigue; Post-concussive syndrome
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 454 | Long-Term Effects of Low-Intensity Blast Non-Inertial Brain Injury on Anxiety-Like Behaviors in Mice: Home-Cage Monitoring Assessments | https://pubmed.ncbi.nlm.nih.gov/35141713/
+  - Setting: Not setting-specific to Military
+- No. 456 | HMGB1 Inhibition to Ameliorate Organ Failure and Increase Survival in Trauma | https://pubmed.ncbi.nlm.nih.gov/35053249/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Cardiovascular; Pulmonary to Brain and nervous system
+- No. 457 | Mesenchymal stem cell secretome protects against oxidative stress-induced ocular blast visual pathologies | https://pubmed.ncbi.nlm.nih.gov/35016886/
+  - Conditions: Vision problems; Headache to Vision problems
+  - For the operator: condition may be background only: Vision problems; exposure may be: High-level blast
+- No. 459 | Blast-induced axonal degeneration in the rat cerebellum in the absence of head movement | https://pubmed.ncbi.nlm.nih.gov/34996954/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: condition may be missing: Vision problems
+- No. 461 | Three-Dimensional Finite Element Modeling of Blast Wave Transmission From the External Ear to a Spiral Cochlea | https://pubmed.ncbi.nlm.nih.gov/34318317/
+  - Setting: Not setting-specific to Military
+  - For the operator: group may be: Human
+- No. 462 | Repetitive Blast Exposure Increases Appetitive Motivation and Behavioral Inflexibility in Male Mice | https://pubmed.ncbi.nlm.nih.gov/35002648/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; PTSD to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+  - For the operator: exposure may be: High-level blast
+- No. 465 | Characterization of Million Veteran Program (MVP) enrollees with Comprehensive Traumatic Brain Injury Evaluation (CTBIE) data: An analysis of neurobehavioral symptoms | https://pubmed.ncbi.nlm.nih.gov/34942434/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Depressive disorders; Anxiety disorders; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome
+- No. 466 | Chronic Anxiety- and Depression-Like Behaviors Are Associated With Glial-Driven Pathology Following Repeated Blast Induced Neurotrauma | https://pubmed.ncbi.nlm.nih.gov/34955781/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level blast
+- No. 467 | Occupational Risk of Low-Level Blast Exposure and TBI-Related Medical Diagnoses: A Population-Based Epidemiological Investigation (2005–2015) | https://pubmed.ncbi.nlm.nih.gov/34948535/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Hearing loss; Fatigue; Migraine; Post-concussive syndrome; Delirium and dementia; PTSD; Anxiety disorders; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Hearing loss; Fatigue; Migraine; Post-concussive syndrome; Delirium and dementia; PTSD; Anxiety disorders
+  - Organ systems: Brain and nervous system; Auditory; Not stated in abstract to Brain and nervous system; Auditory
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 468 | Animal model of repeated low-level blast traumatic brain injury displays acute and chronic neurobehavioral and neuropathological changes | https://pubmed.ncbi.nlm.nih.gov/34863680/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: High-level and low-level blast
+- No. 470 | Transcranial Laser Therapy Does Not Improve Cognitive and Post-Traumatic Stress Disorder–Related Behavioral Traits in Rats Exposed to Repetitive Low-Level Blast Injury | https://pubmed.ncbi.nlm.nih.gov/34901948/
+  - Conditions: Cognitive problems and memory loss; PTSD; Anxiety disorders to Cognitive problems and memory loss; PTSD; Anxiety disorders; Traumatic brain injury
+  - Setting: blank to Military
+  - Exposure: blank to High-level and low-level blast
+  - Study type: blank to Animal study
+- No. 471 | Correlation of Histomorphometric Changes with Diffusion Tensor Imaging for Evaluation of Blast-Induced Auditory Neurodegeneration in Chinchilla | https://pubmed.ncbi.nlm.nih.gov/34605670/
+  - Conditions: Hearing loss; Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration to Hearing loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 473 | The Persistence of Blast- Versus Impact-Induced Concussion Symptomology Following Deployment | https://pubmed.ncbi.nlm.nih.gov/34320556/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Sleep disturbance; Fatigue; Vision problems; Hearing loss; Tinnitus; Anxiety disorders; Depressive disorders; PTSD to Traumatic brain injury; Post-concussive syndrome
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 482 | Dementia in military and veteran populations: a review of risk factors—traumatic brain injury, post-traumatic stress disorder, deployment, and sleep | https://pubmed.ncbi.nlm.nih.gov/34645526/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Sleep disturbance; Delirium and dementia to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Sleep disturbance; Delirium and dementia; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 483 | Neuronally-derived tau is increased in experienced breachers and is associated with neurobehavioral symptoms | https://pubmed.ncbi.nlm.nih.gov/34593828/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration to Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Chronic traumatic encephalopathy and neurodegeneration; study type may be: Case-control
+- No. 485 | Repetitive Low-Level Blast Exposure Improves Behavioral Deficits and Chronically Lowers Aβ42 in an Alzheimer Disease Transgenic Mouse Model | https://pubmed.ncbi.nlm.nih.gov/34353119/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 488 | Blast Exposure and Self-Reported Hearing Difficulty in Service Members and Veterans Who Have Normal Pure-Tone Hearing Sensitivity: The Mediating Role of Posttraumatic Stress Disorder | https://pubmed.ncbi.nlm.nih.gov/34582257/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be missing: Tinnitus; condition may be background only: Hearing loss; organ system may be missing: Brain and nervous system
+- No. 489 | Development of a new militarily-relevant whole-body low-intensity blast model for mild and subconcussive traumatic brain injury: Examination of acute neurological and multi-organ pathological outcomes | https://doi.org/10.1101/2021.09.15.460417
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: Low-level blast
+- No. 492 | The association between blast exposure and transdiagnostic health symptoms on systemic inflammation | https://pubmed.ncbi.nlm.nih.gov/34400776/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Fatigue; Sleep disturbance to Traumatic brain injury; PTSD; Depressive disorders
+  - Organ systems: Brain and nervous system; Cardiovascular; Abdominal and gastrointestinal to Brain and nervous system
+  - For the operator: condition may be background only: PTSD
+- No. 495 | Traumatic brain injury and sight loss in military and veteran populations– a review | https://pubmed.ncbi.nlm.nih.gov/34315537/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 498 | Phosphorylated Neurofilament Heavy Chain in the Cerebrospinal Fluid Is a Suitable Biomarker of Acute and Chronic Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/34210150/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 504 | Axonopathy precedes cell death in ocular damage mediated by blast exposure | https://pubmed.ncbi.nlm.nih.gov/34083587/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+- No. 508 | Combat and blast exposure blunt sympathetic response to acute exercise stress in specialised military men | https://pubmed.ncbi.nlm.nih.gov/34021693/
+  - Conditions: Fatigue to none
+  - Organ systems: Brain and nervous system; Cardiovascular to Brain and nervous system
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 514 | Blast mild traumatic brain injury is associated with increased myopia and chronic convergence insufficiency | https://pubmed.ncbi.nlm.nih.gov/34000559/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Vision problems; PTSD to Traumatic brain injury; Vision problems; PTSD
+- No. 516 | Behavioral and Myelin-Related Abnormalities after Blast-Induced Mild Traumatic Brain Injury in Mice | https://pubmed.ncbi.nlm.nih.gov/33605175/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: exposure may be: High-level blast
+- No. 521 | Neurotrauma Biomarker Levels and Adverse Symptoms Among Military and Law Enforcement Personnel Exposed to Occupational Overpressure Without Diagnosed Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/33861330/
+  - Conditions: Tinnitus; Cognitive problems and memory loss; Sleep disturbance to Tinnitus; Cognitive problems and memory loss; Sleep disturbance; Traumatic brain injury
+- No. 523 | Blast Exposure Causes Long-Term Degeneration of Neuronal Cytoskeletal Elements in the Cochlear Nucleus: A Potential Mechanism for Chronic Auditory Dysfunctions | https://pubmed.ncbi.nlm.nih.gov/33841318/
+  - Conditions: Traumatic brain injury; Tinnitus to Tinnitus
   - For the operator: exposure may be: High-level blast
 - No. 524 | 18F-FDG PET Combined With MR Spectroscopy Elucidates the Progressive Metabolic Cerebral Alterations After Blast-Induced Mild Traumatic Brain Injury in Rats | https://pubmed.ncbi.nlm.nih.gov/33815036/
   - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 527 | Repeated Low-Level Blast Acutely Alters Brain Cytokines, Neurovascular Proteins, Mechanotransduction, and Neurodegenerative Markers in a Rat Model | https://pubmed.ncbi.nlm.nih.gov/33679327/
+  - Setting: Not stated in abstract to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss; organ system may be missing: Cardiovascular
+- No. 529 | Distinct and dementia‐related synaptopathy in the hippocampus after military blast exposures | https://pubmed.ncbi.nlm.nih.gov/33629462/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss to Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Delirium and dementia
+  - For the operator: condition may be missing: Depressive disorders; condition may be missing: Anxiety disorders; condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 530 | Dual-laser measurement of human stapes footplate motion under blast exposure | https://pubmed.ncbi.nlm.nih.gov/33524791/
+  - Setting: Not setting-specific to Military
+  - For the operator: group may be: Human
+- No. 531 | Progressive Cognitive and Post-Traumatic Stress Disorder-Related Behavioral Traits in Rats Exposed to Repetitive Low-Level Blast | https://pubmed.ncbi.nlm.nih.gov/33115338/
+  - Conditions: Cognitive problems and memory loss; Anxiety disorders; PTSD to Cognitive problems and memory loss; Anxiety disorders; PTSD; Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 532 | Long term changes to auditory sensitivity following blast trauma in mice | https://pubmed.ncbi.nlm.nih.gov/33636682/
+  - Conditions: Hearing loss to Hearing loss; Traumatic brain injury
 - No. 535 | Development of a Blast Exposure Estimator from a Department of Defense-Wide Survey Study on Military Service Members | https://pubmed.ncbi.nlm.nih.gov/33138683/
   - Conditions: Post-concussive syndrome; Cognitive problems and memory loss to Post-concussive syndrome
-  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 538 | Shock Wave Physics as Related to Primary Non-Impact Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/33499439/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: Low-level blast
+- No. 543 | Approaches for Monitoring Warfighter Blast-related Exposures in Training to Develop Effective Safety Standards | https://pubmed.ncbi.nlm.nih.gov/33499537/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be missing: Hearing loss; condition may be missing: Dizziness, vertigo, and balance; study type may be: Narrative review
+- No. 544 | Effects of Signal Type and Noise Background on Auditory Evoked Potential N1, P2, and P3 Measurements in Blast-Exposed Veterans | https://pubmed.ncbi.nlm.nih.gov/32520849/
+  - Conditions: Hearing loss; Cognitive problems and memory loss to Hearing loss; Cognitive problems and memory loss; Traumatic brain injury
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 546 | Numerical and experimental investigation of brain surrogates under shock wave loading for blast-induced traumatic injury research | https://doi.org/10.31274/td-20240329-552
+  - Setting: Not setting-specific to Military
+- No. 547 | Potential Concussive Event Narratives of Post-9/11 Combat Veterans: Chronic Effects of Neurotrauma Consortium Study | https://pubmed.ncbi.nlm.nih.gov/33499440/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 550 | Repetitive Blast Promotes Chronic Aversion to Neutral Cues Encountered in the Peri-Blast Environment | https://pubmed.ncbi.nlm.nih.gov/33138684/
+  - Conditions: PTSD; Depressive disorders; Anxiety disorders to PTSD; Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 554 | Association of Optical Coherence Tomography With Longitudinal Neurodegeneration in Veterans With Chronic Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/33351088/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Vision problems
+- No. 555 | Multiple breath washout: A noninvasive tool for identifying lung disease in symptomatic military deployers | https://pubmed.ncbi.nlm.nih.gov/33340829/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 556 | Blast in Context: The Neuropsychological and Neurocognitive Effects of Long-Term Occupational Exposure to Repeated Low-Level Explosives on Canadian Armed Forces' Breaching Instructors and Range Staff | https://pubmed.ncbi.nlm.nih.gov/33343492/
+  - Conditions: Cognitive problems and memory loss; Post-concussive syndrome; Fatigue; PTSD; Traumatic brain injury to Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Traumatic brain injury
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 560 | Comparison of Clinical Outcomes 1 and 5 Years Post-Injury Following Combat Concussion | https://pubmed.ncbi.nlm.nih.gov/33177226/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 562 | Characteristics and Impact of U.S. Military Blast-Related Mild Traumatic Brain Injury: A Systematic Review | https://pubmed.ncbi.nlm.nih.gov/33224086/
+  - Conditions: Traumatic brain injury; Headache; Tinnitus; Hearing loss; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Headache; Hearing loss; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Cognitive problems and memory loss
+- No. 564 | Sex-Specific Differences in Rodents Following a Single Primary Blast Exposure: Focus on the Monoamine and Galanin Systems | https://pubmed.ncbi.nlm.nih.gov/33178100/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Post-concussive syndrome; PTSD; Anxiety disorders
+- No. 567 | Explosive-driven double-blast exposure: molecular, histopathological, and behavioral consequences | https://pubmed.ncbi.nlm.nih.gov/33060648/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 569 | Changes in Hippocampal Androgen Receptor Density and Behavior in Sprague-Dawley Male Rats Exposed to a Low-Pressure Blast Wave | https://pubmed.ncbi.nlm.nih.gov/33282677/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Low-level blast
+- No. 570 | Pulmonary injury risk curves and behavioral changes from blast overpressure exposures of varying frequency and intensity in rats | https://pubmed.ncbi.nlm.nih.gov/33024181/
+  - Conditions: Cognitive problems and memory loss to none
+  - For the operator: exposure may be: High-level blast
+- No. 571 | Sex Does Not Influence Visual Outcomes After Blast-Mediated Traumatic Brain Injury but IL-1 Pathway Mutations Confer Partial Rescue | https://pubmed.ncbi.nlm.nih.gov/33030508/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+- No. 574 | Blast-Related Mild TBI Alters Anxiety-Like Behavior and Transcriptional Signatures in the Rat Amygdala | https://pubmed.ncbi.nlm.nih.gov/33192359/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Depressive disorders; exposure may be: High-level blast
+- No. 577 | Behavioral Deficits in Animal Models of Blast Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/33013653/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Hearing loss to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Hearing loss; Depressive disorders
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Systematic review or meta-analysis
+- No. 579 | A-138 Lifetime Repetitive Blast Overpressure Exposure Has Negative Impact on Quality of Life after Traumatic Brain Injury | https://doi.org/10.1093/arclin/acaa068.138
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Anxiety disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Headache; Anxiety disorders
+- No. 581 | A-126 Clinical Utility of Risk Factors to Predict Self-reported Neurobehavioral Outcome Following Traumatic Brain Injury: PTSD, Sleep, Resilience, and Lifetime Blast Exposure | https://doi.org/10.1093/arclin/acaa068.126
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Depressive disorders; Fatigue; Post-concussive syndrome to Traumatic brain injury; Sleep disturbance; PTSD
+- No. 584 | Effect of blast-related mTBI on the working memory system: a resting state fMRI study | https://pubmed.ncbi.nlm.nih.gov/30519997/
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: condition may be missing: PTSD
+- No. 586 | Posttraumatic stress symptomatology and abnormal neural responding during emotion regulation under cognitive demands: mediating effects of personality | https://pubmed.ncbi.nlm.nih.gov/32914044/
+  - Conditions: PTSD; Traumatic brain injury; Depressive disorders to PTSD; Traumatic brain injury
+  - Study type: blank to Cross-sectional
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 588 | Association of MOS-Based Blast Exposure With Medical Outcomes | https://pubmed.ncbi.nlm.nih.gov/32849167/
+  - Conditions: Tinnitus; Headache; Cognitive problems and memory loss; Dizziness, vertigo, and balance to Tinnitus
+- No. 598 | Response inhibition in Veterans with a history of mild traumatic brain injury: The role of self-reported complaints in objective performance | https://pubmed.ncbi.nlm.nih.gov/32657255/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; PTSD to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 599 | Blast exposure results in tau and neurofilament light chain changes in peripheral blood | https://pubmed.ncbi.nlm.nih.gov/32755419/
+  - Conditions: Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration to Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration; study type may be: Field study, repeated measures
+- No. 603 | Assessment of necroptosis in the retina in a repeated primary ocular blast injury mouse model | https://pubmed.ncbi.nlm.nih.gov/32522477/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Vision problems; organ system may be missing: Brain and nervous system
+- No. 605 | Self-Reported Concussion Symptomology during Deployment: Differences as a Function of Injury Mechanism and Low-Level Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/32368945/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Fatigue; Dizziness, vertigo, and balance; Cognitive problems and memory loss; Vision problems; Sleep disturbance; Hearing loss; Tinnitus to Traumatic brain injury; Post-concussive syndrome
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Secondary analysis
+- No. 606 | Blast exposure predisposes the brain to increased neurological deficits in a model of blast plus blunt traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/32553593/
+  - Setting: Not stated in abstract to Military
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration; exposure may be: Blast exposure, multiple definitions
+- No. 607 | Blast Exposure Leads to Accelerated Cellular Senescence in the Rat Brain | https://pubmed.ncbi.nlm.nih.gov/32508743/
+  - Setting: Not setting-specific to Military
+  - For the operator: organ system may be missing: Auditory; organ system may be missing: Visual and ocular; exposure may be: High-level blast
+- No. 608 | Association of Traumatic Brain Injury With Vestibular Dysfunction and Dizziness in Post-9/11 Veterans | https://pubmed.ncbi.nlm.nih.gov/31569144/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Tinnitus; Hearing loss; Vision problems to Traumatic brain injury; Dizziness, vertigo, and balance; Post-concussive syndrome; Vision problems
+  - For the operator: condition may be background only: Vision problems
+- No. 612 | Microbiome Signatures Associated with Rodent Model of Traumatic Brain Injury vs. Psychological Stress | https://doi.org/10.1096/fasebj.2020.34.s1.02401
+  - Setting: Not setting-specific to Military
+- No. 615 | An exploration of higher-level language comprehension deficits and factors influencing them following blast TBI in US veterans | https://pubmed.ncbi.nlm.nih.gov/32126837/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 616 | Alterations in Plasma microRNA and Protein Levels in War Veterans with Chronic Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/32024417/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 617 | Modulation of Post-Traumatic Immune Response Using the IL-1 Receptor Antagonist Anakinra for Improved Visual Outcomes | https://pubmed.ncbi.nlm.nih.gov/32056479/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Vision problems
+- No. 618 | Case Study of a Breacher: Investigation of Neurotrauma Biomarker Levels, Self-reported Symptoms, and Functional MRI Analysis Before and After Exposure to Measured Low-Level Blast | https://pubmed.ncbi.nlm.nih.gov/31429467/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 625 | Early-Onset Dementia in War Veterans: Brain Polypathology and Clinicopathologic Complexity | https://pubmed.ncbi.nlm.nih.gov/31851313/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 630 | Low-Level Blast Exposure in Humans A Systematic Review of Acute and Chronic Effects | https://pubmed.ncbi.nlm.nih.gov/32203612/
+  - Conditions: Cognitive problems and memory loss; Headache; Sleep disturbance; Post-concussive syndrome; Traumatic brain injury; Depressive disorders; PTSD to Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 637 | Remote ischemic conditioning improves outcome independent of anesthetic effects following shockwave-induced traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/31909289/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: Low-level blast
+- No. 644 | A Mouse Model of Repetitive Blast Traumatic Brain Injury Reveals Post-Trauma Seizures and Increased Neuronal Excitability | https://pubmed.ncbi.nlm.nih.gov/31025597/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 646 | Blast Preconditioning Protects Retinal Ganglion Cells and Reveals Targets for Prevention of Neurodegeneration Following Blast-Mediated Traumatic Brian Injury | https://pubmed.ncbi.nlm.nih.gov/31598627/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration to Chronic traumatic encephalopathy and neurodegeneration; Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 648 | A Comprehensive Review of Experimental Rodent Models of Repeated Blast TBI | https://pubmed.ncbi.nlm.nih.gov/31611839/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Hearing loss to Traumatic brain injury; Hearing loss
+  - For the operator: condition may be missing: Vision problems; exposure may be: Blast exposure, multiple definitions; study type may be: Systematic review or meta-analysis
+- No. 649 | Blast concussion and posttraumatic stress as predictors of postcombat neuropsychological functioning in OEF/OIF/OND veterans. | https://pubmed.ncbi.nlm.nih.gov/31545626/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: exposure may be: High-level blast
+- No. 652 | Blast-Related Traumatic Brain Injury: Current Concepts and Research Considerations | https://pubmed.ncbi.nlm.nih.gov/31548796/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 659 | Blast-Induced Cholesteatomas After Spontaneous Tympanic Membrane Healing | https://pubmed.ncbi.nlm.nih.gov/31366214/
+  - Conditions: Hearing loss to none
+- No. 660 | Blast exposure interacts with genetic variant 5HTTLPR to predict posttraumatic stress symptoms in military explosives personnel | https://pubmed.ncbi.nlm.nih.gov/31442670/
+  - Exposure: Occupational proxy to Blast exposure, multiple definitions
+  - For the operator: condition may be missing: Traumatic brain injury; organ system may be missing: Brain and nervous system
+- No. 661 | Repeated Low-Level Blast Overpressure Leads to Endovascular Disruption and Alterations in TDP-43 and Piezo2 in a Rat Model of Blast TBI | https://pubmed.ncbi.nlm.nih.gov/31417481/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - Setting: Not setting-specific to Military
+- No. 663 | Occupational Blast Wave Exposure During Multiday 0.50 Caliber Rifle Course | https://pubmed.ncbi.nlm.nih.gov/31402894/
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Field exposure measurement
+- No. 664 | Progression and Pathology of Traumatic Optic Neuropathy From Repeated Primary Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/31354422/
+  - Conditions: Vision problems to Vision problems; Traumatic brain injury
+- No. 669 | The Role of TDP-43 in Military-Relevant TBI and Chronic Neurodegeneration | https://pubmed.ncbi.nlm.nih.gov/31316455/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Delirium and dementia
+- No. 671 | The impact of PTSD and mTBI on the relationship between subjective and objective cognitive deficits in combat-exposed veterans. | https://pubmed.ncbi.nlm.nih.gov/31192654/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: exposure has no supporting words: Low-level blast
+- No. 672 | Blast-Mediated Traumatic Brain Injury Exacerbates Retinal Damage and Amyloidosis in the APPswePSENd19e Mouse Model of Alzheimer's Disease | https://pubmed.ncbi.nlm.nih.gov/31247112/
+  - Conditions: Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration; Vision problems
+- No. 676 | Variables associated with subjective cognitive change among Iraq and Afghanistan war Veterans with blast-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/31106695/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Sleep disturbance
+  - For the operator: exposure may be: High-level blast
+- No. 679 | Low-intensity blast-induced mild traumatic brain injury : linking blast physics to biological outcomes | https://doi.org/10.32469/10355/70032
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: Low-level blast
+- No. 681 | Affective profiling for anxiety-like behavior in a rodent model of mTBI | https://pubmed.ncbi.nlm.nih.gov/30978410/
+  - Conditions: Anxiety disorders; Traumatic brain injury to Anxiety disorders; Traumatic brain injury; PTSD
+  - For the operator: exposure may be: High-level blast
+- No. 684 | Multi-Focal Neuronal Ultrastructural Abnormalities and Synaptic Alterations in Mice after Low-Intensity Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/30667346/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Low-level blast
+- No. 685 | Simulation of blast lung injury induced by shock waves of five distances based on finite element modeling of a three-dimensional rat | https://pubmed.ncbi.nlm.nih.gov/30837628/
+  - Conditions: Traumatic brain injury to none
+- No. 686 | Low-Level Primary Blast Induces Neuroinflammation and Neurodegeneration in Rats | https://pubmed.ncbi.nlm.nih.gov/30901455/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Low-level blast
+- No. 691 | Lung injury risk assessment during blast exposure | https://pubmed.ncbi.nlm.nih.gov/30808500/
+  - Organ systems: Pulmonary; Musculoskeletal and extremity to Pulmonary
+  - For the operator: study type may be: Modeling or simulation
+- No. 693 | Multi-Scale Modeling of Head Kinematics and Brain Tissue Response to Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/30671753/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 694 | Progressive hearing damage after exposure to repeated low-intensity blasts in chinchillas | https://pubmed.ncbi.nlm.nih.gov/30686544/
+  - Setting: Not stated in abstract to Military
+- No. 695 | Proteomic Analysis and Biochemical Correlates of Mitochondrial Dysfunction after Low-Intensity Primary Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/30484371/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: Low-level blast
+- No. 697 | Positron emission tomography of tau in Iraq and Afghanistan Veterans with blast neurotrauma | https://pubmed.ncbi.nlm.nih.gov/30642757/
+  - Exposure: Low-level blast to Blast exposure, multiple definitions
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration; study type may be: Field study, repeated measures
+- No. 698 | Low-level blast exposure disrupts gliovascular and neurovascular connections and induces a chronic vascular pathology in rat brain | https://pubmed.ncbi.nlm.nih.gov/30626447/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss
+- No. 699 | Rapid Repeat Exposure to Subthreshold Trauma Causes Synergistic Axonal Damage and Functional Deficits in the Visual Pathway in a Mouse Model | https://pubmed.ncbi.nlm.nih.gov/30451083/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+  - For the operator: exposure may be: High-level blast
+- No. 701 | Repeated blast model of mild traumatic brain injury alters oxycodone self‐administration and drug seeking | https://pubmed.ncbi.nlm.nih.gov/30456793/
+  - Conditions: Traumatic brain injury; PTSD to Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: High-level blast
+- No. 703 | Caffeine attenuates brain injury but increases mortality induced by high-intensity blast wave exposure | https://pubmed.ncbi.nlm.nih.gov/30423366/
+  - Setting: Not stated in abstract to Military
+- No. 707 | Acute Assessment of Traumatic Brain Injury and Post-Traumatic Stress After Exposure to a Deployment-Related Explosive Blast | https://pubmed.ncbi.nlm.nih.gov/29788111/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Adjustment disorder to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 708 | Military-Relevant Rodent Models of Blast-Induced Traumatic Brain Injuries | https://doi.org/10.1093/med/9780190279431.003.0024
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Blast exposure, multiple definitions
+- No. 714 | Blast-Induced Traumatic Brain Injury Triggered by Moderate Intensity Shock Wave Using a Modified Experimental Model of Injury in Mice | https://pubmed.ncbi.nlm.nih.gov/30334530/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 715 | Effect of Blast Exposure on Gene-Gene Interactions | https://doi.org/10.48550/arxiv.1809.05095
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+- No. 716 | Blast-induced "PTSD": Evidence from an animal model | https://pubmed.ncbi.nlm.nih.gov/30227150/
+  - Conditions: PTSD; Anxiety disorders to PTSD; Anxiety disorders; Traumatic brain injury; Post-concussive syndrome
+  - Setting: Not stated in abstract to Military
 - No. 718 | Nanometer ultrastructural brain damage following low intensity primary blast wave exposure | https://pubmed.ncbi.nlm.nih.gov/30127104/
   - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
   - For the operator: exposure may be: Low-level blast; study type may be: Narrative review
+- No. 721 | White matter microstructural abnormalities in blast-exposed combat veterans: accounting for potential pre-injury factors using consanguineous controls | https://pubmed.ncbi.nlm.nih.gov/30116841/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Case-control
+- No. 723 | Role of Endogenous and Exogenous Corticosterone on Behavioral and Cognitive Responses to Low-Pressure Blast Wave Exposure | https://pubmed.ncbi.nlm.nih.gov/29947272/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: exposure may be: Low-level blast
+- No. 725 | Sensory dysfunction and traumatic brain injury severity among deployed post-9/11 veterans: a Chronic Effects of Neurotrauma Consortium study | https://pubmed.ncbi.nlm.nih.gov/30024786/
+  - Conditions: Traumatic brain injury; Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Hearing loss; Dizziness, vertigo, and balance; Vision problems
+- No. 726 | Concentrated Conditioned Media from Adipose Tissue Derived Mesenchymal Stem Cells Mitigates Visual Deficits and Retinal Inflammation Following Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/29997321/
+  - Setting: Not stated in abstract to Military
+- No. 727 | Hemostatic nanoparticles increase survival, mitigate neuropathology and alleviate anxiety in a rodent blast trauma model | https://pubmed.ncbi.nlm.nih.gov/30006635/
+  - Setting: Not setting-specific to Military
+- No. 730 | Longitudinal changes in neuroimaging and neuropsychiatric status of post-deployment veterans: a CENC pilot study | https://pubmed.ncbi.nlm.nih.gov/29985673/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders; Bipolar disorder; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Post-concussive syndrome
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Post-concussive syndrome; study type may be: Longitudinal observational analysis
+- No. 732 | Functional Brain Alterations Associated With Cognitive Control in Blast-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/29954465/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+  - Setting: Not stated in abstract to Military
+  - For the operator: study type may be: Cross-sectional
+- No. 734 | Effect of human head morphological variability on the mechanical response of blast overpressure loading | https://pubmed.ncbi.nlm.nih.gov/29804323/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 735 | A Comparative Study of Two Blast-Induced Traumatic Brain Injury Models: Changes in Monoamine and Galanin Systems Following Single and Repeated Exposure | https://pubmed.ncbi.nlm.nih.gov/29973912/
+  - Conditions: Traumatic brain injury; Anxiety disorders to Traumatic brain injury; Anxiety disorders; PTSD
+  - Setting: Not setting-specific to Military
+- No. 752 | Ultrastructural brain abnormalities and associated behavioral changes in mice after low-intensity blast exposure | https://pubmed.ncbi.nlm.nih.gov/29526786/
+  - Exposure: High-level blast to Low-level blast
+- No. 754 | Outcomes Associated With Blast Versus Nonblast-Related Traumatic Brain Injury in US Military Service Members and Veterans: A Systematic Review | https://pubmed.ncbi.nlm.nih.gov/28422897/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Hearing loss; Sleep disturbance; PTSD; Depressive disorders; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Cognitive problems and memory loss; Headache; Hearing loss; Sleep disturbance; PTSD; Depressive disorders; Dizziness, vertigo, and balance; Vision problems
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular; Pulmonary; Musculoskeletal and extremity; Skin and burns to Brain and nervous system; Auditory; Vestibular; Visual and ocular; Musculoskeletal and extremity; Skin and burns
+- No. 757 | Sensory sensitivity and posttraumatic stress disorder in blast exposed veterans with mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/29465307/
+  - Conditions: Traumatic brain injury; PTSD; Hearing loss; Vision problems to Traumatic brain injury; PTSD; Vision problems
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular to Brain and nervous system
+  - For the operator: condition may be background only: Vision problems
+- No. 759 | Chronic Hypopituitarism Associated with Increased Postconcussive Symptoms Is Prevalent after Blast-Induced Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/29515515/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss; Sleep disturbance; Depressive disorders; Anxiety disorders; Fatigue to Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss; Sleep disturbance; Depressive disorders; Anxiety disorders
+  - Exposure: Low-level blast to High-level blast
+  - For the operator: organ system may be missing: Cardiovascular; study type may be: Field study, exposed and control
+- No. 760 | Symptoms of Posttraumatic Stress Rather Than Mild Traumatic Brain Injury Best Account for Altered Emotional Responses in Military Veterans | https://pubmed.ncbi.nlm.nih.gov/29513916/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+  - Exposure: Occupational proxy to Blast exposure, multiple definitions
+- No. 761 | PTSD-Related Behavioral Traits in a Rat Model of Blast-Induced mTBI Are Reversed by the mGluR2/3 Receptor Antagonist BCI-838 | https://pubmed.ncbi.nlm.nih.gov/29387781/
+  - Setting: Not setting-specific to Military
+- No. 762 | Primary Blast Brain Injury Mechanisms: Current Knowledge, Limitations, and Future Directions | https://pubmed.ncbi.nlm.nih.gov/29222564/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 764 | Rat Model of Brain Injury to Occupants of Vehicles Targeted by Land Mines: Mitigation by Elastomeric Frame Designs | https://pubmed.ncbi.nlm.nih.gov/29187028/
+  - Setting: Not setting-specific to Civilian, non-occupational
+- No. 771 | Proteomic Profiling of Mouse Brains Exposed to Blast-Induced Mild Traumatic Brain Injury Reveals Changes in Axonal Proteins and Phosphorylated Tau | https://pubmed.ncbi.nlm.nih.gov/30347620/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be missing: Delirium and dementia; exposure may be: High-level and low-level blast
+- No. 778 | Effect of concussion and blast exposure on symptoms after military deployment | https://pubmed.ncbi.nlm.nih.gov/29030450/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Sleep disturbance; Tinnitus; Headache; Cognitive problems and memory loss to Traumatic brain injury; Sleep disturbance; Tinnitus; Headache
+- No. 785 | Modeling the Long-Term Consequences of Repeated Blast-Induced Mild Traumatic Brain Injuries | https://pubmed.ncbi.nlm.nih.gov/28937952/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - Setting: Not stated in abstract to Military
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 792 | Repeat low-level blast exposure increases transient receptor potential vanilloid 1 (TRPV1) and endothelin-1 (ET-1) expression in the trigeminal ganglion | https://pubmed.ncbi.nlm.nih.gov/28797041/
+  - Conditions: Headache to none
+  - Setting: Not stated in abstract to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss
+- No. 793 | White matter abnormalities are associated with overall cognitive status in blast-related mTBI | https://pubmed.ncbi.nlm.nih.gov/27704406/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 794 | Defective methionine metabolism in the brain after repeated blast exposures might contribute to increased oxidative stress | https://pubmed.ncbi.nlm.nih.gov/28774719/
+  - Setting: Not stated in abstract to Military
+  - For the operator: exposure may be: High-level blast
+- No. 800 | Early Clinical Predictors of 5-Year Outcome After Concussive Blast Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/28459953/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Depressive disorders; Post-concussive syndrome; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Depressive disorders
+- No. 803 | Lasting Retinal Injury in a Mouse Model of Blast-Induced Trauma | https://pubmed.ncbi.nlm.nih.gov/28606756/
+  - Exposure: Low-level blast to High-level blast
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; condition may be background only: Traumatic brain injury; condition may be background only: Cognitive problems and memory loss
+- No. 806 | Blast–related disinhibition and risk seeking in mice and combat Veterans: Potential role for dysfunctional phasic dopamine release | https://pubmed.ncbi.nlm.nih.gov/28619545/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: group may be: Human; study type may be: Field study, exposed and control
+- No. 812 | Symptom Trajectories After Military Blast Exposure and the Influence of Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/27603760/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Headache to Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Blast exposure, multiple definitions
+- No. 814 | Overpressure blast injury-induced oxidative stress and neuroinflammation response in rat frontal cortex and cerebellum | https://pubmed.ncbi.nlm.nih.gov/28419850/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level blast
+- No. 822 | Differences in postinjury auditory system pathophysiology after mild blast and nonblast acute acoustic trauma | https://pubmed.ncbi.nlm.nih.gov/28275059/
+  - Conditions: Hearing loss to Hearing loss; Traumatic brain injury
+- No. 825 | Development of a Portable Tool for Screening Neuromotor Sequelae From Repetitive Low-Level Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/28291466/
+  - Conditions: Cognitive problems and memory loss; Dizziness, vertigo, and balance to Cognitive problems and memory loss
+  - For the operator: study type may be: Prospective cohort
+- No. 826 | Endoplasmic Reticulum Stress Modulation as a Target for Ameliorating Effects of Blast Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/28077004/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 828 | A methodology for assessing deployment trauma and its consequences in OEF/OIF/OND veterans: The TRACTS longitudinal prospective cohort study | https://pubmed.ncbi.nlm.nih.gov/28211592/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: condition may be missing: Depressive disorders
+- No. 829 | 5-Year imaging sequelae of concussive blast injury and relation to early clinical outcome | https://pubmed.ncbi.nlm.nih.gov/28243574/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
 - No. 830 | Behavioral and inflammatory response in animals exposed to a low-pressure blast wave and supplemented with β-alanine | https://pubmed.ncbi.nlm.nih.gov/28161798/
   - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss to Traumatic brain injury; PTSD; Cognitive problems and memory loss
-- No. 953 | Concept to commercialization of a MEMS-based blast dosimetry system | https://doi.org/10.1109/transducers.2015.7180916
-  - Organ systems: Not stated in abstract to Brain and nervous system
-  - For the operator: condition may be missing: Traumatic brain injury; condition may be missing: Cognitive problems and memory loss; organ system may be missing: Brain and nervous system; setting may be: Military and law enforcement; study type may be: Technical or surveillance report
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 831 | Traumatic Brain Injury in Iraq and Afghanistan Veterans: New Results From a National Random Sample Study | https://pubmed.ncbi.nlm.nih.gov/28121256/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; PTSD; Depressive disorders
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 836 | Vestibular consequences of mild traumatic brain injury and blast exposure: a review | https://pubmed.ncbi.nlm.nih.gov/28981340/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance; Post-concussive syndrome to Traumatic brain injury; Dizziness, vertigo, and balance
+- No. 838 | A Systems Science Approach to Understanding Polytrauma and Blast-Related Injury: Bayesian Network Model of Data From a Survey of the Florida National Guard | https://pubmed.ncbi.nlm.nih.gov/27986702/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Tinnitus; Cognitive problems and memory loss; Headache; Sleep disturbance; Depressive disorders; Anxiety disorders to Traumatic brain injury; Post-concussive syndrome; PTSD; Tinnitus
+- No. 839 | Sensory sensitivity in operation enduring freedom/operation Iraqi freedom veterans with and without blast exposure and mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/27929660/
+  - Conditions: Traumatic brain injury; Hearing loss; Vision problems; PTSD; Depressive disorders to Traumatic brain injury; Vision problems; PTSD; Depressive disorders
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular to Brain and nervous system
+  - For the operator: condition may be background only: Vision problems
+- No. 841 | Neuropathology and neurobehavioral alterations in a rat model of traumatic brain injury to occupants of vehicles targeted by underbody blasts | https://pubmed.ncbi.nlm.nih.gov/27923561/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+- No. 842 | Reduced P3b brain response during sustained visual attention is associated with remote blast mTBI and current PTSD in U.S. military veterans | https://pubmed.ncbi.nlm.nih.gov/27931783/
+  - Exposure: Occupational proxy to High-level blast
+- No. 848 | Exposure to a Predator Scent Induces Chronic Behavioral Changes in Rats Previously Exposed to Low-level Blast: Implications for the Relationship of Blast-Related TBI to PTSD | https://pubmed.ncbi.nlm.nih.gov/27803688/
+  - Conditions: PTSD; Anxiety disorders; Traumatic brain injury to PTSD; Anxiety disorders; Traumatic brain injury; Post-concussive syndrome
+  - Setting: Not stated in abstract to Military
+- No. 849 | Quantitative electroencephalography in a swine model of blast-induced brain injury | https://pubmed.ncbi.nlm.nih.gov/27830938/
+  - Setting: Not setting-specific to Military
+- No. 850 | Sensory coding and cognitive processing of sound in Veterans with blast exposure | https://pubmed.ncbi.nlm.nih.gov/27815131/
+  - Conditions: Hearing loss; Cognitive problems and memory loss; PTSD to Hearing loss; Cognitive problems and memory loss; PTSD; Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 851 | Primary Blast Injury Depressed Hippocampal Long-Term Potentiation through Disruption of Synaptic Proteins | https://pubmed.ncbi.nlm.nih.gov/27573357/
+  - Setting: Not setting-specific to Military
+- No. 852 | Laboratory impulsivity and depression in blast-exposed military personnel with post-concussion syndrome | https://pubmed.ncbi.nlm.nih.gov/27750113/
+  - Conditions: Post-concussive syndrome; Depressive disorders; PTSD; Cognitive problems and memory loss to Post-concussive syndrome; Depressive disorders; PTSD; Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 854 | Blast waves from detonated military explosive reduce GluR1 and synaptophysin levels in hippocampal slice cultures | https://pubmed.ncbi.nlm.nih.gov/27720798/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss
+- No. 855 | Chronic post-traumatic stress disorder-related traits in a rat model of low-level blast exposure | https://pubmed.ncbi.nlm.nih.gov/27693852/
+  - Conditions: PTSD; Anxiety disorders; Post-concussive syndrome to PTSD; Anxiety disorders; Post-concussive syndrome; Traumatic brain injury
+  - Setting: Not setting-specific to Military
+- No. 857 | Mild Traumatic Brain Injury Produces Neuron Loss That Can Be Rescued by Modulating Microglial Activation Using a CB2 Receptor Inverse Agonist | https://pubmed.ncbi.nlm.nih.gov/27766068/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 858 | Postconcussion symptoms reported by Operation Enduring Freedom/Operation Iraqi Freedom veterans with and without blast exposure, mild traumatic brain injury, and posttraumatic stress disorder | https://pubmed.ncbi.nlm.nih.gov/27681407/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; Dizziness, vertigo, and balance; PTSD; Headache; Fatigue; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; Dizziness, vertigo, and balance; PTSD
+- No. 861 | Self-Reported Sleep Disturbance Mediates the Relationship Between PTSD and Cognitive Outcome in Blast-Exposed OEF/OIF Veterans | https://pubmed.ncbi.nlm.nih.gov/26580692/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 864 | B-26Blast Exposure, Objective Cognitive Functioning, and Subjective Cognitive Complaints Predict Employment Status of Blast-Exposed Operation Enduring Freedom/Operation Iraqi Freedom (OEF/OIF) Veterans: An Updated Sample | https://doi.org/10.1093/arclin/acw043.101
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 865 | Combat blast related traumatic brain injury (TBI): Decade of recognition; promise of progress | https://pubmed.ncbi.nlm.nih.gov/27555540/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 867 | Astrocyte Reactivity Following Blast Exposure Involves Aberrant Histone Acetylation | https://pubmed.ncbi.nlm.nih.gov/27551260/
+  - Conditions: Cognitive problems and memory loss to Cognitive problems and memory loss; Traumatic brain injury
+- No. 870 | Targeted stimulation of retinoic acid receptor-γ mitigates the formation of heterotopic ossification in an established blast-related traumatic injury model | https://pubmed.ncbi.nlm.nih.gov/27368930/
+  - Conditions: Fatigue to none
+- No. 871 | Evaluation of brain tissue responses because of the underwash overpressure of helmet and faceshield under blast loading | https://pubmed.ncbi.nlm.nih.gov/26968860/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: group may be: Preclinical
+- No. 878 | Distinction in EEG slow oscillations between chronic mild traumatic brain injury and PTSD | https://pubmed.ncbi.nlm.nih.gov/27238074/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 888 | Influence of Mild Traumatic Brain Injury (TBI) and Posttraumatic Stress Disorder (PTSD) on Pain Intensity Levels in OEF/OIF/OND Veterans | https://pubmed.ncbi.nlm.nih.gov/27040665/
+  - Conditions: Traumatic brain injury; PTSD; Headache to Traumatic brain injury; PTSD
+- No. 889 | Controlled Low-Pressure Blast-Wave Exposure Causes Distinct Behavioral and Morphological Responses Modelling Mild Traumatic Brain Injury, Post-Traumatic Stress Disorder, and Comorbid Mild Traumatic Brain Injury–Post-Traumatic Stress Disorder | https://pubmed.ncbi.nlm.nih.gov/26885687/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - Organ systems: Brain and nervous system; Auditory; Vestibular to Brain and nervous system; Auditory
+  - For the operator: organ system may be missing: Visual and ocular; exposure may be: Low-level blast
+- No. 891 | Deficits in Visual System Functional Connectivity after Blast‐Related Mild TBI are Associated with Injury Severity and Executive Dysfunction | https://pubmed.ncbi.nlm.nih.gov/27257516/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Vision problems
+  - Exposure: Occupational proxy to High-level blast
+- No. 895 | The diagnostic and therapeutic principle of explosive blast induced disabling brain injury and its thinking | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.005
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; exposure may be: Blast exposure, multiple definitions
+- No. 900 | Neuroinflammation in primary blast neurotrauma: Time course and prevention by torso shielding | https://pubmed.ncbi.nlm.nih.gov/26784004/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 902 | Blast exposure causes dynamic microglial/macrophage responses and microdomains of brain microvessel dysfunction | https://pubmed.ncbi.nlm.nih.gov/26777891/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast
+- No. 905 | Effects of Blast Exposure on Subjective and Objective Sleep Measures in Combat Veterans with and without PTSD | https://pubmed.ncbi.nlm.nih.gov/26414975/
+  - Conditions: Sleep disturbance; PTSD; Post-concussive syndrome; Cognitive problems and memory loss to Sleep disturbance; PTSD; Post-concussive syndrome; Traumatic brain injury
+- No. 913 | Improving Outcomes after Repetitive Mild Traumatic Brain Injury from Shock Wave Exposure or Stretch Injury | https://doi.org/10.7916/d8d21xqd
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Post-concussive syndrome; condition may be background only: Cognitive problems and memory loss
+- No. 914 | Ameliorative Effects of Antioxidants on the Hippocampal Accumulation of Pathologic Tau in a Rat Model of Blast‐Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/27034735/
+  - Exposure: Low-level blast to High-level blast
+  - For the operator: condition may be missing: Delirium and dementia; organ system may be missing: Auditory
+- No. 915 | Manganese-Enhanced Magnetic Resonance Imaging as a Diagnostic and Dispositional Tool after Mild-Moderate Blast Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/26414591/
+  - Setting: Not setting-specific to Military
+- No. 917 | Isolated Primary Blast Inhibits Long-Term Potentiation in Organotypic Hippocampal Slice Cultures | https://pubmed.ncbi.nlm.nih.gov/26414012/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Traumatic brain injury; study type may be: Laboratory or field test
+- No. 918 | Injury careers after blast exposure among combat veterans deployed to Iraq or Afghanistan | https://pubmed.ncbi.nlm.nih.gov/26618495/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be: High-level blast; study type may be: Qualitative study
+- No. 919 | Untangling the Effect of Head Acceleration on Brain Responses to Blast Waves | https://pubmed.ncbi.nlm.nih.gov/26458125/
+  - Conditions: none to Traumatic brain injury
+- No. 930 | Prevalence of mental health conditions after military blast exposure, their co-occurrence, and their relation to mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/26479126/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders; Bipolar disorder to Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders
+  - For the operator: exposure may be: High-level blast
+- No. 931 | Acute decrease in alkaline phosphatase after brain injury: A potential mechanism for tauopathy | https://pubmed.ncbi.nlm.nih.gov/26483321/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+- No. 933 | Enduring deficits in memory and neuronal pathology after blast-induced traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/26537106/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 936 | Amelioration of nicotinamide adenine dinucleotide phosphate–oxidase mediated stress reduces cell death after blast-induced traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/26414010/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; exposure may be: High-level blast
+- No. 938 | Pain Descriptors Used by Military Personnel Deployed to Iraq and Afghanistan Following Combat-Related Blast Experience | https://pubmed.ncbi.nlm.nih.gov/26726285/
+  - Conditions: Headache to none
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be missing: PTSD; condition may be missing: Traumatic brain injury
+- No. 944 | Chronic Hormonal Imbalance and Adipose Redistribution Is Associated with Hypothalamic Neuropathology following Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/26274838/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal to Brain and nervous system
+  - For the operator: condition may be background only: Fatigue
+- No. 948 | P2‐078: Neuroimaging and cerebrospinal fluid biomarkers in iraq and afghanistan veterans: Effects of deployment and blast concussion mild traumatic brain injury | https://doi.org/10.1016/j.jalz.2015.06.615
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Depressive disorders; Sleep disturbance to Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Sleep disturbance
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; study type may be: Cross-sectional
+- No. 949 | Association of Chronic Pain and Community Integration of Returning Veterans With and Without Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/26098259/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 950 | Clinical and imaging assessment of acute combat mild traumatic brain injury in Afghanistan | https://pubmed.ncbi.nlm.nih.gov/26109715/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Post-concussive syndrome; PTSD; Depressive disorders; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Depressive disorders; Dizziness, vertigo, and balance
+  - For the operator: condition may be background only: Dizziness, vertigo, and balance
+- No. 952 | The Temporal Pattern of Changes in Serum Biomarker Levels Reveals Complex and Dynamically Changing Pathologies after Exposure to a Single Low-Intensity Blast in Mice | https://pubmed.ncbi.nlm.nih.gov/26124743/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - Exposure: High-level blast to Low-level blast
+- No. 962 | In vitro studies of primary explosive blast loading on neurons | https://pubmed.ncbi.nlm.nih.gov/25914380/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level blast
+- No. 963 | Characterization of acute stress reaction following an IED blast-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/25955118/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: study type may be: Retrospective cohort
+- No. 964 | Chronic Histopathological and Behavioral Outcomes of Experimental Traumatic Brain Injury in Adult Male Animals | https://pubmed.ncbi.nlm.nih.gov/25490251/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 965 | Neuronal DNA Methylation Profiling of Blast-Related Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25594545/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Sleep disturbance
+  - For the operator: condition may be missing: Depressive disorders; condition may be background only: Traumatic brain injury
+- No. 967 | Discriminating military and civilian traumatic brain injuries | https://pubmed.ncbi.nlm.nih.gov/25827093/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; PTSD to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 971 | Acute post-traumatic stress symptoms and age predict outcome in military blast concussion | https://pubmed.ncbi.nlm.nih.gov/25740219/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders; Post-concussive syndrome; Sleep disturbance to Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders; Post-concussive syndrome
+- No. 972 | The nature of white matter abnormalities in blast-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/26106539/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: exposure may be: High-level blast
 - No. 973 | Combat Exposure, PTSD Symptoms, and Cognition Following Blast-Related Traumatic Brain Injury in OEF/OIF/OND Service Members and Veterans | https://pubmed.ncbi.nlm.nih.gov/25735018/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 978 | A Two-Model Approach to Investigate the Mechanisms Underlying Blast-Induced Traumatic Brain Injury | https://doi.org/10.1201/b18126-24
+  - Study type: blank to Modeling or simulation
+- No. 982 | Primary Blast-Induced Traumatic Brain Injury in Rats Leads to Increased Prion Protein in Plasma: A Potential Biomarker for Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25058115/
+  - Setting: Not setting-specific to Military
+- No. 985 | Factor Analysis of Persistent Postconcussive Symptoms Within a Military Sample With Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/24695267/
+  - Conditions: Post-concussive syndrome; Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; PTSD; Depressive disorders; Vision problems; Anxiety disorders to Post-concussive syndrome; Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; PTSD; Depressive disorders; Vision problems
+- No. 991 | Effects of Low-Level Blast Exposure on the Nervous System: Is There Really a Controversy? | https://pubmed.ncbi.nlm.nih.gov/25566175/
+  - Conditions: Traumatic brain injury; PTSD; Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss to Traumatic brain injury; PTSD; Chronic traumatic encephalopathy and neurodegeneration
+- No. 993 | A Parametric Approach to Shape Field-Relevant Blast Wave Profiles in Compressed-Gas-Driven Shock Tube | https://pubmed.ncbi.nlm.nih.gov/25520701/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 995 | The problem of axonal injury in the brains of veterans with histories of blast exposure | https://pubmed.ncbi.nlm.nih.gov/25422066/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: group may be: Human; study type may be: Case series or case report
+- No. 998 | White matter abnormalities associated with military PTSD in the context of blast TBI | https://pubmed.ncbi.nlm.nih.gov/25387950/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 1002 | A Multisite Study of the Relationships between Blast Exposures and Symptom Reporting in a Post-Deployment Active Duty Military Population with Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25036531/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; PTSD; Headache; Dizziness, vertigo, and balance; Sleep disturbance; Fatigue; Vision problems; Hearing loss; Tinnitus to Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; PTSD
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Blast exposure, multiple definitions
+- No. 1003 | Bryostatin-1 Restores Blood Brain Barrier Integrity following Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25301233/
+  - Setting: Not setting-specific to Military
+- No. 1004 | Military Personnel with Chronic Symptoms Following Blast Traumatic Brain Injury Have Differential Expression of Neuronal Recovery and Epidermal Growth Factor Receptor Genes | https://pubmed.ncbi.nlm.nih.gov/25346719/
+  - Exposure: Occupational proxy to High-level blast
+- No. 1007 | Respiratory responses following blast-induced traumatic brain injury in rats | https://pubmed.ncbi.nlm.nih.gov/25242461/
+  - Setting: Not setting-specific to Military
+- No. 1010 | P7C3 Neuroprotective Chemicals Block Axonal Degeneration and Preserve Function after Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25220467/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+- No. 1012 | Effect of clinical characteristics on cognitive performance in service members and veterans with histories of blast-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/25180439/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Sleep disturbance
+- No. 1014 | Transcriptional Profiling in Rat Hair Follicles following Simulated Blast Insult: A New Diagnostic Tool for Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25136963/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+- No. 1016 | Rat model of brain injury caused by under-vehicle blast-induced hyperacceleration | https://pubmed.ncbi.nlm.nih.gov/25159367/
+  - Setting: Not setting-specific to Military
+- No. 1017 | Blood brain barrier dysfunction and delayed neurological deficits in mild traumatic brain injury induced by blast shock waves | https://pubmed.ncbi.nlm.nih.gov/25165433/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: group may be: Human
+- No. 1018 | Closed-Globe Injuries of the Ocular Surface Associated with Combat Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/25124272/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 1020 | Pathophysiology of Blast-Induced Ocular Trauma With Apoptosis in the Retina and Optic Nerve | https://pubmed.ncbi.nlm.nih.gov/25102547/
+  - Conditions: none to Vision problems
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 1021 | Longitudinal Interactions of Pain and Posttraumatic Stress Disorder Symptoms in U.S. Military Service Members Following Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/25038401/
+  - Conditions: PTSD; Traumatic brain injury; Headache to PTSD; Traumatic brain injury
+- No. 1023 | Selective vulnerability of the cerebral vasculature to blast injury in a rat model of mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/24938728/
+  - Setting: Not setting-specific to Military
+- No. 1026 | Prospectively Assessed Clinical Outcomes in Concussive Blast vs Nonblast Traumatic Brain Injury Among Evacuated US Military Personnel | https://pubmed.ncbi.nlm.nih.gov/24934200/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Headache; PTSD; Depressive disorders
+- No. 1030 | Mild traumatic brain injury (mTBI) among UK military personnel whilst deployed in Afghanistan in 2011 | https://pubmed.ncbi.nlm.nih.gov/24826954/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; PTSD to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: condition may be background only: Cognitive problems and memory loss; study type may be: Field exposure measurement
+- No. 1031 | Interaction between blast wave and reticulated foam: assessing the potential for auditory protection systems | https://doi.org/10.1088/1742-6596/500/10/102005
+  - Setting: Not setting-specific to Military
+  - For the operator: group may be: Preclinical
+- No. 1035 | Posttraumatic Epilepsy in Operation Enduring Freedom/Operation Iraqi Freedom Veterans | https://pubmed.ncbi.nlm.nih.gov/24806494/
+  - Conditions: Traumatic brain injury; PTSD; Cognitive problems and memory loss to Traumatic brain injury; PTSD
+  - For the operator: exposure may be: High-level blast; study type may be: Chart review
+- No. 1045 | Effect of Concussion and Blast Exposure on Clinical Symptoms Following Deployment of U.S. Military Personnel (P5.300) | https://doi.org/10.1212/wnl.82.10_supplement.p5.300
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Sleep disturbance; Dizziness, vertigo, and balance; Post-concussive syndrome; Vision problems; PTSD; Anxiety disorders; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Sleep disturbance; Dizziness, vertigo, and balance; Post-concussive syndrome; Vision problems
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular to Brain and nervous system; Auditory; Vestibular
+- No. 1046 | Effect of Concussion and Blast Exposure on Clinical Symptoms Following Deployment of U.S. Military Personnel (I12-2.001) | https://doi.org/10.1212/wnl.82.10_supplement.i12-2.001
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Sleep disturbance; Dizziness, vertigo, and balance; Vision problems; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Sleep disturbance; Dizziness, vertigo, and balance; Vision problems; Post-concussive syndrome
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular to Brain and nervous system; Auditory; Vestibular
+- No. 1051 | Diffusion Tensor Imaging Reveals White Matter Injury in a Rat Model of Repetitive Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/24392843/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: High-level blast
+- No. 1057 | Repeated Primary Blast Injury Causes Delayed Recovery, but not Additive Disruption, in an In Vitro Blood–Brain Barrier Model | https://pubmed.ncbi.nlm.nih.gov/24372353/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 1061 | The Mechanics of Traumatic Brain Injury: A Review of What We Know and What We Need to Know for Reducing Its Societal Burden | https://pubmed.ncbi.nlm.nih.gov/24384610/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1063 | The Boston Assessment of Traumatic Brain Injury–Lifetime (BAT-L) Semistructured Interview | https://pubmed.ncbi.nlm.nih.gov/23535389/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1064 | Correlates of pain symptoms among Iraq and Afghanistan military personnel following combat-related blast exposure | https://pubmed.ncbi.nlm.nih.gov/25789376/
+  - Conditions: Traumatic brain injury; Depressive disorders; PTSD; Post-concussive syndrome to Traumatic brain injury; Depressive disorders; PTSD
+- No. 1065 | Diagnostic accuracy of Posttraumatic Stress Disorder Checklist in blast-exposed military personnel | https://pubmed.ncbi.nlm.nih.gov/25671462/
+  - Exposure: Low-level blast to High-level blast
+  - For the operator: study type may be: Validation study
+- No. 1068 | The Implications of Physical Injury on Otovestibular and Cognitive Symptomatology following Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/24343023/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1069 | Molecular mechanisms of increased cerebral vulnerability after repeated mild blast-induced traumatic brain injury | https://doi.org/10.1016/j.trprot.2013.11.001
+  - Conditions: Traumatic brain injury; Anxiety disorders; Depressive disorders; Fatigue to Traumatic brain injury; Anxiety disorders; Depressive disorders
+- No. 1071 | Visual Quality of Life in Veterans With Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/24136237/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Vision problems
+  - For the operator: study type may be: Cross-sectional
+- No. 1073 | Assessing neuro-systemic & behavioral components in the pathophysiology of blast-related brain injury | https://pubmed.ncbi.nlm.nih.gov/24312074/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss to Traumatic brain injury; PTSD; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1083 | Primary Blast Traumatic Brain Injury in the Rat: Relating Diffusion Tensor Imaging and Behavior | https://pubmed.ncbi.nlm.nih.gov/24133481/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss
+  - Setting: Not setting-specific to Military
+- No. 1084 | Neural Activation during Response Inhibition Differentiates Blast from Mechanical Causes of Mild to Moderate Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/24020449/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: study type may be: Cross-sectional
+- No. 1086 | Pituitary dysfunction after blast traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23794460/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; study type may be: Cross-sectional
+- No. 1087 | Postconcussional disorder and PTSD symptoms of military‐related traumatic brain injury associated with compromised neurocircuitry | https://pubmed.ncbi.nlm.nih.gov/24038816/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1088 | Effects of mild TBI from repeated blast overpressure on the expression and extinction of conditioned fear in rats | https://pubmed.ncbi.nlm.nih.gov/24056195/
+  - Conditions: Traumatic brain injury; PTSD; Cognitive problems and memory loss to Traumatic brain injury; PTSD
+  - Setting: Not setting-specific to Military
+- No. 1093 | Serum Brain Biomarker Level, Neurocognitive Performance, and Self-Reported Symptom Changes in Soldiers Repeatedly Exposed to Low-Level Blast: A Breacher Pilot Study | https://pubmed.ncbi.nlm.nih.gov/23687938/
+  - Conditions: Cognitive problems and memory loss; Post-concussive syndrome to Cognitive problems and memory loss
+  - For the operator: setting may be: Military; study type may be: Prospective cohort
+- No. 1098 | MRSI of the medial temporal lobe at 7 T in explosive blast mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23918077/
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: study type may be: Field study, exposed and control
+- No. 1101 | Adenosine A2A Receptor Deficiency Alleviates Blast-Induced Cognitive Dysfunction | https://pubmed.ncbi.nlm.nih.gov/23921902/
+  - Setting: Not setting-specific to Military
+- No. 1102 | Modeling clinically relevant blast parameters based on scaling principles produces functional & histological deficits in rats | https://pubmed.ncbi.nlm.nih.gov/23876514/
+  - Setting: Not setting-specific to Military
+- No. 1106 | P3–037: Modeling and elucidating the pathobiology of blast‐induced traumatic brain injury in the mouse | https://doi.org/10.1016/j.jalz.2013.05.1106
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1110 | O1–07–02: Impact and blast neurotrauma mouse models of chronic traumatic encephalopathy validated by human neuropathology | https://doi.org/10.1016/j.jalz.2013.04.087
+  - Setting: Not setting-specific to Military
+- No. 1111 | Biomechanical Response of Rats Under a Wide Range of Blast Overpressures in Blast Injury Animal Models | https://doi.org/10.1115/sbc2013-14652
+  - Conditions: Traumatic brain injury to none
+- No. 1115 | Screening of Biochemical and Molecular Mechanisms of Secondary Injury and Repair in the Brain after Experimental Blast-Induced Traumatic Brain Injury in Rats | https://pubmed.ncbi.nlm.nih.gov/23496248/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1117 | Retinal Ganglion Cell Damage in an Experimental Rodent Model of Blast-Mediated Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/23620426/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Vision problems
+- No. 1121 | Overpressure blast-wave induced brain injury elevates oxidative stress in the hypothalamus and catecholamine biosynthesis in the rat adrenal medulla | https://pubmed.ncbi.nlm.nih.gov/23570732/
+  - Organ systems: Brain and nervous system; Cardiovascular to Brain and nervous system
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 1124 | Prevalence of chronic hypopituitarism after blast concussion | https://doi.org/10.1096/fasebj.27.1_supplement.935.3
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be background only: Fatigue; condition may be background only: Sleep disturbance; condition may be background only: Depressive disorders; condition may be background only: Anxiety disorders; condition may be background only: Cognitive problems and memory loss; study type may be: Case-control
+- No. 1129 | The Impact of Posttraumatic Stress Disorder on Blood Pressure and Heart Rate in a Veteran Population | https://pubmed.ncbi.nlm.nih.gov/23371434/
+  - Conditions: PTSD; Headache to PTSD
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: organ system may be missing: Brain and nervous system; study type may be: Retrospective cohort
+- No. 1130 | An Evaluation of the Veterans Affairs Traumatic Brain Injury Screening Process Among Operation Enduring Freedom and/or Operation Iraqi Freedom Veterans | https://pubmed.ncbi.nlm.nih.gov/23375630/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders; Sleep disturbance to Traumatic brain injury
+- No. 1132 | Effects of blast‐induced neurotrauma on the nucleus accumbens | https://pubmed.ncbi.nlm.nih.gov/23335267/
+  - Conditions: Traumatic brain injury; Depressive disorders; Anxiety disorders to Traumatic brain injury
+- No. 1134 | Blast Traumatic Brain Injury in the Rat Using a Blast Overpressure Model | https://pubmed.ncbi.nlm.nih.gov/23315947/
+  - Setting: Not stated in abstract to Military
+  - For the operator: study type may be: Laboratory or field test
+- No. 1135 | Identification of Transient Altered Consciousness Induced by Military-Related Blast Exposure and Its Relation to Postconcussion Symptoms | https://pubmed.ncbi.nlm.nih.gov/22647964/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Cognitive problems and memory loss; Headache to Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Cognitive problems and memory loss
+  - Setting: Military and law enforcement to Military
+- No. 1137 | The Relation Between Posttraumatic Stress Disorder and Mild Traumatic Brain Injury Acquired During Operations Enduring Freedom and Iraqi Freedom | https://pubmed.ncbi.nlm.nih.gov/22647965/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 1138 | Blast Exposure Causes Early and Persistent Aberrant Phospho- and Cleaved-Tau Expression in a Murine Model of Mild Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/23948882/
+  - Setting: Not setting-specific to Military
+- No. 1141 | Changes in intrinsic functional brain networks following blast-induced mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/24020442/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Cognitive problems and memory loss
+- No. 1146 | Neurobehavioral, cellular, and molecular consequences of single and multiple mild blast exposure | https://pubmed.ncbi.nlm.nih.gov/23161523/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders to Traumatic brain injury; Anxiety disorders; Depressive disorders
+  - For the operator: condition may be missing: PTSD; exposure may be: High-level blast
+- No. 1147 | Electrophysiological white matter dysfunction and association with neurobehavioral deficits following low-level primary blast trauma | https://pubmed.ncbi.nlm.nih.gov/23238347/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders to Anxiety disorders
+  - For the operator: exposure may be: Low-level blast
+- No. 1148 | Diffusion tensor imaging evidence of white matter disruption associated with loss versus alteration of consciousness in warfighters exposed to combat in Operations Enduring and Iraqi Freedom | https://pubmed.ncbi.nlm.nih.gov/23149025/
+  - Conditions: Traumatic brain injury; Depressive disorders; PTSD; Post-concussive syndrome to Traumatic brain injury; Depressive disorders; PTSD
   - Exposure: High-level and low-level blast to High-level blast
 - No. 1150 | Chronic Postconcussion Symptoms and Functional Outcomes in OEF/OIF Veterans with Self-Report of Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/23095177/
   - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders
-  - For the operator: condition may be missing: Adjustment disorder
+- No. 1151 | Residual Effects of Combat-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/23031200/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 1152 | Blast Event Recognition Method for Multisensor Data | https://doi.org/10.1115/imece2012-88936
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: condition may be missing: Traumatic brain injury; group may be: Preclinical
+- No. 1155 | Relationship Between Mechanism of Injury and Neurocognitive Functioning in OEF/OIF Service Members With Mild Traumatic Brain Injuries | https://pubmed.ncbi.nlm.nih.gov/23113441/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Headache
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1158 | Brain injury risk from primary blast | https://pubmed.ncbi.nlm.nih.gov/22836001/
+  - Setting: Not setting-specific to Military
+- No. 1160 | Neuroimaging biomarkers in veterans with blast-mild traumatic brain injury with or without comorbid PTSD | https://doi.org/10.3402/ejpt.v3i0.19376
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome; Sleep disturbance; Depressive disorders; Cognitive problems and memory loss to Traumatic brain injury; PTSD; Post-concussive syndrome; Sleep disturbance; Depressive disorders
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; organ system may be missing: Visual and ocular
+- No. 1171 | Scores on the MMPI-2-RF Scales as a Function of Increasing Levels of Failure on Cognitive Symptom Validity Tests in a Military Sample | https://pubmed.ncbi.nlm.nih.gov/22709365/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Anxiety disorders; Depressive disorders; Fatigue; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+- No. 1175 | Functional MRI of mild traumatic brain injury (mTBI): progress and perspectives from the first decade of studies | https://pubmed.ncbi.nlm.nih.gov/22618832/
+  - Setting: Military and law enforcement to Military
+- No. 1176 | Biomarkers of Neuroglial Injury in Rat Models of Combat TBI: Primary Blast Over-Pressure Compared to “Composite” Blast | https://doi.org/10.1039/9781849734745-00122
+  - Setting: Not stated in abstract to Military
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1181 | Attenuation of blast pressure behind ballistic protective vests | https://pubmed.ncbi.nlm.nih.gov/22544830/
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be missing: Traumatic brain injury; group may be: Preclinical
+- No. 1185 | Neuropsychological Outcome from Blast versus Non-blast: Mild Traumatic Brain Injury in U.S. Military Service Members | https://pubmed.ncbi.nlm.nih.gov/22459022/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; PTSD to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders
+- No. 1189 | Perspectives on Creating Clinically Relevant Blast Models for Mild Traumatic Brain Injury and Post Traumatic Stress Disorder Symptoms | https://pubmed.ncbi.nlm.nih.gov/22408635/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; PTSD; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1191 | Table-top air pressure-driven shock tube to induce a blast traumatic brain injury | https://doi.org/10.1109/nebc.2012.6206957
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1194 | Antioxidant treatment reduces blast-induced cochlear damage and hearing loss | https://pubmed.ncbi.nlm.nih.gov/22326291/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 1195 | Cognitive Sequelae of Blast-Induced Traumatic Brain Injury: Recovery and Rehabilitation | https://pubmed.ncbi.nlm.nih.gov/22350691/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1196 | Posttraumatic Headache in Military Personnel and Veterans of the Iraq and Afghanistan Conflicts | https://pubmed.ncbi.nlm.nih.gov/22116663/
+  - Conditions: Headache; Migraine; Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders to Headache; Migraine; Traumatic brain injury; PTSD; Depressive disorders
+- No. 1197 | High Prevalence of Chronic Pituitary and Target-Organ Hormone Abnormalities after Blast-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/22347210/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be missing: Depressive disorders; condition may be missing: Anxiety disorders; condition may be missing: PTSD; condition may be missing: Sleep disturbance; condition may be missing: Fatigue; condition may be missing: Cognitive problems and memory loss
+- No. 1198 | Blast exposure and dual sensory impairment: An evidence review and integrated rehabilitation approach | https://pubmed.ncbi.nlm.nih.gov/23341278/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Hearing loss
+- No. 1200 | Effects of variable blast pressures on blood flow and oxygen saturation in rat brain as evidenced using MRI | https://pubmed.ncbi.nlm.nih.gov/22285875/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Blast exposure, multiple definitions
+- No. 1204 | Serum-Based Protein Biomarkers in Blast-Induced Traumatic Brain Injury Spectrum Disorder | https://pubmed.ncbi.nlm.nih.gov/22783223/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: setting has no supporting words: Military
+- No. 1205 | Postdeployment symptom changes and traumatic brain injury and/or posttraumatic stress disorder in men | https://pubmed.ncbi.nlm.nih.gov/23341312/
+  - Conditions: Traumatic brain injury; PTSD; Headache; Cognitive problems and memory loss; Sleep disturbance; Depressive disorders; Anxiety disorders; Dizziness, vertigo, and balance; Post-concussive syndrome; Fatigue; Vision problems; Tinnitus; Hearing loss to Traumatic brain injury; PTSD
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: study type may be: Secondary analysis
+- No. 1207 | Altered Brain Activation in Military Personnel with One or More Traumatic Brain Injuries Following Blast | https://pubmed.ncbi.nlm.nih.gov/22132942/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Fatigue to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders
+  - For the operator: condition may be background only: Cognitive problems and memory loss; study type may be: Cross-sectional
+- No. 1212 | Prevalence of Dual Sensory Impairment and Its Association With Traumatic Brain Injury and Blast Exposure in OEF/OIF Veterans | https://pubmed.ncbi.nlm.nih.gov/21386715/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1214 | Characteristics of an Explosive Blast-Induced Brain Injury in an Experimental Model | https://pubmed.ncbi.nlm.nih.gov/22002430/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss; condition may be missing: Depressive disorders
+- No. 1216 | Tightly Coupled Repetitive Blast-Induced Traumatic Brain Injury: Development and Characterization in Mice | https://pubmed.ncbi.nlm.nih.gov/21770761/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance to Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 1218 | Factors Affecting Blast Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/21861635/
+  - Setting: Not setting-specific to Military
+- No. 1221 | A case of frontal neuropsychological and neuroimaging signs following multiple primary-blast exposure | https://pubmed.ncbi.nlm.nih.gov/21879996/
+  - Exposure: Low-level blast to High-level blast
+- No. 1225 | Rodent Model of Direct Cranial Blast Injury | https://pubmed.ncbi.nlm.nih.gov/21639724/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Sleep disturbance
+- No. 1226 | Psychiatric Diagnoses and Neurobehavioral Symptom Severity among OEF/OIF VA Patients with Deployment-Related Traumatic Brain Injury: A Gender Comparison | https://pubmed.ncbi.nlm.nih.gov/21724143/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Post-concussive syndrome; Dizziness, vertigo, and balance; Fatigue to Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders
+- No. 1229 | Blast Exposure in Rats with Body Shielding Is Characterized Primarily by Diffuse Axonal Injury | https://pubmed.ncbi.nlm.nih.gov/21449683/
+  - Setting: Not setting-specific to Military
+- No. 1233 | Non-impact, blast-induced mild TBI and PTSD: Concepts and caveats | https://pubmed.ncbi.nlm.nih.gov/21604927/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+  - Organ systems: Brain and nervous system; Cardiovascular to Brain and nervous system
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1236 | A Mouse Model of Blast Injury to Brain: Initial Pathological, Neuropathological, and Behavioral Characterization | https://pubmed.ncbi.nlm.nih.gov/21487304/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 1239 | Postdeployment Symptom Reporting for Blast-Related Traumatic Brain Injury and/or Posttraumatic Stress Syndrome | https://doi.org/10.1249/01.mss.0000400978.06277.4a
+  - Conditions: Traumatic brain injury; PTSD; Headache; Tinnitus; Dizziness, vertigo, and balance; Vision problems; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Sleep disturbance; Fatigue to Traumatic brain injury; PTSD; Headache; Tinnitus; Dizziness, vertigo, and balance; Vision problems
+- No. 1241 | Head Injury and Blast Exposure: Vestibular Consequences | https://pubmed.ncbi.nlm.nih.gov/21474007/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance; Post-concussive syndrome to Traumatic brain injury; Dizziness, vertigo, and balance
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Narrative review
+- No. 1243 | Stress and Traumatic Brain Injury: A Behavioral, Proteomics, and Histological Study | https://pubmed.ncbi.nlm.nih.gov/21441982/
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: PTSD
+- No. 1245 | Assessment and treatment of common persistent sequelae following blast induced mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/21725164/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Tinnitus; Hearing loss; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1247 | Intracranial Pressure Increases during Exposure to a Shock Wave | https://pubmed.ncbi.nlm.nih.gov/21091267/
+  - Setting: Not stated in abstract to Military
+- No. 1250 | Acute and Long-term Sequelae of Blast Exposure in Dutch Soldiers Deployed in Afghanistan; Preliminary Results | https://doi.org/10.3233/978-1-60750-797-0-155
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; PTSD; Depressive disorders; Fatigue to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Fatigue
+- No. 1251 | A Model of Low-Level Primary Blast Brain Trauma Results in Cytoskeletal Proteolysis and Chronic Functional Impairment in the Absence of Lung Barotrauma | https://pubmed.ncbi.nlm.nih.gov/21142686/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Low-level blast
+- No. 1254 | The pathobiology of blast injuries and blast-induced neurotrauma as identified using a new experimental model of injury in mice | https://pubmed.ncbi.nlm.nih.gov/21074615/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1259 | Effects of psychological and biomechanical trauma on brain and behavior | https://pubmed.ncbi.nlm.nih.gov/20955325/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; PTSD to Cognitive problems and memory loss; PTSD; Traumatic brain injury
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1261 | Combat-Related Blast-Induced Neurotrauma: A Public Health Problem? | https://pubmed.ncbi.nlm.nih.gov/21077892/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 1265 | Increase in blood–brain barrier permeability, oxidative stress, and activated microglia in a rat model of blast‐induced traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/20882564/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 1268 | Tracking Recovery of Vestibular Function in Individuals With Blast-Induced Head Trauma Using Vestibular-Visual-Cognitive Interaction Tests | https://pubmed.ncbi.nlm.nih.gov/20588095/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Vision problems; study type may be: Prospective cohort
+- No. 1273 | A multimodal imaging study in U.S. veterans of Operations Iraqi and Enduring Freedom with and without major depression after blast-related concussion | https://pubmed.ncbi.nlm.nih.gov/20451622/
+  - Exposure: Occupational proxy to High-level blast
+- No. 1275 | Working toward exposure thresholds for blast-induced traumatic brain injury: Thoracic and acceleration mechanisms | https://pubmed.ncbi.nlm.nih.gov/20483376/
+  - Setting: Not stated in abstract to Military
+  - For the operator: study type may be: Narrative review
+- No. 1279 | Analysis of animal blast overpressure study data to compare current impulse noise criteria and propose some new criteria. | https://doi.org/10.1121/1.3384743
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Secondary analysis
+- No. 1281 | Effects of low blast levels on the central nervous system. | https://doi.org/10.1121/1.3383967
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Cognitive problems and memory loss
+  - For the operator: exposure may be: High-level blast
+- No. 1283 | Diffusion Tensor Imaging of Mild to Moderate Blast-Related Traumatic Brain Injury and Its Sequelae | https://pubmed.ncbi.nlm.nih.gov/20088647/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Depressive disorders
+- No. 1285 | Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/20009782/
+  - Conditions: Dizziness, vertigo, and balance; Hearing loss; Headache; Tinnitus to Dizziness, vertigo, and balance; Hearing loss
+  - For the operator: exposure may be: High-level blast; study type may be: Case series or case report
+- No. 1289 | Predictors of emotional distress reported by soldiers in the combat zone | https://pubmed.ncbi.nlm.nih.gov/19939409/
+  - Conditions: PTSD; Depressive disorders; Anxiety disorders to PTSD; Depressive disorders
+- No. 1290 | Giving Context to Post-Deployment Post-Concussive-Like Symptoms: Blast-Related Potential Mild Traumatic Brain Injury and Comorbidities | https://pubmed.ncbi.nlm.nih.gov/19882474/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; Post-concussive syndrome
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1291 | Antioxidant micronutrient impact on hearing disorders: concept, rationale, and evidence | https://pubmed.ncbi.nlm.nih.gov/20015808/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 1293 | Hearing and vestibular dysfunction caused by-blast injuries and traumatic brain injuries | https://doi.org/10.1097/01.hj.0000364272.60094.e6
+  - Conditions: Traumatic brain injury; Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Post-concussive syndrome to Traumatic brain injury; Hearing loss; Dizziness, vertigo, and balance
+  - Organ systems: Auditory; Vestibular; Brain and nervous system; Pulmonary; Abdominal and gastrointestinal to Auditory; Vestibular; Brain and nervous system
+  - For the operator: setting has no supporting words: Military
+- No. 1294 | Traumatic Brain Injury: An Overview of Pathobiology with Emphasis on Military Populations | https://pubmed.ncbi.nlm.nih.gov/19809467/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration; organ system may be missing: Abdominal and gastrointestinal
+- No. 1296 | Low levels of blast raises intracranial pressure and impairs cognitive function in rats | https://pubmed.ncbi.nlm.nih.gov/19317610/
+  - Setting: Not setting-specific to Military
+- No. 1299 | Tympanic Membrane Perforation After Combat Blast Exposure in Iraq: A Poor Biomarker of Primary Blast Injury | https://pubmed.ncbi.nlm.nih.gov/19590337/
+  - Conditions: Hearing loss to none
+  - For the operator: study type may be: Prospective cohort
+- No. 1304 | Treatment of Cognitive-Communicative Disorders Following Blast Injury | https://doi.org/10.1044/nnsld19.2.58
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 1305 | Blast‐related mild traumatic brain injury: mechanisms of injury and impact on clinical care | https://pubmed.ncbi.nlm.nih.gov/19306373/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 1308 | Comparison of Pain and Emotional Symptoms in Soldiers with Polytrauma: Unique Aspects of Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/19416436/
+  - Conditions: PTSD; Depressive disorders; Anxiety disorders; Adjustment disorder; Headache; Traumatic brain injury to PTSD
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Brain and nervous system
+- No. 1314 | Neuropathology and Pressure in the Pig Brain Resulting from Low-Impulse Noise Exposure | https://pubmed.ncbi.nlm.nih.gov/19146459/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training
+- No. 1315 | Symptoms of post-concussional syndrome are non-specifically related to mild traumatic brain injury in UK Armed Forces personnel on return from deployment in Iraq: an analysis of self-reported data | https://pubmed.ncbi.nlm.nih.gov/18945380/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Fatigue; Sleep disturbance; Depressive disorders; Anxiety disorders to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1317 | Blast Injury Sequelae Linked to PTSD | https://doi.org/10.1176/pn.43.6.0023
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Headache; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Fatigue; Sleep disturbance to PTSD
+  - For the operator: setting has no supporting words: Military; exposure has no supporting words: Occupational proxy; study type may be: Other
+- No. 1320 | Tympanic Membrane Perforation and Hearing Loss From Blast Overpressure in Operation Enduring Freedom and Operation Iraqi Freedom Wounded | https://pubmed.ncbi.nlm.nih.gov/18376162/
+  - Conditions: Hearing loss; Tinnitus; Headache to Hearing loss; Tinnitus
+  - Organ systems: Auditory; Brain and nervous system to Auditory
+- No. 1322 | Primary Blast Injuries to the Eye: A Review of the Evidence | https://pubmed.ncbi.nlm.nih.gov/17896542/
+  - Conditions: none to Vision problems
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 1329 | Neuroprotective Role of Aminoguanidine in Behavioral Changes after Blast Injury | https://pubmed.ncbi.nlm.nih.gov/14960985/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1331 | Reflex Nature of the Cardiorespiratory Response to Primary Thoracic Blast Injury in the Anaesthetised Rat | https://doi.org/10.1113/eph8602145
+  - Conditions: Syncope to none
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 1334 | Physiological Changes in Pigs Exposed to a Blast Wave from a Detonating High-Explosive Charge | https://pubmed.ncbi.nlm.nih.gov/10709373/
+  - Conditions: Cognitive problems and memory loss; Traumatic brain injury to none
+- No. 1336 | Sulodexide for the Treatment of Provoked Deep Vein Thrombosis after Lower Limb Amputation Following a Combat Gunshot Injury | https://doi.org/10.17116/flebo202620041355
+  - Conditions: Post-concussive syndrome to none
+  - For the operator: organ system may be missing: Skin and burns
+- No. 1337 | Blast Trauma Severity Scale for Combat-Related Extremity Injuries: Development and Internal Validation in 387 Military Patients | https://doi.org/10.1093/milmed/usag538
+  - Conditions: Traumatic brain injury to none
+- No. 1339 | Multi‐Organ Inflammatory and Endocrine Crosstalk Shapes the Early Brain Response to Combined Burn and Blast Injury | https://pubmed.ncbi.nlm.nih.gov/42952293/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: organ system may be missing: Abdominal and gastrointestinal; organ system may be missing: Skin and burns
+- No. 1340 | Development and validation of a model of severe abdominal blast injury: characterization and hemostatic response | https://pubmed.ncbi.nlm.nih.gov/42953496/
+  - Conditions: Fatigue to none
+  - Organ systems: Abdominal and gastrointestinal; Cardiovascular to Abdominal and gastrointestinal
+  - For the operator: organ system may be missing: Skin and burns
+- No. 1342 | Neurocognitive consequences of blast injuries in military personnel with mild traumatic brain injury: evaluation with the ImPACT quick test | https://pubmed.ncbi.nlm.nih.gov/40750114/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+  - Study type: blank to Other
+- No. 1343 | Mapping the Evidence for Operator Syndrome Among Special Operations Forces: A Scoping Review | https://pubmed.ncbi.nlm.nih.gov/42704257/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Sleep disturbance; PTSD; Fatigue to Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Fatigue
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - Study type: blank to Scoping review
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Fatigue
+- No. 1344 | The Anticoagulation Dilemma: Concurrent Traumatic Brain Hemorrhage and Cerebral Venous Thrombosis in a Blast Injury Patient | https://pubmed.ncbi.nlm.nih.gov/42682945/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: setting has no supporting words: Civilian, non-occupational
+- No. 1347 | Integrative Rehabilitation for War-Related Polytrauma: A Narrative Review of Multidimensional Strategies and Implementation Challenges | https://pubmed.ncbi.nlm.nih.gov/42736936/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 1348 | Functional auditory deficits following occupational noise exposure or blast-induced traumatic brain injury (bTBI) | https://doi.org/10.1121/10.0045490
+  - Conditions: Hearing loss; Traumatic brain injury; Tinnitus to Hearing loss; Traumatic brain injury
+  - For the operator: condition may be background only: Hearing loss
+- No. 1355 | Primary Blast-Induced Traumatic Brain Injury as a Risk Factor for (Cerebro)vascular Disorder: Clinical Manifestations, Blast Physics, Biomechanics, Pathobiology, and Critical Gaps | https://pubmed.ncbi.nlm.nih.gov/42278209/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache to Traumatic brain injury; Post-concussive syndrome
+  - For the operator: organ system may be missing: Cardiovascular; setting has no supporting words: Military
+- No. 1356 | Holistic Performance Programming for mTBI Recovery in U.S. Military Tactical Athletes: A Narrative Review | https://pubmed.ncbi.nlm.nih.gov/42188571/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Sleep disturbance to Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Sleep disturbance
+- No. 1358 | 229. Associations of Blast-Related TBI With Negative Psychological Symptoms and Leaky Gut in Veterans | https://doi.org/10.1016/j.biopsych.2026.03.463
+  - Conditions: Traumatic brain injury; Anxiety disorders; Depressive disorders; PTSD to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system; Abdominal and gastrointestinal
+- No. 1359 | Radiolucent shrapnel injuries in war veterans: a retrospective clinical observational study from a rehabilitation medicine perspective | https://pubmed.ncbi.nlm.nih.gov/41906967/
+  - Conditions: Fatigue to none
+- No. 1360 | Autopsy-Based Analysis of Landmine Blast Fatalities Associated With Left-Wing Extremism | https://pubmed.ncbi.nlm.nih.gov/42046636/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Not stated in abstract to Musculoskeletal and extremity
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Case series or case report
+- No. 1363 | A Review of U.S. Military Traumatic Brain Injury Studies: Trends, Gaps, and Opportunities | https://pubmed.ncbi.nlm.nih.gov/41821668/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders to Traumatic brain injury; PTSD; Depressive disorders
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1367 | Letter to the editor: “Comparison of blood-brain barrier permeability changes in gyrencephalic (ferret & non-human primate) and lissencephalic (rat) models following blast overpressure exposures” by Kakulavarapu V. Rama Rao, et al. | https://pubmed.ncbi.nlm.nih.gov/41453558/
+  - Conditions: Traumatic brain injury to none
+  - Study type: blank to Other
+- No. 1371 | A tabletop blast device for the study of the long-term consequences of traumatic brain injury on brain organoids | https://pubmed.ncbi.nlm.nih.gov/41187748/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+- No. 1372 | Treating Post-Traumatic Stress Disorder in Canadian Special Operation Forces Command With Ketamine Plus Cervical Sympathetic Blockade | https://pubmed.ncbi.nlm.nih.gov/40036615/
+  - Conditions: PTSD; Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to PTSD; Traumatic brain injury; Post-concussive syndrome
+  - For the operator: condition may be background only: Post-concussive syndrome; exposure has no supporting words: Occupational proxy
+- No. 1373 | The Boston Assessment of Traumatic Brain Injury Lifetime, Second Edition (BATL-2): Development and Initial Psychometric Evaluation in Post-9/11 Military Veterans | https://pubmed.ncbi.nlm.nih.gov/41051978/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be missing: Depressive disorders
+- No. 1375 | Neutrophil Gelatinase-Associated Lipocalin: A Shared Early Biomarker of Remote Organ Dysfunction in Blast-Induced Extremity Trauma | https://pubmed.ncbi.nlm.nih.gov/40869116/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1379 | Silent Trauma: Neuroimaging Highlights Subtle Changes from Military Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/40298604/
+  - Conditions: Traumatic brain injury to none
+  - Study type: blank to Other
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1382 | Exposure to Acute Psychological Trauma Prior to Blast Neurotrauma Results in Alternative Behavioral Outcomes | https://pubmed.ncbi.nlm.nih.gov/40097177/
+  - Setting: Not stated in abstract to Military
 - No. 1383 | The impact of adolescent drinking on traumatic brain injury‐induced cognitive deficits and alcohol preference in adult C57BL / 6J mice | https://pubmed.ncbi.nlm.nih.gov/40123100/
   - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
   - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1387 | A Computational Approach to Cumulative Blast Exposure in the Brain for Sequences of Blast Overpressure-Orientation Combinations | https://doi.org/10.52202/078352-0018
+  - Conditions: Traumatic brain injury to none
+  - For the operator: group may be: Human
+- No. 1389 | Low-Intensity Blast Exposure Induces Multifaceted Long-Lasting Anxiety-Related Behaviors in Mice | https://pubmed.ncbi.nlm.nih.gov/39744609/
+  - Exposure: High-level blast to Low-level blast
+- No. 1395 | Why provide 40 sessions of hyperbaric oxygen therapy to patients with traumatic brain injury? | https://pubmed.ncbi.nlm.nih.gov/39436183/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Dizziness, vertigo, and balance; Cognitive problems and memory loss; Sleep disturbance; Fatigue to Traumatic brain injury
+  - For the operator: setting has no supporting words: Military
+- No. 1396 | Impact of dietary changes on retinal neuronal plasticity in rodent models of physical and psychological trauma | https://pubmed.ncbi.nlm.nih.gov/39346777/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+  - Setting: Not setting-specific to Military
+- No. 1402 | Evaluating evidence supporting the relevancy of 4 psi as a blast overpressure value associated with brain health and performance outcomes following low-level blast overpressure exposure | https://doi.org/10.1007/s00193-024-01170-9
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to none
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 1412 | Supplemental Material for Distress Tolerance Mitigates Effects of Posttraumatic Stress, Traumatic Brain Injury, and Blast Exposure on Psychiatric and Health Outcomes | https://doi.org/10.1037/rep0000502.supp
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; PTSD
+  - For the operator: study type may be: Other
+- No. 1416 | Functional Hearing Difficulties in Veterans: Retrospective Chart Review of Auditory Processing Assessments in the VA Health Care System | https://pubmed.ncbi.nlm.nih.gov/36599099/
+  - Conditions: Traumatic brain injury; Hearing loss; Dizziness, vertigo, and balance; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Cognitive problems and memory loss; Headache to Traumatic brain injury; Hearing loss; Sleep disturbance
+  - For the operator: condition may be background only: Hearing loss; study type may be: Chart review
+- No. 1417 | Characterizing Sex Differences in Clinical and Functional Outcomes Among Military Veterans With a Comprehensive Traumatic Brain Injury Evaluation: A Million Veteran Program Study | https://pubmed.ncbi.nlm.nih.gov/36714216/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; Depressive disorders; Anxiety disorders to Traumatic brain injury
+  - Exposure: Occupational proxy to Blast exposure, multiple definitions
+- No. 1419 | Contributions of Hearing Loss and Traumatic Brain Injury to Blast-Induced Cortical Parvalbumin Neuron Loss and Auditory Processing Deficits | https://pubmed.ncbi.nlm.nih.gov/36205587/
+  - Conditions: Traumatic brain injury; Hearing loss; Cognitive problems and memory loss to Traumatic brain injury; Hearing loss
+- No. 1423 | A Fatal Tyre Blast Injury: An Autopsy Case | https://pubmed.ncbi.nlm.nih.gov/35528459/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular; Abdominal and gastrointestinal to Brain and nervous system; Pulmonary; Abdominal and gastrointestinal
+- No. 1424 | Neurotrauma: 2022 update. | https://pubmed.ncbi.nlm.nih.gov/37284155/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1425 | Traumatic brain injury induced by exposure to blast overpressure via ear canal | https://pubmed.ncbi.nlm.nih.gov/34100446/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Headache to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+- No. 1434 | Systemic Elevation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Is Associated with Protection against Visual, Motor, and Emotional Deficits in Mice following Closed-Head Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/34365584/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders
+- No. 1435 | Special Considerations for Military Personnel: Unique Aspects of Blast Injury | https://doi.org/10.1891/9780826147684.0066
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 1437 | Psychosocial impairment following mild blast-induced traumatic brain injury in rats | https://pubmed.ncbi.nlm.nih.gov/34097900/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss
+- No. 1438 | Identifying degenerative effects of repetitive head trauma with neuroimaging: a clinically-oriented review | https://pubmed.ncbi.nlm.nih.gov/34022959/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss; exposure may be: Blast exposure, multiple definitions
+- No. 1443 | Secondary-blast injury in rodents produces cognitive sequelae and distinct motor recovery trajectories | https://pubmed.ncbi.nlm.nih.gov/33422537/
+  - Conditions: Cognitive problems and memory loss; Traumatic brain injury to Cognitive problems and memory loss
+- No. 1452 | Pulsed Microwave Energy Transduction of Acoustic Phonon Related Brain Injury | https://pubmed.ncbi.nlm.nih.gov/32849213/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: exposure may be: Low-level blast; group may be: Human
+- No. 1453 | A Decade of mTBI Experience: What Have We Learned? A Summary of Proceedings From a NATO Lecture Series on Military mTBI | https://pubmed.ncbi.nlm.nih.gov/32982907/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 1460 | Neurological effects and mechanisms of blast overpressure injury | https://doi.org/10.1016/b978-0-12-819090-6.00045-3
+  - Conditions: Traumatic brain injury to none
+- No. 1461 | Update on treatment options for blast-induced hearing loss | https://pubmed.ncbi.nlm.nih.gov/31348022/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 1463 | Cavitation threshold evaluation of porcine cerebrospinal fluid using a Polymeric Split Hopkinson Pressure Bar-Confinement chamber apparatus | https://pubmed.ncbi.nlm.nih.gov/31476553/
+  - Setting: Not stated in abstract to Military
+- No. 1478 | "Having a Blast" - Assessment of Compartment Overpressure following an Arc Fault | https://doi.org/10.24868/issn.2515-818x.2018.054
+  - Setting: Military and law enforcement to Military
+  - For the operator: group may be: Preclinical
+- No. 1482 | Assessments for Quantifying Neuromotor Functioning After Repetitive Blast Exposure | https://doi.org/10.1007/978-1-4939-8564-7_18
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1493 | Investigations of primary blast-induced traumatic brain injury | https://doi.org/10.1007/s00193-017-0756-2
+  - Study type: blank to Other
+  - For the operator: group may be: Preclinical
+- No. 1496 | Perspectives on repeated low-level blast and the measurement of neurotrauma in humans as an occupational exposure risk | https://doi.org/10.1007/s00193-017-0766-0
+  - Setting: Not stated in abstract to Civilian occupational
+- No. 1500 | Chronic traumatic encephalopathy-integration of canonical traumatic brain injury secondary injury mechanisms with tau pathology | https://pubmed.ncbi.nlm.nih.gov/28851546/
+  - Conditions: Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+  - Setting: Military and law enforcement to Military
+- No. 1502 | Chronic traumatic encephalopathy | https://doi.org/10.1201/9781315371351-20
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Depressive disorders; Traumatic brain injury; Post-concussive syndrome to Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Depressive disorders; Traumatic brain injury
+  - For the operator: condition may be missing: Delirium and dementia
+- No. 1504 | Neurobehavioral consequences of mild traumatic brain injury in military service members and veterans | https://doi.org/10.1201/9781315371351-32
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome
+- No. 1505 | Functional Decline 5 Years After Blast Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/28459965/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Other
+- No. 1506 | Abnormalities in Dynamic Brain Activity Caused by Mild Traumatic Brain Injury Are Partially Rescued by the Cannabinoid Type-2 Receptor Inverse Agonist SMM-189 | https://pubmed.ncbi.nlm.nih.gov/28828401/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; PTSD to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders
+- No. 1507 | last Overpressure Induced Pulmonary and Intestinal Damage is Ameliorated by Post-injury Decay Accelerating Factor Injection | https://doi.org/10.24966/ciit-8844/100007
+  - Setting: Not setting-specific to Military
+- No. 1509 | Distinguishing the Unique Neuropathological Profile of Blast Polytrauma | https://pubmed.ncbi.nlm.nih.gov/28424745/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 1512 | Chronic Traumatic Encephalopathy: Is Latency in Symptom Onset Explained by Tau Propagation? | https://pubmed.ncbi.nlm.nih.gov/28096246/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss to Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be missing: Traumatic brain injury
+- No. 1515 | Acute Axonal Degeneration Drives Development of Cognitive, Motor, and Visual Deficits after Blast-Mediated Traumatic Brain Injury in Mice | https://pubmed.ncbi.nlm.nih.gov/27822499/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Vision problems
+  - For the operator: condition may be background only: Dizziness, vertigo, and balance
+- No. 1517 | Guidelines for Burn Care Under Austere Conditions | https://pubmed.ncbi.nlm.nih.gov/27355658/
+  - Conditions: Traumatic brain injury; Hearing loss; Tinnitus; Dizziness, vertigo, and balance to none
+  - Organ systems: Brain and nervous system; Auditory; Pulmonary; Abdominal and gastrointestinal; Skin and burns to Skin and burns
+  - For the operator: setting has no supporting words: Military and law enforcement
+- No. 1526 | Sleep Misperceptions in Blast-Exposed OEF/OIF/OND Veterans | https://doi.org/10.1016/j.apmr.2015.08.227
+  - Study type: blank to Other
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1528 | Bioburden Increases Heterotopic Ossification Formation in an Established Rat Model | https://pubmed.ncbi.nlm.nih.gov/25822455/
+  - Setting: Not setting-specific to Military
+- No. 1530 | Soft tissue and wound management of blast injuries | https://pubmed.ncbi.nlm.nih.gov/26002232/
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 1531 | Neurodegeneration and Vision Loss after Mild Blunt Trauma in the C57Bl/6 and DBA/2J Mouse | https://pubmed.ncbi.nlm.nih.gov/26148200/
+  - Conditions: Cognitive problems and memory loss; Vision problems; Chronic traumatic encephalopathy and neurodegeneration to Vision problems; Chronic traumatic encephalopathy and neurodegeneration
+- No. 1532 | A Review of Neuroimaging Findings in Repetitive Brain Trauma | https://pubmed.ncbi.nlm.nih.gov/25904047/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1535 | Neurological Effects and Mechanisms of Blast Overpressure Injury | https://doi.org/10.1016/b978-0-12-800159-2.00013-0
+  - Conditions: Traumatic brain injury to none
+- No. 1540 | Blast-induced tinnitus and spontaneous activity changes in the rat inferior colliculus | https://pubmed.ncbi.nlm.nih.gov/25092609/
+  - Conditions: Tinnitus; Hearing loss to Tinnitus; Hearing loss; Traumatic brain injury
+- No. 1542 | Chronic Traumatic Encephalopathy: Where Are We and Where Are We Going? | https://pubmed.ncbi.nlm.nih.gov/24136455/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Chronic traumatic encephalopathy and neurodegeneration; Delirium and dementia
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1547 | Traumatic Brain Injury and military members | https://doi.org/10.1097/01.nme.0000435129.84949.18
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; Dizziness, vertigo, and balance; Post-concussive syndrome; Chronic traumatic encephalopathy and neurodegeneration; Depressive disorders; PTSD; Hearing loss; Tinnitus; Vision problems; Fatigue to Traumatic brain injury
+- No. 1548 | Primary blast injury-induced lesions in the retina of adult rats | https://pubmed.ncbi.nlm.nih.gov/23819902/
+  - Conditions: Traumatic brain injury to none
+- No. 1549 | Mechanisms of Hearing Loss after Blast Injury to the Ear | https://pubmed.ncbi.nlm.nih.gov/23840874/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 1553 | Post‐Traumatic Headache in Veterans | https://pubmed.ncbi.nlm.nih.gov/23614524/
+  - Conditions: Traumatic brain injury; Headache; Sleep disturbance; PTSD; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Fatigue; Post-concussive syndrome; Anxiety disorders; Migraine to Traumatic brain injury; Headache; Sleep disturbance; PTSD; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Fatigue; Anxiety disorders; Migraine
+  - For the operator: exposure may be: High-level blast
+- No. 1556 | Influence of vagal injury on acute traumatic reaction after blast injury | https://pubmed.ncbi.nlm.nih.gov/26815399/
+  - Conditions: Syncope to none
+  - For the operator: organ system may be missing: Pulmonary
 - No. 1559 | Changes in mouse cognition and hippocampal gene expression observed in a mild physical- and blast-traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23454194/
-  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Delirium and dementia
+  - Setting: Not setting-specific to Military
+- No. 1560 | Chapter 19. Military Personnel and Veterans With Traumatic Brain Injury | https://doi.org/10.1176/appi.books.9781585625154.da19
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 1561 | Occupational Lung Diseases among Soldiers Deployed to Iraq and Afghanistan | https://pubmed.ncbi.nlm.nih.gov/24443711/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 1562 | Contribution of systemic factors in the pathophysiology of repeated blast-induced neurotrauma | https://pubmed.ncbi.nlm.nih.gov/23370286/
+  - Organ systems: Brain and nervous system; Cardiovascular to Brain and nervous system
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1565 | Blast induced mild traumatic brain injury/concussion: A physical analysis | https://doi.org/10.1063/1.4765727
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 1569 | Blast injuries and heterotopic ossification | https://pubmed.ncbi.nlm.nih.gov/23610689/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1570 | Galveston Brain Injury Conference 2010: Clinical and Experimental Aspects of Blast Injury | https://pubmed.ncbi.nlm.nih.gov/22655746/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: exposure may be: High-level blast
+- No. 1582 | Clinical relevance of blast-related traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/22037982/
+  - Study type: blank to Narrative review
+- No. 1583 | Stem cell applications in military medicine | https://pubmed.ncbi.nlm.nih.gov/22011454/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Visual and ocular; Auditory; Pulmonary; Cardiovascular; Musculoskeletal and extremity; Skin and burns to Brain and nervous system; Pulmonary; Cardiovascular; Musculoskeletal and extremity
+- No. 1585 | Evaluating US Service Members for Traumatic Brain Injury (TBI): Describing Prevalent Symptoms and Treatment Implications for Mild to Moderate TBI | https://doi.org/10.2496/hbfr.31.135
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 1587 | Modeling traumatic brain injury using a compressed-gas blast chamber | https://doi.org/10.1109/bmei.2011.6098441
+  - Setting: Not setting-specific to Military
+- No. 1589 | The Effect of Enriched Environment on the Outcome of Traumatic Brain Injury; A Behavioral, Proteomics, and Histological Study | https://pubmed.ncbi.nlm.nih.gov/21503146/
+  - Setting: Not setting-specific to Military
+- No. 1593 | Traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/21149359/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Headache; Tinnitus; Hearing loss; Vision problems to Traumatic brain injury; Post-concussive syndrome; PTSD; Hearing loss; Vision problems
+  - Setting: Military and law enforcement to Military
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1598 | MEMORY IMPAIRMENT AFTER MILD TRAUMATIC BRAIN INJURY | https://pubmed.ncbi.nlm.nih.gov/22810715/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 1599 | Traumatic Brain Injury and Blast Exposures: Auditory and Vestibular Pathology | https://doi.org/10.1007/978-1-60761-145-5_67
+  - Conditions: Traumatic brain injury; Tinnitus; Hearing loss; Dizziness, vertigo, and balance to Traumatic brain injury; Hearing loss; Dizziness, vertigo, and balance
+  - For the operator: condition may be background only: Hearing loss; condition may be background only: Dizziness, vertigo, and balance; organ system may be missing: Brain and nervous system
+- No. 1610 | Blast-Induced Traumatic Brain Injury: Using a Shock Tube to Recreate a Battlefield Injury in the Laboratory | https://doi.org/10.1007/978-3-642-14998-6_7
+  - Setting: Not stated in abstract to Military
+  - For the operator: exposure may be: High-level blast
+- No. 1615 | Researchers Look for Link Between Brain Injury, Psychiatric Illness | https://doi.org/10.1176/pn.44.1.0002
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Post-concussive syndrome; PTSD; Depressive disorders; Bipolar disorder; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Post-concussive syndrome; PTSD; Depressive disorders; Bipolar disorder
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Post-concussive syndrome; exposure may be: High-level blast; study type may be: Narrative review
+- No. 1617 | Eye and visual function in traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/20104404/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+- No. 1621 | Chapter 11. Blast-Related Traumatic Brain Injury: What Is Known? | https://doi.org/10.1176/appi.books.9781615377886.lg13
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 1622 | Assessing and treating veterans with traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/18561183/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury
+- No. 1625 | Blast Injury Basics | https://doi.org/10.1044/leader.ftr7.11092006.26
+  - Conditions: Traumatic brain injury; Hearing loss; PTSD; Headache; Dizziness, vertigo, and balance; Vision problems; Fatigue; Anxiety disorders; Depressive disorders; Cognitive problems and memory loss; Sleep disturbance to Traumatic brain injury; Hearing loss; PTSD; Headache; Dizziness, vertigo, and balance; Vision problems; Fatigue; Anxiety disorders; Depressive disorders; Cognitive problems and memory loss
+- No. 1627 | Interplay between high energy impulse noise (blast) and antioxidants in the lung | https://pubmed.ncbi.nlm.nih.gov/12821283/
+  - Setting: Military and law enforcement to Military
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1631 | Targeting mitochondrial dysfunction with HSP70 modulators for neuroprotection in experimental traumatic brain injury combined with acoustic barotrauma | https://pubmed.ncbi.nlm.nih.gov/43140513/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Setting: Not setting-specific to Military
+- No. 1638 | Emerging Patterns of Mental Health Comorbidities Among Those With Blast or Blunt Mechanism TBI: Leveraging Total Brain Diagnostics Data | https://pubmed.ncbi.nlm.nih.gov/42864718/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders; Cognitive problems and memory loss to Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1639 | Blast injury simulation in pigs using an air-driven shock wave generator: effects of shock waves of lateral shock wave exposure | https://pubmed.ncbi.nlm.nih.gov/42832038/
+  - Conditions: Traumatic brain injury to none
+- No. 1640 | CLINICO-PATHOPHYSIOLOGICAL FEATURES OF CONTEMPORARY COMBAT-RELATED TRAUMATIC BRAIN INJURY IN THE LONG-TERM PERIOD | https://doi.org/10.34014/2227-1848-2026-3-6-20
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; PTSD
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1645 | Explosive Weapons Trauma Care Collective (EXTRACCT) Blast Injury Clinical Practice Guideline: Traumatic Brain Injury From Blast and Penetrating Mechanisms in Settings With Variable Resource Availability | https://pubmed.ncbi.nlm.nih.gov/42675869/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1647 | A shock-induced damage progression analysis on myelin sheath using molecular simulations | https://pubmed.ncbi.nlm.nih.gov/42585769/
+  - Conditions: Traumatic brain injury to none
 - No. 1650 | Long-term impact of combat-related traumatic injury on heart rate variability: findings from the ADVANCE study | https://pubmed.ncbi.nlm.nih.gov/40664473/
   - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 1651 | Pattern of blast injuries. A Systematic Review: Part 1–Improvised, multiple and unspecified explosive devices | https://pubmed.ncbi.nlm.nih.gov/42635809/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal to Musculoskeletal and extremity; Abdominal and gastrointestinal
+- No. 1653 | Treatment and Rehabilitation Services for Traumatic Brain Injury in the Military | https://doi.org/10.1891/9780826177612.0066
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
 - No. 1655 | Persistent neuropathic pain symptoms after FPV drone–related thoracic blast injury without rib fractures: a pilot observational study from the Ukraine War | https://pubmed.ncbi.nlm.nih.gov/42479227/
   - Conditions: Headache to none
-  - For the operator: organ system may be missing: Brain and nervous system; study type may be: Case series or case report
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 1656 | Letter: Observation of Beaded Astrocyte Dysmorphology at Tissue Interfaces in Brains of Blast-Exposed Military Service Members | https://pubmed.ncbi.nlm.nih.gov/42548262/
+  - Conditions: Traumatic brain injury to none
+  - Exposure: Not stated in abstract to High-level blast
 - No. 1666 | Vertical Heterophoria and Vestibular Symptoms in Military Personnel with Chronic mTBI | https://pubmed.ncbi.nlm.nih.gov/41206627/
   - Conditions: Traumatic brain injury; Post-concussive syndrome; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Dizziness, vertigo, and balance; Vision problems
-  - For the operator: condition may be background only: Vision problems; study type may be: Cross-sectional
+  - For the operator: condition may be background only: Vision problems
+- No. 1672 | THE INFLUENCE OF MILD BLAST-CONTUSION INJURY ON ANXIETY INDICATORS IN MICE | https://doi.org/10.24061/1727-4338.xxv.1.95.2026.12
+  - Setting: Not setting-specific to Military
+- No. 1673 | Beyond Blast Injury: Occupational Hygiene, Safety, and Toxicology Considerations for Mixed-Metal and Energetic-Chemical Exposures to Explosive Ordnance Disposal Personnel | https://pubmed.ncbi.nlm.nih.gov/42198505/
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Not stated in abstract to Brain and nervous system; Pulmonary; Abdominal and gastrointestinal
+  - For the operator: condition may be background only: Fatigue
+- No. 1675 | Making Decisions in Context in Post-9/11 Veterans with Comorbid Chronic Blast Mild Traumatic Brain Injury and Posttraumatic Stress Disorder | https://pubmed.ncbi.nlm.nih.gov/41983494/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; PTSD; Anxiety disorders; Depressive disorders; Sleep disturbance; Headache; Dizziness, vertigo, and balance; Fatigue to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 1679 | The Medical Impacts of Thermobaric Weapons: A Scoping Review | https://pubmed.ncbi.nlm.nih.gov/40971913/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Skin and burns; Musculoskeletal and extremity; Brain and nervous system to Pulmonary; Skin and burns; Brain and nervous system
+- No. 1687 | Development and Characterization of a Rat Model of Blast Polytrauma and Hemorrhagic Shock for Evaluating Innate Immunotherapies During Prolonged Damage Control Resuscitation | https://pubmed.ncbi.nlm.nih.gov/41677616/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular to Pulmonary; Cardiovascular
+- No. 1689 | Factores de riesgo asociados a mortalidad por explosiones en poblaciones civil y militar | https://pubmed.ncbi.nlm.nih.gov/42480990/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Musculoskeletal and extremity; Abdominal and gastrointestinal to Brain and nervous system; Pulmonary; Musculoskeletal and extremity
+- No. 1695 | Advances in Pharmacological Treatment of Mental Disorders Associated with Blast-Induced Traumatic Brain Injury | https://doi.org/10.12677/acm.2026.163812
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders; Sleep disturbance to Traumatic brain injury
+- No. 1699 | Anxiolitic effect of cryopreserved placentar blood serum in a model of mild blast brain injury | https://doi.org/10.35339/ekm.2025.94.4.sap
+  - Conditions: Traumatic brain injury; Adjustment disorder; Anxiety disorders to Traumatic brain injury; Anxiety disorders
+- No. 1700 | Explosive shock wave exposure leads to age-accelerated motor and sensory decline in C. elegans | https://doi.org/10.64898/2025.12.19.695190
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training
+- No. 1702 | Sleep and adaptation disorders in military personnel with blast injury | https://pubmed.ncbi.nlm.nih.gov/39266297/
+  - Conditions: Sleep disturbance; Adjustment disorder to Sleep disturbance; Adjustment disorder; Anxiety disorders
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - Study type: blank to Other
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1703 | Primary changes in the rat’s hippocampus after exposure to an air blast wave | https://doi.org/10.14739/2310-1237.2025.3.340916
+  - Conditions: Traumatic brain injury to none
+- No. 1709 | The Essential Role of Immunomodulatory Tregs in Visual Deficits After Military-Relevant Trauma | https://pubmed.ncbi.nlm.nih.gov/40478534/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Vision problems
+- No. 1713 | Treatment and rehabilitation of a patient with multiple fractures of the lower legs and feet after blast injury: a clinical case | https://doi.org/10.35339/msz.2025.94.3.slm
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Abdominal and gastrointestinal
+- No. 1714 | Morphological features of mild blast-induced traumatic brain injury (literature review) | https://doi.org/10.26641/1997-9665.2025.3.15-21
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1715 | Features of cognitive impairments in different mechanisms of mild traumatic brain injury: a literature review | https://doi.org/10.32345/usmyj.3(157).2025.40-187
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Sleep disturbance
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1720 | The complex dynamics of maxillofacial trauma in blast and fragmentation injuries: Current understanding and gaps in scientific evidence | https://pubmed.ncbi.nlm.nih.gov/40753034/
+  - Organ systems: Pulmonary; Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity; Skin and burns
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training
+- No. 1723 | Auditory event-related potentials show both auditory and non-auditory associations with chronic mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/40829380/
+  - Conditions: Traumatic brain injury; Hearing loss; Cognitive problems and memory loss to Traumatic brain injury; Hearing loss
+  - For the operator: condition may be background only: Hearing loss
+- No. 1727 | Experimental analysis of blast shock wave-induced injuries in rats: Neurobehavioral and tissue damage assessments | https://pubmed.ncbi.nlm.nih.gov/40812503/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 1728 | Sodium thiosulfate does not affect energy metabolism or organ (dys)function during resuscitation from murine trauma-and-hemorrhage | https://pubmed.ncbi.nlm.nih.gov/40768004/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 1735 | Oral Supplementation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Can Prevent TBI-Induced Visual, Motor, and Emotional Deficits in Mice | https://pubmed.ncbi.nlm.nih.gov/40346443/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss; Depressive disorders; Vision problems
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1738 | Advance on Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/40414539/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; PTSD
+- No. 1739 | Outcomes of vitrectomy for chorioretinitis sclopetaria following blast-related ocular trauma | https://pubmed.ncbi.nlm.nih.gov/40264192/
+  - Conditions: Vision problems; Traumatic brain injury to Vision problems
+- No. 1743 | Blast injury and chronic psychiatric disability in military personnel: Exploring the association beyond posttraumatic stress disorder | https://pubmed.ncbi.nlm.nih.gov/40153972/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Adjustment disorder; Bipolar disorder; Traumatic brain injury to Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Traumatic brain injury; PTSD
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1745 | Evaluation of the effects of explosions: A ten-year retrospective study | https://pubmed.ncbi.nlm.nih.gov/40052314/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Not stated in abstract to Skin and burns
+  - Setting: Military and law enforcement to Military
+  - For the operator: exposure may be: High-level blast; study type may be: Case series or case report
+- No. 1752 | Influence of oxidative stress caused by a blast wave in acoustic barotrauma on the auditory analyzer. | https://pubmed.ncbi.nlm.nih.gov/40847858/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Prospective cohort
+- No. 1753 | Relationship between combat-related traumatic injury and ultrashort term heart rate variability in a UK military cohort: findings from the ADVANCE study | https://pubmed.ncbi.nlm.nih.gov/36990509/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 1755 | Complications of gunshot wounds and blunt injuries of the spine and spinal cord in early period | https://pubmed.ncbi.nlm.nih.gov/40864533/
+  - Conditions: Post-concussive syndrome to none
+- No. 1759 | Numerical and experimental study of underwash effect and its role in blast-induced traumatic brain injury | https://doi.org/10.1007/s00193-024-01183-4
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: group may be: Preclinical
+- No. 1764 | [Science of Mild Traumatic Brain Injury]. | https://pubmed.ncbi.nlm.nih.gov/39523618/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome
+  - Setting: Not setting-specific to Military
+- No. 1770 | Blast injuries: The experience of a level 1 trauma center | https://pubmed.ncbi.nlm.nih.gov/39237371/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary; Not stated in abstract to Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary
+- No. 1780 | A Retrospective Analysis of Liraglutide (GLP-1 Agonist) Use in a Chinchilla (Chinchilla lanigera) Model of Auditory Blast Injury | https://pubmed.ncbi.nlm.nih.gov/38649263/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - Organ systems: Auditory; Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Brain and nervous system to Auditory; Pulmonary; Abdominal and gastrointestinal; Brain and nervous system
+  - For the operator: study type may be: Retrospective cohort
+- No. 1782 | Effect of blast orientation, multi-point blasts, and repetitive blasts on brain injury | https://pubmed.ncbi.nlm.nih.gov/38692763/
+  - Setting: Not stated in abstract to Military
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 1783 | Effectiveness of Body Armor Against Shock Waves: Preventing Blast Injury in a Confined Space | https://pubmed.ncbi.nlm.nih.gov/38707053/
+  - Conditions: Traumatic brain injury to none
+- No. 1787 | Repetitive Blast Injury and CSF Alzheimer Disease Biomarkers | https://pubmed.ncbi.nlm.nih.gov/38478855/
+  - Conditions: Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration to Chronic traumatic encephalopathy and neurodegeneration
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - For the operator: condition may be missing: Delirium and dementia; condition may be background only: Chronic traumatic encephalopathy and neurodegeneration; exposure may be: Blast exposure, multiple definitions
+- No. 1790 | Investigating neuropathological changes and underlying neurobiological mechanisms in the early stages of primary blast-induced traumatic brain injury: Insights from a rat model | https://pubmed.ncbi.nlm.nih.gov/38373483/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 1799 | Features of blast-induced traumatic brain injury | https://doi.org/10.17816/rmmar611153
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Dizziness, vertigo, and balance; Cognitive problems and memory loss to Traumatic brain injury; Dizziness, vertigo, and balance
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1800 | Impact of Blast Overpressure on the Pharmacokinetics of Various Antibiotics in Sprague Dawley Rats | https://pubmed.ncbi.nlm.nih.gov/37948226/
+  - Organ systems: Abdominal and gastrointestinal; Skin and burns; Not stated in abstract to Abdominal and gastrointestinal; Skin and burns
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 1801 | Therapeutic Assessment of Crystalloid Fluid Resuscitation in Experimental Military Injury | https://pubmed.ncbi.nlm.nih.gov/36999178/
+  - Organ systems: Pulmonary; Not stated in abstract to Pulmonary
+- No. 1802 | Recommendations for a Military Health System Auditory Blast Injury Prevention Standard | https://pubmed.ncbi.nlm.nih.gov/37948248/
+  - Conditions: Hearing loss; Tinnitus; Cognitive problems and memory loss to Hearing loss; Tinnitus
+- No. 1805 | Mild blast TBI raises gamma connectivity, EEG power, and reduces GABA interneuron density | https://doi.org/10.1101/2023.12.01.569541
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 1809 | Demographics and Comorbidities of United States Service Members with Combat-Related Lower Extremity Limb Salvage | https://pubmed.ncbi.nlm.nih.gov/37959344/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 1817 | Self-Reported Symptoms in U.S. Marines Following Blast- and Impact-Related Concussion | https://pubmed.ncbi.nlm.nih.gov/36794787/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Hearing loss; Dizziness, vertigo, and balance; Vision problems; Post-concussive syndrome; PTSD to Traumatic brain injury; Cognitive problems and memory loss; Headache; Tinnitus; Hearing loss; Dizziness, vertigo, and balance; Vision problems; PTSD
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; organ system may be missing: Pulmonary; organ system may be missing: Skin and burns
+- No. 1818 | Blast Injury Patterns Among Israel Defense Forces Fatalities | https://pubmed.ncbi.nlm.nih.gov/36205252/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity to Pulmonary; Musculoskeletal and extremity
+- No. 1823 | A Case Report of Combat Blast Injury Requiring Combat Casualty Care, Far-Forward ECMO, Air Transport, and All Levels of Military Critical Care | https://pubmed.ncbi.nlm.nih.gov/34453175/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance to Traumatic brain injury
+- No. 1825 | High risk and low prevalence diseases: Blast injuries | https://pubmed.ncbi.nlm.nih.gov/37207597/
+  - Organ systems: Pulmonary; Cardiovascular; Brain and nervous system; Abdominal and gastrointestinal; Skin and burns; Musculoskeletal and extremity to Cardiovascular; Brain and nervous system; Skin and burns
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1827 | Learning ability and spatial memory status in rats during the acute period of mild blast-induced traumatic brain injury | https://doi.org/10.35339/ekm.2023.92.1.ktz
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Adjustment disorder; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+- No. 1828 | Blast-Induced Traumatic Brain Injury | https://doi.org/10.1007/978-981-19-2856-7_21
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - Exposure: Not stated in abstract to High-level blast
+  - Study type: blank to Other
+- No. 1830 | Crosstalk between Inflammation and Hemorrhage/Coagulation Disorders in Primary Blast Lung Injury | https://pubmed.ncbi.nlm.nih.gov/36830720/
+  - Conditions: Post-concussive syndrome to none
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 1836 | Ex Vivo Pulmonary Oedema after In Vivo Blast-Induced Rat Lung Injury: Time Dependency, Blast Intensity and Beta-2 Adrenergic Receptor Role | https://pubmed.ncbi.nlm.nih.gov/36428498/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1837 | Tinnitus after Blast Injury; a Prospective Study in Basrah, Iraq | https://pubmed.ncbi.nlm.nih.gov/36724360/
+  - Setting: Military and law enforcement to Military
+- No. 1838 | Study on chest injury and bulletproof vest protection under the combined action of blast wave and fragments | https://pubmed.ncbi.nlm.nih.gov/36608286/
+  - Organ systems: Pulmonary; Musculoskeletal and extremity to Pulmonary
+- No. 1843 | Dexmedetomidine-mediated sleep phase modulation ameliorates motor and cognitive performance in a chronic blast-injured mouse model | https://pubmed.ncbi.nlm.nih.gov/36388181/
+  - Conditions: Traumatic brain injury; Sleep disturbance; Cognitive problems and memory loss; Dizziness, vertigo, and balance to Sleep disturbance; Cognitive problems and memory loss
+- No. 1844 | Learning About Blast Injuries from Brain Organoids: A New Frontier | https://pubmed.ncbi.nlm.nih.gov/36321850/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: study type may be: Other
+- No. 1848 | Effect of driver gas composition on production of scaled Friedlander waveforms in an open-ended shock tube model | https://pubmed.ncbi.nlm.nih.gov/36252558/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: study type may be: Technical or surveillance report
+- No. 1849 | A Long-Term Safety and Efficacy Report on Intravitreal Delivery of Adipose Stem Cells and Secretome on Visual Deficits After Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/36180031/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Vision problems
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1852 | Differences in quality-of-life scores across injury categories by mental health status among injured U.S. military service members and veterans | https://pubmed.ncbi.nlm.nih.gov/36301403/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: exposure may be: High-level blast
+- No. 1856 | Blast-Related Traumatic Brain Injuries Secondary to Thermobaric Explosives: Implications for the War in Ukraine | https://pubmed.ncbi.nlm.nih.gov/36028113/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - For the operator: study type may be: Modeling or simulation
+- No. 1858 | The influence of tinnitus and hearing loss on the functional status of military Service members and Veterans | https://pubmed.ncbi.nlm.nih.gov/35819808/
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 1861 | Évaluation médicolégale des blasts oculaires chez le militaire actif | https://pubmed.ncbi.nlm.nih.gov/35850883/
+  - Organ systems: Visual and ocular; Brain and nervous system to Visual and ocular
+- No. 1865 | Delayed-Onset Neuropathological Complications From a Foramen Magnum and Occipital Crest Focused Traumatic Brain Injury of the Vietnam War and Other Conflicts: Part I, Case Report | https://pubmed.ncbi.nlm.nih.gov/34632519/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Tinnitus; Hearing loss; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Tinnitus; Hearing loss; Dizziness, vertigo, and balance; Vision problems
+- No. 1866 | Combat-Related Invasive Fungal Wound Infections | https://pubmed.ncbi.nlm.nih.gov/35512377/
+  - Conditions: Post-concussive syndrome to none
+- No. 1873 | The cause of acute lethality of mice exposed to a laser-induced shock wave to the brainstem | https://pubmed.ncbi.nlm.nih.gov/35676447/
+  - Organ systems: Pulmonary; Brain and nervous system; Cardiovascular to Pulmonary; Brain and nervous system
+- No. 1876 | Correlative Factors for Traumatic Brain Injury in Combat Ocular Trauma | https://pubmed.ncbi.nlm.nih.gov/35260903/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+  - For the operator: exposure may be: High-level blast
+- No. 1878 | Health-Care Utilization and Expenditures Associated with Long-Term Treatment After Combat and Non-Combat-Related Orthopaedic Trauma | https://pubmed.ncbi.nlm.nih.gov/35142748/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - For the operator: study type may be: Secondary analysis
+- No. 1882 | Immunopathology of Terminal Complement Activation and Complement C5 Blockade Creating a Prosurvival and Organ-protective Phenotype in Trauma | https://doi.org/10.22541/au.164423459.98723938/v1
+  - Setting: Military and law enforcement to Military
+  - For the operator: exposure may be: High-level blast
+- No. 1883 | Raloxifene, a cannabinoid type-2 receptor inverse agonist, mitigates visual deficits and pathology and modulates microglia after ocular blast | https://pubmed.ncbi.nlm.nih.gov/35143834/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 1885 | Astrogliosis mapping in individual brains using multidimensional MRI | https://doi.org/10.1101/2022.01.10.475717
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast; group may be: Human; study type may be: Field study, exposed and control
+- No. 1891 | Temporal–spatial organ response after blast‐induced experimental blunt abdominal trauma | https://pubmed.ncbi.nlm.nih.gov/34748229/
+  - Conditions: Fatigue to none
+  - For the operator: organ system may be missing: Pulmonary
+- No. 1893 | Case Series: Periodic Accommodative Fluctuations after Concussion | https://pubmed.ncbi.nlm.nih.gov/34905525/
+  - Conditions: Headache; Post-concussive syndrome to Headache; Traumatic brain injury; Vision problems
+- No. 1895 | Blast-induced mild traumatic brain injury alterations of corticotropin-releasing factor neuronal activity in the mouse hypothalamic paraventricular nucleus | https://doi.org/10.1101/2021.10.29.466475
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Depressive disorders; exposure may be: Blast exposure, multiple definitions
+- No. 1896 | Greater Severity and Functional Impact of Post-traumatic Headache in Veterans With Comorbid Neck Pain Following Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/33306100/
+  - Conditions: Traumatic brain injury; Headache; Sleep disturbance; Fatigue; Dizziness, vertigo, and balance to Traumatic brain injury; Headache; Sleep disturbance; Fatigue
+- No. 1897 | Post-concussion Syndrome Light Sensitivity: A Case Report and Review of the Literature | https://pubmed.ncbi.nlm.nih.gov/35273410/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be missing: Dizziness, vertigo, and balance; condition may be missing: Fatigue; organ system may be missing: Vestibular
+- No. 1899 | Patterns of acute stress disorder in a sample of blast-injured military service members: A latent profile analysis. | https://pubmed.ncbi.nlm.nih.gov/34694833/
+  - Conditions: Post-concussive syndrome; PTSD; Cognitive problems and memory loss to Post-concussive syndrome; Cognitive problems and memory loss
+  - For the operator: condition may be missing: Traumatic brain injury
+- No. 1900 | Factors associated with return to duty and need for subsequent procedures after calcaneus open reduction internal fixation in the military | https://pubmed.ncbi.nlm.nih.gov/34602241/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - For the operator: study type may be: Prospective cohort
+- No. 1903 | Persistent posttraumatic headaches and functioning in veterans: Injury type can matter | https://pubmed.ncbi.nlm.nih.gov/34570899/
+  - Conditions: Headache; Traumatic brain injury; Depressive disorders; PTSD to Headache; Traumatic brain injury; Depressive disorders; PTSD; Migraine
+- No. 1907 | The Relationship Between Blast-related Hearing Threshold Shift and Insomnia in U.S. Military Personnel | https://pubmed.ncbi.nlm.nih.gov/33580669/
+  - Conditions: Hearing loss; Sleep disturbance; PTSD; Tinnitus; Traumatic brain injury; Post-concussive syndrome to Hearing loss; Sleep disturbance; PTSD; Tinnitus; Traumatic brain injury
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 1909 | Treatment and Rehabilitation Services for Mild to Moderate Traumatic Brain Injury in the Military | https://doi.org/10.1891/9780826147684.0067
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 1910 | Comparing the medical coverage provided by four contemporary military combat helmets against penetrating traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/34131065/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: group may be: Preclinical
+- No. 1913 | Animal Orientation Affects Brain Biomechanical Responses to Blast-Wave Exposure | https://pubmed.ncbi.nlm.nih.gov/33493319/
+  - Conditions: none to Traumatic brain injury
+- No. 1914 | Time Since Injury as a Factor in Post-Concussion Symptom Reporting among Military Service Members with Blast-Related Concussion | https://pubmed.ncbi.nlm.nih.gov/33906380/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1917 | Testing the blast response of foam inserts for helmets | https://pubmed.ncbi.nlm.nih.gov/34036190/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: group may be: Preclinical
+- No. 1918 | Information Transfer and Multifractal Analysis of EEG in Mild Blast-Induced TBI | https://pubmed.ncbi.nlm.nih.gov/33927783/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Field study, exposed and control
+- No. 1919 | Smartphone Application for Measuring Community Participation in Veterans With Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/33813950/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Prospective cohort
+- No. 1924 | Effects of Selective Serotonin Reuptake Inhibitors on Depression-Like Behavior in a Laser-Induced Shock Wave Model | https://pubmed.ncbi.nlm.nih.gov/33643190/
+  - Conditions: Traumatic brain injury; Depressive disorders; Cognitive problems and memory loss to Traumatic brain injury; Depressive disorders
+- No. 1930 | Neuroimaging and advanced research techniques may lead to improved outcomes in military members suffering from traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/33490604/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Depressive disorders to Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 1931 | Axonal damage and behavioral deficits in rats with repetitive exposure of the brain to laser-induced shock waves: Effects of inter-exposure time | https://pubmed.ncbi.nlm.nih.gov/33592306/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders
+  - For the operator: condition may be missing: PTSD; condition may be background only: Cognitive problems and memory loss; exposure may be: High-level blast
+- No. 1932 | Assessment of Compression Driven Shock Tube Designs in Replicating Free-Field Blast Conditions for Traumatic Brain Injury Studies | https://pubmed.ncbi.nlm.nih.gov/33108952/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: group may be: Preclinical
+- No. 1935 | Interventional pain management for a patient with chronic post-traumatic headaches after a traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/33586419/
+  - Conditions: Headache; Traumatic brain injury; Post-concussive syndrome to Headache; Traumatic brain injury
+  - For the operator: condition may be missing: PTSD; condition may be missing: Depressive disorders
+- No. 1937 | Does Tympanic Membrane Perforation Have a Protective Affect on the Inner Ear in Blast-Injured Patients? | https://pubmed.ncbi.nlm.nih.gov/33394482/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: study type may be: Field study, exposed and control
+- No. 1938 | Retrospective Analysis and Current State of Experimental Models of Blast-induced Trauma | https://doi.org/10.26693/jmbs05.06.066
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Cognitive problems and memory loss
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Pulmonary; Not stated in abstract to Brain and nervous system; Abdominal and gastrointestinal; Pulmonary
+- No. 1942 | Incidence of ocular blast injuries in modern conflict | https://pubmed.ncbi.nlm.nih.gov/33311541/
+  - Study type: blank to Other
+- No. 1943 | Low-intensity Blast Wave Model for Preclinical Assessment of Closed-head Mild Traumatic Brain Injury in Rodents | https://pubmed.ncbi.nlm.nih.gov/33226021/
+  - Exposure: High-level blast to Low-level blast
+  - For the operator: study type may be: Laboratory or field test
+- No. 1946 | Effect of Early Normobaric Hyperoxia on Blast-Induced Traumatic Brain Injury in Rats | https://pubmed.ncbi.nlm.nih.gov/32902742/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Setting: Not setting-specific to Military
+- No. 1948 | Hindfoot blast injuries caused by improvised explosive devices: long-term functional assessment in French military personnel | https://pubmed.ncbi.nlm.nih.gov/32770349/
+  - Conditions: Dizziness, vertigo, and balance to none
+- No. 1953 | Blast polytrauma with hemodynamic shock, hypothermia, hypoventilation and systemic inflammatory response: description of a new porcine model | https://pubmed.ncbi.nlm.nih.gov/32862315/
+  - Conditions: Fatigue to none
+- No. 1955 | Clinical Presentation of Chronic Traumatic Encephalopathy | https://pubmed.ncbi.nlm.nih.gov/32740900/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders to Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Depressive disorders
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be background only: Depressive disorders
+- No. 1961 | Examining posttraumatic stress disorder as a key postinjury risk factor in OIF/OEF veterans with blast-induced mild traumatic brain injury. | https://pubmed.ncbi.nlm.nih.gov/32614198/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 1962 | Supplemental Material for Examining Posttraumatic Stress Disorder as a Key Postinjury Risk Factor in OIF/OEF Veterans With Blast-Induced Mild Traumatic Brain Injury | https://doi.org/10.1037/neu0000678.supp
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+  - Study type: blank to Other
+- No. 1963 | Conditioned Contextual Freezing is A Neurobehavioral Biomarker of Axonal Injury Indicated by Reduced Fractional Anisotropy in A Mouse Model of Blast-Induced Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/31689268/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD
+- No. 1965 | Blast-Induced Brain Injury | https://doi.org/10.1007/978-3-030-39383-0_16
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Narrative review
+- No. 1966 | A prospective observational study of acute traumatic coagulopathy in traumatic bleeding from the battlefield | https://pubmed.ncbi.nlm.nih.gov/32478880/
+  - Conditions: Traumatic brain injury to none
+- No. 1967 | Multimorbidity and quality of life after blast-related injury among US military personnel: a cluster analysis of retrospective data | https://pubmed.ncbi.nlm.nih.gov/32345277/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Anxiety disorders; Depressive disorders; PTSD to Traumatic brain injury; Anxiety disorders
+  - For the operator: study type may be: Cluster analysis
+- No. 1970 | Advances in research on changes of coagulation system after primary blast injury | https://pubmed.ncbi.nlm.nih.gov/32576361/
+  - Setting: Military and law enforcement to Military
+- No. 1972 | Progressive long‐term spatial memory loss following repeat concussive and subconcussive brain injury in mice, associated with dorsal hippocampal neuron loss, microglial phenotype shift, and vascular abnormalities | https://pubmed.ncbi.nlm.nih.gov/32090401/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: exposure may be: High-level and low-level blast
+- No. 1975 | Neuroendocrine function and associated mental health outcomes following mild traumatic brain injury in OEF‐deployed service members | https://pubmed.ncbi.nlm.nih.gov/32157738/
+  - Conditions: Traumatic brain injury; Anxiety disorders; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; Anxiety disorders
+  - For the operator: study type may be: Prospective cohort
+- No. 1987 | Comparison of blast lung injury in infant and adult rabbits | https://pubmed.ncbi.nlm.nih.gov/31794143/
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 1989 | Galantamine protects against synaptic, axonal, and vision deficits in experimental neurotrauma | https://pubmed.ncbi.nlm.nih.gov/31778813/
+  - Exposure: Low-level blast to High-level blast
+- No. 1990 | The mitigation of primary blast injury | https://doi.org/10.25560/81033
+  - Organ systems: Pulmonary; Brain and nervous system to Pulmonary
+  - Setting: Not setting-specific to Civilian, non-occupational
+  - For the operator: study type may be: Modeling or simulation
+- No. 1991 | Blast-Related Concussion | https://doi.org/10.1007/978-3-030-22436-3_6
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 1996 | TSG-6 in conditioned media from adipose mesenchymal stem cells protects against visual deficits in mild traumatic brain injury model through neurovascular modulation | https://pubmed.ncbi.nlm.nih.gov/31690344/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Vision problems
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 1997 | Measurement Properties of the MPAI-4 in Veterans With mTBI | https://pubmed.ncbi.nlm.nih.gov/31821800/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury
+  - Exposure: Occupational proxy to High-level blast
+- No. 2003 | Military Blast-Related Traumatic Brain Injury | https://doi.org/10.1007/s40141-019-00241-8
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2008 | Urinary Tract Infections after Combat-Related Genitourinary Trauma | https://pubmed.ncbi.nlm.nih.gov/31112074/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 2011 | SUN-477 Chronic Variable Stress Worsens Effects of Mild Blast Traumatic Brain Injury on the Stress Response | https://doi.org/10.1210/js.2019-sun-477
+  - Setting: Not setting-specific to Military
+  - For the operator: condition may be missing: Cognitive problems and memory loss; condition may be background only: Depressive disorders
+- No. 2018 | Biomechanics of Blast TBI With Time-Resolved Consecutive Primary, Secondary, and Tertiary Loads | https://pubmed.ncbi.nlm.nih.gov/30901406/
+  - Setting: Not stated in abstract to Military
+- No. 2024 | Blast injures to the thorax | https://pubmed.ncbi.nlm.nih.gov/30906581/
+  - Organ systems: Pulmonary; Cardiovascular; Musculoskeletal and extremity to Pulmonary; Cardiovascular
+- No. 2026 | Abstract # 2065 Markers of peripheral immune cells are increased in regions of blood-brain barrier disruption after repetitive blast injury | https://doi.org/10.1016/j.bbi.2018.11.193
+  - Conditions: Traumatic brain injury to none
+- No. 2036 | Primary Blast Injury | https://doi.org/10.1093/med/9780190865412.003.0063
+  - Conditions: Traumatic brain injury; Hearing loss to Traumatic brain injury
+  - For the operator: setting has no supporting words: Military; study type may be: Narrative review
+- No. 2037 | Study of Radial Nerve Injury Caused By Gunshot Wounds and Explosive Injuries among Iraqi Soldiers | https://pubmed.ncbi.nlm.nih.gov/30337976/
+  - Conditions: Adjustment disorder to none
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 2039 | Painful Craniofacial/Cervical Surface Area and Continuous Headache After Military Concussion: A Morphometric Retrospective Cohort Study | https://pubmed.ncbi.nlm.nih.gov/30362523/
+  - Conditions: Traumatic brain injury; Headache; Post-concussive syndrome to Traumatic brain injury; Headache
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 2044 | Combat Injury of the Sciatic Nerve – An Institutional Experience | https://pubmed.ncbi.nlm.nih.gov/29590419/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast
+- No. 2045 | Retrospective Analyses of High-Energy Explosive Device Related Injuries of Ear and Auricular Region: Experiences in Operative Field Hospital Emergency Room | https://pubmed.ncbi.nlm.nih.gov/30394500/
+  - Organ systems: Auditory; Vestibular to Auditory
+  - For the operator: condition may be background only: Tinnitus
+- No. 2053 | Comparison of the non-mortal gunshot and handmade explosive blast traumas during a low-intensity conflict on urban terrain | https://pubmed.ncbi.nlm.nih.gov/30216167/
+  - Organ systems: Visual and ocular; Musculoskeletal and extremity; Brain and nervous system to Visual and ocular; Musculoskeletal and extremity
+- No. 2058 | Explosive Blast Mild Traumatic Brain Injury | https://doi.org/10.5772/intechopen.74035
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: organ system may be missing: Abdominal and gastrointestinal
+- No. 2061 | Preliminary study of hearing protection and non-impact, blast-induced concussion in US military personnel | https://pubmed.ncbi.nlm.nih.gov/30001164/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: organ system may be missing: Auditory; exposure may be: Blast exposure, multiple definitions
+- No. 2062 | Music therapy applied to complex blast injury in interdisciplinary care: a case report | https://pubmed.ncbi.nlm.nih.gov/29688085/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Cognitive problems and memory loss
+  - For the operator: organ system may be missing: Pulmonary
+- No. 2065 | Characteristics and Health Outcomes of Post-9/11 Caregivers of US Service Members and Veterans Following Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/29517593/
+  - Conditions: Depressive disorders; PTSD; Fatigue to Depressive disorders; PTSD; Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - Exposure: Occupational proxy to High-level blast
+- No. 2066 | A Retrospective Study of Predictors of Return to Duty versus Medical Retirement in an Active Duty Military Population with Blast-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/29239267/
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: study type may be: Retrospective cohort
+- No. 2067 | Recovery from Mild Traumatic Brain Injury Following Uncomplicated Mounted and Dismounted Blast: A Natural History Approach | https://pubmed.ncbi.nlm.nih.gov/29514349/
+  - Conditions: Traumatic brain injury; Headache; Post-concussive syndrome to Traumatic brain injury; Headache
+  - For the operator: condition may be missing: Vision problems; study type may be: Field study, repeated measures
 - No. 2069 | Imaging of Combat-Related Thoracic Trauma – Blunt Trauma and Blast Lung Injury | https://pubmed.ncbi.nlm.nih.gov/29514343/
   - Conditions: Traumatic brain injury to none
+- No. 2075 | Computational modeling of blast induced whole-body injury: a review | https://pubmed.ncbi.nlm.nih.gov/29473767/
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular; Pulmonary; Musculoskeletal and extremity; Abdominal and gastrointestinal; Cardiovascular to Brain and nervous system; Auditory; Visual and ocular; Pulmonary; Musculoskeletal and extremity
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 2076 | Descriptive Findings of the VA Polytrauma Rehabilitation Centers TBI Model Systems National Database | https://pubmed.ncbi.nlm.nih.gov/29425697/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome; Depressive disorders to Traumatic brain injury; PTSD
+- No. 2080 | On the Accurate Determination of Shock Wave Time-Pressure Profile in the Experimental Models of Blast-Induced Neurotrauma | https://pubmed.ncbi.nlm.nih.gov/29467718/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: setting has no supporting words: Military; group may be: Preclinical; study type may be: Validation study
+- No. 2083 | Palovarotene inhibits connective tissue progenitor cell proliferation in a rat model of combat‐related heterotopic ossification | https://pubmed.ncbi.nlm.nih.gov/28960501/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+- No. 2090 | Pathophysiological Bases of Comorbidity: Traumatic Brain Injury and Post-Traumatic Stress Disorder | https://pubmed.ncbi.nlm.nih.gov/29017388/
+  - Setting: Military and law enforcement to Military
+- No. 2095 | Wound ballistics and blast injuries | https://pubmed.ncbi.nlm.nih.gov/28941569/
+  - Setting: Not setting-specific to Civilian, non-occupational
+  - For the operator: exposure may be: High-level blast
+- No. 2097 | Reduction in Temporary and Permanent Audiological Injury Through Internal Jugular Vein Compression in a Rodent Blast Injury Model | https://pubmed.ncbi.nlm.nih.gov/28692592/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - Setting: Military and law enforcement to Military
+- No. 2099 | Brain Banks and Tissue Repositories for Blast-Related Chronic Traumatic Encephalopathy Research | https://pubmed.ncbi.nlm.nih.gov/28937954/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Traumatic brain injury to Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: setting has no supporting words: Military; exposure may be: Blast exposure, multiple definitions
+- No. 2100 | Besonderheiten und Versorgung penetrierender Verletzungen am Beispiel von Schuss- und Explosionsopfern ohne ballistischen Körperschutz in Afghanistan (2009 – 2013) | https://pubmed.ncbi.nlm.nih.gov/28838022/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular to Pulmonary; Abdominal and gastrointestinal
+- No. 2102 | The vestibulocochlear bases for wartime posttraumatic stress disorder manifestations | https://pubmed.ncbi.nlm.nih.gov/28818271/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Retrospective cohort
+- No. 2106 | Case control study: Hyperbaric oxygen treatment of mild traumatic brain injury persistent post-concussion syndrome and post-traumatic stress disorder | https://pubmed.ncbi.nlm.nih.gov/29152209/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Sleep disturbance to Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss; Depressive disorders; Anxiety disorders
+  - For the operator: organ system may be missing: Pulmonary; organ system may be missing: Auditory; exposure may be: Blast exposure, multiple definitions
+- No. 2109 | Analysis of Otologic Injuries Due to Blast Trauma by Handmade Explosives | https://pubmed.ncbi.nlm.nih.gov/29392057/
+  - Conditions: Tinnitus; Hearing loss; Traumatic brain injury to Tinnitus; Hearing loss
+- No. 2122 | Role of the Purinergic Receptor P2XR4 After Blunt Chest Trauma in Cigarette Smoke-Exposed Mice | https://pubmed.ncbi.nlm.nih.gov/27559703/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: study type may be: Field study, exposed and control
+- No. 2125 | Traumatic Hearing Loss in the Context of Blast-Related Tympanic Membrane Perforation | https://pubmed.ncbi.nlm.nih.gov/28051987/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 2128 | Visual Dysfunctions at Different Stages after Blast and Non‐blast Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/26889821/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Vision problems; Headache to Traumatic brain injury; Vision problems
+- No. 2132 | Tympanoplasty Outcomes for Blast‐Induced Perforations from Iraq and Afghanistan: 2007‐2012 | https://pubmed.ncbi.nlm.nih.gov/27879419/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 2133 | Modelling primary blast lung injury: current capability and future direction | https://pubmed.ncbi.nlm.nih.gov/27881470/
+  - Setting: Military and law enforcement to Military
+- No. 2134 | Management and reconstruction of blast wounds of the head and neck | https://pubmed.ncbi.nlm.nih.gov/27366860/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Skin and burns
+- No. 2136 | Etiology and severity of various forms of ocular war injuries in patients presenting at an Army Hospital in Pakistan | https://pubmed.ncbi.nlm.nih.gov/28083061/
+  - Conditions: Traumatic brain injury to none
+  - Exposure: blank to High-level blast
+- No. 2137 | Prospective Tracking and Analysis of Traumatic Brain Injury in Veterans and Military Personnel | https://pubmed.ncbi.nlm.nih.gov/27794484/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 2138 | A Surgeon's Guide to Obtaining Hemorrhage Control in Combat-Related Dismounted Lower Extremity Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/27753567/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2139 | Debridement and Irrigation: Evolution and Current Recommendations | https://pubmed.ncbi.nlm.nih.gov/27661426/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2141 | Infection After Orthopaedic Trauma: Prevention and Treatment | https://pubmed.ncbi.nlm.nih.gov/27661423/
+  - Conditions: Post-concussive syndrome to none
+  - For the operator: exposure may be: High-level blast
+- No. 2144 | Patients with multiple traumatic amputations: An analysis of operation enduring freedom joint theatre trauma registry data | https://pubmed.ncbi.nlm.nih.gov/27592185/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Cardiovascular; Pulmonary to Musculoskeletal and extremity
+- No. 2149 | The surgical management of facial trauma in British soldiers during combat operations in Afghanistan | https://pubmed.ncbi.nlm.nih.gov/27609650/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Skin and burns
+- No. 2152 | Use of Perturbation-Based Gait Training in a Virtual Environment to Address Mediolateral Instability in an Individual With Unilateral Transfemoral Amputation | https://pubmed.ncbi.nlm.nih.gov/27277497/
+  - Organ systems: Musculoskeletal and extremity; Vestibular to Musculoskeletal and extremity
+  - For the operator: condition may be background only: Dizziness, vertigo, and balance
+- No. 2162 | Primary Blast Lung Injury | https://doi.org/10.1007/978-3-319-21867-0_26
+  - Study type: blank to Narrative review
+- No. 2164 | Diagnosis and treatment of mild brain injury induced by explosive blast wave | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.008
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2165 | Expression of galanin and its receptors are perturbed in a rodent model of mild, blast-induced traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/26928087/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Anxiety disorders; Depressive disorders
+  - For the operator: condition may be missing: PTSD; condition may be missing: Cognitive problems and memory loss
+- No. 2169 | Sensitivity of the Balance Error Scoring System and the Sensory Organization Test in the Combat Environment | https://pubmed.ncbi.nlm.nih.gov/26560740/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Dizziness, vertigo, and balance to Traumatic brain injury; Dizziness, vertigo, and balance
+  - For the operator: condition may be missing: Vision problems
+- No. 2170 | Prolonged but not short-duration blast waves elicit acute inflammation in a rodent model of primary blast limb trauma | https://pubmed.ncbi.nlm.nih.gov/26838938/
+  - Organ systems: Musculoskeletal and extremity; Pulmonary; Abdominal and gastrointestinal; Cardiovascular; Not stated in abstract to Musculoskeletal and extremity; Pulmonary; Abdominal and gastrointestinal
+- No. 2179 | Application of cytokines/biomarkers in the detection of acute lung injury induced by explosions | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.006
+  - Conditions: Cognitive problems and memory loss to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2185 | Update on TBI and Cognitive Impairment in Military Veterans | https://pubmed.ncbi.nlm.nih.gov/26299275/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be missing: Delirium and dementia
+- No. 2187 | Effectiveness of the combat pelvic protection system in the prevention of genital and urinary tract injuries | https://pubmed.ncbi.nlm.nih.gov/26406430/
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Abdominal and gastrointestinal
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 2193 | Challenges in definitive fracture management of blast injuries | https://pubmed.ncbi.nlm.nih.gov/26104316/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2199 | Traumatic Ulnar Artery Pseudoaneurysm Following a Grenade Blast: Report of a Case | https://pubmed.ncbi.nlm.nih.gov/26032392/
+  - Conditions: Post-concussive syndrome to none
+- No. 2201 | Cervical spine injury in dismounted improvised explosive device trauma | https://pubmed.ncbi.nlm.nih.gov/26100769/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 2202 | Primary Blast Lung Injury | https://pubmed.ncbi.nlm.nih.gov/26075425/
+  - Study type: blank to Narrative review
+- No. 2207 | Effectiveness of eye armor during blast loading | https://pubmed.ncbi.nlm.nih.gov/25828209/
+  - Conditions: none to Vision problems
+  - For the operator: group may be: Preclinical
+- No. 2209 | No Significant Acute and Subacute Differences between Blast and Blunt Concussions across Multiple Neurocognitive Measures and Symptoms in Deployed Soldiers | https://pubmed.ncbi.nlm.nih.gov/25367048/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Post-concussive syndrome; Sleep disturbance; Fatigue; Anxiety disorders; Depressive disorders; Dizziness, vertigo, and balance; Vision problems to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be background only: Post-concussive syndrome; study type may be: Cross-sectional
+- No. 2211 | The role of computerised tomography in predicting visual outcome in ocular trauma patients | https://pubmed.ncbi.nlm.nih.gov/25853401/
+  - Conditions: none to Vision problems
+  - For the operator: organ system may be missing: Brain and nervous system; study type may be: Case series or case report
+- No. 2214 | Blast Injury | https://pubmed.ncbi.nlm.nih.gov/25981729/
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity to Brain and nervous system
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2215 | Structured Interview for Mild Traumatic Brain Injury after Military Blast: Inter-Rater Agreement and Development of Diagnostic Algorithm | https://pubmed.ncbi.nlm.nih.gov/25264909/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 2217 | Visual Field Dysfunctions in Warfighters During Different Stages Following Blast and Nonblast mTBI | https://pubmed.ncbi.nlm.nih.gov/25643385/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury; Vision problems
+- No. 2218 | Onabotulinum Toxin A for the Treatment of Headache in Service Members With a History of Mild Traumatic Brain Injury: A Cohort Study | https://pubmed.ncbi.nlm.nih.gov/25644249/
+  - Conditions: Traumatic brain injury; Headache; Post-concussive syndrome to Traumatic brain injury; Headache; Migraine
+- No. 2220 | Modeling the Neurobehavioral Consequences of Blast-Induced Traumatic Brain Injury Spectrum Disorder and Identifying Related Biomarkers | https://doi.org/10.1201/b18126-30
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Depressive disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Depressive disorders
+  - For the operator: condition may be background only: Depressive disorders; group may be: Human
+- No. 2223 | Blast-induced traumatic brain injury: a new trend of blast injury research | https://pubmed.ncbi.nlm.nih.gov/26764540/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2225 | Physiological and Immune-Biological Characterization of a Long-Term Murine Model of Blunt Chest Trauma | https://pubmed.ncbi.nlm.nih.gov/25526372/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Brain and nervous system to Pulmonary; Brain and nervous system
+- No. 2232 | Brain injury from explosive blast | https://pubmed.ncbi.nlm.nih.gov/25702216/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD to Traumatic brain injury; PTSD
+- No. 2233 | Significant Reduction in Phantom Limb Pain After Low-Frequency Repetitive Transcranial Magnetic Stimulation to the Primary Sensory Cortex | https://pubmed.ncbi.nlm.nih.gov/25562869/
+  - Conditions: Adjustment disorder to none
+- No. 2234 | The past and present of blast injury research in China | https://pubmed.ncbi.nlm.nih.gov/26764539/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary; Cardiovascular; Brain and nervous system to Abdominal and gastrointestinal; Cardiovascular
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2236 | Examination of the protective roles of helmet/faceshield and directionality for human head under blast waves | https://pubmed.ncbi.nlm.nih.gov/25413615/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: group may be: Preclinical
+- No. 2239 | Moderate-to-Severe Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/25520028/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Dizziness, vertigo, and balance; PTSD; Headache to Traumatic brain injury; Dizziness, vertigo, and balance
+- No. 2240 | A rodent model of mild traumatic brain blast injury | https://pubmed.ncbi.nlm.nih.gov/25410497/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+- No. 2244 | 0919. Effect of catecholamine immediately after blast lung injury caused by laser-induced shock wave in a mouse model | https://doi.org/10.1186/2197-425x-2-s1-o27
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 2245 | Energy dissipation of nanocomposite based helmets for blast-induced traumatic brain injury mitigation | https://doi.org/10.1016/j.compstruct.2014.08.028
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: group may be: Preclinical; study type may be: Modeling or simulation
+- No. 2259 | Cognitive and Self-Reported Psychological Outcomes of Blast-Induced Mild Traumatic Brain Injury in Veterans: A Preliminary Study | https://pubmed.ncbi.nlm.nih.gov/24940794/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; Headache; Fatigue; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 2264 | Risk Factors Associated with Invasive Fungal Infections in Combat Trauma | https://pubmed.ncbi.nlm.nih.gov/24821267/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 2265 | From Battleside to Stateside | https://pubmed.ncbi.nlm.nih.gov/24740023/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2273 | Blast Injury and the Human Skeleton: An Important Emerging Aspect of Conflict‐Related Trauma | https://pubmed.ncbi.nlm.nih.gov/24606024/
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular to Musculoskeletal and extremity
+  - For the operator: exposure may be: High-level blast; study type may be: Narrative review
+- No. 2277 | Blast-related mild traumatic brain injury in the acute phase: Acute stress reactions partially mediate the relationship between loss of consciousness and symptoms | https://pubmed.ncbi.nlm.nih.gov/24655334/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; Hearing loss; Post-concussive syndrome; PTSD; Adjustment disorder to Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; Hearing loss; Post-concussive syndrome
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Post-concussive syndrome; study type may be: Cross-sectional
+- No. 2279 | Experience with Proctectomy to Manage Combat Casualties Sustaining Catastrophic Perineal Blast Injury Complicated by Invasive Mucor Soft-Tissue Infections | https://pubmed.ncbi.nlm.nih.gov/24594473/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2290 | Chronic visual dysfunction after blast-induced mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/24805895/
+  - Conditions: Traumatic brain injury; Headache; Vision problems to Traumatic brain injury; Vision problems
+- No. 2291 | Primary blast lung injury at a NATO Role 3 hospital | https://pubmed.ncbi.nlm.nih.gov/24464466/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Case series or case report
+- No. 2297 | What the Intensive Care Doctor Needs to Know about Blast-Related Lung Injury | https://doi.org/10.1177/175114371301400407
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2299 | Subjective Sleep Disturbance in Veterans Receiving Care in the Veterans Affairs Polytrauma System Following Blast-Related Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/24005542/
+  - Conditions: Traumatic brain injury; Sleep disturbance; Headache; Fatigue; Depressive disorders; PTSD; Post-concussive syndrome to Traumatic brain injury; Sleep disturbance; Headache; Fatigue; Depressive disorders; PTSD
+- No. 2304 | A Critical Review of Anaesthetised Animal Models and Alternatives for Military Research, Testing and Training, with a Focus on Blast Damage, Haemorrhage and Resuscitation | https://pubmed.ncbi.nlm.nih.gov/24329746/
+  - Conditions: Traumatic brain injury to none
+- No. 2306 | Compound 49b protects against blast-induced retinal injury | https://pubmed.ncbi.nlm.nih.gov/23899290/
+  - Organ systems: Visual and ocular; Brain and nervous system to Visual and ocular
+  - For the operator: exposure may be: Low-level blast
+- No. 2307 | Blast-related traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23884075/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Headache to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 2311 | Primary blast lung injury prevalence and fatal injuries from explosions | https://pubmed.ncbi.nlm.nih.gov/23883919/
+  - Organ systems: Pulmonary; Brain and nervous system; Musculoskeletal and extremity; Cardiovascular to Pulmonary; Musculoskeletal and extremity
+  - For the operator: study type may be: Case series or case report
+- No. 2316 | Role of Frontal Sinus on Primary Blast-Induced Traumatic Brain Injury | https://doi.org/10.1115/1.4024492
+  - Study type: blank to Other
+- No. 2319 | [Application of 3.0T susceptibility weighted imaging in the diagnosis of hemorrhagic foci and the outcome prediction of rabbits with brain blast injury]. | https://pubmed.ncbi.nlm.nih.gov/23827070/
+  - Conditions: Traumatic brain injury to none
+- No. 2327 | Modelling human eye under blast loading | https://pubmed.ncbi.nlm.nih.gov/23521031/
+  - Study type: blank to Modeling or simulation
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2329 | Screening CT Angiography for Detection of Blunt Carotid and Vertebral Artery Injury in the Setting of Combat-Related Trauma | https://pubmed.ncbi.nlm.nih.gov/23707827/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Cardiovascular; Brain and nervous system to Cardiovascular
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; study type may be: Retrospective cohort
+- No. 2332 | Outcomes of IED Foot and Ankle Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/23467873/
+  - Organ systems: Musculoskeletal and extremity; Vestibular to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Cardiovascular
+- No. 2339 | Blast injury to the perineum | https://pubmed.ncbi.nlm.nih.gov/23631317/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2344 | Changes in personality after mild traumatic brain injury from primary blast vs. blunt forces | https://pubmed.ncbi.nlm.nih.gov/23252434/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: study type may be: Field study, exposed and control
+- No. 2345 | Mechanical ventilation increases the inflammatory response induced by lung contusion | https://pubmed.ncbi.nlm.nih.gov/23374757/
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 2346 | Do Sleep Problems Mediate the Relationship between Traumatic Brain Injury and Development of Mental Health Symptoms after Deployment? | https://pubmed.ncbi.nlm.nih.gov/23288974/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 2347 | Characterization of Mandibular Fractures Incurred From Battle Injuries in Iraq and Afghanistan From 2001-2010 | https://pubmed.ncbi.nlm.nih.gov/23351482/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2354 | Visual Dysfunction in Combat-related Mild Traumatic Brain Injury—A Review | https://doi.org/10.17925/usn.2013.09.01.61
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 2355 | Long-term outcomes of combat casualties sustaining penetrating traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23188247/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 2356 | Management of Ballistics Injuries | https://doi.org/10.5005/jp/books/11942_4
+  - Setting: Military and law enforcement to Military
+- No. 2360 | Return to Combat Duty after Concussive Blast Injury | https://pubmed.ncbi.nlm.nih.gov/23059351/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Cognitive problems and memory loss; PTSD to Traumatic brain injury; Headache; Cognitive problems and memory loss
+- No. 2364 | Ten years of war | https://pubmed.ncbi.nlm.nih.gov/23192069/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Visual and ocular to Musculoskeletal and extremity; Brain and nervous system
+  - For the operator: organ system may be missing: Skin and burns; exposure may be: High-level blast
+- No. 2368 | Faculty of 1000 evaluation for Visual dysfunctions and symptoms during the subacute stage of blast-induced mild traumatic brain injury. | https://doi.org/10.3410/f.717954436.793460351
+  - Conditions: Traumatic brain injury; Vision problems; Post-concussive syndrome to Traumatic brain injury; Vision problems
+- No. 2369 | Human head–neck computational model for assessing blast injury | https://pubmed.ncbi.nlm.nih.gov/23010219/
+  - Conditions: Traumatic brain injury to none
+- No. 2371 | Traumatic Injury Due to Explosives and Blast Effects | https://doi.org/10.1891/9780826108654.0015
+  - Conditions: Traumatic brain injury; Hearing loss to none
+  - Organ systems: Auditory; Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Auditory
+  - For the operator: exposure may be: High-level blast
+- No. 2373 | Lower limb blast injuries from under vehicle explosions | https://doi.org/10.25560/39482
+  - Conditions: Post-concussive syndrome to none
+  - For the operator: group may be: Human
+- No. 2375 | Visual Dysfunctions and Symptoms During the Subacute Stage of Blast-Induced Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/22808887/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Hearing loss; Vision problems; Depressive disorders; Anxiety disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Hearing loss; Vision problems
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: condition may be background only: Cognitive problems and memory loss; study type may be: Cross-sectional
+- No. 2377 | Treating the Signature Injury | https://doi.org/10.1044/leader.ftr3.17082012.np
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Sleep disturbance; PTSD; Hearing loss; Post-concussive syndrome to none
+  - Organ systems: Brain and nervous system; Auditory to Not stated in abstract
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: setting has no supporting words: Military; study type may be: Other
+- No. 2380 | The Mechanics of Brain Motion During Free-Field Blast Loading | https://doi.org/10.1115/sbc2012-80880
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training; group may be: Human
+- No. 2381 | A Phase I Study of Low-Pressure Hyperbaric Oxygen Therapy for Blast-Induced Post-Concussion Syndrome and Post-Traumatic Stress Disorder: A Neuropsychiatric Perspective | https://pubmed.ncbi.nlm.nih.gov/22519979/
+  - Conditions: Post-concussive syndrome; PTSD to Post-concussive syndrome; PTSD; Traumatic brain injury
+  - For the operator: condition may be background only: Post-concussive syndrome; exposure may be: Blast exposure, multiple definitions; study type may be: Randomized trial
+- No. 2382 | Post Deployment Care for Returning Combat Veterans | https://pubmed.ncbi.nlm.nih.gov/22648608/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; PTSD; Depressive disorders; Sleep disturbance
+  - Organ systems: Brain and nervous system; Cardiovascular; Musculoskeletal and extremity to Brain and nervous system; Musculoskeletal and extremity
+  - For the operator: exposure may be: High-level blast
+- No. 2383 | Primary Blast Injuries—An Updated Concise Review | https://pubmed.ncbi.nlm.nih.gov/22411082/
+  - Conditions: Traumatic brain injury; Hearing loss to Traumatic brain injury
+- No. 2384 | Blast Injuries Linked to Neurodegeneration in Veterans | https://pubmed.ncbi.nlm.nih.gov/22605724/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Traumatic brain injury to Chronic traumatic encephalopathy and neurodegeneration
+- No. 2386 | Mild Traumatic Brain Injury from Primary Blast vs. Blunt Forces: Post-Concussion Consequences and Functional Neuroimaging (P01.178) | https://doi.org/10.1212/wnl.78.1_meetingabstracts.p01.178
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome
+- No. 2387 | An automatic MEG low-frequency source imaging approach for detecting injuries in mild and moderate TBI patients with blast and non-blast causes | https://pubmed.ncbi.nlm.nih.gov/22542638/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Field exposure measurement
+- No. 2388 | Neuropsychological Outcomes of U.S. Veterans with Report of Remote Blast-Related Concussion and Current Psychopathology | https://pubmed.ncbi.nlm.nih.gov/22687547/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 2391 | Chronic Daily Headache in U.S. Soldiers After Concussion | https://pubmed.ncbi.nlm.nih.gov/22404747/
+  - Conditions: Traumatic brain injury; Headache; Migraine; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Headache; Migraine; Cognitive problems and memory loss; PTSD
+  - For the operator: exposure has no supporting words: Low-level blast
+- No. 2393 | Blast-Related Concussion | https://doi.org/10.1007/978-0-387-87887-4_6
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 2396 | War-Related PTSD, Blast Injury, and Anosognosia | https://pubmed.ncbi.nlm.nih.gov/22322795/
+  - Conditions: PTSD; Traumatic brain injury; Cognitive problems and memory loss to PTSD
+- No. 2398 | Serum neutrophil gelatinase–associated lipocalin in ballistic injuries: A comparison between blast injuries and gunshot wounds | https://pubmed.ncbi.nlm.nih.gov/22226425/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary; Not stated in abstract to Abdominal and gastrointestinal; Pulmonary
+- No. 2401 | The influence of heterogeneous meninges on the brain mechanics under primary blast loading | https://doi.org/10.1016/j.compositesb.2012.04.014
+  - Conditions: Traumatic brain injury to none
+- No. 2402 | Factors influencing injury severity score regarding Thai military personnel injured in mass casualty incident April 10, 2010: lessons learned from armed conflict casualties: a retrospective study | https://pubmed.ncbi.nlm.nih.gov/22214518/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Pulmonary; Abdominal and gastrointestinal; Not stated in abstract to Musculoskeletal and extremity; Pulmonary; Abdominal and gastrointestinal
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2403 | Preliminary studies on differential expression of auditory functional genes in the brain after repeated blast exposures | https://pubmed.ncbi.nlm.nih.gov/23341286/
+  - Conditions: Hearing loss; Tinnitus; Traumatic brain injury to Hearing loss; Tinnitus
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Blast exposure, multiple definitions
 - No. 2404 | Traumatic Brain Injury and Its Neuropsychiatric Sequelae in War Veterans | https://pubmed.ncbi.nlm.nih.gov/22248327/
   - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Headache; Dizziness, vertigo, and balance to Traumatic brain injury; PTSD
   - Organ systems: Brain and nervous system; Auditory; Visual and ocular to Brain and nervous system
   - For the operator: exposure may be: High-level blast
-- No. 2469 | Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/27365731/
-  - Organ systems: Pulmonary; Auditory to Pulmonary
+- No. 2405 | Multisensory impairment reported by veterans with and without mild traumatic brain injury history | https://pubmed.ncbi.nlm.nih.gov/23341273/
+  - Conditions: Traumatic brain injury; Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Vision problems; PTSD; Depressive disorders to Traumatic brain injury; Hearing loss; Dizziness, vertigo, and balance; Vision problems; PTSD; Depressive disorders
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 2412 | Evolution of Orthopaedic Reconstructive Care | https://pubmed.ncbi.nlm.nih.gov/22865143/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal to Musculoskeletal and extremity; Abdominal and gastrointestinal
+- No. 2413 | Effectiveness of computerized oculomotor vision screening in a military population: Pilot study | https://pubmed.ncbi.nlm.nih.gov/23408219/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance to Traumatic brain injury; Vision problems
+  - For the operator: exposure has no supporting words: Occupational proxy
+- No. 2416 | Causes of Death in Canadian Forces Members Deployed to Afghanistan and Implications on Tactical Combat Casualty Care Provision | https://pubmed.ncbi.nlm.nih.gov/22071995/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Brain and nervous system
+  - For the operator: study type may be: Case series or case report
+- No. 2417 | A Phase I Study of Low-Pressure Hyperbaric Oxygen Therapy for Blast-Induced Post-Concussion Syndrome and Post-Traumatic Stress Disorder | https://pubmed.ncbi.nlm.nih.gov/22026588/
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 2422 | Mild Neurotrauma Indicates a Range-Specific Pressure Response to Low Level Shock Wave Exposure | https://pubmed.ncbi.nlm.nih.gov/21994066/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Low-level blast
+- No. 2424 | Concussions and the Military: Issues Specific to Service Members | https://pubmed.ncbi.nlm.nih.gov/22035680/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Depressive disorders; Anxiety disorders; Sleep disturbance to Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss
+  - Exposure: Low-level blast to High-level blast
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 2430 | Physics of IED blast shock tube simulations for mTBI research | https://pubmed.ncbi.nlm.nih.gov/21960984/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: study type may be: Modeling or simulation
+- No. 2432 | Blast-related mild traumatic brain injury is associated with a decline in self-rated health amongst US military personnel | https://pubmed.ncbi.nlm.nih.gov/21855064/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 2434 | Blast-induced phenotypic switching in cerebral vasospasm | https://pubmed.ncbi.nlm.nih.gov/21765001/
+  - Setting: Not setting-specific to Military
+- No. 2435 | Injury-Specific Correlates of Combat-Related Traumatic Brain Injury in Operation Iraqi Freedom | https://pubmed.ncbi.nlm.nih.gov/20808241/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Case series or case report
+- No. 2438 | Treatment Outcomes of Chronic Post‐Traumatic Headaches After Mild Head Trauma in US Soldiers: An Observational Study | https://pubmed.ncbi.nlm.nih.gov/21592097/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 2439 | Evidence of Central and Peripheral Vestibular Pathology in Blast-Related Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/21358450/
+  - Exposure: Occupational proxy to High-level blast
+  - For the operator: study type may be: Cross-sectional
+- No. 2442 | Retrospective Review of Lumbosacral Dissociations in Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/21358474/
+  - Conditions: Traumatic brain injury to none
+- No. 2443 | [Experimental study on acute respiratory distress syndrome and analysis of relevant factors in rabbits subjected to thoracic blast trauma]. | https://pubmed.ncbi.nlm.nih.gov/21473830/
+  - Conditions: Traumatic brain injury to none
+- No. 2444 | Blast Injury | https://pubmed.ncbi.nlm.nih.gov/21456353/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2445 | Evaluation of traumatic brain injury: Brain potentials in diagnosis, function, and prognosis | https://pubmed.ncbi.nlm.nih.gov/21356253/
+  - Setting: Military and law enforcement to Military
+- No. 2446 | Does Beta Blockade Postinjury Prevent Bone Marrow Suppression? | https://pubmed.ncbi.nlm.nih.gov/21610422/
+  - Conditions: Fatigue to none
+- No. 2450 | Neuropsychological evaluation of blast-related concussion: Illustrating the challenges and complexities through OEF/OIF case studies | https://pubmed.ncbi.nlm.nih.gov/21405948/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2451 | Primary Blast Injury: An Intact Tympanic Membrane Does Not Indicate the Lack of a Pulmonary Blast Injury | https://pubmed.ncbi.nlm.nih.gov/21305971/
+  - Conditions: Hearing loss to none
+  - For the operator: group may be: Preclinical
+- No. 2452 | Blast injuries to the lung: epidemiology and management | https://pubmed.ncbi.nlm.nih.gov/21149366/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 2454 | Repeated concussion among U.S. military personnel during Operation Iraqi Freedom | https://pubmed.ncbi.nlm.nih.gov/22234670/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
   - For the operator: exposure may be: High-level blast
+- No. 2456 | The effects of loss versus alteration of consciousness on inhibition-related brain activity among individuals with a history of blast-related concussion | https://pubmed.ncbi.nlm.nih.gov/21144713/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: setting has no supporting words: Military and law enforcement
+- No. 2464 | Traumatic Brain Injury in Operation Enduring Freedom/Operation Iraqi Freedom: A Primer | https://pubmed.ncbi.nlm.nih.gov/20971337/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss; exposure may be: High-level blast
+- No. 2465 | Ear injuries sustained by British service personnel subjected to blast trauma | https://pubmed.ncbi.nlm.nih.gov/20950512/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+- No. 2467 | Comparison of Concussive Symptoms, Cognitive Performance, and Psychological Symptoms Between Acute Blast-Versus Nonblast-Induced Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/21083963/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Sleep disturbance; Headache; Dizziness, vertigo, and balance to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD; Sleep disturbance
+  - For the operator: condition may be background only: Traumatic brain injury; condition may be background only: Post-concussive syndrome; study type may be: Cross-sectional
+- No. 2471 | Oral and maxillofacial surgical contribution to 21 months of operating theatre activity in Kandahar Field Hospital: 1 February 2007–31 October 2008 | https://pubmed.ncbi.nlm.nih.gov/20889245/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2472 | Evidence of disrupted functional connectivity in the brain after combat-related blast injury | https://pubmed.ncbi.nlm.nih.gov/20851190/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: PTSD; condition may be background only: Depressive disorders; study type may be: Cross-sectional
+- No. 2474 | Military traumatic brain injury: an examination of important differences a | https://pubmed.ncbi.nlm.nih.gov/20955324/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Vision problems; PTSD to Traumatic brain injury
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular; Musculoskeletal and extremity to Brain and nervous system
+- No. 2475 | Postconcussive Symptoms After Blast and Nonblast-Related Mild Traumatic Brain Injuries in Afghanistan and Iraq War Veterans | https://pubmed.ncbi.nlm.nih.gov/20682086/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Headache; Cognitive problems and memory loss; Sleep disturbance; Dizziness, vertigo, and balance; Fatigue; Vision problems; Tinnitus; Anxiety disorders; Depressive disorders to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2486 | Otologic Considerations of Blast Injury | https://pubmed.ncbi.nlm.nih.gov/20526137/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance to Hearing loss; Tinnitus
+  - Organ systems: Auditory; Vestibular to Auditory
+- No. 2491 | Suicide by head explosion: unusual blast wave injuries to the cardiovascular system | https://pubmed.ncbi.nlm.nih.gov/20461526/
+  - Organ systems: Cardiovascular; Pulmonary; Musculoskeletal and extremity; Brain and nervous system to Cardiovascular; Pulmonary; Musculoskeletal and extremity
+  - For the operator: group may be: Human
+- No. 2492 | The Role of Speech-Language Pathology and Audiology in the Optimal Management of the Service Member Returning From Iraq or Afghanistan With a Blast-Related Head Injury | https://pubmed.ncbi.nlm.nih.gov/20473095/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Hearing loss to Cognitive problems and memory loss; Hearing loss
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2494 | Behavioral Activation for Treatment of PTSD and Depression in an Iraqi Combat Veteran with Multiple Physical Injuries | https://pubmed.ncbi.nlm.nih.gov/20374670/
+  - Organ systems: Musculoskeletal and extremity to Brain and nervous system
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 2496 | Strategies for Managing Massive Defects of the Foot in High-Energy Combat Injuries of the Lower Extremity | https://pubmed.ncbi.nlm.nih.gov/20189121/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2498 | Recent Advances in Lower Extremity Amputations and Prosthetics for the Combat Injured Patient | https://pubmed.ncbi.nlm.nih.gov/20189122/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2501 | Neuropsychological test performance in soldiers with blast-related mild TBI. | https://pubmed.ncbi.nlm.nih.gov/20230110/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+- No. 2502 | A Signature Wound of War: Mild Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/20166653/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 2504 | Blast-induced traumatic brain injury research at Lawrence Livermore National Laboratory. | https://doi.org/10.1121/1.3383970
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: group may be: Preclinical
+- No. 2506 | Symptoms in military service members after blast mTBI with and without associated injuries | https://pubmed.ncbi.nlm.nih.gov/20448309/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Post-concussive syndrome; Sleep disturbance; PTSD; Fatigue; Depressive disorders; Anxiety disorders to Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD
+  - For the operator: condition may be background only: Cognitive problems and memory loss; condition may be background only: Post-concussive syndrome
+- No. 2507 | Maxillofacial Air-Containing Cavities, Blast Implosion Injuries, and Management | https://pubmed.ncbi.nlm.nih.gov/20006161/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; organ system may be missing: Abdominal and gastrointestinal
+- No. 2509 | Posttraumatic stress symptoms in OIF/OEF service members with blast-related and non-blast-related mild TBI | https://pubmed.ncbi.nlm.nih.gov/20448312/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 2511 | Bullet and Blast ENT Injuries in Counter-Insurgency Area | https://pubmed.ncbi.nlm.nih.gov/27365700/
+  - Organ systems: Auditory; Pulmonary to Auditory
+  - For the operator: study type may be: Case series or case report
+- No. 2517 | Blast Mines: Physics, Injury Mechanisms And Vehicle Protection | https://pubmed.ncbi.nlm.nih.gov/20397600/
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity; Skin and burns
+  - For the operator: group may be: Preclinical
+- No. 2526 | Blast injuries | https://pubmed.ncbi.nlm.nih.gov/19631372/
+  - Conditions: Traumatic brain injury to none
+- No. 2528 | Outcome of ear blast injury | https://doi.org/10.14748/orl.v5i2.7080
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - Organ systems: Auditory; Brain and nervous system to Auditory
+- No. 2529 | Poster 70: Using Prazosin to Improve Sleep as the Initial Treatment of Operations Iraqi or Enduring Freedom Veterans With Blast-induced Mild TBI | https://doi.org/10.1016/j.apmr.2009.08.103
+  - Exposure: Not stated in abstract to High-level blast
+  - Study type: blank to Other
+- No. 2530 | Low pressure hyperbaric oxygen therapy and SPECT brain imaging in the treatment of blast-induced chronic traumatic brain injury (post-concussion syndrome) and post traumatic stress disorder: a case report | https://pubmed.ncbi.nlm.nih.gov/19829822/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; PTSD to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - For the operator: condition may be background only: Post-concussive syndrome
+- No. 2536 | An Introductory Characterization of a Combat-Casualty-Care Relevant Swine Model of Closed Head Injury Resulting from Exposure to Explosive Blast | https://pubmed.ncbi.nlm.nih.gov/19215189/
+  - Setting: Not setting-specific to Military
+- No. 2537 | Posttraumatic Stress Disorder in Combat Casualties With Burns Sustaining Primary Blast and Concussive Injuries | https://pubmed.ncbi.nlm.nih.gov/19359963/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 2538 | Military Traumatic Brain and Spinal Column Injury: A 5-Year Study of the Impact Blast and Other Military Grade Weaponry on the Central Nervous System | https://pubmed.ncbi.nlm.nih.gov/19359953/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 2544 | Assessment and Treatment of Pain Associated with Combat-Related Polytrauma | https://pubmed.ncbi.nlm.nih.gov/19416437/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Brain and nervous system
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2549 | Infectious complications in OIF/OEF veterans with traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/20104397/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2552 | Severe tyre blast injuries during servicing | https://pubmed.ncbi.nlm.nih.gov/19054510/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity
+  - For the operator: exposure may be: High-level blast
+- No. 2553 | Central nervous system and musculoskeletal medication profile of a veteran cohort with blast-related injuries | https://pubmed.ncbi.nlm.nih.gov/19882481/
+  - Conditions: Traumatic brain injury; Headache; Depressive disorders; PTSD; Anxiety disorders; Sleep disturbance to Depressive disorders
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2554 | Combat ocular trauma and systemic injury | https://pubmed.ncbi.nlm.nih.gov/18854697/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Vision problems
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 2556 | Modeling Primary Blast Injury in Isolated Spinal Cord White Matter | https://doi.org/10.1109/bmei.2009.5305363
+  - Conditions: Traumatic brain injury to none
+- No. 2561 | Pulmonary Injury Risk Assessment for Short-Duration Blasts | https://pubmed.ncbi.nlm.nih.gov/18784574/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Modeling or simulation
+- No. 2567 | Primary blast injury: Update on diagnosis and treatment | https://pubmed.ncbi.nlm.nih.gov/18594258/
+  - Conditions: Traumatic brain injury to none
+- No. 2568 | Benchmark Data on the Utilization and Acquisition Costs of Central Nervous System and Muscular Skeletal Drugs among Veterans with Combat-Related Injuries | https://pubmed.ncbi.nlm.nih.gov/18700594/
+  - Conditions: Depressive disorders; Anxiety disorders; PTSD; Traumatic brain injury to Depressive disorders
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; study type may be: Secondary analysis
+- No. 2573 | Characteristics and Rehabilitation Outcomes Among Patients With Blast and Other Injuries Sustained During the Global War on Terror | https://pubmed.ncbi.nlm.nih.gov/18164349/
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular; Musculoskeletal and extremity; Not stated in abstract to Brain and nervous system; Auditory; Visual and ocular; Musculoskeletal and extremity
+  - For the operator: condition may be background only: Vision problems; organ system may be missing: Skin and burns
+- No. 2575 | The effect of vein repair on the risk of venous thromboembolic events: A review of more than 100 traumatic military venous injuries | https://pubmed.ncbi.nlm.nih.gov/18295108/
+  - Conditions: Post-concussive syndrome to none
+  - For the operator: exposure may be: High-level blast
+- No. 2576 | The Significance of Penetrating Gluteal Injuries: An Analysis of the Operation Iraqi Freedom Experience | https://pubmed.ncbi.nlm.nih.gov/18308283/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Cardiovascular; Pulmonary; Visual and ocular to Musculoskeletal and extremity; Abdominal and gastrointestinal; Cardiovascular; Pulmonary
+  - For the operator: exposure may be: High-level blast; study type may be: Case series or case report
+- No. 2578 | Hematopoietic Progenitor Cells Mobilize to the Site of Injury After Trauma and Hemorrhagic Shock in Rats | https://pubmed.ncbi.nlm.nih.gov/18073606/
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 2585 | Nonconventional Uses of the Rocket-Propelled Grenade and Its Consequences | https://pubmed.ncbi.nlm.nih.gov/17615844/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: study type may be: Narrative review
+- No. 2590 | Auditory dysfunction in traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/18075949/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Cross-sectional
+- No. 2594 | WARTIME TRAUMATIC CEREBRAL VASOSPASM | https://pubmed.ncbi.nlm.nih.gov/17277684/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 2606 | Foot and Ankle Reconstruction After Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/16564460/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2610 | Protecting Military Convoys in Iraq: An Examination of Battle Injuries Sustained by a Mechanized Battalion during Operation Iraqi Freedom II | https://pubmed.ncbi.nlm.nih.gov/16001610/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+  - Organ systems: Auditory; Visual and ocular; Brain and nervous system; Musculoskeletal and extremity; Skin and burns to Auditory; Visual and ocular; Musculoskeletal and extremity; Skin and burns
+- No. 2611 | 11 March 2004: The terrorist bomb explosions in Madrid, Spain--an analysis of the logistics, injuries sustained and clinical management of casualties treated at the closest hospital. | https://pubmed.ncbi.nlm.nih.gov/15693992/
+  - Conditions: Hearing loss; Traumatic brain injury; Headache to none
+  - Organ systems: Auditory; Pulmonary; Visual and ocular; Brain and nervous system; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Auditory; Pulmonary; Visual and ocular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns
+- No. 2612 | BLUNT CHEST TRAUMA INDUCES DELAYED SPLENIC IMMUNOSUPPRESSION | https://pubmed.ncbi.nlm.nih.gov/15201702/
+  - Organ systems: Not stated in abstract to Pulmonary
+- No. 2614 | Management of blast injuries and shock lung | https://pubmed.ncbi.nlm.nih.gov/17021544/
+  - Conditions: Traumatic brain injury to none
+- No. 2616 | Methemoglobinemia after a Blast Injury | https://pubmed.ncbi.nlm.nih.gov/14739825/
+  - Conditions: Headache to none
+  - Organ systems: Skin and burns; Visual and ocular; Cardiovascular; Brain and nervous system to Not stated in abstract
+  - For the operator: setting has no supporting words: Civilian, non-occupational
+- No. 2618 | Distribution and Care of Shipboard Blast Injuries (USS Cole DDG-67) | https://pubmed.ncbi.nlm.nih.gov/14676645/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular; Auditory; Skin and burns; Pulmonary; Abdominal and gastrointestinal to Musculoskeletal and extremity; Visual and ocular; Auditory; Skin and burns; Pulmonary
+  - For the operator: condition may be missing: Vision problems
+- No. 2622 | The “Floating Ankle”: A Pattern of Violent Injury. Treatment with Thin-Pin External Fixation | https://pubmed.ncbi.nlm.nih.gov/12099078/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2623 | Primary Pulmonary Blast Injury | https://doi.org/10.1007/978-1-4615-1127-4_17
+  - Study type: blank to Narrative review
+- No. 2624 | Behind Armour Blunt Trauma - an emerging problem | https://pubmed.ncbi.nlm.nih.gov/11307682/
+  - Organ systems: Pulmonary; Cardiovascular; Abdominal and gastrointestinal to Pulmonary
+- No. 2626 | Effects of Blast Exposure on Exercise Performance in Sheep | https://pubmed.ncbi.nlm.nih.gov/10866260/
+  - Conditions: Fatigue to none
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 2628 | Pulmonary Blast Injury Increases Nitric Oxide Production, Disturbs Arginine Metabolism, and Alters the Plasma Free Amino Acid Pool in Rabbits during the Early Posttraumatic Period | https://pubmed.ncbi.nlm.nih.gov/10835292/
+  - Organ systems: Pulmonary; Not stated in abstract to Pulmonary
+- No. 2629 | Primary Blast Injury: Pathophysiology and Implications for Treatment Part III: Injury to the Central Nervous System and the Limbs | https://pubmed.ncbi.nlm.nih.gov/10892035/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: group may be: Preclinical
+- No. 2631 | What Is a Blast? How to Design a Representative Pre-Clinical Model | https://pubmed.ncbi.nlm.nih.gov/43069505/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2634 | Bone-preserving Granulation on Exposed Calvaria Using Combined Low-temperature Plasma and Negative-pressure Wound Therapy | https://pubmed.ncbi.nlm.nih.gov/43095718/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 2635 | Postoperative Infections in Titanium Mesh Cranioplasty After Penetrating Brain Injury in a Conflict-Affected Setting: A Single-Institution Experience from Yemen | https://pubmed.ncbi.nlm.nih.gov/43051458/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: setting has no supporting words: Civilian, non-occupational; study type may be: Cross-sectional
+- No. 2637 | Neglected Open-Globe Injury and Limb Amputation Following a Blast Explosion in a Pediatric Polytrauma Patient: An Observational Analytic Case Study on Delayed Ophthalmic Intervention, Ocular Trauma Score Dynamics, and Health System Barriers in Remote Eastern Indonesia | https://doi.org/10.37275/bsm.v10i11.1676
+  - Conditions: Traumatic brain injury to Vision problems
+- No. 2639 | Vascular and Extremity Injuries in Disasters | https://pubmed.ncbi.nlm.nih.gov/43044612/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Cardiovascular
+- No. 2644 | Effects of Media Coverage After 9/11 on Direct OKC Bombing Survivors’ Long-term Biological Stress Markers and Mental Health Measures | https://doi.org/10.20944/preprints202610.1089.v1
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 2649 | Extensive Craniofacial Trauma Caused by an Intraoral Pyrotechnic Explosion in a Patient with Paranoid Schizophrenia | https://pubmed.ncbi.nlm.nih.gov/42882078/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: organ system may be missing: Skin and burns
+- No. 2655 | Surgery under fire: war injuries and the consequences of delayed care in Ethiopia’s Tigray region | https://pubmed.ncbi.nlm.nih.gov/42908034/
+  - Conditions: Fatigue; Dizziness, vertigo, and balance to none
+- No. 2660 | Blast injuries in Sweden | https://doi.org/10.1093/bjs/znag093.070
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Musculoskeletal and extremity; Skin and burns; Brain and nervous system to Pulmonary; Skin and burns; Brain and nervous system
+- No. 2661 | Blast and fragmentation injuries associated with cluster munitions in modern warfare: a narrative review | https://pubmed.ncbi.nlm.nih.gov/42470610/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Cardiovascular; Pulmonary; Abdominal and gastrointestinal; Skin and burns to Musculoskeletal and extremity; Pulmonary; Abdominal and gastrointestinal; Skin and burns
+- No. 2666 | A Descriptive Study on Blast Injuries Related to Elephant-Crackers and Improvised Explosive Devices Used in Human-Elephant Conflict at a Tertiary Care Hospital in Eastern Sri Lanka | https://doi.org/10.4038/bmj.v20i1.113
+  - Organ systems: Musculoskeletal and extremity; Auditory; Visual and ocular to Musculoskeletal and extremity; Visual and ocular
+- No. 2669 | Descriptive analysis of the causes and outcomes of patients admitted to intensive care unit in Gaza during June 2024: A prospective cohort study | https://pubmed.ncbi.nlm.nih.gov/42536553/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+- No. 2678 | Drone-Induced Midfacial Blast Injuries: Early Definitive Reconstruction and 5-Year Outcomes from a Single-Center Cohort | https://pubmed.ncbi.nlm.nih.gov/42355756/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Brain and nervous system to Musculoskeletal and extremity; Skin and burns
+  - For the operator: study type may be: Case series or case report
+- No. 2680 | ASSESSING HEAD INJURY RISK AND BLAST-INDUCED OVERPRESSURE THROUGH FLEXIBLE, SELF-POWERED FERRO-ELECTRET NANO-GENERATOR SENSORS | https://doi.org/10.25335/tmre-8r22
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - For the operator: group may be: Preclinical; study type may be: Laboratory or field test
+- No. 2684 | Soft Tissue Reconstruction of the Upper Limb Following Blast Injuries: A Seven-Year Institutional Experience with Local Flaps at Ghazi AlHariri Hospital for Surgical Specialties, Baghdad Medical City, Iraq | https://doi.org/10.83972/smj.v2i1.44
+  - Conditions: Fatigue to none
+- No. 2693 | Unmasking deep-rooted trauma: long-term effects of childhood adversities on posttraumatic stress disorder in healthcare workers facing acute multi-trauma | https://pubmed.ncbi.nlm.nih.gov/42058590/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: condition may be background only: PTSD
 - No. 2694 | Pediatric blast injuries: Distinguishing features and unique challenges | https://pubmed.ncbi.nlm.nih.gov/42137065/
   - Conditions: Traumatic brain injury; Hearing loss; Tinnitus to none
+  - For the operator: condition may be missing: Vision problems
+- No. 2695 | Hemodynamic rescue after blast injury: intravenous administration outperforms intramuscular vasopressin in a swine model | https://pubmed.ncbi.nlm.nih.gov/41874645/
+  - Organ systems: Cardiovascular; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity to Cardiovascular; Pulmonary; Musculoskeletal and extremity
+- No. 2700 | Multifaceted intestinal defense following experimental blunt abdominal trauma | https://pubmed.ncbi.nlm.nih.gov/41843126/
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Abdominal and gastrointestinal
+- No. 2704 | Towards rapid prediction of TNT blast-Induced primary and secondary human injuries in urban environments | https://doi.org/10.1016/j.rineng.2026.109936
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Not stated in abstract to Pulmonary
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 2710 | [Forensic Identification of a Fatality from Confined Container Deflagration Complicated by Tertiary Blast Injury： A Case Report]. | https://pubmed.ncbi.nlm.nih.gov/42050959/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 2714 | Primary Reconstruction of Combined Anorectal and Vaginal Blast Injury in a Pediatric Patient without Fecal Diversion: A Case Report | https://pubmed.ncbi.nlm.nih.gov/42708151/
+  - Organ systems: Abdominal and gastrointestinal; Musculoskeletal and extremity to Abdominal and gastrointestinal
+- No. 2717 | Blast-Related Otologic and Facial Nerve Injuries in Gaza | https://pubmed.ncbi.nlm.nih.gov/41468304/
+  - Conditions: Hearing loss; Dizziness, vertigo, and balance to Hearing loss
+- No. 2726 | Operative management of a nail wound projectile to the skull base with unusual trajectory: illustrative case | https://pubmed.ncbi.nlm.nih.gov/41343805/
+  - Conditions: Traumatic brain injury; Vision problems to Vision problems
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training
+- No. 2731 | Living through the war in Gaza: An autoethnographic account of psychological, humanitarian, and physical suffering of Gaza’s inhabitants during the war in Gaza | https://pubmed.ncbi.nlm.nih.gov/41190537/
+  - Conditions: Fatigue; Anxiety disorders; Depressive disorders to Fatigue
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Brain and nervous system
+- No. 2733 | Spatial and contextual factors influencing injury patterns and severity resulting from the 2020 Beirut blast | https://pubmed.ncbi.nlm.nih.gov/41224904/
+  - Organ systems: Visual and ocular; Musculoskeletal and extremity; Skin and burns; Brain and nervous system to Visual and ocular; Musculoskeletal and extremity; Skin and burns
+- No. 2734 | Patterns of war related trauma in Gaza during armed conflict: survey study of international healthcare workers | https://pubmed.ncbi.nlm.nih.gov/40998470/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal to Brain and nervous system; Musculoskeletal and extremity; Skin and burns
+  - For the operator: setting has no supporting words: Civilian, non-occupational; exposure may be: High-level blast; study type may be: Survey study
+- No. 2736 | Repeated Exposures to Air Travel-Relevant Hypobaria Induce Anxiety-Like Behavior and Alter Functional Connectivity and White Matter Integrity in a Ferret Model of Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/40510002/
+  - Setting: Not setting-specific to Military
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2737 | Early medical care and trauma management in mass casualties from major explosive accidents: a retrospective analysis and recommendations | https://pubmed.ncbi.nlm.nih.gov/40994753/
+  - Setting: Not stated in abstract to Civilian, non-occupational
+- No. 2741 | Recommendations for victim survivability assessment methodology based on the Manchester Arena Bombing Inquiry | https://pubmed.ncbi.nlm.nih.gov/40822147/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular; Musculoskeletal and extremity to Pulmonary
+  - For the operator: study type may be: Other
+- No. 2746 | The pagers explosions in Beirut: Injury profiles, surgical care, and medical interventions—A descriptive study from a tertiary care medical center | https://pubmed.ncbi.nlm.nih.gov/40757850/
+  - Conditions: Traumatic brain injury; Hearing loss to none
+  - Organ systems: Brain and nervous system; Visual and ocular; Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary; Cardiovascular; Skin and burns to Visual and ocular; Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary; Cardiovascular; Skin and burns
+- No. 2747 | Intracardiac shrapnel fragment after blast injury in a hemodynamically stable patient: a case report from Somalia | https://pubmed.ncbi.nlm.nih.gov/40765196/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2752 | Head and neck interventions for war injuries in the Syrian civil war | https://pubmed.ncbi.nlm.nih.gov/40628560/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal to Musculoskeletal and extremity
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Case series or case report
+- No. 2761 | Finite element modeling framework for evaluating the efficacy of protective plates in minimizing organ and tissue damage resulting from a blast wave impact | https://pubmed.ncbi.nlm.nih.gov/40435898/
+  - Organ systems: Skin and burns; Musculoskeletal and extremity; Abdominal and gastrointestinal; Cardiovascular; Pulmonary to Skin and burns; Musculoskeletal and extremity; Pulmonary
+  - Setting: Military and law enforcement to Military
+  - For the operator: group may be: Preclinical
+- No. 2764 | Post-Concussion Syndrome Following Blast Injury: A Cross-Sectional Study of Beirut Blast Casualties | https://pubmed.ncbi.nlm.nih.gov/40561979/
+  - Conditions: Post-concussive syndrome; Headache; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Fatigue; Sleep disturbance to Post-concussive syndrome; Traumatic brain injury
+- No. 2767 | Civilian Fatalities Resulting From an Accidental Explosion: An Autopsy Report of Two Cases | https://pubmed.ncbi.nlm.nih.gov/40337561/
+  - Conditions: Traumatic brain injury to none
+- No. 2768 | The consequences of blast wave action on young Kyiv residents (students): preliminary data | https://doi.org/10.22141/2224-0713.21.2.2025.1161
+  - Conditions: Dizziness, vertigo, and balance; Tinnitus; Hearing loss; Headache; Migraine; Traumatic brain injury; Anxiety disorders; Depressive disorders; Syncope to Dizziness, vertigo, and balance; Tinnitus; Headache; Migraine; Traumatic brain injury; Anxiety disorders; Depressive disorders
+  - For the operator: condition may be background only: Headache; exposure may be: Blast exposure, multiple definitions
+- No. 2769 | Life-saving hip disarticulation following necrotizing myofasciitis from invasive mucormycosis after blast injury: A case report | https://pubmed.ncbi.nlm.nih.gov/40267610/
+  - Organ systems: Musculoskeletal and extremity; Cardiovascular to Musculoskeletal and extremity
+- No. 2784 | Retrospective Observational Analysis of Computed Tomography Scans of Trauma Patients in Overseas Operations (SCANOPEX Study) | https://pubmed.ncbi.nlm.nih.gov/39388310/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Musculoskeletal and extremity; Cardiovascular to Brain and nervous system; Pulmonary; Musculoskeletal and extremity
+- No. 2789 | Review of Blast Injury and Developing Threshold Values for Human Injury | https://doi.org/10.31202/ecjse.1514208
+  - Conditions: Traumatic brain injury to none
+- No. 2790 | Urologic Trauma Management for Military Providers | https://pubmed.ncbi.nlm.nih.gov/39028177/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast
+- No. 2794 | Unusual cause of domestic blast injury to the chest: Case report | https://pubmed.ncbi.nlm.nih.gov/39740414/
+  - Organ systems: Pulmonary; Musculoskeletal and extremity to Pulmonary
+  - For the operator: setting may be: Civilian, non-occupational
+- No. 2798 | Improvised explosive device injuries to the maxillofacial region: Diagnostic findings and treatment approaches in north-eastern Nigeria | https://doi.org/10.4314/ssmj.v17i4.5
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Visual and ocular; Musculoskeletal and extremity; Brain and nervous system to Visual and ocular; Musculoskeletal and extremity
+  - For the operator: condition may be missing: Vision problems; organ system may be missing: Skin and burns; study type may be: Case series or case report
+- No. 2799 | Understanding the burden of injury in children from conflict: an analysis of radiological imaging from a Role 3 hospital in Afghanistan in 2011 | https://pubmed.ncbi.nlm.nih.gov/37045540/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Musculoskeletal and extremity to Abdominal and gastrointestinal; Musculoskeletal and extremity
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: High-level blast; study type may be: Secondary analysis
+- No. 2801 | Epidemiology and outcome analysis of blast injury patients in Japan: An analysis of the nationwide trauma registry database | https://pubmed.ncbi.nlm.nih.gov/39969337/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2804 | Combat injuries of the lungs and pleura: an analysis of clinical cases | https://doi.org/10.47407/kr2024.5.11.00513
+  - Conditions: Headache to none
+  - For the operator: exposure may be: High-level blast
+- No. 2805 | Schuss- und Explosionsverletzungen aus unfallchirurgischer Sicht | https://pubmed.ncbi.nlm.nih.gov/39572043/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary; Brain and nervous system to Musculoskeletal and extremity; Pulmonary
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2810 | Vape grenade: a patient with maxillofacial injuries with C1-C2 fracture secondary to electronic cigarette blast injury | https://pubmed.ncbi.nlm.nih.gov/39529840/
+  - Conditions: Traumatic brain injury; Dizziness, vertigo, and balance to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Skin and burns
+- No. 2817 | Symptomatic Recovery from Concussion in Military Service Members with and Without Associated Bodily Injuries | https://pubmed.ncbi.nlm.nih.gov/39184179/
+  - Conditions: Post-concussive syndrome; Traumatic brain injury; Headache to Post-concussive syndrome; Traumatic brain injury
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Brain and nervous system
+  - For the operator: study type may be: Cross-sectional
+- No. 2825 | Verbot von Feuerwerkskörpern reduziert schwere Handverletzungen an Silvester: Eine deutschlandweite Multicenter-Studie des Pyrotechnikverbots im Rahmen der Covid-19-Maßnahmen | https://pubmed.ncbi.nlm.nih.gov/38914122/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity
+- No. 2828 | Characteristics of injuries during the 2006 Lebanon conflict: a three-center retrospective study of survivors, 16 years after the conflict | https://pubmed.ncbi.nlm.nih.gov/38864014/
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Not stated in abstract to Brain and nervous system; Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Skin and burns
+- No. 2832 | The long-term association between exposure to wartime bombing earlier in life and post-traumatic stress later in life among today's older Vietnamese population | https://pubmed.ncbi.nlm.nih.gov/38670044/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 2835 | Profile of bomb blast injuries | https://doi.org/10.18231/j.ijfmts.2024.007
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - For the operator: study type may be: Case series or case report
+- No. 2836 | An overview of preclinical models of traumatic brain injury (TBI): relevance to pathophysiological mechanisms | https://pubmed.ncbi.nlm.nih.gov/38682091/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 2837 | Effects of blast exposure on anxiety and symptoms of post-traumatic stress disorder (PTSD) among displaced Ukrainian populations | https://pubmed.ncbi.nlm.nih.gov/38602897/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 2843 | Alteraciones de la salud humana por artefactos explosivos improvisados. Revisión sistemática exploratoria | https://doi.org/10.18566/medupb.v43n1.a04
+  - Conditions: Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders to none
+- No. 2848 | Features of otosurgery in children after blast injuries | https://pubmed.ncbi.nlm.nih.gov/38805457/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Hearing loss
+- No. 2853 | PATTERNS OF INJURIES IN BOMB BLAST VICTIMS: A TERTIARY CARE HOSPITAL | https://doi.org/10.53555/790b7531
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal to Musculoskeletal and extremity; Abdominal and gastrointestinal
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2855 | Increasing the number and intensity of shock tube generated blast waves leads to earlier retinal ganglion cell dysfunction and regional cell death | https://pubmed.ncbi.nlm.nih.gov/38113955/
+  - Conditions: Vision problems to Vision problems; Traumatic brain injury
+  - For the operator: condition may be background only: Vision problems; exposure may be: High-level blast
+- No. 2858 | Do we need a ban on firecrackers? Explosion injuries to hands caused by pyrotechnic objects during the turn of the year in Berlin/Brandenburg | https://doi.org/10.21203/rs.3.rs-3749135/v1
+  - Conditions: Traumatic brain injury; PTSD to PTSD
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2862 | Inhibition of focal adhesion kinase 2 results in a macrophage polarization shift to M2 which attenuates local and systemic inflammation and reduces heterotopic ossification after polysystem extremity trauma | https://pubmed.ncbi.nlm.nih.gov/38116014/
+  - Setting: Not stated in abstract to Military
+  - For the operator: exposure may be: High-level blast
+- No. 2863 | Role of Deployment History on the Association Between Epilepsy and Traumatic Brain Injury in Post–9/11 Era US Veterans | https://pubmed.ncbi.nlm.nih.gov/38030395/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 2867 | Physiology of acoustic blast injury | https://doi.org/10.1016/b978-0-323-87482-3.00001-6
+  - Conditions: Hearing loss to none
+- No. 2870 | Clinical Courses and Outcome in Patients with Blast Injuries: An Observational Case Series Study | https://doi.org/10.60122/j.ijs.2023.30.06
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2871 | Multicenter assessment of impairments and disabilities associated with Beirut blast injuries: a retrospective review of hospital medical records | https://pubmed.ncbi.nlm.nih.gov/37810766/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Vision problems to Traumatic brain injury; Vision problems
+  - Organ systems: Brain and nervous system; Visual and ocular; Musculoskeletal and extremity; Cardiovascular to Brain and nervous system; Visual and ocular; Musculoskeletal and extremity
+  - For the operator: condition may be background only: Vision problems; organ system may be missing: Skin and burns; study type may be: Cross-sectional
+- No. 2873 | Imaging findings of the injured in the massive Beirut blast | https://pubmed.ncbi.nlm.nih.gov/37851147/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 2874 | Chronic pain and satisfaction with treatment outcomes in patients with mine-blast injuries | https://doi.org/10.24061/2413-0737.27.3.107.2023.11
+  - Conditions: Fatigue to none
+- No. 2875 | Can a Bullet be Dangerous without a Weapon? | https://pubmed.ncbi.nlm.nih.gov/37750319/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Not stated in abstract to Musculoskeletal and extremity; Abdominal and gastrointestinal
+- No. 2881 | Blast Lung Injury in Children | https://pubmed.ncbi.nlm.nih.gov/37463251/
+  - Organ systems: Pulmonary; Brain and nervous system; Abdominal and gastrointestinal; Cardiovascular to Pulmonary; Brain and nervous system; Abdominal and gastrointestinal
+- No. 2888 | Neuro-psychiatric symptoms in directly and indirectly blast exposed civilian survivors of urban missile attacks | https://pubmed.ncbi.nlm.nih.gov/37312064/
+  - Conditions: Post-concussive syndrome; Cognitive problems and memory loss; PTSD to Post-concussive syndrome; Cognitive problems and memory loss; PTSD; Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 2893 | Interpreting perimortem blast trauma from skeletal remains: Complications and considerations | https://pubmed.ncbi.nlm.nih.gov/37160685/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2900 | Multi-disciplinary surgical management of ocular and maxillofacial ballistic injury | https://pubmed.ncbi.nlm.nih.gov/37196475/
+  - Conditions: Traumatic brain injury to Vision problems
+- No. 2914 | A Contemporary Analysis of Combat-related Urological Injuries: Data From the Department of Defense Trauma Registry | https://pubmed.ncbi.nlm.nih.gov/36883857/
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Abdominal and gastrointestinal
+  - For the operator: exposure may be: High-level blast
+- No. 2917 | Normative Ranges for, and Interrater Reliability of, Rotational Vestibular and Balance Tests in U.S. Military Service Members and Veterans | https://pubmed.ncbi.nlm.nih.gov/36796026/
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Validation study
+- No. 2918 | Injury and death to armored passenger-vehicle occupants and ground personnel from explosive shock waves | https://pubmed.ncbi.nlm.nih.gov/36782021/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Not stated in abstract
+  - For the operator: group may be: Human
 - No. 2923 | Blunt force trauma and blast injuries to head and chest caused by a potent pyrotechnic device: a case report | https://pubmed.ncbi.nlm.nih.gov/36609734/
   - Conditions: Traumatic brain injury to none
   - Organ systems: Brain and nervous system; Pulmonary; Visual and ocular to Pulmonary
   - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 2929 | Chronic pain in patients with mine-explosive wounds | https://doi.org/10.21203/rs.3.rs-2392448/v1
+  - Conditions: PTSD; Anxiety disorders; Depressive disorders to Anxiety disorders; Depressive disorders
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Brain and nervous system
+  - For the operator: setting has no supporting words: Military
+- No. 2930 | The sensitivity of chest X-ray (CXR) for the detection of significant thoracic injury in children exposed to blast | https://pubmed.ncbi.nlm.nih.gov/36539310/
+  - Conditions: Traumatic brain injury to none
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Cardiovascular; setting has no supporting words: Military and law enforcement; study type may be: Retrospective cohort
+- No. 2933 | Blast Injuries by an Improvised Explosive Device in Japan: A Case Report | https://pubmed.ncbi.nlm.nih.gov/36601169/
+  - Organ systems: Skin and burns; Musculoskeletal and extremity to Skin and burns
+- No. 2937 | 332 Beirut port blast: a multi-center study to assess injury characteristics and outcomes | https://doi.org/10.1136/injuryprev-2022-safety2022.149
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be missing: Vision problems
+- No. 2945 | Headaches in Veterans | https://pubmed.ncbi.nlm.nih.gov/36100440/
+  - Conditions: Traumatic brain injury; Headache; Post-concussive syndrome to Traumatic brain injury; Headache
+- No. 2950 | Male Sexual Health Related Complications Among Combat Veterans | https://pubmed.ncbi.nlm.nih.gov/36028434/
+  - Conditions: Traumatic brain injury; PTSD; Sleep disturbance; Cognitive problems and memory loss to Traumatic brain injury; PTSD
+- No. 2951 | Assessing the psychological impact of Beirut Port blast: A cross-sectional study | https://pubmed.ncbi.nlm.nih.gov/36253992/
+  - Conditions: Post-concussive syndrome; PTSD; Depressive disorders to PTSD; Depressive disorders
+  - For the operator: condition may be missing: Traumatic brain injury
+- No. 2952 | The Beirut ammonium nitrate blast: A multicenter study to assess injury characteristics and outcomes | https://pubmed.ncbi.nlm.nih.gov/35999664/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 2954 | A Qualitative Longitudinal Study of Injuries and Medical Care, Assistance, and Losses Recounted by Oklahoma City Bombing Survivors after Nearly a Quarter Century | https://pubmed.ncbi.nlm.nih.gov/35950447/
+  - Conditions: Post-concussive syndrome to none
+  - For the operator: study type may be: Longitudinal qualitative study
+- No. 2960 | Incidental Blast Injuries to the Hands of Hunters in Suburban Africa | https://pubmed.ncbi.nlm.nih.gov/36204909/
+  - Setting: Civilian occupational to Civilian, non-occupational
+  - For the operator: study type may be: Case series or case report
+- No. 2962 | An Analysis of Firearm and Explosives Injury in Imphal: A 2 Years Autopsy Based Descriptive Study | https://doi.org/10.37506/ijfmt.v16i3.18245
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Exposure: Not stated in abstract to High-level blast
+- No. 2980 | Combat injury profiles among U.S. military personnel who survived serious wounds in Iraq and Afghanistan: A latent class analysis | https://pubmed.ncbi.nlm.nih.gov/35385552/
+  - Organ systems: Brain and nervous system; Skin and burns; Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary; Visual and ocular to Brain and nervous system; Skin and burns; Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary
+  - For the operator: study type may be: Secondary analysis
+- No. 2981 | Imaging in paediatric blast injuries: musculoskeletal injuries in the Syrian Civil War | https://pubmed.ncbi.nlm.nih.gov/35469661/
+  - Organ systems: Musculoskeletal and extremity; Pulmonary; Brain and nervous system to Musculoskeletal and extremity; Pulmonary
+- No. 2985 | Hand grenade blast injuries in the Eastern Democratic Republic of Congo: a case series of 38 patients | https://pubmed.ncbi.nlm.nih.gov/35305564/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Not stated in abstract to Musculoskeletal and extremity
+- No. 2992 | The Beirut Port Explosion Injuries and Lessons Learned | https://pubmed.ncbi.nlm.nih.gov/34967201/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Brain and nervous system; Visual and ocular to Musculoskeletal and extremity
+  - For the operator: study type may be: Case series or case report
+- No. 2998 | Blast Injury Mechanism | https://doi.org/10.1007/978-3-031-10355-1_9
+  - Study type: blank to Other
+- No. 3008 | A rare case of iliopsoas abscess caused by a retained shrapnel from a blast injury | https://pubmed.ncbi.nlm.nih.gov/34772686/
+  - Organ systems: Abdominal and gastrointestinal; Musculoskeletal and extremity to Musculoskeletal and extremity
+  - Setting: Military and law enforcement to Military
+- No. 3015 | Effects of Personal Protective Equipment on Spinal Column Loads From Underbody Blast Loading | https://doi.org/10.1115/imece2021-73664
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; group may be: Preclinical
+- No. 3016 | [Microbiological characteristics of patients with severe burns caused by blast and application of meta- genomics next-generation sequencing in the detection of pathogenic microorganisms]. | https://pubmed.ncbi.nlm.nih.gov/34689464/
+  - Conditions: Fatigue to none
+  - Organ systems: Skin and burns; Pulmonary; Cardiovascular to Skin and burns; Pulmonary
+- No. 3020 | Developing a combat-relevant translatable large animal model of heterotopic ossification | https://pubmed.ncbi.nlm.nih.gov/34584904/
+  - Setting: Not setting-specific to Military
+- No. 3024 | Evaluation of the Kinematic Biofidelity and Inter-Test Repeatability of Global Accelerations and Brain Parenchyma Pressure for a Head–Brain Physical Model | https://pubmed.ncbi.nlm.nih.gov/33817744/
+  - Conditions: Traumatic brain injury to none
+- No. 3034 | Better be prepared: the spectrum of neuropsychiatric impairment among Libyan war victims transferred to Germany for trauma rehabilitation | https://pubmed.ncbi.nlm.nih.gov/34218812/
+  - Conditions: Headache; Dizziness, vertigo, and balance; Vision problems; Depressive disorders to Headache; Dizziness, vertigo, and balance; Vision problems
+  - For the operator: study type may be: Case series or case report
+- No. 3035 | Explosion-related deaths: An overview on forensic evaluation and implications | https://pubmed.ncbi.nlm.nih.gov/34196925/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular; Musculoskeletal and extremity to Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity
+  - For the operator: study type may be: Retrospective cohort
+- No. 3039 | Injuries from civilian under-vehicle improvised explosive devices: an analysis of the Israeli National Trauma Registry during the years 2006–2020 | https://pubmed.ncbi.nlm.nih.gov/34175970/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal; Skin and burns to Musculoskeletal and extremity; Abdominal and gastrointestinal
+  - For the operator: organ system may be missing: Pulmonary
+- No. 3040 | Endoscopic tympanoplasty for the repair of total tympanic membrane perforation following blast injury (with Video) | https://pubmed.ncbi.nlm.nih.gov/34147366/
+  - Conditions: Hearing loss to none
+- No. 3041 | Beirut Ammonium Nitrate Blast: Analysis, Review, and Recommendations | https://pubmed.ncbi.nlm.nih.gov/34150702/
+  - Conditions: none to Traumatic brain injury
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 3043 | Melatonin pretreatment alleviates blast-induced oxidative stress in the hypothalamic-pituitary-gonadal axis by activating the Nrf2/HO-1 signaling pathway | https://pubmed.ncbi.nlm.nih.gov/34153300/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; Anxiety disorders to Cognitive problems and memory loss
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 3047 | GENITOURINARY INJURIES DURING WAR AGAINST TERROR: A SINGLE-CENTER EXPERIENCE | https://doi.org/10.51253/pafmj.v71i3.3443
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Abdominal and gastrointestinal
+- No. 3048 | Imaging findings in patients after the bomb explosion in Somalia on December 28, 2019 | https://pubmed.ncbi.nlm.nih.gov/34090178/
+  - Conditions: Traumatic brain injury; Hearing loss to none
+  - Organ systems: Pulmonary; Auditory; Musculoskeletal and extremity; Brain and nervous system to Pulmonary; Auditory; Musculoskeletal and extremity
+- No. 3050 | BLAST LUNG INJURY: OUR EXPERIENCE AT A TERTIARY CARE MILITARY HOSPITAL | https://doi.org/10.51253/pafmj.v71i2.2601
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3052 | How Common Are Civilian Blast Injuries in the National Trauma Databank, and What Are the Most Common Mechanisms and Characteristics of Associated Injuries? | https://pubmed.ncbi.nlm.nih.gov/33507033/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Brain and nervous system; Visual and ocular; Pulmonary; Cardiovascular; Abdominal and gastrointestinal to Musculoskeletal and extremity; Skin and burns; Pulmonary; Abdominal and gastrointestinal
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3053 | An autopsy case of death due to AC compressor blast – A rare case illustrating primary, secondary, tertiary & quaternary blast injuries | https://pubmed.ncbi.nlm.nih.gov/33895542/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Brain and nervous system; Skin and burns; Musculoskeletal and extremity; Abdominal and gastrointestinal to Pulmonary; Skin and burns; Musculoskeletal and extremity; Abdominal and gastrointestinal
+- No. 3057 | Bomb blast: imaging findings, treatment and clinical course of extremity traumas | https://pubmed.ncbi.nlm.nih.gov/33676396/
+  - Organ systems: Musculoskeletal and extremity; Vestibular to Musculoskeletal and extremity
+- No. 3060 | High-Energy Blast Injury Requiring Transradial Amputation with Associated Essex Lopresti and Terrible Triad Injuries of the Elbow: A Rare Presentation | https://pubmed.ncbi.nlm.nih.gov/33763272/
+  - Conditions: Traumatic brain injury to none
+- No. 3066 | Problems and Needs Persist for Oklahoma City Bombing Survivors Many Years Later | https://pubmed.ncbi.nlm.nih.gov/33572729/
+  - Organ systems: Auditory; Brain and nervous system; Musculoskeletal and extremity to Auditory; Brain and nervous system
+- No. 3067 | Advancing Prehospital Combat Casualty Evacuation: Patients Amenable to Aeromedical Evacuation via Unmanned Aerial Vehicles | https://pubmed.ncbi.nlm.nih.gov/33200779/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Cardiovascular; Pulmonary to Musculoskeletal and extremity
+  - For the operator: exposure may be: High-level blast
+- No. 3068 | Beirut port explosion: unusual presentation of bilateral blast-related extensor mechanism rupture | https://pubmed.ncbi.nlm.nih.gov/33506315/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3080 | Blunderbuss: Ocular and Orbital Injuries Due to Muzzle-Loading Firearms | https://pubmed.ncbi.nlm.nih.gov/32467521/
+  - Conditions: none to Vision problems
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; organ system may be missing: Skin and burns; exposure may be low-level: the text describes the person's own weapons, breaching, or training; study type may be: Case series or case report
+- No. 3084 | Epidemiology of Blast Neurotrauma: A Meta-analysis of Blast Injury Patterns in the Military and Civilian Populations | https://pubmed.ncbi.nlm.nih.gov/33246181/
+  - Study type: blank to Systematic review or meta-analysis
+- No. 3085 | Thoracoabdominal injuries after a bomb explosion: blast injuries and their clinical effects | https://pubmed.ncbi.nlm.nih.gov/33175988/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular to Pulmonary; Abdominal and gastrointestinal
+- No. 3088 | Combat injuries sustained by troops on counter terrorism and counter-insurgency operations in North east Nigeria: Implications for intervention | https://pubmed.ncbi.nlm.nih.gov/33680741/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Abdominal and gastrointestinal
+- No. 3089 | Analysis of Injury Pattern & Forensic Medicine Management in a Case of Bomb Blast Injury | https://doi.org/10.37506/mlu.v20i4.2022
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary; Musculoskeletal and extremity; Skin and burns; Brain and nervous system to Abdominal and gastrointestinal; Pulmonary; Musculoskeletal and extremity; Skin and burns
+- No. 3095 | Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis | https://pubmed.ncbi.nlm.nih.gov/32998604/
+  - Conditions: none to Vision problems
+- No. 3096 | Veterans' Health Issues | https://doi.org/10.1002/9781119057840.ch206
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: condition may be background only: Traumatic brain injury; exposure may be: Blast exposure, multiple definitions
+- No. 3105 | Case Study from Afghanistan: Dismounted Complex Blast Injury | https://doi.org/10.1007/978-3-030-40655-4_41
+  - Conditions: Traumatic brain injury to none
+- No. 3107 | Terrorist attacks: cutaneous patterns of gunshot and secondary blast injuries | https://pubmed.ncbi.nlm.nih.gov/33209504/
+  - Organ systems: Skin and burns; Brain and nervous system to Skin and burns
+- No. 3108 | Management of Thoracoabdominal Blast Injuries | https://doi.org/10.1007/978-3-030-40655-4_32
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular to Pulmonary; Abdominal and gastrointestinal
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Narrative review
+- No. 3109 | Blast injury of the scrotum | https://pubmed.ncbi.nlm.nih.gov/33304078/
+  - Study type: blank to Other
 - No. 3118 | Use of Subtraction PET to Identify the Source of Recurrent Sepsis After Bomb Blast Injury. Case Report | https://doi.org/10.1007/s42399-020-00295-z
   - Exposure: Not stated in abstract to High-level blast
+- No. 3119 | Head and neck injuries after a bomb explosion: Diagnostic findings and treatment approaches | https://pubmed.ncbi.nlm.nih.gov/32340761/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Visual and ocular; Abdominal and gastrointestinal; Not stated in abstract to Visual and ocular
+  - For the operator: condition may be missing: Vision problems; organ system may be missing: Musculoskeletal and extremity
+- No. 3122 | Gold panner blast hand | https://pubmed.ncbi.nlm.nih.gov/32234549/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular; Skin and burns to Musculoskeletal and extremity; Visual and ocular
+- No. 3124 | Bomb Explosion: Ocular Effects of Primary, Secondary and Tertiary Mechanisms | https://pubmed.ncbi.nlm.nih.gov/32425500/
+  - Organ systems: Visual and ocular; Brain and nervous system to Visual and ocular
+- No. 3127 | Ankara bombing: distribution of injury patterns with radiological imaging | https://pubmed.ncbi.nlm.nih.gov/32467742/
+  - Conditions: Hearing loss; Tinnitus to none
+  - Organ systems: Auditory; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Cardiovascular; Brain and nervous system to Auditory; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Cardiovascular
+- No. 3136 | Retained Shrapnel from a Blast Injury as a Rare Cause of Secondary Osteoarthritis of the Hip Joint: A Case Report and Review of Literature | https://pubmed.ncbi.nlm.nih.gov/31976117/
+  - Conditions: Dizziness, vertigo, and balance to none
+- No. 3145 | Assessment of Injuries Following Terrorist Attacks: A Narrative Review | https://doi.org/10.30491/tm.2020.105838
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: High-level blast
+- No. 3148 | A Shoulder Injury Criterion for the EuroSID-2re Applicable in a Large Loading Condition Spectrum of the Military Domain | https://pubmed.ncbi.nlm.nih.gov/32311055/
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+  - For the operator: group may be: Preclinical
+- No. 3153 | Blast injuries in children: a mixed-methods narrative review | https://pubmed.ncbi.nlm.nih.gov/31548997/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal to Musculoskeletal and extremity; Skin and burns
+  - For the operator: exposure may be: High-level blast; study type may be: Narrative review
+- No. 3156 | Longitudinal Functional Assessment of Brain Injury Induced by High-Intensity Ultrasound Pulse Sequences | https://pubmed.ncbi.nlm.nih.gov/31664091/
+  - Conditions: Cognitive problems and memory loss to Traumatic brain injury
+- No. 3164 | The Impact of Blast Implosions and Bullet Injury on Maxillary Air Sinus | https://pubmed.ncbi.nlm.nih.gov/31299739/
+  - Organ systems: Visual and ocular; Musculoskeletal and extremity to Musculoskeletal and extremity
+  - Setting: Military and law enforcement to Military
+- No. 3165 | The blast wounded of Raqqa, Syria: observational results from an MSF-supported district hospital | https://pubmed.ncbi.nlm.nih.gov/31249610/
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+  - For the operator: study type may be: Case series or case report
+- No. 3169 | THE ANALYSIS OF EAR TRAUMAS CAUSED FROM HAND-MADE EXPLOSIVES | https://doi.org/10.32448/entupdates.576616
+  - Organ systems: Auditory; Vestibular; Brain and nervous system; Musculoskeletal and extremity to Auditory; Vestibular; Musculoskeletal and extremity
+- No. 3173 | Outcome of Craniocerebral Penetrating Injuries: Experience from the Syrian War | https://pubmed.ncbi.nlm.nih.gov/31051521/
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Case series or case report
+- No. 3174 | Indirect Traumatic Optic Neuropathy in Mild Chronic Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/31067321/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury; Vision problems
+- No. 3177 | Association of Specific Lower Extremity Injuries With Delayed Amputation | https://pubmed.ncbi.nlm.nih.gov/30371883/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3178 | Enucleations and Eviscerations for Combat Ocular Trauma Performed During Operations Iraqi and Enduring Freedom: 2001 to 2011 | https://pubmed.ncbi.nlm.nih.gov/30817532/
+  - Conditions: none to Vision problems
+- No. 3180 | Biological Effect of Shock Waves: Mechanism of Blast-Induced Traumatic Injury to Medical Application | https://doi.org/10.1007/978-3-319-91017-8_53
+  - Conditions: Traumatic brain injury to none
+  - For the operator: study type may be: Narrative review
+- No. 3181 | Anatomy of Mine Rescue Teams’ Casualty Incidents: A Basis for Medical Emergency Preparedness and Injury Prevention | https://pubmed.ncbi.nlm.nih.gov/30832750/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Skin and burns
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3196 | Otologic Outcomes After Blast Injury: The Brussels Bombing Experience | https://pubmed.ncbi.nlm.nih.gov/30252799/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Headache to Hearing loss; Tinnitus; Dizziness, vertigo, and balance
+- No. 3197 | Impact of traumatic upper-extremity amputation on the outcome of injury caused by an antipersonnel improvised explosive device | https://pubmed.ncbi.nlm.nih.gov/30418007/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+  - For the operator: study type may be: Retrospective cohort
+- No. 3200 | Peacekeepers suffered combat-related injuries in Mali: a retrospective, descriptive study | https://pubmed.ncbi.nlm.nih.gov/30415215/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal; Brain and nervous system to Musculoskeletal and extremity
+- No. 3201 | The shipboard Beirut terrorist bombing experience: a historical account and recommendations for preparedness in events of mass neurological injuries | https://pubmed.ncbi.nlm.nih.gov/30544311/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury; organ system may be missing: Musculoskeletal and extremity; study type may be: Narrative review
+- No. 3202 | Distribution Characteristics of Combat-related Shrapnel and Relationship with Weapon Type and Conflict Location: Experiences In An Operational Field Hospital | https://pubmed.ncbi.nlm.nih.gov/30516261/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 3212 | Electrophysiological Correlates of Blast-Wave Induced Cerebellar Injury | https://pubmed.ncbi.nlm.nih.gov/30206255/
+  - Conditions: Traumatic brain injury to none
+- No. 3215 | Visual Dysfunction and Associated Co-morbidities as Predictors of Mild Traumatic Brain Injury Seen Among Veterans in Non-VA Facilities: Implications for Clinical Practice | https://pubmed.ncbi.nlm.nih.gov/29800265/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance; Vision problems; PTSD; Depressive disorders; Sleep disturbance to Traumatic brain injury; Vision problems; PTSD
+- No. 3219 | Impact of Traumatic Upper Extremity Amputation on the Outcome of Injury Caused by the Antipersonnel Improvised Explosive Device | https://doi.org/10.1016/j.jamcollsurg.2018.08.105
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular; Brain and nervous system to Musculoskeletal and extremity; Visual and ocular
+- No. 3220 | Performance of police personal protective equipment challenged with a military grenade | https://doi.org/10.1177/0032258x18785859
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Not stated in abstract
+- No. 3227 | Analysis of isolated transverse process fractures sustained during blast-related events | https://pubmed.ncbi.nlm.nih.gov/29370057/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 3229 | 2017 Manchester Arena Bombing – otological injuries and the need for a standard operating procedure for patients with acute hearing loss post blast injury | https://doi.org/10.26226/morressier.5adde3c3d462b80290b59693
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 3235 | Differential Responses of the HPA Axis to Mild Blast Traumatic Brain Injury in Male and Female Mice | https://pubmed.ncbi.nlm.nih.gov/29701827/
+  - Conditions: Traumatic brain injury; Depressive disorders; Anxiety disorders to Traumatic brain injury
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+- No. 3238 | Bones heal, teeth don't! The involvement of dentists in the acute and long-term management of patients injured in the Manchester Arena Bomb | https://pubmed.ncbi.nlm.nih.gov/29747165/
+  - Organ systems: Abdominal and gastrointestinal; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 3239 | Towards developing a test method for military pelvic protection | https://doi.org/10.1080/00405000.2018.1471966
+  - Organ systems: Not stated in abstract to Abdominal and gastrointestinal
+  - For the operator: group may be: Preclinical
+- No. 3244 | Outcome of open abdominal management following military trauma | https://pubmed.ncbi.nlm.nih.gov/29601081/
+  - Organ systems: Abdominal and gastrointestinal; Musculoskeletal and extremity to Abdominal and gastrointestinal
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3247 | Orbital Cellulitis from an Orbital Compressed Air and Diesel Explosion Injury | https://pubmed.ncbi.nlm.nih.gov/29611376/
+  - Conditions: Vision problems to none
+  - For the operator: setting has no supporting words: Civilian occupational
+- No. 3249 | Biomechanical Measurement and Modeling of Human Eardrum Injury in Relation to Blast Wave Direction | https://pubmed.ncbi.nlm.nih.gov/29635561/
+  - Conditions: Hearing loss to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 3250 | Retrospective Analysis of Injuries in Underbody Blast Events: 2007–2010 | https://pubmed.ncbi.nlm.nih.gov/29635607/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal to Musculoskeletal and extremity; Abdominal and gastrointestinal
+- No. 3254 | Pattern and nature of Neyshabur train explosion blast injuries | https://pubmed.ncbi.nlm.nih.gov/29387143/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+  - For the operator: study type may be: Retrospective cohort
+- No. 3257 | Commentary on “Tympanoplasty following Blast Injury” | https://pubmed.ncbi.nlm.nih.gov/29297271/
+  - Conditions: Hearing loss to none
+- No. 3259 | Analyses of Combat-Related Injuries of Maxillofacial and Cervical Regions and Experiences in Operational Field Hospital | https://pubmed.ncbi.nlm.nih.gov/29350369/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 3262 | Explosive Injuries | https://doi.org/10.1201/9781315107271-25
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3263 | Antimicrobial anti-inflammatory photodynamic and light-emitting-diode phototherapy of the consequences of the gunshot and mine-blast injury to the face, head, and neck including damage to the ENT organs | https://pubmed.ncbi.nlm.nih.gov/29488501/
+  - Conditions: Traumatic brain injury to none
+- No. 3266 | A case of traumatic infraorbital neuroma | https://pubmed.ncbi.nlm.nih.gov/29101581/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 3271 | The pattern of paediatric blast injury in Afghanistan | https://pubmed.ncbi.nlm.nih.gov/29055895/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns
+- No. 3275 | A Combined Distal Tibial Turn-up Plasty and Intercalary Calcaneal Osteocutaneous Fillet Flap for Salvage of a Transtibial Amputation | https://pubmed.ncbi.nlm.nih.gov/29286974/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3280 | International State-of-the-Science Meeting Exploring the Potential Relationship between Blast-Related Trauma and the Development of Chronic Traumatic Encephalopathy | https://pubmed.ncbi.nlm.nih.gov/28937956/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Traumatic brain injury to Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: study type may be: Other
+- No. 3286 | Characteristics of mandibular injuries caused by bullets and improvised explosive devices: a comparative study | https://pubmed.ncbi.nlm.nih.gov/28716473/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 3299 | Binaural Tympanic-Membrane Perforations after Blast Injury | https://pubmed.ncbi.nlm.nih.gov/28490003/
+  - Conditions: Hearing loss to none
+- No. 3304 | Epidemiology of injuries caused by civil unrest in Yemen. A case series of the first wave of patients treated at the National Trauma Center of the Sultanate of Oman | https://doi.org/10.5603/demj.2017.0002
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal; Pulmonary; Cardiovascular to Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal; Pulmonary
+- No. 3309 | From blast to bench: A translational mini‐review of posttraumatic headache | https://pubmed.ncbi.nlm.nih.gov/28151589/
+  - Setting: Military and law enforcement to Military
+  - For the operator: group may be: Human
+- No. 3315 | Impact of Soldiers' Inventories on the Risk of Injury During IED Blast Under a Light Armored Vehicle | https://doi.org/10.24423/engtrans.797.2017
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+- No. 3317 | Antemortem biomarker support for a diagnosis of clinically probable chronic traumatic encephalopathy | https://pubmed.ncbi.nlm.nih.gov/28070125/
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be background only: Cognitive problems and memory loss; exposure may be: Blast exposure, multiple definitions
+- No. 3319 | Amputation: Not a failure for severe lower extremity combat injury | https://pubmed.ncbi.nlm.nih.gov/27993357/
+  - Conditions: Cognitive problems and memory loss; Depressive disorders; Anxiety disorders; Fatigue to Cognitive problems and memory loss
+- No. 3324 | Explosion Injuries from E-Cigarettes | https://pubmed.ncbi.nlm.nih.gov/27705271/
+  - Organ systems: Skin and burns; Not stated in abstract to Skin and burns
+- No. 3325 | Zivile Explosionstraumata – ein unterschätztes Problem? | https://pubmed.ncbi.nlm.nih.gov/26286180/
+  - Conditions: Traumatic brain injury; Fatigue to none
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Cardiovascular; Not stated in abstract to Musculoskeletal and extremity; Skin and burns
+- No. 3327 | Intracardiac penetrating injury with right femoral artery embolism due to blast injury | https://pubmed.ncbi.nlm.nih.gov/28400939/
+  - Organ systems: none to Cardiovascular
+  - For the operator: setting has no supporting words: Civilian occupational
+- No. 3338 | Operative management of complex lumbosacral dissociations in combat injuries | https://pubmed.ncbi.nlm.nih.gov/27343731/
+  - Conditions: Dizziness, vertigo, and balance to none
+  - For the operator: organ system may be missing: Abdominal and gastrointestinal; exposure has no supporting words: Occupational proxy
+- No. 3353 | Imaging features of blast injuries: experience from 2015 Ankara bombing in Turkey | https://pubmed.ncbi.nlm.nih.gov/26959613/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+- No. 3354 | A decade of pelvic vascular injuries during the Global War on Terror | https://pubmed.ncbi.nlm.nih.gov/26951997/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 3356 | Is Blast Injury a Modern Phenomenon? | https://pubmed.ncbi.nlm.nih.gov/26926850/
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 3357 | The Explosive Effects of Lightning: What are the Risks? | https://pubmed.ncbi.nlm.nih.gov/31239875/
+  - Organ systems: Pulmonary; Musculoskeletal and extremity to Not stated in abstract
+- No. 3358 | Prophylaxis for blood-borne diseases during the London 7/7 mass casualty terrorist bombing: a review and the role of bioethics | https://pubmed.ncbi.nlm.nih.gov/26908509/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3363 | Successive change and precision diagnosis of blast injury | https://doi.org/10.3877/cma.j.issn.2095-655x.2016.01.001
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3369 | Blast Injuries: From Improvised Explosive Device Blasts to the Boston Marathon Bombing | https://pubmed.ncbi.nlm.nih.gov/26761543/
+  - Conditions: Traumatic brain injury to none
+- No. 3370 | Spinal injury in underbody blast | https://doi.org/10.25560/65758
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: study type may be: Narrative review
+- No. 3374 | Tympanic membrane perforation impact on severity of injury and resource use in victims of explosion | https://pubmed.ncbi.nlm.nih.gov/26660473/
+  - Conditions: Hearing loss to none
+  - Organ systems: Auditory; Not stated in abstract to Auditory
+- No. 3377 | The Big Bang: Facial Trauma Caused by Recreational Fireworks | https://pubmed.ncbi.nlm.nih.gov/27162578/
+  - Organ systems: Not stated in abstract to Musculoskeletal and extremity
+- No. 3386 | Injury severity at presentation is not associated with long-term vocational outcome in British Military brain injury | https://pubmed.ncbi.nlm.nih.gov/26385070/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: study type may be: Case series or case report
+- No. 3388 | Description of blast injuries and predictors of admission to hospital in blast victims in an urban civilian setting | https://pubmed.ncbi.nlm.nih.gov/27149312/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal; Brain and nervous system to Musculoskeletal and extremity; Skin and burns
+- No. 3394 | Traumatic brain injury in the US military: epidemiology and key clinical and research programs | https://pubmed.ncbi.nlm.nih.gov/25972118/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss
+- No. 3400 | Current Concepts in Penetrating and Blast Injury to the Central Nervous System | https://pubmed.ncbi.nlm.nih.gov/25446474/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3403 | Bomb - Blast Victim with Traumatic Ischemic Injury Treated with Hyperbaric Oxygen | https://doi.org/10.12816/0014429
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+- No. 3404 | Retrograde Intramedullary Fixation of Long Bone Fractures Through Ipsilateral Traumatic Amputation Sites | https://pubmed.ncbi.nlm.nih.gov/25272202/
+  - Conditions: Post-concussive syndrome to none
+  - For the operator: study type may be: Case series or case report
+- No. 3406 | Childhood casualties during civil war: Syrian experience | https://pubmed.ncbi.nlm.nih.gov/26165650/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: study type may be: Secondary analysis
+- No. 3408 | Head and neck injuries from the Boston Marathon bombing at four hospitals | https://pubmed.ncbi.nlm.nih.gov/25962489/
+  - Conditions: Traumatic brain injury; Headache to Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 3411 | Outcomes following Complex Combat-Related Lumbosacral Dissociation Injuries | https://doi.org/10.1055/s-0035-1554131
+  - Conditions: Post-concussive syndrome to none
+- No. 3414 | Antifungal wound penetration of amphotericin and voriconazole in combat-related injuries: case report | https://pubmed.ncbi.nlm.nih.gov/25886578/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity to Skin and burns
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3423 | Operative Treatment of New Onset Radiculopathy Secondary to Combat Injury | https://pubmed.ncbi.nlm.nih.gov/25643379/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 3428 | Examination of validity in spoken language evaluations: Adult onset stuttering following mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/26409490/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome
+- No. 3430 | Hearing loss associated with US military combat deployment | https://pubmed.ncbi.nlm.nih.gov/25599756/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - Organ systems: Auditory; Brain and nervous system to Auditory
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 3434 | Longstanding Multiple Pellets in Head and Neck Following Blast Injury | https://doi.org/10.4172/2165-7920.1000568
+  - Organ systems: Brain and nervous system; Pulmonary to Brain and nervous system
+- No. 3438 | 130 Penetrating Brain Injury | https://doi.org/10.1055/b-0035-122209
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD to Traumatic brain injury
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 3440 | Otologic Outcomes After Blast Injury | https://pubmed.ncbi.nlm.nih.gov/25393974/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance to none
+- No. 3444 | Dynamic Responses of Intact Post Mortem Human Surrogates from Inferior-to-Superior Loading at the Pelvis | https://pubmed.ncbi.nlm.nih.gov/26192952/
+  - Conditions: Traumatic brain injury to none
+- No. 3447 | Intraoperative localization and monitoring of migrating foreign body using transesophageal echocardiography | https://pubmed.ncbi.nlm.nih.gov/25281634/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: setting may be: Civilian, non-occupational
+- No. 3457 | Radiologic Features of Injuries From the Boston Marathon Bombing at Three Hospitals | https://pubmed.ncbi.nlm.nih.gov/25055253/
+  - Conditions: Traumatic brain injury to none
+- No. 3465 | Ocular Blast Injuries in Mass-Casualty Incidents | https://pubmed.ncbi.nlm.nih.gov/24841363/
+  - Conditions: none to Vision problems
+  - For the operator: study type may be: Retrospective cohort
 - No. 3466 | Biomechanics of Concussion | https://pubmed.ncbi.nlm.nih.gov/24923389/
   - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
   - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 3468 | A terrorist bomb blast, a real challenge for any tertiary care health provider | https://pubmed.ncbi.nlm.nih.gov/25886231/
+  - Conditions: Traumatic brain injury; PTSD to PTSD
+- No. 3469 | Case 15-2014 | https://pubmed.ncbi.nlm.nih.gov/24827038/
+  - Conditions: Hearing loss; Vision problems to Vision problems
+  - Organ systems: Auditory; Visual and ocular; Musculoskeletal and extremity; Abdominal and gastrointestinal; Skin and burns to Auditory; Visual and ocular; Musculoskeletal and extremity; Abdominal and gastrointestinal
+  - For the operator: condition may be background only: Vision problems
+- No. 3473 | Abdominal blast injuries: different patterns, severity, management, and prognosis according to the main mechanism of injury | https://pubmed.ncbi.nlm.nih.gov/26816240/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 3475 | Perfil emocional de un grupo de militares colombianos víctimas de minas antipersona o artefactos explosivos improvisados | https://pubmed.ncbi.nlm.nih.gov/26574963/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: condition may be background only: Depressive disorders; condition may be background only: Anxiety disorders
+- No. 3476 | Microsurgical Management of Blast Injuries. Report of Our Experience on 25 Clinical Cases | https://doi.org/10.1055/s-0034-1374018
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3478 | Reconstruction of an elbow joint after blast injury by arthroplasty with a custom-made modified total elbow prosthesis: a case report | https://pubmed.ncbi.nlm.nih.gov/24630551/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3483 | MP9-18 THE INCIDENCE OF UROTRAUMA IN OPERATION ENDURING FREEDOM: THE RISE IN EXTERNAL GENITALIA TRAUMA | https://doi.org/10.1016/j.juro.2014.02.506
+  - Organ systems: Abdominal and gastrointestinal; Musculoskeletal and extremity to Abdominal and gastrointestinal
+  - For the operator: organ system may be missing: Skin and burns; exposure may be: High-level blast; study type may be: Retrospective cohort
+- No. 3492 | Urethral and penile war injuries: The experience from civil violence in Iraq | https://pubmed.ncbi.nlm.nih.gov/26019940/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 3494 | The psychological effects of improvised explosive devices (IEDs) on UK military personnel in Afghanistan | https://pubmed.ncbi.nlm.nih.gov/24436060/
+  - Conditions: PTSD; Depressive disorders; Anxiety disorders; Cognitive problems and memory loss to PTSD
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 3497 | Blast-mediated traumatic amputation: evidence for a revised, multiple injury mechanism theory | https://pubmed.ncbi.nlm.nih.gov/24408908/
+  - Organ systems: Musculoskeletal and extremity; Pulmonary to Musculoskeletal and extremity
+- No. 3505 | Numerical FE Modelling of Occupant Injury in Soil-Vehicle Blast Interaction | https://doi.org/10.13140/2.1.2325.0564
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Not stated in abstract
+  - For the operator: group may be: Preclinical
+- No. 3513 | Blast Overpressure After Tire Explosion | https://pubmed.ncbi.nlm.nih.gov/24247639/
+  - Setting: Civilian occupational to Civilian, non-occupational
+- No. 3521 | FMRI assessment of load based working memory in blast TBI and associated effects in FDG-PET signal | https://doi.org/10.1109/ner.2013.6696048
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 3527 | Faculty Opinions recommendation of Blast-related traumatic brain injury. | https://doi.org/10.3410/f.718047105.793484373
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Headache; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - For the operator: condition may be missing: Chronic traumatic encephalopathy and neurodegeneration
+- No. 3536 | Briefing: Blast effects on biological systems | https://doi.org/10.1680/eacm.13.00009
+  - Setting: Military and law enforcement to Military
+- No. 3537 | Análisis de las repatriaciones por causas médicas en el contingente español de la ISAF durante los años 2009-2012 y de los fallecimientos ocurridos en Afganistán desde el inicio de la misión hasta Diciembre de 2012 | https://doi.org/10.4321/s1887-85712013000300002
+  - Conditions: PTSD; Depressive disorders; Adjustment disorder; Anxiety disorders; Traumatic brain injury to none
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; organ system may be missing: Brain and nervous system; exposure may be: High-level blast
+- No. 3540 | Identifying future ‘unexpected’ survivors: a retrospective cohort study of fatal injury patterns in victims of improvised explosive devices | https://pubmed.ncbi.nlm.nih.gov/23906957/
+  - Organ systems: Brain and nervous system; Cardiovascular; Musculoskeletal and extremity; Abdominal and gastrointestinal to Brain and nervous system; Cardiovascular; Musculoskeletal and extremity
+- No. 3547 | A modern combat trauma | https://pubmed.ncbi.nlm.nih.gov/24109114/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Not stated in abstract
+- No. 3549 | Impact of High Ratios of Plasma–to–Red Cell Concentrate on the Incidence of Acute Respiratory Distress Syndrome in UK Transfused Combat Casualties | https://pubmed.ncbi.nlm.nih.gov/23649100/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 3550 | Editorial | https://doi.org/10.1097/01.hj.0000432404.08326.ac
+  - Organ systems: Auditory; Vestibular to Auditory
+  - For the operator: condition may be background only: Tinnitus
+- No. 3551 | Effect of Biomechanism Mine Explosion on Children | https://pubmed.ncbi.nlm.nih.gov/23851755/
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular to Brain and nervous system; Pulmonary
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 3552 | Concurrent and Co-Located Early Intervention for Concussion and Acute Stress Reaction | https://doi.org/10.3928/00485713-20130703-05
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD to Traumatic brain injury; PTSD
+  - For the operator: exposure may be: High-level blast
+- No. 3557 | Rising threat of terrorist bomb blasts in Karachi – A 5-year study | https://pubmed.ncbi.nlm.nih.gov/23910874/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 3562 | Boston Bombing Victims | https://doi.org/10.1097/01.hj.0000430599.01830.f4
+  - Conditions: Hearing loss; Tinnitus to none
+  - Organ systems: Auditory to Not stated in abstract
+  - For the operator: study type may be: Other
+- No. 3571 | Acute and chronic traumatic encephalopathies: pathogenesis and biomarkers | https://pubmed.ncbi.nlm.nih.gov/23558985/
+  - Conditions: Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome; Cognitive problems and memory loss; Depressive disorders to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; Depressive disorders
+  - Setting: Military and law enforcement to Military
+  - For the operator: condition may be missing: Delirium and dementia; condition may be background only: Cognitive problems and memory loss
+- No. 3576 | Using multimodal imaging techniques to monitor limb ischemia: a rapid noninvasive method for assessing extremity wounds | https://doi.org/10.1117/12.2000467
+  - Setting: Not stated in abstract to Military
+  - For the operator: exposure may be: High-level blast
+- No. 3580 | The psychological challenge of genital injury | https://pubmed.ncbi.nlm.nih.gov/23631328/
+  - Conditions: Adjustment disorder to none
+- No. 3581 | The ins and outs of terrorist bus explosions: Injury profiles of on-board explosions versus explosions occurring adjacent to a bus | https://pubmed.ncbi.nlm.nih.gov/23490317/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Skin and burns; Abdominal and gastrointestinal; Musculoskeletal and extremity; Pulmonary; Cardiovascular; Not stated in abstract to Skin and burns; Musculoskeletal and extremity
+- No. 3582 | Managing endocrine dysfunction following blast injury to the male external genitalia | https://pubmed.ncbi.nlm.nih.gov/23631326/
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Abdominal and gastrointestinal
+- No. 3585 | Anterior chamber gas bubbles in open globe injury | https://pubmed.ncbi.nlm.nih.gov/24079202/
+  - Conditions: none to Vision problems
+- No. 3586 | The development and introduction of ballistic protection of the external genitalia and perineum | https://pubmed.ncbi.nlm.nih.gov/23631320/
+  - Organ systems: Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Abdominal and gastrointestinal; Musculoskeletal and extremity
+- No. 3597 | Nonlinear FEA Simulation of Thorax Dynamic Response Under Blast Load | https://doi.org/10.1115/imece2012-88748
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 3599 | Blast injury in children | https://pubmed.ncbi.nlm.nih.gov/23117384/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Skin and burns; Cardiovascular to Musculoskeletal and extremity; Skin and burns
+- No. 3602 | Epidemiologic Evidence of Health Effects from Long-Distance Transit of Chemical Weapons Fallout from Bombing Early in the 1991 Persian Gulf War | https://pubmed.ncbi.nlm.nih.gov/23258108/
+  - Conditions: Fatigue; Cognitive problems and memory loss; Headache; Sleep disturbance; Dizziness, vertigo, and balance to none
+  - For the operator: exposure may be: Low-level blast
+- No. 3607 | New swine model of infected soft tissue blast injury | https://pubmed.ncbi.nlm.nih.gov/22710779/
+  - Setting: Not setting-specific to Military
+- No. 3608 | Explosive attack: Lessons learned in Seyed Al Shohada mosque attack, April 2008, Shiraz, Iran | https://pubmed.ncbi.nlm.nih.gov/23248496/
+  - Organ systems: Abdominal and gastrointestinal; Skin and burns; Not stated in abstract to Skin and burns
+  - For the operator: study type may be: Case series or case report
+- No. 3610 | Advanced Cranial Reconstruction Using Intracranial Free Flaps and Cranial Bone Grafts | https://pubmed.ncbi.nlm.nih.gov/23096610/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; exposure may be: High-level blast
+- No. 3611 | Isolated basal ganglia hemorrhage due to blast injury | https://pubmed.ncbi.nlm.nih.gov/23188613/
+  - Conditions: Traumatic brain injury to none
+- No. 3613 | He's Home, but He's Not the Same: A Pastoral Counseling Impression of Family Care after Combat Related Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/23461104/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 3622 | Life–Bombing–Injury–Life: A qualitative follow-up study of Oklahoma City bombing survivors with TBI | https://pubmed.ncbi.nlm.nih.gov/22823537/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: study type may be: Qualitative study
+- No. 3625 | Reoperations Following Combat-Related Upper-Extremity Amputations | https://pubmed.ncbi.nlm.nih.gov/22992825/
+  - Conditions: Headache to none
+- No. 3629 | Use of the Vertical Rectus Abdominis Muscle Flap for an Open Pelvic Fracture Secondary to a Blast Injury | https://pubmed.ncbi.nlm.nih.gov/29252537/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3631 | Computational Simulations of Ocular Blast Loading and Prediction of Eye Injury Risk | https://doi.org/10.1115/sbc2012-80792
+  - Conditions: none to Vision problems
+  - For the operator: group may be: Human
+- No. 3633 | Injuries from combat explosions in Iraq: Injury type, location, and severity | https://pubmed.ncbi.nlm.nih.gov/22769977/
+  - Conditions: Traumatic brain injury; Hearing loss to Traumatic brain injury
+  - Organ systems: Brain and nervous system; Auditory; Musculoskeletal and extremity; Abdominal and gastrointestinal; Visual and ocular; Skin and burns to Brain and nervous system; Auditory; Musculoskeletal and extremity; Visual and ocular; Skin and burns
+  - For the operator: study type may be: Secondary analysis
+- No. 3635 | Pediatric Blast Lung Injury From a Fireworks-Related Explosion | https://pubmed.ncbi.nlm.nih.gov/22668665/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Musculoskeletal and extremity; Brain and nervous system; Cardiovascular to Pulmonary; Musculoskeletal and extremity
+- No. 3639 | Authors' reply: Associated injuries in casualties with traumatic lower extremity amputations caused by improvised explosive devices ( Br J Surg 2012; 99: 362–366) | https://doi.org/10.1002/bjs.8825
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+  - For the operator: setting has no supporting words: Military and law enforcement
+- No. 3644 | The Nexus of Traumatic Brain Injury and Epilepsy in Veterans from Afghanistan and Iraq (IN5-2.002) | https://doi.org/10.1212/wnl.78.1_meetingabstracts.in5-2.002
+  - Conditions: Traumatic brain injury; Headache; Dizziness, vertigo, and balance; Hearing loss; Vision problems to Traumatic brain injury; Headache; Hearing loss; Vision problems
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular to Brain and nervous system; Auditory; Visual and ocular
+  - Exposure: Occupational proxy to Blast exposure, multiple definitions
+  - For the operator: condition may be background only: Hearing loss; organ system may be missing: Skin and burns
+- No. 3650 | Indicators of the need for ICU admission following suicide bombing attacks | https://pubmed.ncbi.nlm.nih.gov/22405507/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Cardiovascular; Musculoskeletal and extremity to Cardiovascular; Musculoskeletal and extremity
+- No. 3655 | Types of injuries among Polish soldiers and civilian staff in the 7th, 8th, 9th and 10th rotation of the Afghan stabilization mission | https://pubmed.ncbi.nlm.nih.gov/22367143/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Not stated in abstract to Musculoskeletal and extremity
+- No. 3663 | Development of a ballistic model of combat groin injury | https://pubmed.ncbi.nlm.nih.gov/21926640/
+  - Organ systems: Musculoskeletal and extremity; Cardiovascular to Not stated in abstract
+  - Setting: Not stated in abstract to Military
+- No. 3664 | Death Rescued Him from Pain – a Report of Complex Therapy of an ISAF Polish Soldier with an Extreme Multi-Organ Injury | https://doi.org/10.3233/978-1-60750-986-8-131
+  - Conditions: Traumatic brain injury to none
+- No. 3665 | Spinal Injuries After Improvised Explosive Device Incidents: Implications for Tactical Combat Casualty Care | https://doi.org/10.1016/j.yort.2012.05.048
+  - Study type: blank to Other
+- No. 3666 | Wartime spine injuries: understanding the improvised explosive device and biophysics of blast trauma | https://pubmed.ncbi.nlm.nih.gov/22197184/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 3667 | Modelling of Global Head Kinematics Resulting from Realistic Blast Loading | https://doi.org/10.2316/p.2012.751-038
+  - Setting: Not setting-specific to Military
+- No. 3670 | Investigating white matter injury after mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/21986682/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+- No. 3673 | Cognitive-communication rehabilitation for combat-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23341288/
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - For the operator: condition may be background only: Post-concussive syndrome; study type may be: Narrative review
+- No. 3676 | Chronic traumatic encephalopathy in an Iraqi war veteran with posttraumatic stress disorder who committed suicide | https://pubmed.ncbi.nlm.nih.gov/22044102/
+  - Conditions: Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome; Cognitive problems and memory loss; PTSD; Sleep disturbance; Depressive disorders to Chronic traumatic encephalopathy and neurodegeneration; Cognitive problems and memory loss; PTSD; Sleep disturbance; Depressive disorders
+  - For the operator: condition may be missing: Traumatic brain injury
+- No. 3677 | Visual Deficits & Rehabilitation After Acquired Brain Injury | https://doi.org/10.1167/11.15.69
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Vision problems
+  - For the operator: exposure may be: High-level blast
+- No. 3679 | Management of Blast Ear Injuries in Mass Casualty Environments | https://pubmed.ncbi.nlm.nih.gov/22165661/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance to none
+  - Organ systems: Auditory; Vestibular to Auditory
+- No. 3684 | The Modern “Deck-Slap” Injury—Calcaneal Blast Fractures From Vehicle Explosions | https://pubmed.ncbi.nlm.nih.gov/21808204/
+  - Conditions: Post-concussive syndrome to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3686 | Early management of proximal traumatic lower extremity amputation and pelvic injury caused by improvised explosive devices (IEDs) | https://pubmed.ncbi.nlm.nih.gov/21907338/
+  - Study type: blank to Case series or case report
+- No. 3703 | Tympanic Membrane Rupture in the Survivors of the July 7, 2005, London Bombings | https://pubmed.ncbi.nlm.nih.gov/21659493/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+- No. 3704 | Posttraumatic Stress Disorder in Hospitalized Terrorist Bombing Attack Victims | https://pubmed.ncbi.nlm.nih.gov/21817991/
+  - Conditions: PTSD; Traumatic brain injury to PTSD
+  - For the operator: study type may be: Prospective cohort
+- No. 3705 | Accidental head explosion: An unusual blast wave injury as a result of self-made fireworks | https://pubmed.ncbi.nlm.nih.gov/21570222/
+  - Conditions: Traumatic brain injury to none
+- No. 3708 | PVSS13. Characterization and Management of Cervical Vascular Injuries Resulting from Improvised Explosive Devices (IEDs) and Rocket Propelled Grenades (RPGs) | https://doi.org/10.1016/j.jvs.2011.03.024
+  - Organ systems: Cardiovascular; Brain and nervous system to Cardiovascular
+- No. 3711 | (A213) Review of the Mass Casualty Incident after a Bomb Explosion in a Crowded Restaurant | https://doi.org/10.1017/s1049023x11002032
+  - Conditions: Traumatic brain injury to none
+- No. 3716 | The effect of both a thoracic trauma and a soft-tissue trauma on fracture healing in a rat model | https://pubmed.ncbi.nlm.nih.gov/21463222/
+  - Conditions: Fatigue to none
+  - Organ systems: Musculoskeletal and extremity; Pulmonary; Not stated in abstract to Musculoskeletal and extremity; Pulmonary
+- No. 3725 | Abdominal Trauma After Terrorist Bombing Attacks Exhibits a Unique Pattern of Injury | https://doi.org/10.1016/s0734-3299(10)79426-0
+  - Exposure: Not stated in abstract to High-level blast
+  - Study type: blank to Other
+- No. 3743 | Blast Injuries-and the Pivotal Role of Trauma Surgeons | https://pubmed.ncbi.nlm.nih.gov/21158326/
+  - Organ systems: Pulmonary; Auditory; Abdominal and gastrointestinal; Musculoskeletal and extremity; Brain and nervous system to Pulmonary; Auditory; Abdominal and gastrointestinal; Musculoskeletal and extremity
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3745 | Patterns of maxillofacial injuries caused by terrorist attacks in Iraq: retrospective study | https://pubmed.ncbi.nlm.nih.gov/20728310/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Visual and ocular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Visual and ocular; Musculoskeletal and extremity; Skin and burns
+  - For the operator: condition may be missing: Vision problems
+- No. 3746 | Delayed Complications From Exposure to Improvised Explosive Devices | https://pubmed.ncbi.nlm.nih.gov/20713807/
+  - Exposure: Low-level blast to High-level blast
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 3751 | An Overview of War-Related Thermal Injuries | https://pubmed.ncbi.nlm.nih.gov/20613571/
+  - Conditions: Cognitive problems and memory loss; PTSD to none
+- No. 3763 | Wartime Thoracic Injury: Perspectives in Modern Warfare | https://pubmed.ncbi.nlm.nih.gov/20338303/
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+- No. 3765 | Managing traumatic brain injury secondary to explosions | https://pubmed.ncbi.nlm.nih.gov/20606794/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3774 | Physical Health of Members of the Public Who Experienced Terrorist Bombings in London on 07 July 2005 | https://pubmed.ncbi.nlm.nih.gov/20467993/
+  - Conditions: Hearing loss; Headache; Fatigue; Anxiety disorders; PTSD; Depressive disorders to Hearing loss
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 3778 | Product Update | https://doi.org/10.3928/02793695-20100107-01
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 3787 | Blast injuries of large tyres: Case series | https://pubmed.ncbi.nlm.nih.gov/20006742/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 3792 | Explosion Injuries | https://doi.org/10.5005/jp/books/10737_16
+  - Organ systems: Auditory; Pulmonary; Abdominal and gastrointestinal; Visual and ocular; Brain and nervous system; Musculoskeletal and extremity; Skin and burns to Auditory; Pulmonary; Visual and ocular; Musculoskeletal and extremity; Skin and burns
+  - For the operator: condition may be background only: Hearing loss
+- No. 3794 | Explosions and Blast Injuries II | https://pubmed.ncbi.nlm.nih.gov/20000239/
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+  - For the operator: study type may be: Other
+- No. 3798 | Olanzapine for the Treatment of Acquired Neurogenic Stuttering | https://pubmed.ncbi.nlm.nih.gov/19934725/
+  - Conditions: Post-concussive syndrome; Cognitive problems and memory loss to Post-concussive syndrome
+- No. 3802 | Humane Killers, Human Injury: Functional Outcome of Vole Captive Bolt Injuries | https://pubmed.ncbi.nlm.nih.gov/19741410/
+  - Conditions: Fatigue to none
+  - For the operator: study type may be: Prospective cohort
 - No. 3814 | MS03 BRAIN INJURIES | https://doi.org/10.1111/j.1445-2197.2009.04923_3.x
   - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
   - Exposure: Not stated in abstract to High-level blast
   - For the operator: condition may be missing: Vision problems; condition may be background only: Traumatic brain injury; organ system may be missing: Skin and burns
+- No. 3820 | Tyre-blast injuries | https://pubmed.ncbi.nlm.nih.gov/19329081/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary to Pulmonary
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 3821 | Factors Associated With Injury Severity in Oklahoma City Bombing Survivors | https://pubmed.ncbi.nlm.nih.gov/19204530/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: setting has no supporting words: Civilian occupational; study type may be: Secondary analysis
+- No. 3822 | The consequences for children of explosive remnants of war: Land mines, unexploded ordnance, improvised explosive devices, and cluster bombs | https://pubmed.ncbi.nlm.nih.gov/21791815/
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular; Auditory; Skin and burns; Not stated in abstract to Musculoskeletal and extremity; Visual and ocular; Auditory
+  - For the operator: condition may be missing: Vision problems
+- No. 3823 | Neuropsychiatric diagnosis and management of chronic sequelae of war-related mild to moderate traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/20104402/
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular to Brain and nervous system; Auditory; Visual and ocular
+  - For the operator: condition may be background only: Anxiety disorders
+- No. 3826 | Bomb blast injury: effect on middle and inner ear | https://pubmed.ncbi.nlm.nih.gov/23120574/
+  - Conditions: Hearing loss; Dizziness, vertigo, and balance to Hearing loss
+  - Organ systems: Auditory; Vestibular to Auditory
+  - For the operator: condition may be background only: Hearing loss; study type may be: Field study, exposed and control
+- No. 3828 | Abstract 2061: High Velocity Penetrating Thoracic Trauma with Suspected Cardiac Involvement in Combat During Operation Iraqi Freedom | https://doi.org/10.1161/circ.118.suppl_18.s_665-c
+  - Conditions: Traumatic brain injury to none
+  - Exposure: High-level blast and occupational proxy to High-level blast
+- No. 3830 | An autopsy case related to a terrorist attack using a ball-bearing bomb | https://pubmed.ncbi.nlm.nih.gov/18783977/
+  - Organ systems: Brain and nervous system; Cardiovascular; Musculoskeletal and extremity to Brain and nervous system; Musculoskeletal and extremity
+- No. 3831 | Prevalence of Chronic Pain After Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/18698069/
+  - Conditions: Headache; PTSD; Depressive disorders to Headache; PTSD; Depressive disorders; Traumatic brain injury
+- No. 3834 | A review of casualties during the Iraqi insurgency 2006–A British field hospital experience | https://pubmed.ncbi.nlm.nih.gov/18656190/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Not stated in abstract to Musculoskeletal and extremity; Skin and burns
+  - For the operator: exposure may be: High-level blast; study type may be: Case series or case report
+- No. 3836 | Injury Patterns from Major Urban Terrorist Bombings in Trains: The Madrid Experience | https://pubmed.ncbi.nlm.nih.gov/18365272/
+  - Conditions: Hearing loss; Traumatic brain injury; Tinnitus to Hearing loss
+  - Organ systems: Auditory; Brain and nervous system; Pulmonary; Visual and ocular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Auditory; Pulmonary; Visual and ocular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns
+  - For the operator: condition may be missing: Vision problems; study type may be: Case series or case report
+- No. 3839 | Verletzungsmuster bei Kindern und Jugendlichen aufgrund der Nachkriegsgewaltwelle im Irak | https://pubmed.ncbi.nlm.nih.gov/18563698/
+  - Organ systems: Musculoskeletal and extremity; Abdominal and gastrointestinal; Skin and burns to Musculoskeletal and extremity; Skin and burns
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3840 | Traumatic brain injury during Operation Iraqi Freedom: findings from the United States Navy–Marine Corps Combat Trauma Registry | https://pubmed.ncbi.nlm.nih.gov/18447712/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: exposure may be: High-level blast
+- No. 3841 | The Combined Use of a Pedicled Superficial Inferior Epigastric Artery Flap and a Groin Flap for Reconstruction of a Dorsal and Volar Hand Blast Injury | https://pubmed.ncbi.nlm.nih.gov/18780021/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3844 | Blast Injury in a Civilian Trauma Setting is Associated with a Delay in Diagnosis of Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/18376697/
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Not stated in abstract to Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 3846 | Incidence of Posttraumatic Stress Disorder and Mild Traumatic Brain Injury in Burned Service Members: Preliminary Report | https://pubmed.ncbi.nlm.nih.gov/18376167/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 3848 | Prevention and Management of Infections Associated With Combat-Related Extremity Injuries | https://pubmed.ncbi.nlm.nih.gov/18316968/
+  - Setting: Military and law enforcement to Military
+- No. 3849 | Acute Brain and Cardi o respiratory Dysfunction after Blast/Blunt Injuries: The Life-Preserving Effects of Hyperbaric Oxygenation | https://doi.org/10.1615/critrevphysrehabilmed.v20.i2.20
+  - Conditions: Traumatic brain injury to none
+- No. 3850 | Traumatic pseudoaneurysms of the head and neck: Early endovascular intervention | https://pubmed.ncbi.nlm.nih.gov/18154999/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Cardiovascular; Brain and nervous system to Cardiovascular
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; study type may be: Case series or case report
+- No. 3851 | Quantitative characterization of animal behavior following blast exposure | https://pubmed.ncbi.nlm.nih.gov/19003499/
+  - Conditions: Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: study type may be: Modeling or simulation
+- No. 3852 | Characteristics of and strategies for patients with severe burn-blast combined injury | https://pubmed.ncbi.nlm.nih.gov/18028771/
+  - Conditions: Traumatic brain injury to none
+- No. 3853 | Head, Face, and Neck Injuries During Operation Iraqi Freedom II: Results From the US Navy-Marine Corps Combat Trauma Registry | https://pubmed.ncbi.nlm.nih.gov/18090014/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Visual and ocular; Musculoskeletal and extremity to Musculoskeletal and extremity
+- No. 3854 | Bilateral traumatic hypoglossal nerve transection in a blast injury | https://pubmed.ncbi.nlm.nih.gov/17905077/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 3856 | Ocular injuries in survivors of improvised explosive devices (IED) in commuter trains | https://pubmed.ncbi.nlm.nih.gov/17900340/
+  - Conditions: Traumatic brain injury; Vision problems to Vision problems
+- No. 3857 | Ophthalmologists, suicide bombings and getting it right in the emergency department | https://pubmed.ncbi.nlm.nih.gov/17805557/
+  - Conditions: none to Vision problems
+- No. 3866 | The radiological management of bomb blast injury | https://pubmed.ncbi.nlm.nih.gov/17145257/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity to Not stated in abstract
+- No. 3868 | Suicide Bombing Injuries: The Jerusalem Experience of Exceptional Tissue Damage Posing a New Challenge for the Reconstructive Surgeon | https://doi.org/10.1016/s0090-3671(08)70049-1
+  - Organ systems: Musculoskeletal and extremity; Skin and burns to Not stated in abstract
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3870 | Terrorist bombings: Motives, methods and patterns of injuries | https://doi.org/10.1016/j.aenj.2006.07.001
+  - Study type: blank to Narrative review
+- No. 3873 | Multi-Scale Visual Analysis of Trauma Injury | https://doi.org/10.1057/palgrave.ivs.9500137
+  - Conditions: Traumatic brain injury to none
+- No. 3876 | Blast injuries from Madrid terrorist bombing attacks on March 11, 2004 | https://pubmed.ncbi.nlm.nih.gov/17103009/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+- No. 3880 | Terrorist Homicide Bombings: A Primer for Preparation | https://pubmed.ncbi.nlm.nih.gov/16998388/
+  - Organ systems: Skin and burns; Musculoskeletal and extremity; Not stated in abstract to Skin and burns; Musculoskeletal and extremity
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3886 | Forensic findings from the Nairobi U.S. embassy terrorist bombing | https://pubmed.ncbi.nlm.nih.gov/17089498/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity
+  - For the operator: study type may be: Case series or case report
+- No. 3892 | Suicide Bombing Attacks | https://pubmed.ncbi.nlm.nih.gov/16552207/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Brain and nervous system to Pulmonary; Abdominal and gastrointestinal
+- No. 3893 | Indirect blast rupture of the pancreas with a primary unperforated blast injury of the duodenum | https://pubmed.ncbi.nlm.nih.gov/16502994/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3896 | The quinary pattern of blast injury | https://pubmed.ncbi.nlm.nih.gov/18268871/
+  - Conditions: Hearing loss to none
+  - Organ systems: Brain and nervous system; Auditory; Cardiovascular; Abdominal and gastrointestinal to Auditory; Cardiovascular
+- No. 3900 | Comprehensive Head and Neck Trauma Screening: The USS Cole Experience | https://pubmed.ncbi.nlm.nih.gov/16450829/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Auditory; Vestibular; Visual and ocular to Auditory
+  - For the operator: setting has no supporting words: Military
+- No. 3901 | Blast Injury to the Tympanic Membrane | https://pubmed.ncbi.nlm.nih.gov/16381124/
+  - Conditions: Hearing loss to none
+- No. 3904 | Ocular War Injuries of the Iraqi Insurgency, January–September 2004 | https://pubmed.ncbi.nlm.nih.gov/16290048/
+  - Conditions: none to Vision problems
+  - For the operator: study type may be: Case series or case report
+- No. 3907 | Traumatic Brain Injury in the War Zone | https://pubmed.ncbi.nlm.nih.gov/15901856/
+  - Conditions: Traumatic brain injury; Hearing loss; Vision problems to Traumatic brain injury; Vision problems
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 3911 | Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/15800229/
+  - Conditions: Hearing loss to none
+  - Organ systems: Auditory; Pulmonary; Abdominal and gastrointestinal; Skin and burns; Musculoskeletal and extremity to Auditory; Pulmonary; Abdominal and gastrointestinal; Skin and burns
+- No. 3914 | POSTER BOARD 65: CRANIAL BLAST INJURY: REVIEW OF TWO CASE STUDIEs | https://doi.org/10.1097/00002060-200503000-00097
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+- No. 3915 | Medical consequences of terrorist bombs containing spherical metal pellets: analysis of a suicide terrorism event | https://pubmed.ncbi.nlm.nih.gov/15674080/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Musculoskeletal and extremity to Not stated in abstract
+  - For the operator: study type may be: Case series or case report
+- No. 3916 | Casualties treated at the closest hospital in the Madrid, March 11, terrorist bombings | https://pubmed.ncbi.nlm.nih.gov/15640672/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+  - Organ systems: Auditory; Pulmonary; Visual and ocular; Brain and nervous system; Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal to Auditory; Pulmonary; Visual and ocular; Musculoskeletal and extremity; Skin and burns; Abdominal and gastrointestinal
+- No. 3917 | Blast Trauma: The Fourth Weapon of Mass Destruction | https://pubmed.ncbi.nlm.nih.gov/16425623/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Auditory; Pulmonary; Abdominal and gastrointestinal; Skin and burns; Brain and nervous system; Musculoskeletal and extremity to Auditory; Pulmonary; Abdominal and gastrointestinal; Skin and burns; Musculoskeletal and extremity
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3918 | A Methodology for Assessing Blast Protection in Explosive Ordnance Disposal Bomb Suits | https://pubmed.ncbi.nlm.nih.gov/16329779/
+  - Organ systems: Brain and nervous system; Pulmonary; Musculoskeletal and extremity to Pulmonary; Musculoskeletal and extremity
+  - For the operator: setting has no supporting words: Military and law enforcement; group may be: Preclinical
+- No. 3922 | Conventional terrorism and critical care | https://pubmed.ncbi.nlm.nih.gov/15640681/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: study type may be: Scoping review
+- No. 3923 | Otologic Blast Injuries due to the Kenya Embassy Bombing | https://pubmed.ncbi.nlm.nih.gov/15605933/
+  - Conditions: Hearing loss to none
+- No. 3926 | The Psychological Impact of Terrorism: An Epidemiologic Study of Posttraumatic Stress Disorder and Associated Factors in Victims of the 1995–1996 Bombings in France | https://pubmed.ncbi.nlm.nih.gov/15285963/
+  - Conditions: PTSD; Hearing loss; Depressive disorders; Anxiety disorders to PTSD; Hearing loss
+  - Organ systems: Auditory; Visual and ocular; Skin and burns; Musculoskeletal and extremity to Auditory
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 3927 | Fatal and Non-Fatal Injuries among U.S. Air Force Personnel Resulting from the Terrorist Bombing of the Khobar Towers | https://pubmed.ncbi.nlm.nih.gov/15345963/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns; Not stated in abstract to Musculoskeletal and extremity; Skin and burns
+  - For the operator: study type may be: Case series or case report
+- No. 3934 | Trauma from tire and rim explosions: a retrospective analysis | https://pubmed.ncbi.nlm.nih.gov/14699546/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+- No. 3935 | Terrorism and Blast Phenomena | https://pubmed.ncbi.nlm.nih.gov/15187838/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 3939 | Missile Injuries of Brain – an Experience in Northern Sector | https://pubmed.ncbi.nlm.nih.gov/27407546/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; setting has no supporting words: Military; exposure may be: High-level blast
+- No. 3940 | Traumatic Perforation: Blast Injury | https://pubmed.ncbi.nlm.nih.gov/14569695/
+  - Conditions: Hearing loss to none
+  - Organ systems: Auditory to Not stated in abstract
+  - Study type: blank to Other
+- No. 3946 | Bilateral Multiple Cervical Root Avulsions without Skeletal or Ligamentous Damage Resulting from Blast Injury: Case Report | https://pubmed.ncbi.nlm.nih.gov/12575674/
+  - Organ systems: Brain and nervous system to Not stated in abstract
+- No. 3947 | Pathologic Features of Suicidal Deaths Caused by Explosives | https://pubmed.ncbi.nlm.nih.gov/12605000/
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns
+- No. 3951 | Unusual primary and secondary facial blast injuries | https://pubmed.ncbi.nlm.nih.gov/12579487/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3954 | Maxillofacial injuries caused by terrorist bomb attack in Nairobi, Kenya | https://pubmed.ncbi.nlm.nih.gov/12361069/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Visual and ocular; Brain and nervous system; Skin and burns to Visual and ocular; Skin and burns
+  - For the operator: condition may be missing: Vision problems; study type may be: Retrospective cohort
+- No. 3958 | Penile Reconstruction With Prosthesis and Free Skin Graft in a Patient With Land Mine Blast Injury | https://pubmed.ncbi.nlm.nih.gov/11956462/
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Abdominal and gastrointestinal
+  - For the operator: organ system may be missing: Musculoskeletal and extremity
+- No. 3963 | Explosions and blast injuries | https://pubmed.ncbi.nlm.nih.gov/11385339/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary; Brain and nervous system to Not stated in abstract
+- No. 3964 | Blast injury ear in a low intensity conflict | https://pubmed.ncbi.nlm.nih.gov/23119802/
+  - Conditions: Hearing loss to none
+- No. 3967 | The Relationship between Traumatic Tympanic Membrane Perforations and Pneumatization of the Mastoid | https://pubmed.ncbi.nlm.nih.gov/11054014/
+  - Conditions: Hearing loss to none
+  - For the operator: exposure may be: High-level blast
+- No. 3968 | Glass-Related Injuries in Oklahoma City Bombing | https://doi.org/10.1061/(asce)0887-3828(2000)14:4(167)
+  - Study type: blank to Other
+- No. 3970 | Missile injuries of face and neck : our experience | https://pubmed.ncbi.nlm.nih.gov/23119718/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+- No. 3972 | Hypertonic saline–dextran is ineffective for resuscitation after thoracic blast and haemorrhage | https://doi.org/10.1046/j.1365-2168.2000.01544-73.x
+  - Conditions: Syncope to none
+- No. 3975 | Ocular injuries sustained by survivors of the Oklahoma City bombing32The opinions or assertions contained herein are the private views of the authors and are not to be construed as official or as reflecting the views of the Department of the Army or the Department of Defense.33The authors have no financial interest in any product described in this article. | https://pubmed.ncbi.nlm.nih.gov/10811071/
+  - Conditions: none to Vision problems
+  - For the operator: organ system may be missing: Skin and burns
+- No. 3977 | Characterization of Plasma Magnesium Concentration and Oxidative Stress Following Graded Traumatic Brain Injury in Humans | https://pubmed.ncbi.nlm.nih.gov/10674758/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 3980 | The neuropathology of mild traumatic brain injury: cellular, molecular, vascular, and network-level mechanisms | https://doi.org/10.3389/fneur.2026.2019331
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Chronic traumatic encephalopathy and neurodegeneration
+- No. 3984 | Orthopedic trauma and psychosocial burden in conflict-affected civilian populations of the Middle East: a systematic review and meta-analysis | https://pubmed.ncbi.nlm.nih.gov/43161867/
+  - Conditions: PTSD; Depressive disorders; Anxiety disorders; Fatigue to none
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Brain and nervous system; exposure may be: High-level blast
+- No. 3986 | Dimensions of Military Neurotrauma: Factor Structure and Clinical Correlates of the Boston Assessment of Traumatic Brain Injury–Lifetime | https://pubmed.ncbi.nlm.nih.gov/42786536/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; Fatigue; Depressive disorders; Anxiety disorders; PTSD; Dizziness, vertigo, and balance to Traumatic brain injury; Depressive disorders; PTSD
+- No. 3987 | Possible structural and biochemical impact of blast-induced traumatic brain injury on the hypothalamus and its homeostatic implications | https://pubmed.ncbi.nlm.nih.gov/42980713/
+  - Setting: Not stated in abstract to Military
+  - For the operator: organ system may be missing: Cardiovascular
+- No. 3988 | A novel face-level blast mechanism: CT findings of neuro-ocular injury from a mass-casualty event | https://pubmed.ncbi.nlm.nih.gov/42443800/
+  - Conditions: Traumatic brain injury; Vision problems to Vision problems
+  - For the operator: condition may be background only: Vision problems
+- No. 3991 | Long-Term Associations of Subconcussive Blast Exposure With Brain Function and Structure | https://pubmed.ncbi.nlm.nih.gov/41968423/
+  - Conditions: Cognitive problems and memory loss to Traumatic brain injury
+- No. 3992 | THE IMPACT OF EUSTACHIAN TUBE DYSFUNCTION ON THE SEVERITY OF MIDDLE EAR INJURY IN SERVICEMEN WITH BLAST TRAUMA | https://doi.org/10.37219/qay7wb52
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+- No. 3997 | Impact of blast exposure on visual pathway: Mechanism exploration and novel diagnostic perspectives | https://pubmed.ncbi.nlm.nih.gov/41880282/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Vision problems to Traumatic brain injury; Vision problems
+  - Setting: Not setting-specific to Military
+- No. 4004 | Numerical Study of Blast-Induced Primary Injury in Mosques: Identifying High-Risk Zones and Structural Implications | https://doi.org/10.63070/jesc.2024.020
+  - Conditions: Traumatic brain injury to none
+  - For the operator: group may be: Human
+- No. 4013 | Impact of repeated exposure to low-level blast on brain structure: Canadian Armed Forces' (CAF) data | https://doi.org/10.1037/e503442026-001
+  - Study type: blank to Secondary analysis
+- No. 4016 | Diagnosis and management of blast injuries in the emergency department | https://pubmed.ncbi.nlm.nih.gov/36689354/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4023 | A Novel Therapeutic Approach With Sodium Pyruvate on Vital Signs, Acid–Base, and Metabolic Disturbances in Rats With a Combined Blast and Hemorrhagic Shock | https://pubmed.ncbi.nlm.nih.gov/36034304/
+  - Conditions: Fatigue to none
+  - For the operator: condition may be missing: Traumatic brain injury; exposure may be: High-level blast
+- No. 4029 | The 2020 Beirut Explosion: A Healthcare Perspective | https://pubmed.ncbi.nlm.nih.gov/35035321/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 4035 | Evaluation of Gas Explosion Injury Based on Analysis of Rat Serum Profile by Ultra‐Performance Liquid Chromatography/Mass Spectrometry‐Based Metabonomics Techniques | https://pubmed.ncbi.nlm.nih.gov/32775446/
+  - Conditions: Cognitive problems and memory loss to none
+- No. 4037 | [; PSYCHOLOGICAL PORTRAIT OF A PARTICIPANT OF MILITARY ACTIONS AND STRESS-ASSOCIATED VIOLATIONS] | https://pubmed.ncbi.nlm.nih.gov/32965253/
+  - Conditions: Cognitive problems and memory loss to none
+  - Organ systems: Not stated in abstract to Brain and nervous system
+- No. 4038 | Blast-induced hearing impairment in rats is associated with structural and molecular changes of the inner ear | https://pubmed.ncbi.nlm.nih.gov/32606369/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 4041 | A novel model of blast induced traumatic brain injury caused by compressed gas produced sustained cognitive deficits in rats: involvement of phosphorylation of tau at the Thr205 epitope | https://pubmed.ncbi.nlm.nih.gov/32044361/
+  - Organ systems: Brain and nervous system; Not stated in abstract to Brain and nervous system
+  - For the operator: condition may be background only: Chronic traumatic encephalopathy and neurodegeneration
+- No. 4042 | An Experimental Model for the Study of Underwater Pressure Waves on the Central Nervous System in Rodents: A Feasibility Study | https://pubmed.ncbi.nlm.nih.gov/34907465/
+  - Conditions: Traumatic brain injury to none
+- No. 4044 | The Military Medical System and Wartime Injuries to the Spine | https://pubmed.ncbi.nlm.nih.gov/32144962/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4048 | Exposure to Blast Overpressure Impairs Cerebral Microvascular Responses and Alters Vascular and Astrocytic Structure | https://pubmed.ncbi.nlm.nih.gov/31210096/
+  - Conditions: Cognitive problems and memory loss to none
+  - For the operator: organ system may be missing: Cardiovascular
+- No. 4050 | Assessment of Brain Venous Structure in Military Traumatic Brain Injury Patients using Susceptibility Weighted Imaging and Quantitative Susceptibility Mapping | https://pubmed.ncbi.nlm.nih.gov/30760096/
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 4057 | Silicon foil patching for blast tympanic membrane perforation: a retrospective study | https://pubmed.ncbi.nlm.nih.gov/31894915/
+  - Conditions: Hearing loss to none
+- No. 4061 | Supplemental Material for Latent Factor Structure of PTSD Symptoms in Veterans With a History of Mild Traumatic Brain Injury and Close-Range Blast Exposure | https://doi.org/10.1037/tra0000399.supp
+  - Study type: blank to Cross-sectional
+- No. 4070 | Visual outcome and its prognostic factors in patients presenting with ocular war injuries at an army hospital in Pakistan | https://pubmed.ncbi.nlm.nih.gov/29256529/
+  - Conditions: none to Vision problems
+  - For the operator: study type may be: Prospective cohort
+- No. 4074 | Effects of bomb blast injury on the ears: The Aga Khan University Hospital experience | https://pubmed.ncbi.nlm.nih.gov/28924266/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance to Hearing loss
+- No. 4078 | Endovascular Treatment of Carotid-Internal Jugular Venous Fistula in a Bomb Blast Victim | https://pubmed.ncbi.nlm.nih.gov/28292391/
+  - Organ systems: Cardiovascular; Brain and nervous system to Cardiovascular
+- No. 4079 | Blast-associated traumatic brain injury in the military as a potential trigger for dementia and chronic traumatic encephalopathy | https://pubmed.ncbi.nlm.nih.gov/28511279/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Delirium and dementia; Chronic traumatic encephalopathy and neurodegeneration to Traumatic brain injury; PTSD; Delirium and dementia; Chronic traumatic encephalopathy and neurodegeneration
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 4081 | Viewing the Invisible Wound: Novel Lesions Identified in Postmortem Brains of U.S. Service Members With Military Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/28051958/
+  - Conditions: Traumatic brain injury to none
+- No. 4083 | Baseline EEG abnormalities in mild traumatic brain injury from the BIMA study | https://pubmed.ncbi.nlm.nih.gov/28768071/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Post-concussive syndrome
+  - For the operator: condition may be missing: PTSD; study type may be: Cross-sectional
+- No. 4084 | Hyperbaric oxygen for mild traumatic brain injury: Design and baseline summary | https://pubmed.ncbi.nlm.nih.gov/28768069/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Vision problems; PTSD; Sleep disturbance to Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Vision problems; PTSD
+  - For the operator: exposure may be: High-level blast
+- No. 4091 | A Novel Method to Induce Blast Traumatic Brain Injury in Rodents (P6.083) | https://doi.org/10.1212/wnl.86.16_supplement.p6.083
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Migraine to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be missing: Anxiety disorders; condition may be background only: Cognitive problems and memory loss
+- No. 4092 | Computing the stresses and deformations of the human eye components due to a high explosive detonation using fluid–structure interaction model | https://pubmed.ncbi.nlm.nih.gov/26861803/
+  - Conditions: none to Vision problems
+- No. 4097 | Neurosteroids and Traumatic Brain Injury: Translating Biomarkers to Therapeutics; Overview and Pilot Investigations in Iraq and Afghanistan Era Veterans | https://pubmed.ncbi.nlm.nih.gov/26583188/
+  - Exposure: Occupational proxy to High-level blast
+- No. 4098 | Findings from Structural MR Imaging in Military Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/26669604/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: study type may be: Cross-sectional
+- No. 4100 | A Novel Closed-Head Model of Mild Traumatic Brain Injury Using Focal Primary Overpressure Blast to the Cranium in Mice | https://pubmed.ncbi.nlm.nih.gov/26414413/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss; Vision problems
+- No. 4101 | Underwater blast injury: a review of standards | https://pubmed.ncbi.nlm.nih.gov/26415071/
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Systematic review or meta-analysis
+- No. 4104 | Characteristics of Improvised Explosive Device Trauma Casualties in the Gaza Strip and Other Combat Regions: The Israeli Experience | https://pubmed.ncbi.nlm.nih.gov/26284374/
+  - Conditions: Vision problems; Hearing loss to Vision problems
+  - For the operator: condition may be background only: Vision problems
+- No. 4113 | Acute Pathophysiology of Blast Injury—From Biomechanics to Experiments and Computations: Implications on Head and Polytrauma | https://pubmed.ncbi.nlm.nih.gov/26269922/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: condition may be background only: Traumatic brain injury
+- No. 4114 | A Two-Model Approach to Investigate the Mechanisms Underlying Blast-Induced Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/26269892/
+  - Setting: Not setting-specific to Military
+- No. 4115 | Associations between operationally estimated blast exposures and postdeployment diagnoses of postconcussion syndrome and posttraumatic stress disorder | https://pubmed.ncbi.nlm.nih.gov/25651149/
+  - Conditions: Post-concussive syndrome; PTSD to Post-concussive syndrome; PTSD; Traumatic brain injury
+- No. 4117 | Blast-Related Mild Traumatic Brain Injury: Neuropsychological Evaluation and Findings | https://pubmed.ncbi.nlm.nih.gov/26269927/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome; PTSD to Traumatic brain injury; Cognitive problems and memory loss
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 4121 | Two and Three-Dimensional in Vitro Models of Blast-Induced Neurotrauma | https://pubmed.ncbi.nlm.nih.gov/25996750/
+  - Setting: Not setting-specific to Military
+- No. 4126 | Improvised explosive device bombing police bus: Pattern of injuries, patho-physiology and early management | https://pubmed.ncbi.nlm.nih.gov/25989781/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Auditory; Visual and ocular; Musculoskeletal and extremity to Pulmonary; Auditory; Musculoskeletal and extremity
+  - Setting: Military and law enforcement to Law enforcement
+  - For the operator: study type may be: Case series or case report
+- No. 4127 | [Medical approaches to development and testing of anti-mine defence for combat vehicle crews] | https://pubmed.ncbi.nlm.nih.gov/25546967/
+  - Conditions: Traumatic brain injury; Hearing loss to Traumatic brain injury
+  - For the operator: exposure may be: Blast exposure, multiple definitions; group may be: Preclinical
+- No. 4129 | [Effects of continuous sedation with propofol on peripheral blood mononuclear cell and intercellular adhesion molecule in beagles with combined burn-blast injuries] | https://pubmed.ncbi.nlm.nih.gov/25146748/
+  - Organ systems: Not stated in abstract to Skin and burns
+- No. 4131 | Select small nucleolar RNAs in blood components as novel biomarkers for improved identification of comorbid traumatic brain injury and post-traumatic stress disorder in veterans of the conflicts in Afghanistan and Iraq | https://pubmed.ncbi.nlm.nih.gov/25628968/
+  - Conditions: Traumatic brain injury; PTSD; Post-concussive syndrome to Traumatic brain injury; PTSD
+- No. 4132 | A Novel Closed-Head Model of Mild Traumatic Brain Injury Caused by Primary Overpressure Blast to the Cranium Produces Sustained Emotional Deficits in Mice | https://pubmed.ncbi.nlm.nih.gov/24478749/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders to Traumatic brain injury; Anxiety disorders; Depressive disorders
+- No. 4136 | Cholesteatoma behind a normal tympanic membrane after trauma (Blast) | https://pubmed.ncbi.nlm.nih.gov/26521371/
+  - Conditions: Traumatic brain injury to none
+- No. 4142 | Mechanism of injury and microbiological flora of the geographical location are essential for the prognosis in soldiers with serious warfare injuries | https://pubmed.ncbi.nlm.nih.gov/24001466/
+  - Conditions: Traumatic brain injury to none
+- No. 4147 | Craniocerebral injuries in war against terrorism --- a contemporary series from Pakistan | https://pubmed.ncbi.nlm.nih.gov/23735549/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: study type may be: Retrospective cohort
+- No. 4150 | [The epidemiological features of blast injury of lungs caused by gas explosion] | https://pubmed.ncbi.nlm.nih.gov/22931876/
+  - Conditions: Fatigue to none
+- No. 4151 | A new model for mild blast injury utilizing Drosophila melanogaster - biomed 2013 | https://pubmed.ncbi.nlm.nih.gov/23686192/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 4152 | Air Gun Impactor—A Novel Model of Graded White Matter Spinal Cord Injury in Rodents | https://pubmed.ncbi.nlm.nih.gov/22711195/
+  - Conditions: Post-concussive syndrome to none
+- No. 4153 | Response of thoracolumbar vertebral bodies to high rate compressive loading - biomed 2013 | https://pubmed.ncbi.nlm.nih.gov/23686197/
+  - Conditions: Post-concussive syndrome to none
+- No. 4155 | A Multiscale Approach to Blast Neurotrauma Modeling: Part I – Development of Novel Test Devices for in vivo and in vitro Blast Injury Models | https://pubmed.ncbi.nlm.nih.gov/22470367/
+  - Conditions: none to Traumatic brain injury
+  - For the operator: study type may be: Technical or surveillance report
+- No. 4156 | Development and characterization of an open-ended shock tube for the study of blast mtbi | https://pubmed.ncbi.nlm.nih.gov/22846311/
+  - Organ systems: Not stated in abstract to Brain and nervous system
+  - For the operator: group may be: Preclinical; study type may be: Technical or surveillance report
+- No. 4161 | Dismounted Complex Blast Injury | https://pubmed.ncbi.nlm.nih.gov/22381504/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: setting has no supporting words: Military; study type may be: Narrative review
+- No. 4168 | Material‐modeling and structural‐mechanics aspects of the traumatic brain injury problem | https://doi.org/10.1108/15736101011080097
+  - Setting: Not setting-specific to Military
+  - For the operator: group may be: Human
+- No. 4174 | Care of the returning veteran | https://pubmed.ncbi.nlm.nih.gov/20590069/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders to Traumatic brain injury; PTSD; Depressive disorders
+- No. 4175 | Radiology corner. Case 41. Arcuate fasciculus damage seen on DTI in a blast-exposed soldier with mild traumatic brain injury (mTBI) with associated conduction aphasia | https://pubmed.ncbi.nlm.nih.gov/19960837/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4177 | Case report: Treatment of mild traumatic brain injury with hyperbaric oxygen | https://pubmed.ncbi.nlm.nih.gov/20112530/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance
+- No. 4182 | Pulmonary hypertension in patient with elevated homocystein level and blast injuries | https://pubmed.ncbi.nlm.nih.gov/19408648/
+  - Organ systems: Cardiovascular; Musculoskeletal and extremity to Cardiovascular
+- No. 4185 | Measures for emergency medical technicians in helping victims at scenes guided by the pattern of injuries and bombing attacks in the three most southern provinces of Thailand | https://pubmed.ncbi.nlm.nih.gov/21299177/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+- No. 4186 | Characteristics and distribution of blast and firearm injuries in Thai military personnel during conflict in southern Thailand | https://pubmed.ncbi.nlm.nih.gov/21299179/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal; Pulmonary; Cardiovascular to Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary
+- No. 4190 | Bomb blast mass casualty incidents: initial triage and management of injuries | https://pubmed.ncbi.nlm.nih.gov/19224092/
+  - Conditions: Traumatic brain injury; Hearing loss to Hearing loss
+  - Organ systems: Pulmonary; Auditory; Abdominal and gastrointestinal; Brain and nervous system; Visual and ocular to Pulmonary; Auditory; Abdominal and gastrointestinal; Visual and ocular
+  - For the operator: condition may be background only: Hearing loss
+- No. 4191 | Answer to last month's radiology case and image: Facial blast injury resulting in sand aspiration | https://pubmed.ncbi.nlm.nih.gov/19216306/
+  - Organ systems: Pulmonary; Musculoskeletal and extremity to Musculoskeletal and extremity
+  - For the operator: setting has no supporting words: Military
+- No. 4192 | Medical image. Fatal tyre blast injuries including bowel evisceration and forearm amputation | https://pubmed.ncbi.nlm.nih.gov/18815607/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4193 | Standardized model is needed to study the neurological effects of primary blast wave exposure | https://pubmed.ncbi.nlm.nih.gov/18595410/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: study type may be: Narrative review
+- No. 4195 | [Burn-blast combined injury] | https://pubmed.ncbi.nlm.nih.gov/19103026/
+  - Organ systems: Not stated in abstract to Skin and burns
+- No. 4200 | [Clinical characteristics and treatment of explosive injury of lungs caused by burn in gas explosion]. | https://pubmed.ncbi.nlm.nih.gov/18445335/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4202 | Blast injury of the ears: the experience from Yala Hospital, Southern Thailand | https://pubmed.ncbi.nlm.nih.gov/18386718/
+  - Conditions: Hearing loss; Tinnitus; Traumatic brain injury to Hearing loss; Tinnitus
+- No. 4204 | Outcome of tissue sparing surgical intervention in mine blast limb injuries | https://pubmed.ncbi.nlm.nih.gov/17125637/
+  - Conditions: Traumatic brain injury to none
+- No. 4206 | [Radiation studies in the diagnosis of changes in the stump of the hip and shin after amputation for mine explosion injury] | https://pubmed.ncbi.nlm.nih.gov/18035705/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Other
+- No. 4207 | Blast injuries in civilian practice | https://pubmed.ncbi.nlm.nih.gov/17487031/
+  - Study type: blank to Other
+- No. 4209 | Blast injuries resulting from terrorist attacks | https://pubmed.ncbi.nlm.nih.gov/16479792/
+  - Study type: blank to Other
+- No. 4216 | Rehabilitation needs of an increasing population of patients: Traumatic brain injury, polytrauma, and blast-related injuries | https://pubmed.ncbi.nlm.nih.gov/16320135/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+  - For the operator: setting has no supporting words: Military
+- No. 4218 | Effects of nuclear weapons on the gastrointestinal system | https://pubmed.ncbi.nlm.nih.gov/15615106/
+  - Organ systems: Abdominal and gastrointestinal; Brain and nervous system to Abdominal and gastrointestinal
+- No. 4219 | Survey of Window Retrofit Solutions for Blast Mitigation | https://doi.org/10.1061/(asce)0887-3828(2004)18:2(86)
+  - Organ systems: Auditory; Pulmonary; Musculoskeletal and extremity; Skin and burns to Auditory; Pulmonary; Skin and burns
+- No. 4224 | Undiagnosed illnesses and radioactive warfare | https://pubmed.ncbi.nlm.nih.gov/14515407/
+  - Conditions: Cognitive problems and memory loss; Headache; Vision problems; Fatigue; Depressive disorders to Cognitive problems and memory loss; Headache; Vision problems; Fatigue
+- No. 4225 | Study on retinal ganglion cell apoptosis after explosive injury of eyeballs in rabbits | https://pubmed.ncbi.nlm.nih.gov/14574979/
+  - Organ systems: Visual and ocular; Brain and nervous system to Visual and ocular
+- No. 4226 | Bomb explosions in acts of terrorism--detonation, wound ballistics, triage and medical concerns | https://pubmed.ncbi.nlm.nih.gov/14509125/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4227 | Cardiopulmonary, Histological, and Inflammatory Alterations After Lung Contusion in a Novel Mouse Model of Blunt Chest Trauma | https://pubmed.ncbi.nlm.nih.gov/12785006/
+  - Conditions: Fatigue to none
+- No. 4228 | Rectal penetrating injuries from blast trauma | https://pubmed.ncbi.nlm.nih.gov/12120472/
+  - Organ systems: Abdominal and gastrointestinal to Not stated in abstract
+  - Study type: blank to Other
+- No. 4230 | Blast injury of the ear in a confined space explosion: auditory and vestibular evaluation | https://pubmed.ncbi.nlm.nih.gov/12120473/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Headache to Hearing loss; Tinnitus; Dizziness, vertigo, and balance
+- No. 4232 | The role of radiology in terror injuries | https://pubmed.ncbi.nlm.nih.gov/12120475/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4234 | Tympanoplasty after war blast lesions of the eardrum: retrospective study | https://pubmed.ncbi.nlm.nih.gov/11740847/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - Setting: Military and law enforcement to Military
+- No. 4238 | [Blast injury of the ear] | https://pubmed.ncbi.nlm.nih.gov/10868180/
+  - Conditions: Hearing loss to none
+- No. 4239 | Children war casualties during the 1991-1995 wars in Croatia and Bosnia and Herzegovina | https://pubmed.ncbi.nlm.nih.gov/11259737/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system; Abdominal and gastrointestinal to Musculoskeletal and extremity; Abdominal and gastrointestinal
+- No. 4241 | MEDICAL CONSEQUENCES OF TERRORISM | https://pubmed.ncbi.nlm.nih.gov/10625992/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Hearing loss
+- No. 4242 | [The use of air-plasma flow in the treatment of mine-blast injuries] | https://pubmed.ncbi.nlm.nih.gov/10650768/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4247 | Eardrum Perforation in Explosion Survivors: Is It a Marker of Pulmonary Blast Injury? | https://pubmed.ncbi.nlm.nih.gov/10424917/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+  - For the operator: organ system may be missing: Abdominal and gastrointestinal
+- No. 4249 | Blast Injury from Explosive Munitions | https://pubmed.ncbi.nlm.nih.gov/10421194/
+  - Conditions: Cognitive problems and memory loss; Post-concussive syndrome; Dizziness, vertigo, and balance to Cognitive problems and memory loss
+  - For the operator: condition may be missing: PTSD; condition may be background only: Cognitive problems and memory loss; study type may be: Cross-sectional
+- No. 4250 | Inhibition of leukotriene formation by diethylcarbamazine modifies the acid-base balance in the rabbits with blast injuries of the lungs | https://pubmed.ncbi.nlm.nih.gov/10518442/
+  - Conditions: Fatigue to none
+- No. 4251 | Suicide By Pipe Bomb | https://pubmed.ncbi.nlm.nih.gov/10414652/
+  - Conditions: Traumatic brain injury to none
+- No. 4254 | Small-bowel adhesions long after blast injury | https://pubmed.ncbi.nlm.nih.gov/10396259/
+  - Study type: blank to Case series or case report
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 4255 | A prospective study of long-term health outcomes among Oklahoma City bombing survivors | https://pubmed.ncbi.nlm.nih.gov/10213970/
+  - Conditions: Hearing loss; Tinnitus; Depressive disorders; Anxiety disorders; PTSD; Headache; Sleep disturbance; Cognitive problems and memory loss; Vision problems; Dizziness, vertigo, and balance; Fatigue; Post-concussive syndrome to Hearing loss; Depressive disorders; Anxiety disorders; PTSD
+  - Organ systems: Auditory; Pulmonary; Brain and nervous system; Not stated in abstract to Auditory; Pulmonary; Brain and nervous system
+- No. 4257 | The Pathophysiology of Primary Blast Injury and its implications for treatment. Part II: The Auditory Structures and Abdomen | https://pubmed.ncbi.nlm.nih.gov/10492922/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - For the operator: condition may be background only: Hearing loss
+- No. 4259 | Recognizing, Scoring, and Predicting Blast Injuries RID="" ID="" This International Association for the Surgery of Trauma and Surgical Intensive Care (IATSIC) article was presented at the 37th World Congress of Surgery International Surgical Week (ISW97), Acapulco, Mexico, August 24–30, 1997. | https://pubmed.ncbi.nlm.nih.gov/9841762/
+  - Conditions: Hearing loss; Dizziness, vertigo, and balance; Traumatic brain injury to Hearing loss; Dizziness, vertigo, and balance
+  - For the operator: organ system may be missing: Cardiovascular
+- No. 4262 | Spine and Spinal Cord War Injuries during the War in Croatia | https://pubmed.ncbi.nlm.nih.gov/9866366/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Abdominal and gastrointestinal to Brain and nervous system; Musculoskeletal and extremity
+- No. 4264 | Bilateral Total Knee Replacement for Traumatic Arthritis from Blast Injury in Vietnam | https://pubmed.ncbi.nlm.nih.gov/9753996/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4265 | [Clinical characteristics of burn caused by coal mine explosion] | https://pubmed.ncbi.nlm.nih.gov/10452083/
+  - Organ systems: Pulmonary; Skin and burns; Cardiovascular to Pulmonary; Skin and burns
+  - For the operator: study type may be: Case series or case report
+- No. 4269 | War Injuries in Civilians Treated in Požega Hospital, Croatia | https://pubmed.ncbi.nlm.nih.gov/9819722/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: exposure may be: High-level blast; study type may be: Case series or case report
+- No. 4270 | [Therapeutic approach in blast injuries of the ear] | https://pubmed.ncbi.nlm.nih.gov/9863376/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: study type may be: Prospective cohort
+- No. 4272 | Salvage of Foot Amputation Stumps of Chopart Level by Free Medial Plantar Flap | https://pubmed.ncbi.nlm.nih.gov/9500392/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4280 | [Blast injuries of the lung: development, prognosis and possible therapy] | https://pubmed.ncbi.nlm.nih.gov/9481952/
+  - Study type: blank to Other
+- No. 4289 | Visual system degeneration induced by blast overpressure | https://pubmed.ncbi.nlm.nih.gov/9217314/
+  - Conditions: Traumatic brain injury; Vision problems to Vision problems
+- No. 4290 | Biological response to blast overpressure: A summary of modeling | https://pubmed.ncbi.nlm.nih.gov/9217318/
+  - Organ systems: Auditory; Pulmonary; Cardiovascular; Abdominal and gastrointestinal to Auditory
+- No. 4292 | Injuries to rescue workers following the Oklahoma City bombing | https://pubmed.ncbi.nlm.nih.gov/9131228/
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular; Skin and burns to Visual and ocular; Skin and burns
+  - For the operator: exposure may be: High-level blast
+- No. 4293 | Maximal exercise performance-impairing effects of simulated blast overpressure in sheep | https://pubmed.ncbi.nlm.nih.gov/9217315/
+  - Conditions: Fatigue to none
+- No. 4302 | Explosion injuries in Finland 1991-1995 | https://pubmed.ncbi.nlm.nih.gov/9435931/
+  - Conditions: Hearing loss; Vision problems to Vision problems
+  - For the operator: condition may be background only: Vision problems
+- No. 4305 | Explosion Injuries of the Hand | https://pubmed.ncbi.nlm.nih.gov/8982928/
+  - Setting: Not stated in abstract to Civilian, non-occupational
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4308 | [Hemipelvectomy due to blast injuries: possibilities of occupational rehabilitation] | https://pubmed.ncbi.nlm.nih.gov/9012336/
+  - Conditions: Post-concussive syndrome to none
+- No. 4309 | Physical Injuries and Fatalities Resulting From the Oklahoma City Bombing | https://pubmed.ncbi.nlm.nih.gov/8683816/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity; Skin and burns
+  - Setting: Civilian occupational to Civilian, non-occupational
+  - For the operator: study type may be: Field study, exposed and control
+- No. 4310 | The spectrum of pediatric injuries after a bomb blast | https://pubmed.ncbi.nlm.nih.gov/9044142/
+  - Conditions: Traumatic brain injury; Hearing loss; Vision problems to Traumatic brain injury; Vision problems
+- No. 4311 | Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/8970558/
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Skin and burns
+- No. 4319 | Involvement of the Central Nervous System in the General Response to Pulmonary Blast Injury | https://pubmed.ncbi.nlm.nih.gov/8606388/
+  - Conditions: Traumatic brain injury to none
+- No. 4325 | Pathology Scoring System for Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/8606390/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns; Brain and nervous system to Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Brain and nervous system
+  - For the operator: study type may be: Modeling or simulation
+- No. 4336 | Blast injury of the ear: an overview and guide to management | https://pubmed.ncbi.nlm.nih.gov/7558254/
+  - Conditions: Hearing loss to none
+- No. 4338 | [Ilisarov callus distraction and callus compression in treatment of defect gunshot fractures, pseudarthroses and post-traumatic deformities in developing countries. A report of experiences in Cambodian and Ethiopian provincial hospitals] | https://pubmed.ncbi.nlm.nih.gov/7644921/
+  - Conditions: Post-concussive syndrome to none
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4339 | [Therapy of middle ear injuries caused by explosive devices] | https://pubmed.ncbi.nlm.nih.gov/7571537/
+  - Conditions: Hearing loss; Dizziness, vertigo, and balance to Hearing loss
+  - For the operator: study type may be: Case series or case report
+- No. 4340 | [The immunological and biochemical reactions of the cerebrospinal fluid in victims of blast injuries of the skull and brain] | https://pubmed.ncbi.nlm.nih.gov/9027051/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4341 | [Cellular immune reactions in the victims of explosive injuries to the skull and brain] | https://pubmed.ncbi.nlm.nih.gov/7792996/
+  - Conditions: Traumatic brain injury to none
+- No. 4345 | Tympanic membrane perforation in survivors of a scud missile explosion | https://pubmed.ncbi.nlm.nih.gov/8108156/
+  - Conditions: Hearing loss to none
+  - For the operator: study type may be: Cross-sectional
+- No. 4347 | Concussive Blast-Type Aural Trauma, Eardrum Perforations, and their Effects on Hearing Levels: An Update on Military Experience in Izmir, Turkey | https://pubmed.ncbi.nlm.nih.gov/8108023/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 4350 | Oral Blast Injury Caused by an Accident | https://pubmed.ncbi.nlm.nih.gov/8333674/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary to Pulmonary
+- No. 4352 | Post Gulf war explosive injuries in liberated Kuwait | https://pubmed.ncbi.nlm.nih.gov/8244542/
+  - Setting: Military and law enforcement to Military
+  - For the operator: study type may be: Case series or case report
+- No. 4354 | [Functional changes in polymorphonuclear leukocyte after combined burn and blast injuries] | https://pubmed.ncbi.nlm.nih.gov/8330245/
+  - Study type: blank to Other
+- No. 4355 | Perforated tympanic membrane after blast injury | https://pubmed.ncbi.nlm.nih.gov/8424486/
+  - Conditions: Hearing loss to none
+  - For the operator: study type may be: Case series or case report
+- No. 4357 | Urban bomb blast injuries: patterns of injury and treatment | https://pubmed.ncbi.nlm.nih.gov/8416146/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary to Musculoskeletal and extremity; Abdominal and gastrointestinal; Pulmonary
+- No. 4358 | Pure Ocular Blast Injury | https://pubmed.ncbi.nlm.nih.gov/1415466/
+  - Study type: blank to Other
+  - For the operator: condition may be background only: Vision problems
+- No. 4359 | Traumatic amputation by explosive blast: Pattern of injury in survivors | https://pubmed.ncbi.nlm.nih.gov/1486425/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Pulmonary
+- No. 4361 | [Early fluid therapy for dogs with severe burn-blast combined injury] | https://pubmed.ncbi.nlm.nih.gov/1304964/
+  - Organ systems: none to Skin and burns
+  - For the operator: organ system may be missing: Pulmonary; exposure may be: High-level blast
+- No. 4362 | Study of Phillips tragedy gives insights into etiologies of plant blast injuries | https://pubmed.ncbi.nlm.nih.gov/1589186/
+  - Study type: blank to Other
+- No. 4363 | [Gunshot wounds and explosion injuries] | https://pubmed.ncbi.nlm.nih.gov/1615512/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Skin and burns
+- No. 4365 | [Injuries due to fireworks at the turn of the year 1990/'91] | https://pubmed.ncbi.nlm.nih.gov/1758501/
+  - Organ systems: Musculoskeletal and extremity; Skin and burns to Musculoskeletal and extremity
+  - For the operator: study type may be: Technical or surveillance report
+- No. 4366 | Study of civilian victims of terrorist attacks (FRANCE 1982–1987) | https://pubmed.ncbi.nlm.nih.gov/1573426/
+  - Conditions: PTSD; Depressive disorders; Traumatic brain injury to PTSD; Depressive disorders
+  - Organ systems: Brain and nervous system; Abdominal and gastrointestinal; Skin and burns; Musculoskeletal and extremity to Brain and nervous system; Skin and burns; Musculoskeletal and extremity
+- No. 4367 | [The interdependence between neurodynamic indices and the state of the hearing in blast trauma] | https://pubmed.ncbi.nlm.nih.gov/1570697/
+  - Conditions: Hearing loss; Cognitive problems and memory loss to Hearing loss
+  - For the operator: study type may be: Other
+- No. 4368 | [Blast injuries of the ear] | https://pubmed.ncbi.nlm.nih.gov/1807053/
+  - Conditions: Hearing loss to none
+- No. 4370 | [Pathophysiologic reactions in sheep to blast waves from detonation of aerosol explosives] | https://pubmed.ncbi.nlm.nih.gov/1807044/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular; Brain and nervous system to Pulmonary; Abdominal and gastrointestinal
+- No. 4371 | [Characteristics of primary blast injuries at the beginning of armed conflict in Yugoslavia in 1991] | https://pubmed.ncbi.nlm.nih.gov/1807048/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - For the operator: study type may be: Case series or case report
+- No. 4372 | [Morphologic characteristics of persons killed in armored vehicles] | https://pubmed.ncbi.nlm.nih.gov/1807049/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Not stated in abstract to Not stated in abstract
+- No. 4373 | [Are the injuries caused by the "water bombs" dropped by the Canadair airplane blast injuries?] | https://pubmed.ncbi.nlm.nih.gov/1807054/
+  - Organ systems: Pulmonary; Auditory; Abdominal and gastrointestinal to Pulmonary; Auditory
+- No. 4376 | Blast injuries of the ear as a result of the Peterborough lorry explosion: 22 March 1989 | https://pubmed.ncbi.nlm.nih.gov/1761940/
+  - Conditions: Hearing loss; Tinnitus to none
+- No. 4379 | [Emphysema of the neck caused by a blast injury of the anterior oral cavity] | https://pubmed.ncbi.nlm.nih.gov/1807056/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary to Pulmonary
+- No. 4381 | [Morphologic changes in the tissues and organs of sheep in blast injuries caused by detonation of aerosol explosives] | https://pubmed.ncbi.nlm.nih.gov/1807051/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Brain and nervous system to Pulmonary; Abdominal and gastrointestinal
 - No. 4385 | Blast injury to the thoracic esophagus | https://pubmed.ncbi.nlm.nih.gov/2025098/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4386 | [Morphologic damage in internal organs in miners caused by explosions of methane gas in mines] | https://pubmed.ncbi.nlm.nih.gov/1807052/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary; Cardiovascular; Brain and nervous system; Skin and burns to Skin and burns
+- No. 4388 | Blast criteria for open spaces and enclosures | https://pubmed.ncbi.nlm.nih.gov/1842467/
+  - Conditions: Traumatic brain injury; Hearing loss to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 4390 | [Rehabilitation of patients with short amputation stumps of the feet after blast injuries] | https://pubmed.ncbi.nlm.nih.gov/1981955/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4391 | Oesophageal Rupture Due to Air-Blast Injury in Children:Case Report and Review of the Literature | https://pubmed.ncbi.nlm.nih.gov/2238857/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4395 | Cystic angiomatosis of the skull presenting with extradural pneumocephalus | https://pubmed.ncbi.nlm.nih.gov/2338581/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; setting has no supporting words: Military and law enforcement
+- No. 4400 | Analysis of 828 servicemen killed or injured by explosion in Northern Ireland 1970–84: The hostile action casualty system | https://pubmed.ncbi.nlm.nih.gov/2597940/
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular; Pulmonary; Cardiovascular; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Skin and burns
+- No. 4401 | Middle Ear Injury in Animals Exposed to Complex Blast Waves inside an Armored Vehicle | https://pubmed.ncbi.nlm.nih.gov/2497694/
+  - Conditions: Hearing loss to none
+- No. 4405 | Blast Injury of the Ear: Historical Perspective | https://pubmed.ncbi.nlm.nih.gov/2497701/
+  - Conditions: Hearing loss to none
+- No. 4406 | Blast Injuries of the Ear in Military Operations | https://pubmed.ncbi.nlm.nih.gov/2497696/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 4407 | Primary Blast Injury After a Bomb Explosion in a Civilian Bus | https://pubmed.ncbi.nlm.nih.gov/2930293/
+  - Conditions: Hearing loss; Traumatic brain injury to none
+- No. 4408 | The 1983 Beirut Airport terrorist bombing. Injury patterns and implications for disaster management | https://pubmed.ncbi.nlm.nih.gov/2919835/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Skin and burns to Pulmonary; Skin and burns
+  - For the operator: study type may be: Case series or case report
+- No. 4410 | Treatment of Blast Injury to the Ear | https://pubmed.ncbi.nlm.nih.gov/2497693/
+  - Conditions: Hearing loss to none
+- No. 4412 | [An experimental study of blast injury] | https://pubmed.ncbi.nlm.nih.gov/2758348/
   - Organ systems: Pulmonary; Abdominal and gastrointestinal to Pulmonary
+  - For the operator: exposure may be low-level: the text describes the person's own weapons, breaching, or training
+- No. 4413 | Lésions par blast de la première commissure | https://pubmed.ncbi.nlm.nih.gov/2596897/
   - Exposure: Not stated in abstract to High-level blast
 - No. 4415 | Cloth Ballistic Vest Alters Response to Blast | https://pubmed.ncbi.nlm.nih.gov/3339678/
   - Organ systems: Pulmonary; Cardiovascular to Pulmonary
-  - Setting: Not setting-specific to Military
+- No. 4418 | [Clinico-morphological changes in the internal organs in blast injury due to mines] | https://pubmed.ncbi.nlm.nih.gov/3363884/
+  - Study type: blank to Case series or case report
+- No. 4426 | Explosion-related deaths in Sweden — A forensic-pathologic and criminalistic study | https://pubmed.ncbi.nlm.nih.gov/3596401/
+  - Organ systems: Pulmonary; Skin and burns; Not stated in abstract to Pulmonary; Skin and burns
+  - Setting: Not setting-specific to Civilian, non-occupational
+- No. 4427 | 131. Versorgung einer Explosionsverletzung des Gesichtes | https://pubmed.ncbi.nlm.nih.gov/3431294/
+  - Conditions: Traumatic brain injury to none
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be missing: Vision problems
+- No. 4430 | [Current aspects of blast injuries to the ear] | https://pubmed.ncbi.nlm.nih.gov/3328241/
+  - Conditions: Hearing loss to none
+- No. 4431 | BLAST INJURY TO THE EAR: A REVIEW | https://pubmed.ncbi.nlm.nih.gov/3330834/
+  - Conditions: Hearing loss to none
+- No. 4432 | Primary blast injuries | https://pubmed.ncbi.nlm.nih.gov/3535591/
+  - Conditions: Traumatic brain injury to none
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 4435 | [Blast injuries of the ear. Current status and study of 200 cases] | https://pubmed.ncbi.nlm.nih.gov/3688733/
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance to none
+  - For the operator: study type may be: Narrative review
+- No. 4436 | The Beirut Terrorist Bombing | https://pubmed.ncbi.nlm.nih.gov/3945371/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache to Traumatic brain injury
+  - For the operator: organ system may be missing: Musculoskeletal and extremity; organ system may be missing: Skin and burns
+- No. 4439 | Left atrial rupture secondary to blast injury | https://pubmed.ncbi.nlm.nih.gov/3862867/
+  - Organ systems: Cardiovascular to Not stated in abstract
+- No. 4442 | [Experimental study on burns, blast and combined burn-blast injuries] | https://pubmed.ncbi.nlm.nih.gov/3987469/
+  - Organ systems: Not stated in abstract to Skin and burns
+- No. 4444 | Terrorist Bombing Experiences During 1975-1979 in Jerusalem | https://doi.org/10.1017/s1049023x00045118
+  - Conditions: Hearing loss; Traumatic brain injury; Tinnitus to Hearing loss
+  - Organ systems: Auditory; Brain and nervous system; Musculoskeletal and extremity to Auditory; Musculoskeletal and extremity
+  - For the operator: study type may be: Retrospective cohort
+- No. 4448 | Acute myocardial infarction: contusion due to blunt and blast injury to chest | https://pubmed.ncbi.nlm.nih.gov/6490052/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4449 | [Clinical and histologic aspects of the most severe eye contusions and ruptures following military explosion injuries] | https://pubmed.ncbi.nlm.nih.gov/6479793/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be background only: Vision problems
+- No. 4454 | Casualties from Terrorist Bombings | https://pubmed.ncbi.nlm.nih.gov/6632027/
+  - Conditions: Traumatic brain injury; Hearing loss to Traumatic brain injury
+- No. 4456 | Effect of oxygen on the lungs after blast injury and burns | https://pubmed.ncbi.nlm.nih.gov/16811134/
+  - Study type: blank to Other
+  - For the operator: organ system may be missing: Skin and burns
+- No. 4457 | The Terrorist Bomb Explosion in Bologna, Italy, 1980 | https://pubmed.ncbi.nlm.nih.gov/7069805/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury
+- No. 4460 | [An experimental study on blast injuries of the inner ear] | https://pubmed.ncbi.nlm.nih.gov/7143144/
+  - Conditions: Hearing loss to none
+  - Organ systems: Auditory; Vestibular to Auditory
+- No. 4461 | [Blast injuries of the ear in warfare (apropos 11 cases)] | https://pubmed.ncbi.nlm.nih.gov/7169006/
+  - Conditions: Hearing loss to none
+  - Setting: Not stated in abstract to Military
+- No. 4464 | The ENT problems following the Birmingham bombings | https://pubmed.ncbi.nlm.nih.gov/7229522/
+  - Conditions: Hearing loss; Headache to Hearing loss
+- No. 4466 | [Blast injuries of the ear in military artillerymen] | https://pubmed.ncbi.nlm.nih.gov/6964906/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: study type may be: Field study, repeated measures
+- No. 4468 | Compressed air emboli of the aorta and renal artery in blast injury | https://pubmed.ncbi.nlm.nih.gov/7203620/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4469 | [Severe blast injury of both hands] | https://pubmed.ncbi.nlm.nih.gov/7182298/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: organ system may be missing: Skin and burns
+- No. 4470 | Stretched pores, blast injury, and neurohemodynamic pulmonary edema | https://pubmed.ncbi.nlm.nih.gov/6988849/
+  - Study type: blank to Other
+- No. 4477 | Subdural hematoma in an adult following a blast injury | https://pubmed.ncbi.nlm.nih.gov/430143/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Setting: Civilian occupational to Civilian, non-occupational
+- No. 4478 | Blast injury with particular reference to recent terrorist bombing incidents | https://pubmed.ncbi.nlm.nih.gov/369445/
+  - Conditions: Traumatic brain injury; Hearing loss to none
+  - Organ systems: Brain and nervous system; Auditory; Visual and ocular; Pulmonary; Musculoskeletal and extremity to Auditory; Visual and ocular; Pulmonary; Musculoskeletal and extremity
+  - For the operator: organ system may be missing: Skin and burns
+- No. 4479 | Blast injuries to the ear | https://pubmed.ncbi.nlm.nih.gov/740613/
+  - Conditions: Hearing loss to none
+  - For the operator: study type may be: Narrative review
+- No. 4482 | [Solid blast injuries of the skeleto-articular system] | https://pubmed.ncbi.nlm.nih.gov/34261/
+  - Study type: blank to Other
+- No. 4483 | The injuries of terroist bombing: A study of 1532 consecutive patients | https://pubmed.ncbi.nlm.nih.gov/678765/
+  - Conditions: PTSD; Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns to Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Skin and burns
+- No. 4487 | Round window fistula | https://pubmed.ncbi.nlm.nih.gov/994277/
+  - Organ systems: Auditory; Vestibular; Visual and ocular to Auditory; Vestibular
+- No. 4491 | Surgery of violence. IV. Blast injuries of the ear. | https://pubmed.ncbi.nlm.nih.gov/1139149/
+  - Conditions: Hearing loss to none
+- No. 4492 | BLAST INJURIES OF THE LUNGS | https://pubmed.ncbi.nlm.nih.gov/1144104/
+  - Study type: blank to Other
+- No. 4494 | Blast injury of the chest. A review of the problem and its treatment | https://pubmed.ncbi.nlm.nih.gov/1172780/
+  - Conditions: Traumatic brain injury to none
+- No. 4495 | Thoracic injuries in the Yom Kippur war. Experience in a base hospital | https://pubmed.ncbi.nlm.nih.gov/1112711/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4497 | Blast injuries of the ear | https://pubmed.ncbi.nlm.nih.gov/4711333/
+  - Conditions: Hearing loss to none
+- No. 4498 | MORTALITY IN THE CHILDREN OF ATOMIC BOMB SURVIVORS AND CONTROLS | https://pubmed.ncbi.nlm.nih.gov/4822470/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Retrospective cohort
+- No. 4499 | Blast injuries to the lungs | https://pubmed.ncbi.nlm.nih.gov/4568879/
+  - Study type: blank to Narrative review
 - No. 4500 | Blast Injuries of the Ear | https://pubmed.ncbi.nlm.nih.gov/4821581/
   - Study type: blank to Narrative review
+- No. 4502 | Protection against blast injuries of the ear | https://pubmed.ncbi.nlm.nih.gov/5070307/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Other
+- No. 4503 | Ocular sequalae following air-blast injury | https://pubmed.ncbi.nlm.nih.gov/4251612/
+  - Conditions: none to Vision problems
+  - Study type: blank to Other
+- No. 4504 | Blast Injury of the Ear: Treatment and Evaluation | https://pubmed.ncbi.nlm.nih.gov/4203609/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Narrative review
+- No. 4511 | Blast injury of the spinal cord | https://pubmed.ncbi.nlm.nih.gov/6064466/
+  - Study type: blank to Other
+- No. 4513 | Blast Injuries of the Ear | https://pubmed.ncbi.nlm.nih.gov/5686416/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Other
+- No. 4519 | [Microscopic changes in the human hearing organ after injury by blast waves] | https://pubmed.ncbi.nlm.nih.gov/5874583/
+  - Study type: blank to Other
+  - For the operator: condition may be background only: Hearing loss
+- No. 4520 | Blast effects resulting from fragmentation of an atlas missile | https://doi.org/10.2514/6.1965-195
+  - Organ systems: Brain and nervous system; Pulmonary; Abdominal and gastrointestinal; Musculoskeletal and extremity; Not stated in abstract to Not stated in abstract
+  - For the operator: exposure may be: Blast exposure, multiple definitions; group may be: Human; study type may be: Field study, exposed and control
+- No. 4522 | [Cerebral lesions caused by blast injury. Apropos of 57 cases] | https://pubmed.ncbi.nlm.nih.gov/14018544/
+  - Conditions: Traumatic brain injury to none
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4530 | [Intraabdominal lesions caused by blast injury] | https://pubmed.ncbi.nlm.nih.gov/13347292/
+  - Study type: blank to Other
+- No. 4533 | [Acute peace-time blast injuries to the ear] | https://pubmed.ncbi.nlm.nih.gov/13646855/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Other
+- No. 4536 | TRACHEO-ESOPHAGEAL FISTULA DUE TO BLAST INJURY | https://pubmed.ncbi.nlm.nih.gov/13218547/
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary to Abdominal and gastrointestinal
+  - For the operator: setting has no supporting words: Military
+- No. 4538 | Air Embolism and the Cause of Death in Blast Injury | https://pubmed.ncbi.nlm.nih.gov/13165075/
+  - Study type: blank to Other
+- No. 4540 | Correlation Between Respiratory Phase and Extent of Lung Damage in Air Blast Injury | https://pubmed.ncbi.nlm.nih.gov/13174469/
+  - Study type: blank to Animal study
+- No. 4544 | Respiration and Pulmonary Gas Exchange in Blast Injury | https://pubmed.ncbi.nlm.nih.gov/13108815/
+  - Study type: blank to Other
+- No. 4546 | Genesis of Respiratory and Circulatory Changes in Blast Injury | https://pubmed.ncbi.nlm.nih.gov/13080453/
+  - Organ systems: Pulmonary; Cardiovascular to Pulmonary
+  - Study type: blank to Other
+- No. 4549 | [Retinal hemorrhage in blast injury] | https://pubmed.ncbi.nlm.nih.gov/13080804/
+  - Study type: blank to Other
+  - For the operator: condition may be background only: Vision problems
+- No. 4552 | Blast Injuries of the Ear | https://pubmed.ncbi.nlm.nih.gov/14908334/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Narrative review
+- No. 4556 | Studies on the Genesis of “Rib Markings” in Lung Blast Injury | https://pubmed.ncbi.nlm.nih.gov/14856764/
+  - Study type: blank to Other
+  - For the operator: group may be: Preclinical
+- No. 4560 | BLAST INJURIES TO THE EAR: The Texas City Disaster | https://pubmed.ncbi.nlm.nih.gov/18131754/
+  - Conditions: Hearing loss; Tinnitus to none
+  - Study type: blank to Case series or case report
+- No. 4562 | X The Repair of the Ear Drum in Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/18913526/
+  - Conditions: Hearing loss to none
+- No. 4564 | Blast Injury of the Lungs | https://doi.org/10.1148/54.4.548
+  - Conditions: Traumatic brain injury; Hearing loss to none
+  - Setting: Military and law enforcement to Military
+- No. 4567 | Rupture of the heart from blast injury | https://pubmed.ncbi.nlm.nih.gov/20241862/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: study type may be: Other
+- No. 4568 | Ocular Lesions Following the Atomic Bombing of Hiroshima and Nagasaki | https://pubmed.ncbi.nlm.nih.gov/18905669/
+  - Study type: blank to Other
+  - For the operator: condition may be background only: Vision problems
+- No. 4571 | Traumatic perforations of tympanic membrane due to blast injury | https://pubmed.ncbi.nlm.nih.gov/21016189/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Case series or case report
+- No. 4573 | [On closed cranial trauma and on sequels of blast injury in war] | https://pubmed.ncbi.nlm.nih.gov/20252443/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Study type: blank to Narrative review
+- No. 4575 | Blast injuries of the ear | https://pubmed.ncbi.nlm.nih.gov/21007826/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Other
+- No. 4577 | Under-water blast injury of the abdomen | https://pubmed.ncbi.nlm.nih.gov/21019804/
+  - Exposure: Not stated in abstract to High-level blast
+  - Study type: blank to Case series or case report
+- No. 4579 | INJURIES TO THE EYES OR TO THE INTRA-CRANIAL VISUAL PATHS IN AIR RAID CASUALTIES ADMITTED TO HOSPITAL | https://pubmed.ncbi.nlm.nih.gov/18170079/
+  - Organ systems: Visual and ocular; Brain and nervous system to Visual and ocular
+  - For the operator: study type may be: Retrospective cohort
+- No. 4580 | Local plasma-penicillin therapy in ocular blast injuries | https://pubmed.ncbi.nlm.nih.gov/21016716/
+  - Conditions: none to Vision problems
+  - For the operator: setting has no supporting words: Military
+- No. 4581 | Blast Injury of the Tympanic Membrane | https://pubmed.ncbi.nlm.nih.gov/20991969/
+  - Conditions: Hearing loss to none
+- No. 4584 | Immersion Blast Injuries of the Abdomen | https://pubmed.ncbi.nlm.nih.gov/20322803/
+  - Study type: blank to Other
+- No. 4585 | Underwater Blast Injuries of the Abdomen | https://pubmed.ncbi.nlm.nih.gov/20785745/
+  - Study type: blank to Other
+  - For the operator: setting has no supporting words: Military
+- No. 4586 | WAR INJURIES TO THE HEAD | https://doi.org/10.1001/jama.1942.02830040005002
+  - Conditions: Traumatic brain injury to none
+- No. 4587 | HEAD AND BLAST INJURIES | https://pubmed.ncbi.nlm.nih.gov/18746891/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Study type: blank to Other
+  - For the operator: exposure may be: Blast exposure, multiple definitions
+- No. 4588 | BLADDER INJURIES | https://doi.org/10.1001/jama.1944.02850160026006
+  - Organ systems: Abdominal and gastrointestinal to Not stated in abstract
+  - For the operator: study type may be: Narrative review
+- No. 4591 | Discussions on the Problem of Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/19992318/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Auditory; Pulmonary; Abdominal and gastrointestinal; Brain and nervous system to Auditory; Pulmonary; Abdominal and gastrointestinal
+- No. 4592 | Combined Basic Fibroblast Growth Factor and Gelatin Sponge Therapy Achieves Near-Normal Tympanic Membrane Regeneration After Blast Injury in Mice | https://pubmed.ncbi.nlm.nih.gov/42485462/
+  - Organ systems: Auditory; Abdominal and gastrointestinal to Auditory
+  - For the operator: organ system may be missing: Brain and nervous system
+- No. 4593 | Injury patterns in a war zone: A comparative analysis of civilians and military personnel | https://pubmed.ncbi.nlm.nih.gov/42855379/
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - Organ systems: Auditory; Musculoskeletal and extremity; Brain and nervous system to Auditory; Brain and nervous system
+- No. 4594 | Occupational Injury Patterns and Safety Risks in Humanitarian Demining: A Systematic Review | https://pubmed.ncbi.nlm.nih.gov/42765557/
+  - Organ systems: Musculoskeletal and extremity; Visual and ocular; Skin and burns to Musculoskeletal and extremity; Visual and ocular
+  - For the operator: condition may be missing: Vision problems; exposure may be: High-level blast
+- No. 4599 | Pediatric Injury Patterns Following the Pager Explosion Trauma in Lebanon: A Brief Report | https://pubmed.ncbi.nlm.nih.gov/41630416/
+  - Organ systems: Visual and ocular; Musculoskeletal and extremity; Skin and burns to Visual and ocular; Musculoskeletal and extremity
+- No. 4600 | Acoustic reflexometry in diagnostics of acubarotrauma | https://pubmed.ncbi.nlm.nih.gov/41456287/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
 - No. 4601 | The Beirut Pager Explosions of 2024: A Systematic Review of an Unprecedented Mass Casualty Event | https://pubmed.ncbi.nlm.nih.gov/41969238/
   - Organ systems: Musculoskeletal and extremity; Visual and ocular; Skin and burns to Musculoskeletal and extremity; Visual and ocular
   - Exposure: Not stated in abstract to High-level blast
+  - For the operator: condition may be missing: Vision problems
+- No. 4603 | Wartime penetrating sellar/parasellar injuries: a novel classification and management based on trajectory | https://pubmed.ncbi.nlm.nih.gov/41569662/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: setting has no supporting words: Military
+- No. 4605 | Effect of basic-fibroblast growth factor on tympanic membrane perforation in a mouse model of blast injury | https://pubmed.ncbi.nlm.nih.gov/40019220/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - Organ systems: Auditory; Abdominal and gastrointestinal to Auditory
+- No. 4608 | The Relationship Between Concussion and Combat History and Mental Health and Suicide Ideation Among United States Military Veterans—A Pilot Study | https://pubmed.ncbi.nlm.nih.gov/40149757/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders
+- No. 4609 | Forensic characteristic of damages caused by offensive grenades detonation | https://pubmed.ncbi.nlm.nih.gov/39189492/
+  - Organ systems: Skin and burns; Not stated in abstract to Not stated in abstract
+- No. 4610 | Upper Limb Function in People With Upper and Lower Limb Loss 8 Years Postinjury: The Armed Services Trauma Outcome Study (ADVANCE) Cohort Study | https://pubmed.ncbi.nlm.nih.gov/38952004/
+  - Conditions: Fatigue to none
+- No. 4613 | APOE4 and age affect the brain entorhinal cortex structure and blood arachidonic acid and docosahexaenoic acid levels after mild TBI | https://pubmed.ncbi.nlm.nih.gov/39587176/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - For the operator: setting has no supporting words: Military and law enforcement
+- No. 4614 | Patterns of War-Related Traumatic Brain Injuries and Predictors of Mortality Among Civilians During the Syrian Armed Conflict | https://pubmed.ncbi.nlm.nih.gov/38032180/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+- No. 4618 | War-related traumatic brain injuries during the Syrian armed conflict in Damascus 2014–2017: a cohort study and a literature review | https://pubmed.ncbi.nlm.nih.gov/36977988/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4623 | Forensic pathological characteristics of explosion trauma in confined space terrorist mass fatalities classified with a 3-dimensional model | https://pubmed.ncbi.nlm.nih.gov/35605313/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Musculoskeletal and extremity to Pulmonary
+  - For the operator: organ system may be missing: Pulmonary; study type may be: Case series or case report
+- No. 4624 | Health symptoms after war zone deployment-related mild traumatic brain injury: contributions of mental disorders and lifetime brain injuries | https://pubmed.ncbi.nlm.nih.gov/34543115/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Headache; Sleep disturbance; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Depressive disorders; PTSD; Anxiety disorders to Traumatic brain injury; Post-concussive syndrome; Headache; Sleep disturbance
+- No. 4626 | It's all about timing, early treatment with hyperbaric oxygen therapy and corticosteroids is essential in acute acoustic trauma | https://pubmed.ncbi.nlm.nih.gov/34548870/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+- No. 4629 | Gelatine Backing Affects the Performance of Single-Layer Ballistic-Resistant Materials Against Blast Fragments | https://pubmed.ncbi.nlm.nih.gov/32714916/
+  - Exposure: Not stated in abstract to High-level blast
+  - For the operator: group may be: Preclinical
+- No. 4632 | Assessment of hearing loss induced by tympanic membrane perforations under blast environment | https://pubmed.ncbi.nlm.nih.gov/31691016/
+  - Conditions: Hearing loss; Tinnitus to Hearing loss
+  - For the operator: study type may be: Retrospective cohort
+- No. 4634 | The relationship between neurovascular coupling, vision and sensory performance, and concussion history in Special Operations Forces combat soldiers | https://pubmed.ncbi.nlm.nih.gov/32603258/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome to Traumatic brain injury; Vision problems
+- No. 4642 | Examining the relationship and clinical management between traumatic brain injury and pain in military and civilian populations | https://pubmed.ncbi.nlm.nih.gov/29993307/
+  - Conditions: Traumatic brain injury; Headache; Post-concussive syndrome; PTSD; Depressive disorders; Cognitive problems and memory loss to Traumatic brain injury; Headache; PTSD; Depressive disorders; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 4643 | Traumatic Brain Injury Incidence, Clinical Overview, and Policies in the US Military Health System Since 2000 | https://pubmed.ncbi.nlm.nih.gov/28135424/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss
+- No. 4644 | Mediastinal injury is the strongest predictor of mortality in mounted blast amongst UK deployed forces | https://pubmed.ncbi.nlm.nih.gov/28750794/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Abdominal and gastrointestinal; Pulmonary; Cardiovascular; Brain and nervous system to Pulmonary; Cardiovascular
+- No. 4645 | Impact of psychiatric symptomatology on neuropsychological assessment performance in persons with TBI: A comparison of OEF/OIF veteran and civilian samples | https://pubmed.ncbi.nlm.nih.gov/28707957/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4649 | Unique Aspects of Traumatic Brain Injury in Military and Veteran Populations | https://pubmed.ncbi.nlm.nih.gov/28390516/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Post-concussive syndrome; PTSD
+  - Setting: Military and law enforcement to Military
+- No. 4650 | Utility of basic fibroblast growth factor in the repair of blast-induced total or near-total tympanic membrane perforations: A pilot study | https://pubmed.ncbi.nlm.nih.gov/26545473/
+  - Organ systems: Auditory; Brain and nervous system to Auditory
+- No. 4652 | Factors associated with neurocognitive performance in OIF/OEF servicemembers with postconcussive complaints in postdeployment clinical settings | https://pubmed.ncbi.nlm.nih.gov/25479335/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Headache; Post-concussive syndrome; PTSD
+- No. 4653 | Military traumatic brain injury: A review | https://pubmed.ncbi.nlm.nih.gov/24924680/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss
+  - For the operator: condition may be background only: Cognitive problems and memory loss; exposure may be: Blast exposure, multiple definitions
+- No. 4656 | Concordance of clinician judgment of mild traumatic brain injury history with a diagnostic standard | https://pubmed.ncbi.nlm.nih.gov/25019660/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Post-concussive syndrome; Fatigue to Traumatic brain injury; PTSD
+- No. 4659 | Accidental death involving professional fireworks | https://pubmed.ncbi.nlm.nih.gov/24279979/
+  - Conditions: Traumatic brain injury to none
+- No. 4661 | Foreign body in scrotum following a boat engine blast accident | https://pubmed.ncbi.nlm.nih.gov/23661857/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4665 | Prediction of Injuries to Building Occupants From Column Failure and Progressive Collapse With the Bicads Computer Program | https://doi.org/10.1061/40753(171)205
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - For the operator: exposure may be: High-level blast; group may be: Human
+- No. 4667 | Blast injuries to the ear: An historical and literary review | https://pubmed.ncbi.nlm.nih.gov/372471/
+  - Conditions: Hearing loss to none
+- No. 4668 | [EXPLOSIVE LESIONS OF THE EAR] | https://pubmed.ncbi.nlm.nih.gov/14348142/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Other
+- No. 4671 | [DATA ON THE ARTERIAL LESIONS OF MINE FOOT] | https://pubmed.ncbi.nlm.nih.gov/14141123/
+  - Study type: blank to Other
+  - For the operator: organ system may be missing: Cardiovascular
+- No. 4673 | [A case of heart injury by dynamite explosion] | https://pubmed.ncbi.nlm.nih.gov/13923423/
+  - Exposure: Not stated in abstract to High-level blast
+- No. 4676 | [Acute detonation injuries of the ear] | https://pubmed.ncbi.nlm.nih.gov/13869584/
+  - Conditions: Hearing loss to none
+  - Study type: blank to Other
+- No. 4679 | The Hamburg experience with air blast damage to the ear | https://pubmed.ncbi.nlm.nih.gov/18207862/
+  - Conditions: Hearing loss to none
+- No. 4695 | Hyperbaric Oxygen Therapy for Acute Acoustic Trauma: Blast versus Noise-Induced Hearing Loss | https://pubmed.ncbi.nlm.nih.gov/42345228/
+  - Exposure: High-level and low-level blast to High-level blast
+  - For the operator: condition may be background only: Hearing loss; study type may be: Secondary analysis
+- No. 4699 | Evaluation of the Effectiveness of a Novel Brain and Vestibular Rehabilitation Treatment Modality in PTSD Patients Who have Suffered Combat-Related Traumatic Brain Injuries | https://pubmed.ncbi.nlm.nih.gov/25699246/
+  - Conditions: PTSD; Traumatic brain injury to PTSD; Traumatic brain injury; Dizziness, vertigo, and balance
+  - Exposure: Not stated in abstract to High-level blast
+  - Study type: blank to Randomized trial
+  - For the operator: organ system may be missing: Vestibular
+- No. 4700 | Ocular injuries in blast victims | https://pubmed.ncbi.nlm.nih.gov/22755375/
+  - Conditions: none to Vision problems
+- No. 4702 | Explosive Weapons Trauma Care Collective Blast Injury Clinical Practice Guideline: Extremity Crush and Compartment Syndrome | https://pubmed.ncbi.nlm.nih.gov/43190389/
+  - Organ systems: Musculoskeletal and extremity; Cardiovascular; Pulmonary to Musculoskeletal and extremity; Cardiovascular
+- No. 4703 | EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management | https://doi.org/10.1002/wjs.70721
+  - Setting: Military and law enforcement to Military
+  - For the operator: exposure may be: Blast exposure, multiple definitions; study type may be: Systematic review or meta-analysis
+- No. 4705 | Injury to the Upper Extremity and Neck from Annealed Glass Energized by Blast | https://pubmed.ncbi.nlm.nih.gov/43187914/
+  - Organ systems: Musculoskeletal and extremity; Not stated in abstract to Musculoskeletal and extremity
+  - Study type: blank to Laboratory or field test
+  - For the operator: group may be: Preclinical
+- No. 4707 | Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers | https://pubmed.ncbi.nlm.nih.gov/43216731/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration
+  - For the operator: exposure may be: High-level and low-level blast; study type may be: Systematic review or meta-analysis
+- No. 4714 | BLAST-RELATED ACOUSTIC TRAUMA AS A POTENTIAL FACTOR IN THE DEVELOPMENT OF CARDIAC ARRHYTHMIAS IN MILITARY PERSONNEL: CURRENT STATE OF KNOWLEDGE | https://doi.org/10.32345/usmyj.4(165).2026.132-137
+  - Conditions: Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Traumatic brain injury; Sleep disturbance; PTSD to Hearing loss; Tinnitus; Dizziness, vertigo, and balance; Traumatic brain injury; Sleep disturbance
+  - Exposure: High-level and low-level blast to High-level blast
+- No. 4720 | Complex maxillofacial trauma from a traditional firecracker explosion: a rare civilian close-range blast injury case report | https://pubmed.ncbi.nlm.nih.gov/43254011/
+  - Organ systems: Not stated in abstract to Musculoskeletal and extremity
 - No. 4725 | Effectiveness of virtual reality-based therapy in restoring walking ability and functional mobility by lower limb amputation level following mine-blast injuries | https://doi.org/10.26641/2307-0404.2026.4.387047
   - Conditions: Dizziness, vertigo, and balance to none
+- No. 4726 | Сучасні підходи до лікування травм вуха, отриманих унаслідок бойових дій в умовах воєнного стану в Україні | https://doi.org/10.11603/2414-4533.2026.4.16882
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - For the operator: study type may be: Retrospective cohort
+- No. 4727 | Dynamic Immune Dysregulation in Severe Burn-Associated Sepsis After Combat Injury During the War in Ukraine: A Case Report | https://pubmed.ncbi.nlm.nih.gov/43261327/
+  - Organ systems: Pulmonary; Skin and burns; Abdominal and gastrointestinal; Not stated in abstract to Pulmonary; Skin and burns; Abdominal and gastrointestinal
