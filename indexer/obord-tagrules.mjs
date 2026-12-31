@@ -27,11 +27,11 @@ const COND = {
   "Traumatic brain injury": /brain[- ]injur|TBI|concuss|neuro-?trauma|brain[- ]trauma|closed head injur|penetrating (head|cranio)|craniocerebral|brain (damage|contusion|lesion)|shell ?shock/i,
   "Cognitive problems and memory loss": /cognit|memor|attention|executive|neuropsych|processing speed|concentrat|learning|reaction time|intellect|\bANAM\b|maze|object recognition/i,
   "Headache": /headache|migrain|cephalalg/i,
-  "Tinnitus": /tinnitus/i,
-  "Hearing loss": /hearing|deaf|threshold shift|audiomet|audiolog|\bABR\b|otoacoustic|auditory|cochlea/i,
+  "Tinnitus": /tinnitus|ringing/i,
+  "Hearing loss": /hearing|deaf|threshold shift|audiomet|audiolog|\bABR\b|otoacoustic|auditory|cochlea|acoustic trauma/i,
   "Sleep disturbance": /sleep|insomnia|apn(o)?ea|nightmare/i,
   "PTSD": /PTSD|post-? ?traumatic[- ]stress|\bPTSS?\b/i,
-  "Adjustment disorder": /adjustment/i,
+  "Adjustment disorder": /(adjustment|adaptation) (disorder|reaction)/i,
   "Depressive disorders": /depress|\bmood\b|\bPHQ/i,
   "Anxiety disorders": /anxi|panic|\bGAD\b/i,
   "Bipolar disorder": /bipolar/i,
@@ -40,20 +40,20 @@ const COND = {
   "Post-concussive syndrome": /concussi\w* (syndrome|symptom|disorder|complaint)|post-?concuss|\bPCS\b|\bPPCS\b|neurobehaviou?ral symptom inventory|\bNSI\b|Rivermead|symptom checklist|persist\w* (post-?concuss|symptoms)/i,
   "Delirium and dementia": /delirium|dementia|alzheimer/i,
   "Chronic traumatic encephalopathy and neurodegeneration": /\bCTE\b|traumatic encephalopath|\btau\b|tauopath|p-?tau|neuro-?degenerat|amyloid|alzheimer|dementia|parkinson|synuclein|TDP-?43|neurofibrill|lewy|astroglial scar/i,
-  "Vision problems": /vis(ion|ual)|ocul|\beyes?\b|ophthal|retin|cornea|optic|blind|photophob|saccad|accommodat|convergence|globe/i,
+  "Vision problems": /vis(ion|ual)|ocul|\beyes?\b|ophthal|retin|cornea|optic|blind|photophob|saccad|accommodat|convergence|globe|seeing|sensitivity to light|light sensitivity|blurr/i,
   "Syncope": /syncop|faint/i,
   "Fatigue": /fatigu|tired|exhaust/i
 };
 const ORGAN = {
   "Brain and nervous system": /brain|cereb|neur(o|al)|nerv(e|ous)|concuss|TBI|cognit|intracran|\bCNS\b|spinal cord|cortex|cortical|hippocamp|white matter|mental|psych|PTSD|stress disorder|headache|encephal|axon|glia|synap|memory|tau|\bEEG\b|sleep|depress|anxi/i,
-  "Auditory": /hear|audi|\bears?\b|tympan|tinnit|cochlea|oto|otitis|acoustic|threshold shift|eardrum|ossic|sound[- ]induced/i,
+  "Auditory": /hear|deaf|aural|audi|\bears?\b|tympan|tinnit|cochlea|oto|otitis|acoustic|threshold shift|eardrum|ossic|sound[- ]induced/i,
   "Vestibular": /vestib|vertig|dizz|balanc|semicircular|canal|postur|otolith/i,
   "Visual and ocular": /vis(ion|ual)|ocul|\beyes?\b|ophthal|retin|cornea|optic|orbit|blind|globe/i,
-  "Pulmonary": /lung|pulmon|respirat|thora|chest|airway|bronch|alveol|pneumo|breath/i,
+  "Pulmonary": /lung|pulmon|respirat|thora|chest|airway|bronch|alveol|pneumo|breath|inhal|emphysema/i,
   "Cardiovascular": /cardi|heart|vascul|arter|h(a)?emodynam|blood pressure|aort|arrhythm|troponin|venous|thromb/i,
-  "Abdominal and gastrointestinal": /abdom|gastro|bowel|intestin|liver|hepat|splen|spleen|colon|visceral|gut\b|kidney|renal|laparot|mesent|stomach|perine|genit|urolog|pelvi/i,
-  "Musculoskeletal and extremity": /muscul|bone|fractur|extremit|limb|amput|orthop|spin(e|al)|ossif|\blegs?\b|f(oo|ee)t\b|hand|ankle|tibi|femur|femor|pelvi|joint|vertebra|lumbar|calcane|maxillo|facial|face|mandib|osteo|\barms?\b|finger|knee|heel|muscle|neck|cervical|jaw|skelet|skull|prosthe/i,
-  "Skin and burns": /burn|skin|derm|cutane|wound|soft[- ]tissue|lacerat|scar|graft|tattoo/i
+  "Abdominal and gastrointestinal": /abdom|esophag|digestive|colorect|hollow (organ|visc)|penile|penis|scrot|testic|groin|gastro|bowel|intestin|liver|hepat|splen|spleen|colon|visceral|gut\b|kidney|renal|laparot|mesent|stomach|perine|genit|urolog|pelvi/i,
+  "Musculoskeletal and extremity": /muscul|soft[- ]tissue|\bhips?\b|bone|fractur|extremit|limb|amput|orthop|spin(e|al)|ossif|\blegs?\b|f(oo|ee)t\b|hand|ankle|tibi|femur|femor|pelvi|joint|vertebra|lumbar|calcane|maxillo|facial|face|mandib|osteo|\barms?\b|finger|knee|heel|muscle|neck|cervical|jaw|skelet|skull|prosthe/i,
+  "Skin and burns": /burn|thermal injur|skin|derm|cutane|wound|soft[- ]tissue|lacerat|scar|graft|tattoo/i
 };
 const MIL = /militar|soldier|service[- ]?(members?|m[ae]n|women|personnel)|servicemember|veteran|warfight|warfare|\bwars?\b|combat|\barm(y|ed forces)|navy|naval|marines?\b|troops|battle|deploy|air force|ranger|special (operations|forces)|mortar|artiller|grenadier|weapon|howitzer|defen[cs]e|\bOEF\b|\bOIF\b|\bIEDs?\b|gunner|sniper|recoilless|helmet|body armou?r/i;
 const LAW = /police|law[- ]enforcement|\bSWAT\b|bomb (disposal|squad|technician)|\bEOD\b|officers?\b|ordnance disposal/i;
@@ -81,6 +81,9 @@ export const conditionNamed = (c, text) => !COND[c] || COND[c].test(N(text));
 // Neuropathic pain is a pain type, not an examination of the nervous system.
 export const organNamed = (o, text) => !ORGAN[o] || ORGAN[o].test(N(text).replace(/neuropathic/gi, " "));
 
+// The word checks are in English, so a record in another language is left to the operator.
+const english = t => { const L = (t.match(/\p{L}/gu) || []).length, A = (t.match(/[A-Za-z]/g) || []).length; return L > 0 && A / L > 0.9 && (t.length < 600 || (t.match(/\b(the|of|and|with|in|to)\b/gi) || []).length / t.split(/\s+/).length > 0.05); };
+
 const OPEN = new Set(["", "Not setting-specific", "Not stated in abstract"]);
 const NS = "Not stated in abstract";
 
@@ -95,16 +98,17 @@ const NS = "Not stated in abstract";
 //   "not stated" while a human study describes an explosion injury.
 // Group and study type are only suggested.
 export function mergeTags(r, x, text) {
+  if (!english(text)) return { set: {}, suggest: ["text is not in English; check by hand"] };
   const set = {}, suggest = [], head = N([r.title, (r.keywords || []).join("; ")].join(" . "));
   const said = (list, ok) => new Set((list || []).filter(t => t?.name && t.name !== NS && ok(t.name, t.words, text)).map(t => t.name));
   const c = said(x.conditions, conditionBacked), o = said(x.organs, organBacked);
   const cond = (r.cond || []).filter(n => c.has(n) || conditionNamed(n, text));
-  for (const n of c) if (!cond.includes(n)) { if (conditionNamed(n, head)) cond.push(n); else suggest.push("condition may be missing: " + n); }
+  for (const n of c) if (!cond.includes(n)) { if (conditionNamed(n, head) && (n !== "Delirium and dementia" || /delirium|dementia/i.test(head))) cond.push(n); else suggest.push("condition may be missing: " + n); }
   for (const n of cond) if (!c.has(n)) suggest.push("condition may be background only: " + n);
   if (String(cond) !== String(r.cond || [])) set.cond = cond;
   const had = (r.organs || []).filter(n => n !== NS), org = had.filter(n => o.has(n) || organNamed(n, text));
   for (const n of o) if (!org.includes(n)) { if (!had.length && organNamed(n, head)) org.push(n); else suggest.push("organ system may be missing: " + n); }
-  if (!org.length) for (const n of o) if (organNamed(n, text)) org.push(n);
+  if (had.length && !org.length) for (const n of o) if (organNamed(n, text)) org.push(n);
   const organs = org.length ? org : [NS];
   if (String(organs) !== String(r.organs || [])) set.organs = organs;
   const sWas = r.setting || "", sBacked = !OPEN.has(x.setting) && SETTING[x.setting] && backed(text, x.settingWords, SETTING[x.setting]) || (!OPEN.has(x.setting) && quoted(text, x.settingWords) && SETTING[x.setting]?.(x.settingWords));
@@ -116,7 +120,8 @@ export function mergeTags(r, x, text) {
     else if (sBacked) suggest.push("setting may be: " + x.setting);
   }
   const eWas = r.exposure || "", T = N(text), lowOk = !/low-level/i.test(eWas) || LOW.test(T) || LOW_MAYBE.test(T), proxyOk = !/proxy/i.test(eWas) || PROXY.test(T);
-  if (x.exposure !== eWas) {
+  if (eWas === "High-level blast" && x.exposure === "Low-level blast" && /low[- ](level|intensity) (primary )?blast|sub-?concussive/i.test(head) && backed(text, x.exposureWords, p => LOW.test(p))) set.exposure = x.exposure;
+  else if (x.exposure !== eWas) {
     const e = x.exposure, eBacked = e !== NS && backed(text, x.exposureWords, p => (!/low-level/i.test(e) || LOW.test(p)) && (!/proxy/i.test(e) || PROXY.test(p)));
     if (eWas === "High-level and low-level blast" && !lowOk) set.exposure = "High-level blast";
     else if (eWas === "High-level blast and occupational proxy" && !proxyOk) set.exposure = "High-level blast";

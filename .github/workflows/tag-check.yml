@@ -40,6 +40,7 @@ jobs:
           MODE: ${{ github.event.inputs.mode }}
           TAG_NOS: ${{ github.event.inputs.nos }}
           TAG_MAX: ${{ github.event.inputs.max }}
+          SCREEN_CONCURRENCY: 14
         run: |
           if [ "$MODE" = "apply" ]; then node indexer/obord-tagcheck.mjs --apply; else node indexer/obord-tagcheck.mjs --trial; fi
       - name: Commit the report and any corrected tags
