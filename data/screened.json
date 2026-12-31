@@ -7664,10 +7664,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Post-concussive syndrome",
     "PTSD",
     "Sleep disturbance",
-    "Headache",
     "Dizziness, vertigo, and balance"
    ],
    "preclinical": false,
@@ -7679,7 +7677,8 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 119,
@@ -7744,7 +7743,8 @@
    "keywords": [],
    "approach": "Quantitative",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 120,
@@ -12288,7 +12288,7 @@
    "pmid": "40100566",
    "url": "https://doi.org/10.1007/s11682-025-00980-4",
    "setting": "Military",
-   "exposure": "Occupational proxy",
+   "exposure": "Blast exposure, multiple definitions",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Cross-sectional",
@@ -12315,7 +12315,8 @@
     "Positron emission tomography"
    ],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 185,
@@ -26261,7 +26262,8 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 380,
@@ -88883,7 +88885,8 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 1263,
@@ -98687,7 +98690,8 @@
     "Side-effect"
    ],
    "approach": "Quantitative",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 1432,
@@ -119314,7 +119318,8 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 1786,
@@ -130754,7 +130759,8 @@
     "TGF-β activated kinase 1"
    ],
    "approach": "Quantitative",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 1960,
@@ -141035,7 +141041,8 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2122,
@@ -147465,7 +147472,8 @@
     "traumatic brain injuries"
    ],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2228,
@@ -147664,7 +147672,8 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2231,
@@ -154589,7 +154598,8 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2353,
@@ -158371,7 +158381,8 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2419,
@@ -159311,7 +159322,8 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2437,
@@ -159371,7 +159383,8 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2438,
@@ -174718,7 +174731,8 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2756,
@@ -178752,7 +178766,8 @@
    "keywords": [],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2855,
@@ -194013,7 +194028,8 @@
     "Underbody blast protection"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 3207,
@@ -213463,9 +213479,7 @@
     "Abdominal and gastrointestinal",
     "Musculoskeletal and extremity"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -213475,7 +213489,8 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 3722,
@@ -238071,7 +238086,8 @@
    ],
    "approach": "Not applicable",
    "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 4185,
@@ -266489,7 +266505,8 @@
    "indexedFrom": "Crossref",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 4727,
