@@ -263830,8 +263830,263 @@
    ],
    "approach": "Quantitative",
    "timing": "Longitudinal"
+  },
+  {
+   "no": 4722,
+   "year": 2026,
+   "title": "Changes in Amyloid Beta Deposition After Subconcussive Blast Exposures in Military Blasting-to-Breach Instructors: Preliminary Effects on Cognitive Performance and Cortisol Levels",
+   "authors": [
+    [
+     "Musich",
+     "Madison"
+    ],
+    [
+     "Bouchard",
+     "Heather C."
+    ],
+    [
+     "Hart",
+     "Eric"
+    ],
+    [
+     "Ferguson",
+     "Bradley J."
+    ],
+    [
+     "Cassani",
+     "Joanne"
+    ],
+    [
+     "Bhat",
+     "Roopa"
+    ],
+    [
+     "Singh",
+     "Amolak"
+    ],
+    [
+     "Beversdorf",
+     "David"
+    ]
+   ],
+   "group": "",
+   "journal": "Brain Sciences",
+   "publisher": "MDPI AG",
+   "volume": "17",
+   "issue": "1",
+   "pages": "43",
+   "doi": "10.3390/brainsci0004751142",
+   "pmid": "",
+   "url": "https://doi.org/10.3390/brainsci0004751142",
+   "setting": "Military",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Prospective cohort",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Cognitive problems and memory loss",
+    "Chronic traumatic encephalopathy and neurodegeneration"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-31",
+   "indexedFrom": "Crossref, OpenAlex",
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
+  },
+  {
+   "no": 4723,
+   "year": 2026,
+   "title": "Repeated mild blast traumatic brain injury induces sex-specific neuroinflammation and fear-related memory dysfunction in mice",
+   "authors": [
+    [
+     "Zhang",
+     "Zaiyang"
+    ],
+    [
+     "Faruqi",
+     "Shaheer K."
+    ],
+    [
+     "Alford",
+     "Anna"
+    ],
+    [
+     "Sun",
+     "Siyuan"
+    ],
+    [
+     "Beauclair",
+     "Timothy (Brock)"
+    ],
+    [
+     "Shi",
+     "Riyi"
+    ]
+   ],
+   "group": "",
+   "journal": "bioRxiv",
+   "publisher": "openRxiv",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.64898/2026.12.19.774942",
+   "pmid": "",
+   "url": "https://doi.org/10.64898/2026.12.19.774942",
+   "setting": "Not setting-specific",
+   "exposure": "Repetitive low-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Brain injury mechanisms",
+   "type": "Animal study",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Brain and nervous system"
+   ],
+   "cond": [
+    "Traumatic brain injury",
+    "Cognitive problems and memory loss",
+    "PTSD"
+   ],
+   "preclinical": true,
+   "preprint": true,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-31",
+   "indexedFrom": "Europe PMC, OpenAlex",
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Not applicable"
+  },
+  {
+   "no": 4724,
+   "year": 2026,
+   "title": "Bone Infection after Open Fractures Caused by HighVelocity Gunshots and Ballistics in War-Related Injuries",
+   "authors": [
+    [
+     "M",
+     "AlSaifi"
+    ],
+    [
+     "KM",
+     "Swailem"
+    ],
+    [
+     "GG",
+     "Alkholidy"
+    ],
+    [
+     "MA",
+     "Alsayyad"
+    ],
+    [
+     "RA",
+     "Alsalahi"
+    ],
+    [
+     "AA",
+     "Alhutam"
+    ]
+   ],
+   "group": "",
+   "journal": "Malaysian Orthopaedic Journal",
+   "publisher": "Malaysian Orthopaedic Association",
+   "volume": "20",
+   "issue": "3",
+   "pages": "38-46",
+   "doi": "10.5704/moj.2611.005",
+   "pmid": "43256081",
+   "url": "https://doi.org/10.5704/moj.2611.005",
+   "setting": "Civilian, non-occupational",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Retrospective cohort",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity"
+   ],
+   "cond": [],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-31",
+   "indexedFrom": "PubMed",
+   "keywords": [
+    "ballistic injuries",
+    "debridement",
+    "gunshot wounds",
+    "infection risk factors",
+    "open fractures"
+   ],
+   "approach": "Quantitative",
+   "timing": "Cross-sectional"
+  },
+  {
+   "no": 4725,
+   "year": 2026,
+   "title": "Effectiveness of virtual reality-based therapy in restoring walking ability and functional mobility by lower limb amputation level following mine-blast injuries",
+   "authors": [
+    [
+     "Smyrnova",
+     "O.L."
+    ],
+    [
+     "Krapiva",
+     "D.M."
+    ],
+    [
+     "Obolonska",
+     "O.Yu."
+    ]
+   ],
+   "group": "",
+   "journal": "Medicni Perspektivi",
+   "publisher": "Dnipro State Medical University",
+   "volume": "31",
+   "issue": "4",
+   "pages": "",
+   "doi": "10.26641/2307-0404.2026.4.387047",
+   "pmid": "",
+   "url": "https://doi.org/10.26641/2307-0404.2026.4.387047",
+   "setting": "Military",
+   "exposure": "High-level blast",
+   "stream": "Exposure and outcome",
+   "category": "Occupational blast and health outcomes",
+   "type": "Randomized trial",
+   "population": "",
+   "finding": "",
+   "organs": [
+    "Musculoskeletal and extremity"
+   ],
+   "cond": [
+    "Dizziness, vertigo, and balance"
+   ],
+   "preclinical": false,
+   "preprint": false,
+   "report": false,
+   "status": "screened",
+   "screenedBy": "claude-haiku-5-5",
+   "screenedOn": "2026-12-31",
+   "indexedFrom": "Crossref",
+   "keywords": [],
+   "approach": "Quantitative",
+   "timing": "Longitudinal"
   }
  ],
- "updated": "2026-12-30",
- "lastNo": 4721
+ "updated": "2026-12-31",
+ "lastNo": 4725
 }
