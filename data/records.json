@@ -1,6 +1,6 @@
 {
  "schema": "obord-records/1",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "license": "CC BY 4.0",
  "records": [
   {
@@ -601,7 +601,7 @@
    "issue": "1",
    "pages": "642",
    "doi": "10.3390/ijms25010642",
-   "setting": "Not setting-specific",
+   "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
