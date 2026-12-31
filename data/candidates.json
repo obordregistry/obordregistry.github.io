@@ -12105,7 +12105,7 @@
   },
   {
    "key": "doi:10.1016/j.expneurol.2025.115602",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Letter to the editor: \"Comparison of blood-brain barrier permeability changes in gyrencephalic (ferret &amp; non-human primate) and lissencephalic (rat) models following blast overpressure exposures\" by Kakulavarapu V. Rama Rao, et al.",
    "year": 2026,
@@ -12122,10 +12122,9 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical study of blood-brain barrier permeability after blast overpressure exposure in ferret, non-human primate, and rat models, which meets the population, exposure, and outcome criteria with no abstract available.",
-   "abstractSeen": false,
-   "recordNo": 1367
+   "screenedBy": "curator",
+   "screenReason": "A letter to the editor. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.1016/j.expneurol.2025.115603",
@@ -113883,7 +113882,7 @@
   },
   {
    "key": "doi:10.1159/000345124",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Epidemiologic evidence of health effects from long-distance transit of chemical weapons fallout from bombing early in the 1991 Persian Gulf War.",
    "year": 2013,
@@ -113900,10 +113899,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Veterans of the 1991 Gulf War were surveyed on exposure to nerve agent alarms from bombing-related fallout (a military occupational exposure), and outcomes include Gulf War illness case definitions; however the exposure is chemical nerve agent fallout rather than blast overpressure, so this is a borderline call.",
-   "abstractSeen": true,
-   "recordNo": 3602
+   "screenedBy": "curator",
+   "screenReason": "Outside scope: the exposure is chemical weapons fallout and nerve agent, not blast overpressure. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.1016/j.nbd.2012.12.002",
@@ -133952,7 +133950,7 @@
   },
   {
    "key": "doi:10.3410/f.1166990.629101",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Faculty Opinions recommendation of Blast overpressure in rats: recreating a battlefield injury in the laboratory.",
    "year": 2009,
@@ -133969,10 +133967,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes a preclinical animal study of blast overpressure in rats recreating a battlefield injury, which falls within the registry's preclinical scope; no abstract is available, so unstated tags are marked as not stated.",
-   "abstractSeen": false,
-   "recordNo": 3796
+   "screenedBy": "curator",
+   "screenReason": "A recommendation of another paper, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.1016/j.amjoto.2009.09.002",
