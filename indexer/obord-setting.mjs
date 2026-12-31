@@ -55,11 +55,13 @@ RULES
 - One passing or background mention does not establish a setting. A sentence such as "blast injury is common in modern warfare" is not enough by itself; a study whose participants, exposure, or stated purpose is military is.
 - Author affiliations are background only. A Department of Veterans Affairs or military affiliation is a reason to read the text closely. It never establishes the setting by itself.
 - Combat-injured patients, deployed personnel, and veterans of a named war are Military. Civilians treated at a military hospital are civilians.
+- Never infer. The kind of device or accident, the hospital, the country, the year, and the type of wound do not establish who was exposed. If your reason would need a word such as implies, suggests, or points to, the answer is "Not stated in abstract".
+- evidence: copy the exact words, at most 15, from the title, keywords, abstract, or full-text passages that name the population or purpose. Never copy from the affiliations. For "Military and law enforcement" the words must name both groups. Leave it empty when nothing does.
 - basis: "abstract" when the title, keywords, or abstract alone establish the setting; "full text" when only the full-text passages do; "none" when neither does.
 - reason: one plain sentence, in your own words, naming what establishes the setting.`;
 
 const TOOL = { name: "record_setting", description: "Record the setting of one study.", input_schema: { type: "object", properties: {
-  setting: { type: "string", enum: SETTINGS }, basis: { type: "string", enum: ["abstract", "full text", "none"] }, reason: { type: "string" } }, required: ["setting", "basis", "reason"] } };
+  setting: { type: "string", enum: SETTINGS }, basis: { type: "string", enum: ["abstract", "full text", "none"] }, evidence: { type: "string" }, reason: { type: "string" } }, required: ["setting", "basis", "evidence", "reason"] } };
 
 if (!process.env.ANTHROPIC_API_KEY) { console.log("ANTHROPIC_API_KEY is not set. Setting check skipped."); process.exit(0); }
 
@@ -96,6 +98,15 @@ async function textOf(r) {
   return { abs, full, aff };
 }
 
+// A setting is recorded only when the quoted words are in the text given to the model and
+// name that population.
+const MIL = /militar|soldier|service ?-?(members?|m[ae]n|women|personnel)|servicemember|veteran|warfight|combat|\barm(y|ed forces)|navy|naval|marines?\b|troops|battlefield|deploy|air force|ranger|special (operations|forces)|mortar(men|man)|artillery|grenadier|weapons? training/i;
+const LAW = /police|law[- ]enforcement|\bSWAT\b|bomb (disposal|squad|technician)|officers?\b/i;
+const WORK = /worker|occupational|industr|miner|mining|quarry|factory|plant\b|employee|at work|workplace|labou?rer|technician|mechanic|demolition|construction/i;
+const CIV = /civilian|terror|bombing|bystander|firework|firecracker|resident|refugee|child|pediatric|paediatric|passenger|peace-?time|attack|public|domestic|household/i;
+const NAMES = { "Military": t => MIL.test(t), "Law enforcement": t => LAW.test(t), "Military and law enforcement": t => MIL.test(t) && LAW.test(t), "Civilian occupational": t => WORK.test(t), "Civilian, non-occupational": t => CIV.test(t) };
+const norm = t => String(t || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
+
 const usage = { input: 0, output: 0 }, rows = [];
 let fatal = "", errors = 0, withFull = 0, next = 0;
 async function read(r) {
@@ -112,10 +123,13 @@ async function read(r) {
     usage.input += d.usage?.input_tokens || 0; usage.output += d.usage?.output_tokens || 0;
     const x = (d.content || []).find(c => c.type === "tool_use")?.input;
     if (!x || !SETTINGS.includes(x.setting)) throw new Error("no usable answer");
-    const was = r.setting || "(blank)", found = !OPEN.has(x.setting) && x.basis !== "none" && !(x.basis === "full text" && !t.full);
+    const near = norm([r.title, (r.keywords || []).join(" "), t.abs].join(" ")), ev = norm(x.evidence);
+    const inNear = ev.length > 5 && near.includes(ev), inFull = ev.length > 5 && !!t.full && norm(t.full).includes(ev);
+    const was = r.setting || "(blank)", found = !OPEN.has(x.setting) && (inNear || inFull) && NAMES[x.setting](x.evidence);
+    if (found) x.basis = inNear ? "abstract" : "full text";
     if (found) { r.setting = x.setting; r.settingFrom = x.basis; } else if (!r.setting) r.setting = "Not stated in abstract";
     r.settingRead = today;
-    rows.push({ no: r.no, title: strip(r.title), was, now: r.setting, from: found ? x.basis : "", full: !!t.full, reason: strip(x.reason).slice(0, 300), link: r.doi ? "https://doi.org/" + r.doi : r.url });
+    rows.push({ no: r.no, title: strip(r.title), was, now: r.setting, from: found ? x.basis : "", full: !!t.full, said: OPEN.has(x.setting) || found ? "" : x.setting, evidence: found ? strip(x.evidence).split(" ").slice(0, 15).join(" ") : "", reason: strip(x.reason).slice(0, 300), link: r.doi ? "https://doi.org/" + r.doi : r.url });
     return;
   }
   throw new Error("rate limit");
@@ -129,8 +143,8 @@ if (rows.length) {
   writeFileSync(P("data/setting-report.md"), [`# OBORD setting check`, ``, `Run ${new Date().toISOString()}. Model: ${MODEL}.`, ``,
     `- Records read: ${rows.length} (${withFull} with open-access full text)`, `- Setting found: ${changed.length} (${changed.filter(x => x.from === "full text").length} from full text only)`, ...Object.entries(by).map(([k, v]) => `  - ${k}: ${v}`),
     `- Left as they were: ${rows.length - changed.length}`, `- Errors, to be read next run: ${errors}`, ``, `## Setting found`, ``,
-    ...changed.sort((a, b) => a.no - b.no).map(x => `- No. ${x.no} | ${x.title} | ${x.was} to ${x.now} | from ${x.from} | ${x.link}\n  Reason: ${x.reason}`), ``, `## Left as they were`, ``,
-    ...rows.filter(x => !changed.includes(x)).sort((a, b) => a.no - b.no).map(x => `- No. ${x.no} | ${x.title} | ${x.now}${x.full ? " | full text read" : ""} | ${x.reason}`), ``].join("\n"));
+    ...changed.sort((a, b) => a.no - b.no).map(x => `- No. ${x.no} | ${x.title} | ${x.was} to ${x.now} | from ${x.from} | ${x.link}\n  Words: "${x.evidence}"\n  Reason: ${x.reason}`), ``, `## Left as they were`, ``,
+    ...rows.filter(x => !changed.includes(x)).sort((a, b) => a.no - b.no).map(x => `- No. ${x.no} | ${x.title} | ${x.now}${x.full ? " | full text read" : ""}${x.said ? " | model said " + x.said + ", not supported by quoted words" : ""} | ${x.reason}`), ``].join("\n"));
 }
 console.log(`Setting check: ${rows.length} read, ${withFull} with full text, ${changed.length} found, ${errors} errors, ${todo.length - rows.length} left. Tokens: ${usage.input} in, ${usage.output} out.`);
 if (fatal) console.log(fatal);

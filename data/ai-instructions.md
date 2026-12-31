@@ -94,6 +94,8 @@ RULES
 - One passing or background mention does not establish a setting. A sentence such as "blast injury is common in modern warfare" is not enough by itself; a study whose participants, exposure, or stated purpose is military is.
 - Author affiliations are background only. A Department of Veterans Affairs or military affiliation is a reason to read the text closely. It never establishes the setting by itself.
 - Combat-injured patients, deployed personnel, and veterans of a named war are Military. Civilians treated at a military hospital are civilians.
+- Never infer. The kind of device or accident, the hospital, the country, the year, and the type of wound do not establish who was exposed. If your reason would need a word such as implies, suggests, or points to, the answer is "Not stated in abstract".
+- evidence: copy the exact words, at most 15, from the title, keywords, abstract, or full-text passages that name the population or purpose. Never copy from the affiliations. For "Military and law enforcement" the words must name both groups. Leave it empty when nothing does.
 - basis: "abstract" when the title, keywords, or abstract alone establish the setting; "full text" when only the full-text passages do; "none" when neither does.
 - reason: one plain sentence, in your own words, naming what establishes the setting.
 ```

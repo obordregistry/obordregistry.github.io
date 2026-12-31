@@ -67113,8 +67113,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 956,
@@ -84234,7 +84233,7 @@
    "doi": "10.3389/fneur.2012.00107",
    "pmid": "22783223",
    "url": "https://doi.org/10.3389/fneur.2012.00107",
-   "setting": "Military",
+   "setting": "Not setting-specific",
    "exposure": "High-level and low-level blast",
    "stream": "Diagnostic accuracy",
    "category": "Brain injury mechanisms",
@@ -84265,9 +84264,7 @@
     "traumatic"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "full text",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1205,
@@ -93175,8 +93172,7 @@
     "traumatic brain injury"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1353,
@@ -96275,8 +96271,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1408,
@@ -99358,8 +99353,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1455,
@@ -100339,8 +100333,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1473,
@@ -103125,8 +103118,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1519,
@@ -108365,8 +108357,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1621,
@@ -123200,8 +123191,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1861,
@@ -129080,8 +129070,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 1953,
@@ -146201,8 +146190,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 2229,
@@ -150493,7 +150481,7 @@
    "doi": "10.3389/fneur.2013.00119",
    "pmid": "23966976",
    "url": "https://doi.org/10.3389/fneur.2013.00119",
-   "setting": "Military and law enforcement",
+   "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Brain injury mechanisms",
@@ -150515,9 +150503,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "full text",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 2303,
@@ -152036,7 +152022,7 @@
    "doi": "10.1007/s10792-013-9755-1",
    "pmid": "23474743",
    "url": "https://doi.org/10.1007/s10792-013-9755-1",
-   "setting": "Civilian, non-occupational",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -152056,9 +152042,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 2332,
@@ -167684,7 +167668,7 @@
    "doi": "10.1097/gox.0000000000008299",
    "pmid": "43095718",
    "url": "https://doi.org/10.1097/gox.0000000000008299",
-   "setting": "Civilian, non-occupational",
+   "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
    "stream": "Mitigation",
    "category": "Occupational blast and health outcomes",
@@ -167705,9 +167689,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "full text",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 2635,
@@ -178101,7 +178083,7 @@
    "doi": "10.24061/2413-0737.27.3.107.2023.11",
    "pmid": "",
    "url": "https://doi.org/10.24061/2413-0737.27.3.107.2023.11",
-   "setting": "Military",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -178123,9 +178105,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal",
-   "settingFrom": "abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Longitudinal"
   },
   {
    "no": 2875,
@@ -184862,8 +184842,7 @@
     "YO-IFOS"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3041,
@@ -186983,7 +186962,7 @@
    "doi": "10.1097/gox.0000000000003255",
    "pmid": "33299717",
    "url": "https://doi.org/10.1097/gox.0000000000003255",
-   "setting": "Civilian, non-occupational",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Epidemiology",
    "category": "Occupational blast and health outcomes",
@@ -187004,9 +186983,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "full text",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3087,
@@ -194419,8 +194396,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3263,
@@ -195204,8 +195180,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3283,
@@ -195505,8 +195480,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3292,
@@ -195859,8 +195833,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3301,
@@ -197107,7 +197080,7 @@
    "doi": "10.4103/1995-705x.201780",
    "pmid": "28400939",
    "url": "https://doi.org/10.4103/1995-705x.201780",
-   "setting": "Civilian occupational",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -197129,9 +197102,7 @@
     "right femoral artery"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "full text",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3328,
@@ -198600,8 +198571,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3364,
@@ -200016,8 +199986,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3402,
@@ -200390,7 +200359,7 @@
    "doi": "10.4323/rjlm.2015.81",
    "pmid": "",
    "url": "https://doi.org/10.4323/rjlm.2015.81",
-   "setting": "Civilian occupational",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -200410,9 +200379,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3410,
@@ -200476,8 +200443,7 @@
     "traumatic brain injury"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3411,
@@ -210283,8 +210249,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 3689,
@@ -210494,8 +210459,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3697,
@@ -212008,8 +211972,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3734,
@@ -216610,8 +216573,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3844,
@@ -217174,8 +217136,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "timing": "Cross-sectional"
   },
   {
    "no": 3853,
@@ -218079,8 +218040,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "timing": "Cross-sectional"
   },
   {
    "no": 3872,
@@ -218925,8 +218885,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3890,
@@ -219954,8 +219913,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3909,
@@ -221925,8 +221883,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3946,
@@ -222749,8 +222706,7 @@
    "indexedFrom": "Europe PMC, Crossref",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 3964,
@@ -235957,8 +235913,7 @@
     "wounds, nonpenetrating"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4185,
@@ -236461,8 +236416,7 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 4195,
@@ -237850,8 +237804,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4222,
@@ -238914,8 +238867,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4241,
@@ -239893,8 +239845,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal",
-   "settingRead": "2026-12-31"
+   "timing": "Longitudinal"
   },
   {
    "no": 4259,
@@ -241384,8 +241335,7 @@
    "indexedFrom": "Europe PMC, Crossref, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4287,
@@ -242307,8 +242257,7 @@
    "indexedFrom": "Europe PMC, OpenAlex",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4305,
@@ -242340,7 +242289,7 @@
    "doi": "10.1016/s0266-7681(96)80191-4",
    "pmid": "8982928",
    "url": "https://doi.org/10.1016/s0266-7681(96)80191-4",
-   "setting": "Civilian, non-occupational",
+   "setting": "Not stated in abstract",
    "exposure": "Not stated in abstract",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -242360,9 +242309,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional",
-   "settingFrom": "abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Cross-sectional"
   },
   {
    "no": 4306,
@@ -244316,8 +244263,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "timing": "Cross-sectional"
   },
   {
    "no": 4342,
@@ -244817,8 +244763,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal",
-   "settingRead": "2026-12-31"
+   "timing": "Longitudinal"
   },
   {
    "no": 4352,
@@ -245221,8 +245166,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4361,
@@ -246099,7 +246043,7 @@
    "doi": "",
    "pmid": "1807055",
    "url": "https://pubmed.ncbi.nlm.nih.gov/1807055/",
-   "setting": "Military",
+   "setting": "Not stated in abstract",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -246119,9 +246063,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingFrom": "abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4379,
@@ -247027,8 +246969,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal",
-   "settingRead": "2026-12-31"
+   "timing": "Longitudinal"
   },
   {
    "no": 4398,
@@ -248351,8 +248292,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4425,
@@ -248882,8 +248822,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4435,
@@ -249282,8 +249221,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "timing": "Cross-sectional"
   },
   {
    "no": 4444,
@@ -249730,8 +249668,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 4453,
@@ -250156,8 +250093,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4462,
@@ -251047,8 +250983,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 4481,
@@ -254007,8 +253942,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 4545,
@@ -255227,8 +255161,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 4573,
@@ -255597,8 +255530,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31"
+   "timing": "Not stated in abstract"
   },
   {
    "no": 4582,
@@ -255974,8 +255906,7 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4591,
@@ -261436,8 +261367,7 @@
    "indexedFrom": "PubMed",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31"
+   "timing": "Not applicable"
   },
   {
    "no": 4674,
