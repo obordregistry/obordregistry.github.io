@@ -1,6 +1,6 @@
 # OBORD AI instructions
 
-This file holds the system prompts OBORD gives to the AI language model that screens and tags its records, and the fixed vocabulary the model may choose from. It is generated from OBORD's code on every indexing run. The answer format, with a short description of each field, is in the source files named below. The model is claude-haiku-5-5, by Anthropic. It reads each work's title and abstract; the abstract is not stored. How the instructions are used, and their limits, are described at https://obordregistry.org/methods.html.
+This file holds the system prompts OBORD gives to the AI language model that screens and tags its records, and the fixed vocabulary the model may choose from. It is generated from OBORD's code on every indexing run. The answer format, with a short description of each field, is in the source files named below. The model is claude-haiku-5-5, by Anthropic. It reads each work's title and abstract. For a human study whose setting they do not establish, it also reads the open-access full text, for that tag alone. Neither text is stored. How the instructions are used, and their limits, are described at https://obordregistry.org/methods.html.
 
 Curator decisions in data/overrides.json (exclusions, corrections, and restorations, each with its reason) take precedence over anything the model returns.
 
@@ -39,6 +39,7 @@ HOLD (decision "hold"): use only when the title and abstract together cannot est
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
+- Exposure: blast from the person's own side during weapons fire, breaching, demolition, or training is "Repetitive low-level blast", whether the study measures people or the pressure around the weapon, vehicle, or charge. "High-level blast" is for explosions that strike people, such as IEDs, mines, incoming fire, attacks, and accidents.
 - Topic: use "Brain injury mechanisms" only when the study examines the brain or nervous system. Use "Injury mechanisms, other organ systems" for how blast injures any other organ system, such as the eye, ear, lungs, heart, abdomen, or limbs.
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
@@ -73,7 +74,31 @@ TIMING
 - When the study is observational but the abstract does not show whether people were followed, answer "Not stated in abstract".
 ```
 
-## 3. Fixed vocabulary
+## 3. Setting check
+
+Source: indexer/obord-setting.mjs. Read once for each human study whose setting is missing or not specific after screening.
+
+```text
+You record the setting of one blast-exposure study for OBORD, a public registry used by clinicians and researchers. The setting is the population whose blast exposure the study examines or is meant to inform. You are given the title, author keywords, and abstract, and sometimes passages from the full text. Accuracy matters more than coverage: when the text does not establish a setting, say so rather than guess.
+
+SETTINGS
+- Military: service members, veterans, or military training, weapons, or combat are the population or the stated purpose of the study. A review counts as Military when the exposure it discusses is mainly that of service members or veterans.
+- Law enforcement: police, SWAT, or bomb-disposal personnel outside the armed forces.
+- Military and law enforcement: both groups are part of the population or purpose, each named in the text.
+- Civilian occupational: people exposed at work outside the military and law enforcement, for example in mining, demolition, or industry.
+- Civilian, non-occupational: civilians exposed to bombings, attacks, war, fireworks, or accidents outside work.
+- Not setting-specific: the text names two or more different settings with no main one, or addresses blast exposure in general.
+- Not stated in abstract: the text gives no basis for a setting.
+
+RULES
+- One passing or background mention does not establish a setting. A sentence such as "blast injury is common in modern warfare" is not enough by itself; a study whose participants, exposure, or stated purpose is military is.
+- Author affiliations are background only. A Department of Veterans Affairs or military affiliation is a reason to read the text closely. It never establishes the setting by itself.
+- Combat-injured patients, deployed personnel, and veterans of a named war are Military. Civilians treated at a military hospital are civilians.
+- basis: "abstract" when the title, keywords, or abstract alone establish the setting; "full text" when only the full-text passages do; "none" when neither does.
+- reason: one plain sentence, in your own words, naming what establishes the setting.
+```
+
+## 4. Fixed vocabulary
 
 The model can choose only from these values. Any other answer is discarded.
 

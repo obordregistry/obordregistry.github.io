@@ -192,6 +192,10 @@
   "10.1016/s1474-4422(16)30057-6": {
    "type": "Case series or case report",
    "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the title and abstract describe a post-mortem case series."
+  },
+  "10.1016/j.dt.2024.09.008": {
+   "exposure": "Repetitive low-level blast",
+   "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the study measures a howitzer's own muzzle blast on its crew, which is low-level exposure from weapons fire. Kept in scope because it bears on crew exposure."
   }
  }
 }

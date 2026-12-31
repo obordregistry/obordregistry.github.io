@@ -16,6 +16,9 @@ on:
       method_max:
         description: "Most records to read for methodology in this run. Leave blank for all that are missing it."
         required: false
+      setting_max:
+        description: "Most records to read in the setting check in this run. Leave blank for all that need it."
+        required: false
       redo_method:
         description: "Type yes to clear and re-read methodology on every record, except curator corrections."
         required: false
@@ -72,6 +75,14 @@ jobs:
           REDO: ${{ github.event.inputs.redo_method }}
         run: |
           if [ "$REDO" = "yes" ]; then node indexer/obord-enrich.mjs --redo-method; else node indexer/obord-enrich.mjs; fi
+      - name: Check settings the abstract does not name
+        if: always()
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SETTING_MAX: ${{ github.event.inputs.setting_max }}
+        run: node indexer/obord-setting.mjs
       - name: Sort government and NATO reports and check report addresses
         if: always()
         run: node indexer/obord-reports.mjs

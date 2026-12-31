@@ -14,7 +14,7 @@ const grab = (src, re, what) => { const m = src.match(re); if (!m) throw new Err
 const sys = (src, f) => grab(src, /const SYSTEM = `([\s\S]*?)`;/, "the instructions in " + f);
 const lit = (src, re, what) => new Function("return " + grab(src, re, what))();
 
-const scr = read("indexer/obord-screener.mjs"), enr = read("indexer/obord-enrich.mjs");
+const scr = read("indexer/obord-screener.mjs"), enr = read("indexer/obord-enrich.mjs"), set = read("indexer/obord-setting.mjs");
 const model = grab(scr, /OBORD_MODEL \|\| "([^"]+)"/, "the model");
 const V = lit(scr, /const V = (\{[\s\S]*?\n\});/, "the vocabulary");
 const M = { approach: lit(enr, /const APPROACH = (\[.*?\]);/, "approach"), timing: lit(enr, /const TIMING = (\[.*?\]);/, "timing") };
@@ -23,7 +23,7 @@ const list = o => Object.entries(o).map(([k, v]) => `- **${NAMES[k] || k}:** ${v
 
 const out = `# OBORD AI instructions
 
-This file holds the system prompts OBORD gives to the AI language model that screens and tags its records, and the fixed vocabulary the model may choose from. It is generated from OBORD's code on every indexing run. The answer format, with a short description of each field, is in the source files named below. The model is ${model}, by Anthropic. It reads each work's title and abstract; the abstract is not stored. How the instructions are used, and their limits, are described at https://obordregistry.org/methods.html.
+This file holds the system prompts OBORD gives to the AI language model that screens and tags its records, and the fixed vocabulary the model may choose from. It is generated from OBORD's code on every indexing run. The answer format, with a short description of each field, is in the source files named below. The model is ${model}, by Anthropic. It reads each work's title and abstract. For a human study whose setting they do not establish, it also reads the open-access full text, for that tag alone. Neither text is stored. How the instructions are used, and their limits, are described at https://obordregistry.org/methods.html.
 
 Curator decisions in data/overrides.json (exclusions, corrections, and restorations, each with its reason) take precedence over anything the model returns.
 
@@ -43,7 +43,15 @@ Source: indexer/obord-enrich.mjs. Reviews and modeling studies are set to Not ap
 ${sys(enr, "obord-enrich.mjs")}
 \`\`\`
 
-## 3. Fixed vocabulary
+## 3. Setting check
+
+Source: indexer/obord-setting.mjs. Read once for each human study whose setting is missing or not specific after screening.
+
+\`\`\`text
+${sys(set, "obord-setting.mjs")}
+\`\`\`
+
+## 4. Fixed vocabulary
 
 The model can choose only from these values. Any other answer is discarded.
 

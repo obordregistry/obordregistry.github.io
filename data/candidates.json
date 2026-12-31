@@ -22952,8 +22952,8 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The study examines muzzle blast overpressure propagation into the crew compartment of a truck-mounted howitzer, measuring interior overpressure and structural acceleration relevant to personnel protection from artillery blast in a military setting.",
+   "screenedBy": "curator",
+   "screenReason": "Curator correction: December 2026 audit, confirmed by the curator December 31, 2026: the study measures a howitzer's own muzzle blast on its crew, which is low-level exposure from weapons fire. Kept in scope because it bears on crew exposure.",
    "abstractSeen": true,
    "recordNo": 222
   },

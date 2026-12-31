@@ -14921,7 +14921,7 @@
    "pmid": "",
    "url": "https://doi.org/10.1016/j.dt.2024.09.008",
    "setting": "Military",
-   "exposure": "High-level blast",
+   "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Exposure assessment and monitoring",
    "type": "Laboratory or field test",
@@ -14940,7 +14940,8 @@
    "indexedFrom": "OpenAlex",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "correctedBy": "curator"
   },
   {
    "no": 223,

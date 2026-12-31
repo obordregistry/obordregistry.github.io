@@ -82,7 +82,13 @@
     "Low Level Blast"
    ],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "organs": [
+    "Brain and nervous system",
+    "Auditory",
+    "Vestibular",
+    "Visual and ocular"
+   ]
   },
   {
    "no": 2,
@@ -143,7 +149,11 @@
    ],
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "organs": [
+    "Brain and nervous system",
+    "Auditory"
+   ]
   },
   {
    "no": 3,
@@ -194,7 +204,11 @@
     "High-level Blast"
    ],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "organs": [
+    "Brain and nervous system",
+    "Auditory"
+   ]
   },
   {
    "no": 4,
@@ -258,7 +272,10 @@
    "status": "appraised",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "organs": [
+    "Brain and nervous system"
+   ]
   },
   {
    "no": 5,
@@ -291,7 +308,7 @@
    "issue": "3–4",
    "pages": "e393–e400",
    "doi": "10.1093/milmed/usaa332",
-   "setting": "Not stated in abstract",
+   "setting": "Military",
    "exposure": "Repetitive low-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -304,7 +321,11 @@
    "status": "appraised",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Longitudinal"
+   "timing": "Longitudinal",
+   "organs": [
+    "Brain and nervous system",
+    "Vestibular"
+   ]
   },
   {
    "no": 6,
@@ -350,7 +371,10 @@
     "Spem"
    ],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "organs": [
+    "Brain and nervous system"
+   ]
   },
   {
    "no": 7,
@@ -426,7 +450,10 @@
    "status": "appraised",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "organs": [
+    "Not stated in abstract"
+   ]
   },
   {
    "no": 8,
@@ -475,7 +502,10 @@
     "Military Occupational Specialty"
    ],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "organs": [
+    "Brain and nervous system"
+   ]
   },
   {
    "no": 9,
@@ -515,7 +545,10 @@
     "Blast (Explosion) Wave-Induced Neurotrauma"
    ],
    "approach": "Quantitative",
-   "timing": "Not stated in abstract"
+   "timing": "Not stated in abstract",
+   "organs": [
+    "Brain and nervous system"
+   ]
   },
   {
    "no": 10,
@@ -580,7 +613,10 @@
     "Injury - Head Trauma"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "organs": [
+    "Not stated in abstract"
+   ]
   },
   {
    "no": 11,
@@ -619,7 +655,10 @@
     "Blast Overpressure"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "organs": [
+    "Brain and nervous system"
+   ]
   },
   {
    "no": 12,
@@ -679,7 +718,12 @@
     "Sub-concussive Brain Injury"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "organs": [
+    "Brain and nervous system",
+    "Auditory",
+    "Vestibular"
+   ]
   },
   {
    "no": 13,
@@ -732,7 +776,9 @@
    "cond": [
     "Post-concussive syndrome"
    ],
-   "organs": [],
+   "organs": [
+    "Brain and nervous system"
+   ],
    "appraisedFrom": "abstract",
    "appraisedOn": "2026-12-12",
    "keywords": [],

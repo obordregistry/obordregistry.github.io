@@ -85,6 +85,7 @@ HOLD (decision "hold"): use only when the title and abstract together cannot est
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
+- Exposure: blast from the person's own side during weapons fire, breaching, demolition, or training is "Repetitive low-level blast", whether the study measures people or the pressure around the weapon, vehicle, or charge. "High-level blast" is for explosions that strike people, such as IEDs, mines, incoming fire, attacks, and accidents.
 - Topic: use "Brain injury mechanisms" only when the study examines the brain or nervous system. Use "Injury mechanisms, other organ systems" for how blast injures any other organ system, such as the eye, ear, lungs, heart, abdomen, or limbs.
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
