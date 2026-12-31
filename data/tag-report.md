@@ -1,0 +1,349 @@
+# OBORD tag check
+
+Run 2026-12-31T20:08:01.863Z. Model: claude-haiku-5-5. Trial: no record was changed.
+
+- Records read: 89
+- With at least one tag to change: 87
+  - Group: 64
+  - Setting: 15
+  - Exposure: 24
+  - Study type: 9
+  - Organ systems: 41
+  - Conditions: 35
+- Errors, to be read next run: 0
+- Tokens: 285724 in, 30861 out
+
+## Changes
+
+- No. 73 | Cryoneurolysis of auriculotemporal nerve for treatment of otalgia | https://pubmed.ncbi.nlm.nih.gov/42270145/
+  - Group: Human to Human
+  - Not accepted: exposure answer not supported: High-level and low-level blast
+- No. 81 | Diagnostic and Prognostic Significance of the S100 Biomarker in Blast-related Closed Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/42136272/
+  - Group: Human to Human
+- No. 165 | Longitudinal Assessment of Selective Motor Dysfunction in Service Members With Combat-Related Mild TBI | https://pubmed.ncbi.nlm.nih.gov/39276312/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Brain and nervous system
+- No. 222 | Flow field distribution and overpressure characteristics inside the crew compartment of a truck-mounted howitzer under the effect of muzzle blast | https://doi.org/10.1016/j.dt.2024.09.008
+  - Setting: Military to Not setting-specific
+  - Group: Human to Preclinical
+  - Study type: Laboratory or field test to Modeling or simulation
+- No. 250 | Five‐Year Serial Brain MRI Analysis of Military Members Exposed to Chronic Sub‐Concussive Overpressures | https://pubmed.ncbi.nlm.nih.gov/38760963/
+  - Exposure: Low-level blast to High-level and low-level blast
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Cognitive problems and memory loss
+- No. 295 | Model matters: Differential outcomes in traumatic optic neuropathy pathophysiology between blunt and blast-wave mediated head injuries | https://pubmed.ncbi.nlm.nih.gov/37995952/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to Traumatic brain injury
+  - Organ systems: Brain and nervous system; Visual and ocular to Brain and nervous system
+  - Setting: Not stated in abstract to Not setting-specific
+  - Exposure: High-level and low-level blast to High-level blast
+  - Not accepted: condition without supporting words: Vision problems; organ system without supporting words: Visual and ocular
+- No. 301 | Prevalence and Risk Factors of Self-reported Dizziness in Post-9/11 Service Members and Veterans | https://pubmed.ncbi.nlm.nih.gov/37948221/
+  - Conditions: Dizziness, vertigo, and balance; Traumatic brain injury to Dizziness, vertigo, and balance
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Traumatic brain injury
+- No. 312 | Differential effects on TDP-43, piezo-2, tight-junction proteins in various brain regions following repetitive low-intensity blast overpressure | https://pubmed.ncbi.nlm.nih.gov/37877029/
+  - Conditions: Traumatic brain injury to Traumatic brain injury; Cognitive problems and memory loss; Anxiety disorders; Depressive disorders
+- No. 313 | Trauma symptom patterns in a large sample of military personnel outpatients: Differential relations to trauma exposure, depression, and anxiety symptoms. | https://pubmed.ncbi.nlm.nih.gov/37796551/
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Exposure: Low-level blast to Blast exposure, multiple definitions
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Brain and nervous system
+- No. 439 | Protective Performance of Helmets and Goggles in Mitigating Brain Biomechanical Response to Primary Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/35296943/
+  - Setting: Military to Not setting-specific
+  - Exposure: High-level blast to Blast exposure, multiple definitions
+  - Group: Human to Preclinical
+- No. 443 | Plasma biomarkers associated with deployment trauma and its consequences in post-9/11 era veterans: initial findings from the TRACTS longitudinal cohort | https://pubmed.ncbi.nlm.nih.gov/35217643/
+  - Conditions: Traumatic brain injury; PTSD; Depressive disorders; Anxiety disorders to Traumatic brain injury
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Cognitive problems and memory loss, PTSD; exposure answer not supported: High-level and low-level blast
+- No. 657 | Brain-related proteins as serum biomarkers of acute, subconcussive blast overpressure exposure: A cohort study of military personnel | https://pubmed.ncbi.nlm.nih.gov/31408492/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Dizziness, vertigo, and balance to Headache; Dizziness, vertigo, and balance; Traumatic brain injury
+  - Organ systems: Brain and nervous system; Vestibular to Vestibular
+  - Exposure: High-level and low-level blast to Low-level blast
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Cognitive problems and memory loss; organ system without supporting words: Brain and nervous system
+- No. 712 | An Optical Fiber Transducer for Measuring Kinetics of Skull-Brain Interaction in a Surrogate Model of the Human Head Subjected to Blast Overpressure | https://doi.org/10.1109/jsen.2018.2872392
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Setting: Military to Not setting-specific
+  - Exposure: High-level blast to Blast exposure, multiple definitions
+  - Group: Human to Preclinical
+- No. 783 | The effects of repeated low-level blast exposure on hearing in marines | https://pubmed.ncbi.nlm.nih.gov/28937017/
+  - Conditions: Hearing loss to none
+  - Organ systems: Auditory to Not stated in abstract
+  - Group: Human to Human
+  - Study type: Prospective cohort to Field study, repeated measures
+  - Not accepted: condition without supporting words: Hearing loss; organ system without supporting words: Auditory
+- No. 791 | Transcriptional Changes in the Mouse Retina after Ocular Blast Injury: A Role for the Immune System | https://pubmed.ncbi.nlm.nih.gov/28599600/
+  - Organ systems: Visual and ocular to Not stated in abstract
+  - Not accepted: organ system without supporting words: Visual and ocular, Brain and nervous system
+- No. 867 | Astrocyte Reactivity Following Blast Exposure Involves Aberrant Histone Acetylation | https://pubmed.ncbi.nlm.nih.gov/27551260/
+  - Conditions: Cognitive problems and memory loss to Traumatic brain injury; Cognitive problems and memory loss
+- No. 874 | Characterisation of interface astroglial scarring in the human brain after blast exposure: a post-mortem case series | https://pubmed.ncbi.nlm.nih.gov/27291520/
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Brain and nervous system; setting answer not supported: Military and law enforcement; exposure answer not supported: High-level and low-level blast
+- No. 886 | Tau Oligomers Derived from Traumatic Brain Injury Cause Cognitive Impairment and Accelerate Onset of Pathology in Htau Mice | https://pubmed.ncbi.nlm.nih.gov/26729399/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Chronic traumatic encephalopathy and neurodegeneration to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Not accepted: condition without supporting words: Traumatic brain injury, Cognitive problems and memory loss, Chronic traumatic encephalopathy and neurodegeneration; organ system without supporting words: Brain and nervous system
+- No. 1013 | Considerations for animal models of blast-related traumatic brain injury and chronic traumatic encephalopathy | https://pubmed.ncbi.nlm.nih.gov/25478023/
+  - Exposure: High-level blast to Not stated in abstract
+  - Group: Preclinical to Human
+  - Not accepted: condition without supporting words: Cognitive problems and memory loss
+- No. 1044 | The Natural History of Acute Recovery of Blast-induced Mild Traumatic Brain Injury: A Case Series During War (I12-2.002) | https://doi.org/10.1212/wnl.82.10_supplement.i12-2.002
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Dizziness, vertigo, and balance to Traumatic brain injury; Dizziness, vertigo, and balance
+  - Organ systems: Brain and nervous system; Vestibular to Brain and nervous system
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Post-concussive syndrome; organ system without supporting words: Musculoskeletal and extremity
+- No. 1139 | Iatrogenic Risk in the Management of Mild Traumatic Brain Injury among Combat Veterans: A Case Illustration and Commentary | https://doi.org/10.4172/2329-9096.1000105
+  - Group: Human to Human
+  - Not accepted: exposure answer not supported: High-level blast and occupational proxy
+- No. 1166 | Development of a Finite Element Model for Blast Brain Injury and the Effects of CSF Cavitation | https://pubmed.ncbi.nlm.nih.gov/22298329/
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Not accepted: condition without supporting words: Post-concussive syndrome; organ system without supporting words: Brain and nervous system
+- No. 1220 | A mouse model of blast-induced mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/21946269/
+  - Exposure: High-level and low-level blast to Low-level blast
+  - Not accepted: condition without supporting words: Anxiety disorders; setting answer not supported: Military and law enforcement
+- No. 1292 | Experimental Study of Blast-Induced Traumatic Brain Injury Using a Physical Head Model | https://pubmed.ncbi.nlm.nih.gov/20058556/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Not accepted: condition without supporting words: Traumatic brain injury; organ system without supporting words: Brain and nervous system
+- No. 1359 | Radiolucent shrapnel injuries in war veterans: a retrospective clinical observational study from a rehabilitation medicine perspective | https://pubmed.ncbi.nlm.nih.gov/41906967/
+  - Conditions: Fatigue to none
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Musculoskeletal and extremity
+- No. 1375 | Neutrophil Gelatinase-Associated Lipocalin: A Shared Early Biomarker of Remote Organ Dysfunction in Blast-Induced Extremity Trauma | https://pubmed.ncbi.nlm.nih.gov/40869116/
+  - Conditions: Traumatic brain injury to none
+  - Setting: Not stated in abstract to Not setting-specific
+- No. 1397 | Analyzing the contribution of helmet components to underwash effect under blast load | https://doi.org/10.1007/s10409-024-24011-x
+  - Setting: Military to Not setting-specific
+  - Group: Human to Preclinical
+- No. 1429 | Modelling Blast Brain Injury | https://doi.org/10.1007/978-3-031-10355-1_32
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1433 | Military Traumatic Brain Injury: Special Considerations | https://doi.org/10.1891/9780826143051.0031
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Headache; Sleep disturbance; PTSD; Depressive disorders; Anxiety disorders; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD; Depressive disorders; Anxiety disorders; Headache; Sleep disturbance
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Cardiovascular
+- No. 1494 | Computational modeling of blast exposure associated with recoilless weapons combat training | https://doi.org/10.1007/s00193-017-0755-3
+  - Group: Human to Human
+- No. 1503 | Computational modeling of blast wave interaction with a human body and assessment of traumatic brain injury | https://doi.org/10.1007/s00193-017-0740-x
+  - Exposure: Not stated in abstract to High-level blast
+- No. 1580 | Sound Induced Vertigo: Superior Canal Dehiscence Resulting From Blast Exposure | https://pubmed.ncbi.nlm.nih.gov/22218137/
+  - Conditions: Dizziness, vertigo, and balance to none
+  - Organ systems: Vestibular; Auditory to Vestibular; Visual and ocular
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Dizziness, vertigo, and balance
+- No. 1641 | Influence of Blast Directionality, Intensity, and Combat Helmet Use on Head Surface Pressure Responses | https://doi.org/10.4271/09-14-03-0017
+  - Group: Human to Preclinical
+- No. 1668 | Blast-induced traumatic brain injury: clinical characteristics and therapeutic potential of Neuromidin® | https://doi.org/10.30978/unj2026-2-30
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Traumatic brain injury, Cognitive problems and memory loss, Sleep disturbance, Dizziness, vertigo, and balance; organ system without supporting words: Brain and nervous system
+- No. 1744 | Quantifying Real-Time Dynamic Responses and Damage Mechanics of Human Tympanic Membranes Exposed to Blast Waves | https://pubmed.ncbi.nlm.nih.gov/40212103/
+  - Organ systems: Auditory to Not stated in abstract
+  - Setting: Not stated in abstract to Not setting-specific
+  - Not accepted: condition without supporting words: Traumatic brain injury; organ system without supporting words: Auditory
+- No. 1750 | Nebulized M2 macrophage-derived nanovesicles for the treatment of explosion-induced acute lung injury | https://pubmed.ncbi.nlm.nih.gov/40187079/
+  - Organ systems: Pulmonary to Not stated in abstract
+  - Setting: Not stated in abstract to Not setting-specific
+  - Not accepted: organ system without supporting words: Pulmonary; exposure answer not supported: High-level blast
+- No. 1792 | Military Traumatic Brain Injury | https://pubmed.ncbi.nlm.nih.gov/38945651/
+  - Exposure: Blast exposure, multiple definitions to High-level blast
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Post-concussive syndrome; organ system without supporting words: Musculoskeletal and extremity; setting answer not supported: Military
+- No. 2034 | Early Tympanoplasty Using a Synthetic Biomembrane for Military-Related Blast Induced Large Tympanic Membrane Perforation | https://pubmed.ncbi.nlm.nih.gov/29635523/
+  - Group: Human to Human
+- No. 2035 | Lower Limb Posture Affects the Mechanism of Injury in Under-Body Blast | https://pubmed.ncbi.nlm.nih.gov/30276492/
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+  - Group: Preclinical to Human
+  - Not accepted: organ system without supporting words: Musculoskeletal and extremity
+- No. 2082 | Experimental models and investigations of blast-induced traumatic brain injury | https://doi.org/10.1007/s00193-017-0794-9
+  - Setting: Not stated in abstract to Not setting-specific
+  - Exposure: Not stated in abstract to High-level blast
+  - Study type: Animal study to Narrative review
+- No. 2088 | Experimental blunt chest trauma-induced myocardial inflammation and alteration of gap-junction protein connexin 43 | https://pubmed.ncbi.nlm.nih.gov/29121655/
+  - Organ systems: Cardiovascular; Pulmonary to Pulmonary
+  - Not accepted: organ system without supporting words: Cardiovascular
+- No. 2181 | The Cornea after Primary Blast Trauma | https://doi.org/10.23937/2378-346x/1410040
+  - Conditions: Vision problems to none
+  - Group: Human to Human
+- No. 2231 | Characteristics of laser-induced shock wave injury to the inner ear of rats | https://pubmed.ncbi.nlm.nih.gov/25467523/
+  - Organ systems: Auditory to Auditory; Brain and nervous system
+  - Not accepted: condition without supporting words: Dizziness, vertigo, and balance
+- No. 2263 | Heterotopic ossification: a systematic review | https://pubmed.ncbi.nlm.nih.gov/25015927/
+  - Organ systems: Musculoskeletal and extremity; Brain and nervous system to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Musculoskeletal and extremity
+- No. 2323 | A computational model of blast loading on the human eye | https://pubmed.ncbi.nlm.nih.gov/23591604/
+  - Setting: Not stated in abstract to Not setting-specific
+  - Exposure: High-level blast to Not stated in abstract
+- No. 2354 | Visual Dysfunction in Combat-related Mild Traumatic Brain Injury—A Review | https://doi.org/10.17925/usn.2013.09.01.61
+  - Exposure: High-level and low-level blast to High-level blast
+  - Group: Human to Human
+- No. 2409 | Case Report Highlighting How Wound Path Identification on CT Can Help Identify Organ Damage in Abdominal Blast Injuries | https://pubmed.ncbi.nlm.nih.gov/22338990/
+  - Group: Human to Human
+- No. 2501 | Neuropsychological test performance in soldiers with blast-related mild TBI. | https://pubmed.ncbi.nlm.nih.gov/20230110/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; PTSD; Post-concussive syndrome to Traumatic brain injury; Cognitive problems and memory loss; PTSD
+  - Exposure: Not stated in abstract to High-level blast
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Post-concussive syndrome
+- No. 2512 | Military traumatic brain injury and blast | https://pubmed.ncbi.nlm.nih.gov/20448307/
+  - Group: Human to Human
+- No. 2581 | Characterizing Self-Reported Dizziness and Otovestibular Impairment among Blast-Injured Traumatic Amputees: A Pilot Study | https://pubmed.ncbi.nlm.nih.gov/17691686/
+  - Conditions: Dizziness, vertigo, and balance; Hearing loss to Hearing loss
+  - Organ systems: Auditory; Vestibular to Not stated in abstract
+  - Setting: Military to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Dizziness, vertigo, and balance, Vision problems; organ system without supporting words: Vestibular, Auditory
+- No. 2634 | Bone-preserving Granulation on Exposed Calvaria Using Combined Low-temperature Plasma and Negative-pressure Wound Therapy | https://pubmed.ncbi.nlm.nih.gov/43095718/
+  - Organ systems: Skin and burns; Brain and nervous system to Not stated in abstract
+  - Exposure: Not stated in abstract to High-level blast
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Skin and burns
+- No. 2700 | Multifaceted intestinal defense following experimental blunt abdominal trauma | https://pubmed.ncbi.nlm.nih.gov/41843126/
+  - Organ systems: Abdominal and gastrointestinal; Not stated in abstract to Not stated in abstract
+  - Not accepted: organ system without supporting words: Abdominal and gastrointestinal
+- No. 2832 | The long-term association between exposure to wartime bombing earlier in life and post-traumatic stress later in life among today's older Vietnamese population | https://pubmed.ncbi.nlm.nih.gov/38670044/
+  - Conditions: PTSD to none
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: PTSD; organ system without supporting words: Brain and nervous system; setting answer not supported: Civilian, non-occupational; exposure answer not supported: High-level blast
+- No. 2845 | A systematic review of otologic injuries sustained in civilian terrorist explosions | https://pubmed.ncbi.nlm.nih.gov/38189970/
+  - Organ systems: Auditory to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Auditory
+- No. 2888 | Neuro-psychiatric symptoms in directly and indirectly blast exposed civilian survivors of urban missile attacks | https://pubmed.ncbi.nlm.nih.gov/37312064/
+  - Conditions: Post-concussive syndrome; Cognitive problems and memory loss; PTSD to Traumatic brain injury; Post-concussive syndrome; PTSD; Cognitive problems and memory loss
+  - Group: Human to Human
+  - Study type: Cross-sectional to Prospective cohort
+- No. 2930 | The sensitivity of chest X-ray (CXR) for the detection of significant thoracic injury in children exposed to blast | https://pubmed.ncbi.nlm.nih.gov/36539310/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Pulmonary; Musculoskeletal and extremity to Cardiovascular
+  - Exposure: Not stated in abstract to High-level blast
+  - Group: Human to Human
+  - Study type: Validation study to Retrospective cohort
+  - Not accepted: condition without supporting words: Traumatic brain injury; organ system without supporting words: Pulmonary; setting answer not supported: Military
+- No. 3108 | Management of Thoracoabdominal Blast Injuries | https://doi.org/10.1007/978-3-030-40655-4_32
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular to Not stated in abstract
+  - Group: Human to Human
+  - Study type: Other to Narrative review
+- No. 3134 | Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis | https://doi.org/10.6084/m9.figshare.13031764
+  - Group: Human to Human
+- No. 3273 | Development of the CAVEMAN Human Body Model: Validation of Lower Extremity Sub-Injurious Response to Vertical Accelerative Loading | https://pubmed.ncbi.nlm.nih.gov/29394439/
+  - Exposure: High-level blast to Not stated in abstract
+- No. 3391 | Protection of Occupants Military Vehicles Against Mine Threats and Improvised Explosive Devices (IED) / Ochrona Załogi Pojazdu Wojskowego Przed Wybuchem Min i Improwizowanych Urządzeń Wybuchowych (IED) | https://doi.org/10.1515/jok-2015-0009
+  - Group: Human to Human
+- No. 3404 | Retrograde Intramedullary Fixation of Long Bone Fractures Through Ipsilateral Traumatic Amputation Sites | https://pubmed.ncbi.nlm.nih.gov/25272202/
+  - Conditions: Post-concussive syndrome to none
+  - Group: Human to Human
+  - Study type: Retrospective cohort to Case series or case report
+  - Not accepted: condition without supporting words: Vision problems
+- No. 3414 | Antifungal wound penetration of amphotericin and voriconazole in combat-related injuries: case report | https://pubmed.ncbi.nlm.nih.gov/25886578/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Musculoskeletal and extremity to Skin and burns
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Post-concussive syndrome; organ system without supporting words: Abdominal and gastrointestinal
+- No. 3451 | Neuroprotective effects of vagus nerve stimulation on traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/25368644/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Not accepted: condition without supporting words: Traumatic brain injury; organ system without supporting words: Brain and nervous system
+- No. 3529 | Incidence and morbidity of concomitant spine fractures in combat-related amputees | https://pubmed.ncbi.nlm.nih.gov/24071037/
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Brain and nervous system
+- No. 3553 | The use of a computer-assisted rehabilitation environment (CAREN) for enhancing wounded warrior rehabilitation regimens | https://pubmed.ncbi.nlm.nih.gov/23820145/
+  - Organ systems: Musculoskeletal and extremity to Not stated in abstract
+  - Group: Human to Human
+  - Study type: Other to Narrative review
+  - Not accepted: organ system without supporting words: Musculoskeletal and extremity
+- No. 3583 | The surgical anatomy of the perineum | https://pubmed.ncbi.nlm.nih.gov/23631319/
+  - Group: Human to Human
+- No. 3673 | Cognitive-communication rehabilitation for combat-related mild traumatic brain injury | https://pubmed.ncbi.nlm.nih.gov/23341288/
+  - Conditions: Traumatic brain injury; Cognitive problems and memory loss; Post-concussive syndrome to none
+  - Organ systems: Brain and nervous system to Not stated in abstract
+  - Exposure: High-level blast and occupational proxy to High-level blast
+  - Group: Human to Human
+  - Study type: Other to Narrative review
+  - Not accepted: condition without supporting words: Traumatic brain injury, Cognitive problems and memory loss; organ system without supporting words: Brain and nervous system
+- No. 3675 | Two Simultaneous Pseudoaneurysms of Superficial Palmar Arch and Ulnar Artery after Explosive Bomb Injury | https://doi.org/10.7096/tjtsps.201112.0053
+  - Organ systems: Cardiovascular; Musculoskeletal and extremity to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Musculoskeletal and extremity, Cardiovascular
+- No. 3918 | A Methodology for Assessing Blast Protection in Explosive Ordnance Disposal Bomb Suits | https://pubmed.ncbi.nlm.nih.gov/16329779/
+  - Organ systems: Brain and nervous system; Pulmonary; Musculoskeletal and extremity to Not stated in abstract
+  - Setting: Military and law enforcement to Not setting-specific
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Brain and nervous system
+- No. 3932 | Blast injury caused by a booby-trapped cellular phone | https://pubmed.ncbi.nlm.nih.gov/15124808/
+  - Setting: Civilian, non-occupational to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Skin and burns
+- No. 3989 | A novel mouse model of combined blast and carbon monoxide-induced brain injury recapitulating coal mine gas explosions | https://pubmed.ncbi.nlm.nih.gov/42431353/
+  - Conditions: Cognitive problems and memory loss; Anxiety disorders; Traumatic brain injury to Anxiety disorders; Cognitive problems and memory loss
+  - Not accepted: condition without supporting words: Dizziness, vertigo, and balance; exposure answer not supported: High-level blast and occupational proxy
+- No. 3992 | THE IMPACT OF EUSTACHIAN TUBE DYSFUNCTION ON THE SEVERITY OF MIDDLE EAR INJURY IN SERVICEMEN WITH BLAST TRAUMA | https://doi.org/10.37219/qay7wb52
+  - Conditions: Hearing loss; Traumatic brain injury to Hearing loss
+  - Organ systems: Auditory to Not stated in abstract
+  - Exposure: Not stated in abstract to High-level blast
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Traumatic brain injury; organ system without supporting words: Auditory, Vestibular
+- No. 4001 | Estimating Brain Injury Risk from Shipborne Underwater Blasts Using a High-fidelity Finite Element Head Model | https://pubmed.ncbi.nlm.nih.gov/38877897/
+  - Group: Preclinical to Human
+  - Not accepted: condition without supporting words: Post-concussive syndrome
+- No. 4016 | Diagnosis and management of blast injuries in the emergency department | https://pubmed.ncbi.nlm.nih.gov/36689354/
+  - Exposure: Not stated in abstract to High-level blast
+  - Group: Human to Human
+- No. 4063 | Long-Term Functional and Structural Consequences of Primary Blast Overpressure to the Eye | https://pubmed.ncbi.nlm.nih.gov/29648979/
+  - Conditions: Vision problems to Vision problems; Cognitive problems and memory loss
+- No. 4084 | Hyperbaric oxygen for mild traumatic brain injury: Design and baseline summary | https://pubmed.ncbi.nlm.nih.gov/28768069/
+  - Conditions: Traumatic brain injury; Post-concussive syndrome; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Vision problems; PTSD; Sleep disturbance to Traumatic brain injury; PTSD; Cognitive problems and memory loss; Dizziness, vertigo, and balance; Vision problems
+  - Organ systems: Brain and nervous system; Vestibular; Visual and ocular to Vestibular; Visual and ocular
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Post-concussive syndrome; organ system without supporting words: Brain and nervous system, Cardiovascular; exposure answer not supported: High-level and low-level blast
+- No. 4187 | Blast injury: lessons learned from an autopsy | https://pubmed.ncbi.nlm.nih.gov/19060350/
+  - Group: Human to Human
+  - Not accepted: setting answer not supported: Civilian, non-occupational
+- No. 4273 | Tension Pneumoperitoneum after Blast Injury | https://pubmed.ncbi.nlm.nih.gov/9603099/
+  - Organ systems: Pulmonary; Abdominal and gastrointestinal; Cardiovascular to Pulmonary
+  - Setting: Not setting-specific to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Abdominal and gastrointestinal, Cardiovascular
+- No. 4302 | Explosion injuries in Finland 1991-1995 | https://pubmed.ncbi.nlm.nih.gov/9435931/
+  - Conditions: Hearing loss; Vision problems to none
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Hearing loss; exposure answer not supported: High-level blast
+- No. 4408 | The 1983 Beirut Airport terrorist bombing. Injury patterns and implications for disaster management | https://pubmed.ncbi.nlm.nih.gov/2919835/
+  - Conditions: Traumatic brain injury to none
+  - Organ systems: Brain and nervous system; Pulmonary; Skin and burns to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Traumatic brain injury; organ system without supporting words: Brain and nervous system, Cardiovascular
+- No. 4425 | A Laboratory Model for Studying Blast Overpressure Injury | https://pubmed.ncbi.nlm.nih.gov/3494851/
+  - Organ systems: Pulmonary; Cardiovascular; Abdominal and gastrointestinal to Pulmonary; Cardiovascular
+  - Not accepted: organ system without supporting words: Abdominal and gastrointestinal
+- No. 4505 | Orbital blast injury. A case report | https://pubmed.ncbi.nlm.nih.gov/4751908/
+  - Group: Human to Human
+- No. 4515 | EFFECTS OF OVERPRESSURE ON THE EAR‐A REVIEW* | https://pubmed.ncbi.nlm.nih.gov/4896232/
+  - Conditions: Hearing loss; Dizziness, vertigo, and balance to Dizziness, vertigo, and balance
+  - Organ systems: Auditory; Vestibular to Vestibular
+  - Exposure: High-level blast to Blast exposure, multiple definitions
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Hearing loss; organ system without supporting words: Auditory
+- No. 4565 | Early Evaluation Of Blast Injury | https://pubmed.ncbi.nlm.nih.gov/18883786/
+  - Exposure: Not stated in abstract to Blast exposure, multiple definitions
+  - Group: Human to Human
+- No. 4625 | Characteristics of open eye injuries in the Beirut Port explosion | https://pubmed.ncbi.nlm.nih.gov/34332709/
+  - Conditions: Vision problems to none
+  - Organ systems: Visual and ocular to Not stated in abstract
+  - Group: Human to Human
+  - Not accepted: organ system without supporting words: Visual and ocular
+- No. 4626 | It's all about timing, early treatment with hyperbaric oxygen therapy and corticosteroids is essential in acute acoustic trauma | https://pubmed.ncbi.nlm.nih.gov/34548870/
+  - Conditions: Hearing loss; Tinnitus to none
+  - Organ systems: Auditory to Not stated in abstract
+  - Exposure: Not stated in abstract to High-level blast
+  - Group: Human to Human
+  - Not accepted: condition without supporting words: Hearing loss; organ system without supporting words: Auditory
+- No. 4706 | X-ray endovascular treatment of patients with posttraumatic aneurysms of the internal carotid artery | https://pubmed.ncbi.nlm.nih.gov/43204720/
+  - Setting: Military to Not stated in abstract
+  - Group: Human to Human
