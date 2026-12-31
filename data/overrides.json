@@ -194,8 +194,40 @@
    "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the title and abstract describe a post-mortem case series."
   },
   "10.1016/j.dt.2024.09.008": {
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the study measures a howitzer's own muzzle blast on its crew, which is low-level exposure from weapons fire. Kept in scope because it bears on crew exposure."
+  },
+  "10.1093/milmed/usag158": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.1177/20414196261443542": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.55460/zeru-ca39": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.1007/s00193-017-0755-3": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.1007/978-3-319-44866-4_100": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.2514/6.2003-1142": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.14429/dsj.72.17367": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.1177/20414196261519400": {
+   "exposure": "Low-level blast",
+   "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
   }
  }
 }

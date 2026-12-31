@@ -28,7 +28,7 @@ const reportCount = [...combined.filter(r => r.reportCategory), ...(curatedRepor
 // Same groups as EXPG and the population buttons in index.html.
 const EXPG = {
   highLevel: ["High-level blast"],
-  lowLevel: ["Repetitive low-level blast", "Occupational proxy"],
+  lowLevel: ["Low-level blast", "Occupational proxy"],
   mixed: ["High-level and low-level blast", "High-level blast and occupational proxy", "Blast exposure, multiple definitions"]
 };
 const n = f => human.filter(f).length;

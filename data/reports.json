@@ -35,7 +35,7 @@
    "url": "https://www.sto.nato.int/document/guidelines-to-mitigate-military-occupational-brain-health-risks-from-repetitive-blast-exposure-report/",
    "access": "Open access; STO states there are no restrictions on distribution.",
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "focus": [
     "Exposure monitoring",
     "Mitigation",
@@ -82,7 +82,7 @@
     "Policy"
    ],
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://www.gao.gov/products/gao-26-107829",
    "access": "Public",
    "urlCheckedOn": "2026-12-31",
@@ -114,7 +114,7 @@
     "Policy"
    ],
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://www.denix.osd.mil/soh/denix-files/sites/21/2024/04/Interim-Safety-Guidance-For-Managing-Brain-Health-Risk-From-Blast-Overpressure-3.pdf",
    "note": "The document states that its views do not necessarily represent the official policy or position of the Defense Health Agency or the Department of Defense.",
    "urlCheckedOn": "2026-12-31",
@@ -146,7 +146,7 @@
     "Exposure monitoring"
    ],
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://health.mil/Reference-Center/Publications/2024/06/03/DOD-Blast-Overpressure-Guide",
    "note": "Funding source stated in the guide: OASD Health Affairs/USUHS.",
    "urlCheckedOn": "2026-12-31",
@@ -179,7 +179,7 @@
     "Medical"
    ],
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://doi.org/10.7249/RR2350",
    "urlCheckedOn": "2026-12-31",
    "preclinical": false,
@@ -274,7 +274,7 @@
     "Exposure monitoring"
    ],
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://www.ffi.no/en/publications-archive/trykkbelastning-pa-personell-ved-bruk-av-84-mm-carl-gustaf-rekylfri-kanon",
    "language": "Norwegian",
    "urlCheckedOn": "2026-12-31",
@@ -320,7 +320,7 @@
    "focus": [
     "Medical"
    ],
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://www.dva.gov.au/node/23261",
    "note": "Baseline report. DVA also lists Addendum 1, not yet indexed.",
    "urlCheckedOn": "2026-12-14",
@@ -354,7 +354,7 @@
     "Exposure monitoring"
    ],
    "setting": "Military",
-   "exposure": "Repetitive low-level blast",
+   "exposure": "Low-level blast",
    "url": "https://media.defense.gov/2024/Aug/09/2003521276/-1/-1/1/DEPARTMENT-OF-DEFENSE-REQUIREMENTS-FOR-MANAGING-BRAIN-HEALTH-RISKS-FROM-BLAST-OVERPRESSURE-OSD005281-24-RES-FINAL.PDF",
    "note": "Memorandum for senior Pentagon leadership, combatant commanders, and defense agency and field activity directors. Sets an interim blast overpressure exposure safety guideline of 4 psi and rescinds the Assistant Secretary of Defense for Readiness interim guidance of November 4, 2022.",
    "urlCheckedOn": "2026-12-31",

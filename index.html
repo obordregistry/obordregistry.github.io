@@ -412,7 +412,7 @@ function obordStart(){
   // Exposure groups for the catalog headings. An occupational proxy stands for low-level exposure.
   var EXPG={
     hlb:["High-level blast"],
-    llb:["Repetitive low-level blast","Occupational proxy"],
+    llb:["Low-level blast","Occupational proxy"],
     mix:["High-level and low-level blast","High-level blast and occupational proxy","Blast exposure, multiple definitions"]
   };
   function inExp(d,k){ return !k || EXPG[k].indexOf(d.exposure)!==-1; }
@@ -923,7 +923,8 @@ function obordStart(){
     organSel=p.getAll("organ").filter(function(g){ return ORGANS.indexOf(g)!==-1; }); syncOrgans();
     if(p.get("organmode")==="all"){ organMode="all"; setMode($("organ-mode"),"all"); }
     ["approach","timing"].forEach(function(k){ methSel[k]=p.getAll(k).filter(function(v){ return METH[k].indexOf(v)!==-1; }); }); syncMeth();
-    FIELDS.forEach(function(f){ var v=p.get(f[0]), s=el(f[1]); if(v && Array.prototype.some.call(s.options,function(o){ return o.value===v; })) s.value=v; });
+    // Links made before the low-level tag was renamed still open.
+    FIELDS.forEach(function(f){ var v=p.get(f[0]), s=el(f[1]); if(v==="Repetitive low-level blast") v="Low-level blast"; if(v && Array.prototype.some.call(s.options,function(o){ return o.value===v; })) s.value=v; });
     var from=p.get("from"), to=p.get("to");
     if(from && !to && PRESETS.indexOf(from)!==-1) $("t-"+from).checked=true;
     else if(/^\d{4}$/.test(from||"")||/^\d{4}$/.test(to||"")){ $("t-custom").checked=true; if(/^\d{4}$/.test(from||"")) yrFrom.value=from; if(/^\d{4}$/.test(to||"")) yrTo.value=to; }

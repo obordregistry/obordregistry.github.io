@@ -39,7 +39,7 @@ HOLD (decision "hold"): use only when the title and abstract together cannot est
 
 TAGGING (only for "include"):
 - Choose each tag from the allowed values. Use "Not stated in abstract" when the abstract does not say.
-- Exposure: blast from the person's own side during weapons fire, breaching, demolition, or training is "Repetitive low-level blast", whether the study measures people or the pressure around the weapon, vehicle, or charge. "High-level blast" is for explosions that strike people, such as IEDs, mines, incoming fire, attacks, and accidents.
+- Exposure: blast from the person's own side during weapons fire, breaching, demolition, or training is "Low-level blast", for one exposure or many, whether the study measures people or the pressure around the weapon, vehicle, or charge. "High-level blast" is for explosions that strike people, such as IEDs, mines, incoming fire, attacks, and accidents.
 - Topic: use "Brain injury mechanisms" only when the study examines the brain or nervous system. Use "Injury mechanisms, other organ systems" for how blast injures any other organ system, such as the eye, ear, lungs, heart, abdomen, or limbs.
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
@@ -105,7 +105,7 @@ RULES
 The model can choose only from these values. Any other answer is discarded.
 
 - **Setting:** Military; Law enforcement; Military and law enforcement; Civilian occupational; Civilian, non-occupational; Not setting-specific; Not stated in abstract
-- **Exposure:** High-level blast; Repetitive low-level blast; High-level and low-level blast; Occupational proxy; High-level blast and occupational proxy; Blast exposure, multiple definitions; Not stated in abstract
+- **Exposure:** High-level blast; Low-level blast; High-level and low-level blast; Occupational proxy; High-level blast and occupational proxy; Blast exposure, multiple definitions; Not stated in abstract
 - **Evidence stream:** Exposure and outcome; Diagnostic accuracy; Mitigation; Epidemiology
 - **Report category:** U.S. government reports; Reports to Congress; NATO; NATO member-country reports; Allied nation reports; Not a government or NATO report
 - **Report publication type:** Technical report; Report to Congress; Testimony; GAO report; CRS report; Proceedings; Guideline; Evidence synthesis; Surveillance report; Commissioned study
