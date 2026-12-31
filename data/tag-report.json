@@ -1,1526 +1,42 @@
 {
- "at": "2026-12-31T20:08:01.862Z",
+ "at": "2026-12-31T20:12:08.508Z",
  "model": "claude-haiku-5-5",
  "applied": false,
  "usage": {
-  "input": 285724,
-  "output": 30861
+  "input": 196136,
+  "output": 22141
  },
  "rows": [
   {
-   "no": 73,
-   "title": "Cryoneurolysis of auriculotemporal nerve for treatment of otalgia",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42270145/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "exposure answer not supported: High-level and low-level blast"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level and low-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "Army veteran",
-    "exposure": "blast-related mild traumatic brain injury",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast-related mild traumatic brain injury"
-     },
-     {
-      "name": "Migraine",
-      "words": "initially diagnosed with vestibular migraine"
-     },
-     {
-      "name": "Headache",
-      "words": "significant improvement in headache symptoms"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "chronic right otalgia and dizziness"
-     },
-     {
-      "name": "Tinnitus",
-      "words": "transient worsening of tinnitus, ear pressure and dizziness"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "blast-related mild traumatic brain injury"
-     },
-     {
-      "name": "Auditory",
-      "words": "tinnitus, ear pressure"
-     },
-     {
-      "name": "Vestibular",
-      "words": "dizziness"
-     }
-    ]
-   }
-  },
-  {
-   "no": 81,
-   "title": "Diagnostic and Prognostic Significance of the S100 Biomarker in Blast-related Closed Traumatic Brain Injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42136272/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Prospective cohort"
-   },
-   "words": {
-    "setting": "military personnel with blast‑related closed TBI",
-    "exposure": "blast-related closed TBI",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast-related closed traumatic brain injury"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "Traumatic Brain Injury (TBI) is a frequent cause of long‑term disability"
-     }
-    ]
-   }
-  },
-  {
-   "no": 165,
-   "title": "Longitudinal Assessment of Selective Motor Dysfunction in Service Members With Combat-Related Mild TBI",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/39276312/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss"
-     ],
-     [
-      "Traumatic brain injury"
-     ]
-    ],
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Prospective cohort"
-   },
-   "words": {
-    "setting": "U.S. Military personnel",
-    "exposure": "with and without blast-related mild TBI | blunt impact mild TBI",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "combat-related mild TBI"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "gross motor function"
-     }
-    ]
-   }
-  },
-  {
-   "no": 222,
-   "title": "Flow field distribution and overpressure characteristics inside the crew compartment of a truck-mounted howitzer under the effect of muzzle blast",
-   "link": "https://doi.org/10.1016/j.dt.2024.09.008",
-   "abstract": true,
-   "diff": {
-    "setting": [
-     "Military",
-     "Not setting-specific"
-    ],
-    "preclinical": [
-     false,
-     true
-    ],
-    "type": [
-     "Laboratory or field test",
-     "Modeling or simulation"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "muzzle blast overpressure",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Not stated in abstract",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 250,
-   "title": "Five‐Year Serial Brain MRI Analysis of Military Members Exposed to Chronic Sub‐Concussive Overpressures",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/38760963/",
-   "abstract": true,
-   "diff": {
-    "exposure": [
-     "Low-level blast",
-     "High-level and low-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Cognitive problems and memory loss"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level and low-level blast",
-    "type": "Prospective cohort"
-   },
-   "words": {
-    "setting": "Canadian Special Operations Forces Command conducts explosives operations and training",
-    "exposure": "multiple repeated blast exposures | Chronic Sub‐Concussive Overpressures",
-    "conditions": [
-     {
-      "name": "Chronic traumatic encephalopathy and neurodegeneration",
-      "words": "chronic traumatic encephalopathy"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": ""
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "brain MRI findings"
-     }
-    ]
-   }
-  },
-  {
-   "no": 295,
-   "title": "Model matters: Differential outcomes in traumatic optic neuropathy pathophysiology between blunt and blast-wave mediated head injuries",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/37995952/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss"
-     ],
-     [
-      "Traumatic brain injury"
-     ]
-    ],
-    "organs": [
-     [
-      "Brain and nervous system",
-      "Visual and ocular"
-     ],
-     [
-      "Brain and nervous system"
-     ]
-    ],
-    "setting": [
-     "Not stated in abstract",
-     "Not setting-specific"
-    ],
-    "exposure": [
-     "High-level and low-level blast",
-     "High-level blast"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Vision problems",
-    "organ system without supporting words: Visual and ocular"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "two different animal models of TBI",
-    "exposure": "blast TBI | unilateral (left directed) blast and repeat blast model injury",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "two different animal models of TBI (blunt head trauma and blast TBI)"
-     },
-     {
-      "name": "Vision problems",
-      "words": "Injuries were induced in adult male mice to observe and quantify visual deficits. Optokinetic response"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "Retinal ganglion cell loss and axonal degeneration in the optic tract, superior colliculus, and lateral geniculate nuclei"
-     },
-     {
-      "name": "Visual and ocular",
-      "words": "Optokinetic response"
-     }
-    ]
-   }
-  },
-  {
-   "no": 301,
-   "title": "Prevalence and Risk Factors of Self-reported Dizziness in Post-9/11 Service Members and Veterans",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/37948221/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Dizziness, vertigo, and balance",
-      "Traumatic brain injury"
-     ],
-     [
-      "Dizziness, vertigo, and balance"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "service members and Veterans",
-    "exposure": "blast exposure",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "military TBI history, TBI (with or without blast)"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "self-reported dizziness"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Vestibular",
-      "words": "self-reported dizziness"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "TBI"
-     }
-    ]
-   }
-  },
-  {
-   "no": 312,
-   "title": "Differential effects on TDP-43, piezo-2, tight-junction proteins in various brain regions following repetitive low-intensity blast overpressure",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/37877029/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss",
-      "Anxiety disorders",
-      "Depressive disorders"
-     ]
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Military",
-    "exposure": "Low-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "military personnel exposed to breaching and heavy weapons",
-    "exposure": "repetitive low-intensity blast overpressure",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Mild traumatic brain injury (mTBI) caused by repetitive low-intensity blast overpressure"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "altered cognitive function"
-     },
-     {
-      "name": "Anxiety disorders",
-      "words": "anxiety, and depression"
-     },
-     {
-      "name": "Depressive disorders",
-      "words": "anxiety, and depression"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "different regions of the brain"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "altered cognitive function, anxiety, and depression"
-     }
-    ]
-   }
-  },
-  {
-   "no": 313,
-   "title": "Trauma symptom patterns in a large sample of military personnel outpatients: Differential relations to trauma exposure, depression, and anxiety symptoms.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/37796551/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "exposure": [
-     "Low-level blast",
-     "Blast exposure, multiple definitions"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "military personnel outpatients",
-    "exposure": "number of blasts to which they were exposed",
-    "conditions": [
-     {
-      "name": "PTSD",
-      "words": "Posttraumatic stress disorder (PTSD) results from experiencing or witnessing a traumatic event"
-     },
-     {
-      "name": "Depressive disorders",
-      "words": "depression (Zung Self-Rating Depression Scale)"
-     },
-     {
-      "name": "Anxiety disorders",
-      "words": "anxiety symptom severity (Beck Anxiety Inventory)"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "trauma symptoms; depression and anxiety symptom severities"
-     }
-    ]
-   }
-  },
-  {
-   "no": 370,
-   "title": "Mathematical model of mechanobiology of acute and repeated synaptic injury and systemic biomarker kinetics",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/36814869/",
+   "no": 77,
+   "title": "Military Mild Traumatic Brain Injury Predicts Greater Negative Metacognitive Bias",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42157310/",
    "abstract": true,
    "diff": {},
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Military",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "military operations",
-    "exposure": "repeated low level blast (LLB) waves during military heavy weapons training",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Blast induced Traumatic Brain Injury (bTBI)"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "synaptic structure integrating the dynamics of the synaptic cell adhesion molecules"
-     }
-    ]
-   }
-  },
-  {
-   "no": 439,
-   "title": "Protective Performance of Helmets and Goggles in Mitigating Brain Biomechanical Response to Primary Blast Exposure",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/35296943/",
-   "abstract": true,
-   "diff": {
-    "setting": [
-     "Military",
-     "Not setting-specific"
-    ],
-    "exposure": [
-     "High-level blast",
-     "Blast exposure, multiple definitions"
-    ],
-    "preclinical": [
-     false,
-     true
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "combat helmets",
-    "exposure": "primary blast exposure",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "intracranial pressure (ICP), cerebrospinal fluid (CSF) cavitation, and brain strain and strain rate"
-     }
-    ]
-   }
-  },
-  {
-   "no": 443,
-   "title": "Plasma biomarkers associated with deployment trauma and its consequences in post-9/11 era veterans: initial findings from the TRACTS longitudinal cohort",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/35217643/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "PTSD",
-      "Depressive disorders",
-      "Anxiety disorders"
-     ],
-     [
-      "Traumatic brain injury"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
    "notes": [
-    "condition without supporting words: Cognitive problems and memory loss, PTSD",
-    "exposure answer not supported: High-level and low-level blast"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level and low-level blast",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "post-9/11 veteran men and women",
-    "exposure": "close blast (blasts that occur within 0-10 meters) | Blast exposure, even in the absence of a diagnosable TBI",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "mild traumatic brain injury (mTBI)"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "changes in neural connectivity and congitive functioning"
-     },
-     {
-      "name": "PTSD",
-      "words": "deployment-related psychopathology"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "neurodegeneration"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "changes in neural connectivity and congitive functioning"
-     }
-    ]
-   }
-  },
-  {
-   "no": 657,
-   "title": "Brain-related proteins as serum biomarkers of acute, subconcussive blast overpressure exposure: A cohort study of military personnel",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/31408492/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss",
-      "Headache",
-      "Dizziness, vertigo, and balance"
-     ],
-     [
-      "Headache",
-      "Dizziness, vertigo, and balance",
-      "Traumatic brain injury"
-     ]
-    ],
-    "organs": [
-     [
-      "Brain and nervous system",
-      "Vestibular"
-     ],
-     [
-      "Vestibular"
-     ]
-    ],
-    "exposure": [
-     "High-level and low-level blast",
-     "Low-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Cognitive problems and memory loss",
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "Low-level blast",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "military personnel",
-    "exposure": "subconcussive blast overpressure exposure",
-    "conditions": [
-     {
-      "name": "Headache",
-      "words": "Participants reported experiencing headaches"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "Participants reported experiencing headaches, dizziness and taking longer to think. Dizziness was associated with reaction time decrements"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "taking longer to think"
-     },
-     {
-      "name": "Traumatic brain injury",
-      "words": "UCH-L1 elevation had a weak association with mTBI/concussion history"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "serum Nf-L, tau, Aβ-40, and Aβ-42 elevation after overpressure exposure; simple reaction time (SRT) was slowed"
-     },
-     {
-      "name": "Vestibular",
-      "words": "Dizziness was associated with reaction time decrements"
-     }
-    ]
-   }
-  },
-  {
-   "no": 712,
-   "title": "An Optical Fiber Transducer for Measuring Kinetics of Skull-Brain Interaction in a Surrogate Model of the Human Head Subjected to Blast Overpressure",
-   "link": "https://doi.org/10.1109/jsen.2018.2872392",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "setting": [
-     "Military",
-     "Not setting-specific"
-    ],
-    "exposure": [
-     "High-level blast",
-     "Blast exposure, multiple definitions"
-    ],
-    "preclinical": [
-     false,
-     true
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Laboratory or field test"
-   },
-   "words": {
-    "setting": "protective headgear during blast exposure",
-    "exposure": "blast overpressure",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Not stated in abstract",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 783,
-   "title": "The effects of repeated low-level blast exposure on hearing in marines",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/28937017/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Hearing loss"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Auditory"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Prospective cohort",
-     "Field study, repeated measures"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Hearing loss",
-    "organ system without supporting words: Auditory"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "Low-level blast",
-    "type": "Field study, repeated measures"
-   },
-   "words": {
-    "setting": "Military Service Members specialized in blast explosive training called \"Breachers\"",
-    "exposure": "repeated low-level blast exposure",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "auditory changes due to repeated low-level blast exposures; pure-tone testing; hearing thresholds"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "hearing thresholds; distortion product otoacoustic emissions; speech-in-noise (SIN) measures"
-     }
-    ]
-   }
-  },
-  {
-   "no": 791,
-   "title": "Transcriptional Changes in the Mouse Retina after Ocular Blast Injury: A Role for the Immune System",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/28599600/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Visual and ocular"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Visual and ocular, Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "Ocular blast injury is a major medical concern for soldiers and explosion victims",
-    "exposure": "single 50-psi overpressure air wave blast injury",
-    "conditions": [
-     {
-      "name": "Vision problems",
-      "words": "progressive loss of visual function and retinal ganglion cells (RGCs)"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Visual and ocular",
-      "words": "ocular blast injury; loss of visual function and retinal ganglion cells (RGCs)"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "retinal ganglion cells (RGCs); axon injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 867,
-   "title": "Astrocyte Reactivity Following Blast Exposure Involves Aberrant Histone Acetylation",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/27551260/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Cognitive problems and memory loss"
-     ],
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss"
-     ]
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "Blast induced neurotrauma (BINT) is a prevalent injury within military and civilian populations.",
-    "exposure": "subjected to either a 10 or 17 psi blast overpressure within an Advanced Blast Simulator (ABS)",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast induced neurotrauma (BINT)"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "Memory impairments were measured using the Novel Object Recognition (NOR) test"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "prefrontal cortex (PFC)"
-     }
-    ]
-   }
-  },
-  {
-   "no": 874,
-   "title": "Characterisation of interface astroglial scarring in the human brain after blast exposure: a post-mortem case series",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/27291520/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Brain and nervous system",
-    "setting answer not supported: Military and law enforcement",
-    "exposure answer not supported: High-level and low-level blast"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military and law enforcement",
-    "exposure": "High-level and low-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "male military service members with chronic blast exposures | male civilian (ie, non-military) cases",
-    "exposure": "three cases with acute blast exposure | severe blast exposures",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "traumatic brain injuries"
-     },
-     {
-      "name": "PTSD",
-      "words": "All cases of chronic blast exposure had an antemortem diagnosis of post traumatic stress disorder."
-     },
-     {
-      "name": "Chronic traumatic encephalopathy and neurodegeneration",
-      "words": "astroglial scarring"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "brain specimens; astroglial scarring involved the subpial glial plate, penetrating cortical blood vessels"
-     }
-    ]
-   }
-  },
-  {
-   "no": 886,
-   "title": "Tau Oligomers Derived from Traumatic Brain Injury Cause Cognitive Impairment and Accelerate Onset of Pathology in Htau Mice",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/26729399/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss",
-      "Chronic traumatic encephalopathy and neurodegeneration"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury, Cognitive problems and memory loss, Chronic traumatic encephalopathy and neurodegeneration",
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "blast-induced TBI",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Tau Oligomers Derived from Traumatic Brain Injury; blast-induced TBI; fluid percussion injury-induced TBI"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "Cognitive Impairment; cognitive changes immediately post-injury; accelerated onset of cognitive deficits"
-     },
-     {
-      "name": "Chronic traumatic encephalopathy and neurodegeneration",
-      "words": "neurodegeneration; neurodegenerative tauopathies; Tau aggregation is a pathological feature of numerous neurodegenerative disorders"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "tau oligomers from brains of rats; injected into hippocampi of mice overexpressing human tau; cognitively evaluated"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1013,
-   "title": "Considerations for animal models of blast-related traumatic brain injury and chronic traumatic encephalopathy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/25478023/",
-   "abstract": true,
-   "diff": {
-    "exposure": [
-     "High-level blast",
-     "Not stated in abstract"
-    ],
-    "preclinical": [
-     true,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Cognitive problems and memory loss"
+    "exposure has no supporting words: Occupational proxy"
    ],
    "said": {
     "preclinical": false,
     "setting": "Military",
     "exposure": "Not stated in abstract",
-    "type": "Narrative review"
+    "type": "Cross-sectional"
    },
    "words": {
-    "setting": "military blast exposure",
+    "setting": "post-9/11 veterans",
     "exposure": "",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "blast-related traumatic brain injury"
+      "words": "military mild traumatic brain injury (mTBI)"
      },
      {
       "name": "Cognitive problems and memory loss",
-      "words": "frontal lobe function"
-     },
-     {
-      "name": "Headache",
-      "words": "post-traumatic headache"
+      "words": "deficits in global metacognition; objective cognitive performance (attention, memory, executive composite)"
      },
      {
       "name": "PTSD",
-      "words": "post-traumatic stress disorder"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "postconcussive syndrome"
-     },
-     {
-      "name": "Chronic traumatic encephalopathy and neurodegeneration",
-      "words": "chronic traumatic encephalopathy, a tau protein neurodegenerative disease"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "acute brain injury and chronic sequelae, including postconcussive syndrome, post-traumatic stress disorder, post-traumatic headache, and chronic traumatic encephalopathy"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1044,
-   "title": "The Natural History of Acute Recovery of Blast-induced Mild Traumatic Brain Injury: A Case Series During War (I12-2.002)",
-   "link": "https://doi.org/10.1212/wnl.82.10_supplement.i12-2.002",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "Post-concussive syndrome",
-      "Dizziness, vertigo, and balance"
-     ],
-     [
-      "Traumatic brain injury",
-      "Dizziness, vertigo, and balance"
-     ]
-    ],
-    "organs": [
-     [
-      "Brain and nervous system",
-      "Vestibular"
-     ],
-     [
-      "Brain and nervous system"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Post-concussive syndrome",
-    "organ system without supporting words: Musculoskeletal and extremity"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "military service members",
-    "exposure": "blast exposure",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast-induced mild traumatic brain injury"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "acute concussion/mTBI associated with blast exposure"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "a balance assessment, the Balance Error Scoring System (BESS)"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "blast-induced mild traumatic brain injury"
-     },
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 1139,
-   "title": "Iatrogenic Risk in the Management of Mild Traumatic Brain Injury among Combat Veterans: A Case Illustration and Commentary",
-   "link": "https://doi.org/10.4172/2329-9096.1000105",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "exposure answer not supported: High-level blast and occupational proxy"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast and occupational proxy",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "combat veterans of the Iraq and Afghanistan wars",
-    "exposure": "severe peri-trauma characteristics attributed to blast exposure | combat veterans of the Iraq and Afghanistan wars",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "mild traumatic brain injury (mTBI)"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "repeated examination for cognitive symptoms reportedly due to mTBI"
-     },
-     {
-      "name": "PTSD",
-      "words": "psychiatric disturbance, including posttraumatic stress disorder"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "mild traumatic brain injury (mTBI)"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1166,
-   "title": "Development of a Finite Element Model for Blast Brain Injury and the Effects of CSF Cavitation",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/22298329/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Post-concussive syndrome",
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "combat personnel seen in the current conflicts in Iraq and Afghanistan",
-    "exposure": "Blast-related traumatic brain injury is the most prevalent injury for combat personnel",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Blast-related traumatic brain injury is the most prevalent injury"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": ""
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "FE head and brain model; mechanical response of the head and brain to blast loading"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1220,
-   "title": "A mouse model of blast-induced mild traumatic brain injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/21946269/",
-   "abstract": true,
-   "diff": {
-    "exposure": [
-     "High-level and low-level blast",
-     "Low-level blast"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Anxiety disorders",
-    "setting answer not supported: Military and law enforcement"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Military and law enforcement",
-    "exposure": "Low-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "battlefield or at a terror-attack site",
-    "exposure": "replicate, as closely as possible, low-level blast trauma in the battlefield or at a terror-attack site",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "A mouse model of blast-induced mild traumatic brain injury"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "cognitive and behavioral tests revealed significantly decreased performance"
-     },
-     {
-      "name": "Anxiety disorders",
-      "words": "cognitive, emotional and behavioral disturbances"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "A mouse model of blast-induced mild traumatic brain injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1292,
-   "title": "Experimental Study of Blast-Induced Traumatic Brain Injury Using a Physical Head Model",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/20058556/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury",
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Laboratory or field test"
-   },
-   "words": {
-    "setting": "validation and calibration data for computer simulation models of blast brain injuries",
-    "exposure": "PETN plastic sheet explosive (explosive yield of 13.24 kJ and TNT equivalent mass of 2.87 grams",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Experimental Study of Blast-Induced Traumatic Brain Injury; biomechanics of blast traumatic brain injury"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "intracranial biomechanical responses; brain simulant; blast traumatic brain injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1359,
-   "title": "Radiolucent shrapnel injuries in war veterans: a retrospective clinical observational study from a rehabilitation medicine perspective",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/41906967/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Fatigue"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Musculoskeletal and extremity"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "war veterans",
-    "exposure": "blast-exposed veterans | shrapnel injuries",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "Persistent focal pain was documented in 30 patients"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1375,
-   "title": "Neutrophil Gelatinase-Associated Lipocalin: A Shared Early Biomarker of Remote Organ Dysfunction in Blast-Induced Extremity Trauma",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/40869116/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     []
-    ],
-    "setting": [
-     "Not stated in abstract",
-     "Not setting-specific"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "blast-polytrauma models",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Pulmonary",
-      "words": "lung"
-     },
-     {
-      "name": "Abdominal and gastrointestinal",
-      "words": "liver"
-     },
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "blast-induced extremity trauma"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1397,
-   "title": "Analyzing the contribution of helmet components to underwash effect under blast load",
-   "link": "https://doi.org/10.1007/s10409-024-24011-x",
-   "abstract": false,
-   "diff": {
-    "setting": [
-     "Military",
-     "Not setting-specific"
-    ],
-    "preclinical": [
-     false,
-     true
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "Not stated in abstract",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Not stated in abstract",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 1429,
-   "title": "Modelling Blast Brain Injury",
-   "link": "https://doi.org/10.1007/978-3-031-10355-1_32",
-   "abstract": false,
-   "diff": {
-    "exposure": [
-     "Not stated in abstract",
-     "High-level blast"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not stated in abstract",
-    "exposure": "High-level blast",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "Modelling Blast Brain Injury",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Blast Brain Injury"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "Modelling Blast Brain Injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1433,
-   "title": "Military Traumatic Brain Injury: Special Considerations",
-   "link": "https://doi.org/10.1891/9780826143051.0031",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss",
-      "Headache",
-      "Sleep disturbance",
-      "PTSD",
-      "Depressive disorders",
-      "Anxiety disorders",
-      "Post-concussive syndrome"
-     ],
-     [
-      "Traumatic brain injury",
-      "Cognitive problems and memory loss",
-      "PTSD",
-      "Depressive disorders",
-      "Anxiety disorders",
-      "Headache",
-      "Sleep disturbance"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Cardiovascular"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "service members involved in the recent conflicts in the Middle East",
-    "exposure": "A blast-related TBI can result from exposure to any explosive, including an improvised explosive device, rocket propelled grenade, land mine, or other artillery or bomb.",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Traumatic brain injury (TBI)"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "cognitive complaints"
-     },
-     {
-      "name": "PTSD",
-      "words": "posttraumatic stress disorder"
+      "words": "post-traumatic stress disorder (PTSD)"
      },
      {
       "name": "Depressive disorders",
@@ -1528,50 +44,256 @@
      },
      {
       "name": "Anxiety disorders",
-      "words": "anxiety"
-     },
-     {
-      "name": "Headache",
-      "words": "headaches"
-     },
-     {
-      "name": "Sleep disturbance",
-      "words": "Sleep disturbance is highly prevalent following military-related TBI"
+      "words": "anxiety/stress"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "Traumatic brain injury (TBI)"
-     },
-     {
-      "name": "Cardiovascular",
-      "words": ""
+      "words": "military mild traumatic brain injury (mTBI); objective cognitive performance (attention, memory, executive composite)"
      }
     ]
    }
   },
   {
-   "no": 1494,
-   "title": "Computational modeling of blast exposure associated with recoilless weapons combat training",
-   "link": "https://doi.org/10.1007/s00193-017-0755-3",
-   "abstract": false,
+   "no": 240,
+   "title": "Sphingolipid changes in mouse brain and plasma after mild traumatic brain injury at the acute phases",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/38937745/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "condition may be background only: Traumatic brain injury"
+   ],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "High-level blast",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "Wildtype mice were exposed to air-blast-mediated mTBI",
+    "exposure": "air-blast-mediated mTBI, with blast exposure set at 50-psi on the left cranium",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "mild traumatic brain injury (mTBI)"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "long-term neurological dysfunction"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "Sphingolipid profile was analyzed in brain tissue and plasma"
+     }
+    ]
+   }
+  },
+  {
+   "no": 241,
+   "title": "Effects of Blast- and Impact-Related Concussion on Persistent Sleep Problems",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/38916404/",
+   "abstract": true,
    "diff": {
-    "preclinical": [
-     false,
-     false
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Sleep disturbance",
+      "PTSD",
+      "Depressive disorders",
+      "Post-concussive syndrome"
+     ],
+     [
+      "Traumatic brain injury",
+      "Sleep disturbance",
+      "PTSD",
+      "Depressive disorders"
+     ]
     ]
    },
+   "notes": [
+    "exposure may be: High-level blast and occupational proxy"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast and occupational proxy",
+    "type": "Retrospective cohort"
+   },
+   "words": {
+    "setting": "post-deployment military population; active duty enlisted US Marines",
+    "exposure": "high-level blast [HLB] vs impact | occupational risk of low-level blast",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Blast- and Impact-Related Concussion; mbTBI vs none; miTBI vs none"
+     },
+     {
+      "name": "Sleep disturbance",
+      "words": "Persistent Sleep Problems; persistent sleep problems 6 months after return from deployment; Sleep problems at return from deployment"
+     },
+     {
+      "name": "PTSD",
+      "words": "probable posttraumatic stress disorder (PTSD)"
+     },
+     {
+      "name": "Depressive disorders",
+      "words": "depression"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "Blast- and Impact-Related Concussion on Persistent Sleep Problems; mbTBI vs none; probable posttraumatic stress disorder (PTSD)"
+     }
+    ]
+   }
+  },
+  {
+   "no": 280,
+   "title": "Exposure to Low-Intensity Blast Increases Clearance of Brain Amyloid Beta",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/38183627/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [],
+     [
+      "Traumatic brain injury"
+     ]
+    ],
+    "setting": [
+     "Not stated in abstract",
+     "Military"
+    ]
+   },
+   "notes": [
+    "exposure may be: Low-level blast"
+   ],
+   "said": {
+    "preclinical": true,
+    "setting": "Military",
+    "exposure": "Low-level blast",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "long-term effects of exposure to blast overpressure are an important health concern in military personnel",
+    "exposure": "low-intensity blast overpressure event",
+    "conditions": [
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "Alzheimer's disease"
+     },
+     {
+      "name": "Traumatic brain injury",
+      "words": "non-blast traumatic brain injury (TBI)"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "brain Aβ levels, production, and clearance mechanisms"
+     }
+    ]
+   }
+  },
+  {
+   "no": 304,
+   "title": "57 Olfaction in Veterans with a History of Deployment-Related Mild Traumatic Brain Injury",
+   "link": "https://doi.org/10.1017/s1355617723002618",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Cognitive problems and memory loss",
+      "Headache",
+      "PTSD",
+      "Depressive disorders"
+     ],
+     [
+      "Traumatic brain injury",
+      "Headache",
+      "PTSD",
+      "Depressive disorders"
+     ]
+    ]
+   },
+   "notes": [
+    "exposure may be: High-level blast"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Cross-sectional"
+   },
+   "words": {
+    "setting": "combat veterans; veterans with a deployment-related mTBI",
+    "exposure": "exposed to a higher number of blasts and being positioned closer to the nearest primary blast",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "deployment-related mild traumatic brain injury; mild traumatic brain injury (mTBI)"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "Olfactory impairments in military populations are highly prevalent"
+     },
+     {
+      "name": "Headache",
+      "words": "chronic headaches"
+     },
+     {
+      "name": "Hearing loss",
+      "words": ""
+     },
+     {
+      "name": "PTSD",
+      "words": "posttraumatic stress disorder (PTSD)"
+     },
+     {
+      "name": "Depressive disorders",
+      "words": "depression"
+     },
+     {
+      "name": "Dizziness, vertigo, and balance",
+      "words": ""
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "Participants underwent a neurological examination; Olfactory function was examined"
+     },
+     {
+      "name": "Auditory",
+      "words": "tympanic membrane perforation"
+     },
+     {
+      "name": "Musculoskeletal and extremity",
+      "words": "combat-related extracranial injuries"
+     }
+    ]
+   }
+  },
+  {
+   "no": 306,
+   "title": "Development of the B last O rdnance and O ccupational Exposure M easure for Self-Reported Lifetime Blast Exposures",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/35855546/",
+   "abstract": true,
+   "diff": {},
    "notes": [],
    "said": {
     "preclinical": false,
     "setting": "Military",
-    "exposure": "Not stated in abstract",
-    "type": "Modeling or simulation"
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Other"
    },
    "words": {
-    "setting": "recoilless weapons combat training",
-    "exposure": "",
+    "setting": "service members (SMs)",
+    "exposure": "lifetime blast exposures",
     "conditions": [],
     "organs": [
      {
@@ -1582,131 +304,109 @@
    }
   },
   {
-   "no": 1503,
-   "title": "Computational modeling of blast wave interaction with a human body and assessment of traumatic brain injury",
-   "link": "https://doi.org/10.1007/s00193-017-0740-x",
-   "abstract": false,
-   "diff": {
-    "exposure": [
-     "Not stated in abstract",
-     "High-level blast"
-    ]
-   },
-   "notes": [],
+   "no": 335,
+   "title": "Upregulation of multiple toll-like receptors in ferret brain after blast exposure: Potential targets for treatment",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/37391063/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "exposure may be: High-level blast"
+   ],
    "said": {
     "preclinical": true,
-    "setting": "Not stated in abstract",
+    "setting": "Not setting-specific",
     "exposure": "High-level blast",
-    "type": "Modeling or simulation"
+    "type": "Animal study"
    },
    "words": {
-    "setting": "",
-    "exposure": "blast wave interaction with a human body",
+    "setting": "Not stated in abstract",
+    "exposure": "We exposed ferrets to tightly coupled repeated blasts",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "traumatic brain injury"
+      "words": "blast-induced traumatic brain injury; bTBI"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "traumatic brain injury"
+      "words": "upregulated in the brain; brain regions; blast-induced traumatic brain injury"
      }
     ]
    }
   },
   {
-   "no": 1580,
-   "title": "Sound Induced Vertigo: Superior Canal Dehiscence Resulting From Blast Exposure",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/22218137/",
+   "no": 373,
+   "title": "Acute metabolic alterations in the hippocampus are associated with decreased acetylation after blast induced TBI",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/36635559/",
    "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Dizziness, vertigo, and balance"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Vestibular",
-      "Auditory"
-     ],
-     [
-      "Vestibular",
-      "Visual and ocular"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Dizziness, vertigo, and balance"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "military or terrorist blast exposure",
-    "exposure": "military or terrorist blast exposure",
-    "conditions": [
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "Sound induced vertigo; balance or visual changes"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Vestibular",
-      "words": "Sound induced vertigo caused by superior canal dehiscence (SCD)"
-     },
-     {
-      "name": "Visual and ocular",
-      "words": "balance or visual changes"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1641,
-   "title": "Influence of Blast Directionality, Intensity, and Combat Helmet Use on Head Surface Pressure Responses",
-   "link": "https://doi.org/10.4271/09-14-03-0017",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     true
-    ]
-   },
+   "diff": {},
    "notes": [],
    "said": {
     "preclinical": true,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Laboratory or field test"
+    "setting": "Not setting-specific",
+    "exposure": "High-level and low-level blast",
+    "type": "Animal study"
    },
    "words": {
-    "setting": "recent military conflicts",
-    "exposure": "overpressures of approximately 16 and 24 psi using a large advanced blast simulator",
-    "conditions": [],
+    "setting": "Blast induced TBI is common among military personnels as well as war affected civilians",
+    "exposure": "different intensities of blast exposure | repeated exposure of blast wave",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Blast induced Traumatic brain injury (BI-TBI); Mild TBI; Moderate TBI; Repetitive mild TBI"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "affect their cognition"
+     }
+    ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "traumatic brain injuries"
+      "words": "hippocampus; metabolic alterations; astrogliosis; cognition"
      }
     ]
    }
   },
   {
-   "no": 1668,
-   "title": "Blast-induced traumatic brain injury: clinical characteristics and therapeutic potential of Neuromidin®",
-   "link": "https://doi.org/10.30978/unj2026-2-30",
+   "no": 476,
+   "title": "Research Letter: Blast Exposure and Brain Volume",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33656482/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level and low-level blast",
+    "type": "Cross-sectional"
+   },
+   "words": {
+    "setting": "Iraq and Afghanistan combat veterans",
+    "exposure": "Maximum blast pressure experienced from a blast event represented blast severity",
+    "conditions": [
+     {
+      "name": "PTSD",
+      "words": "posttraumatic stress disorder (PTSD) diagnosis; current and lifetime PTSD diagnosis"
+     },
+     {
+      "name": "Traumatic brain injury",
+      "words": "history of deployment mild TBI; history of traumatic brain injury (TBI)"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "bilateral volume of hippocampus, anterior cingulate cortex, amygdala, orbitofrontal cortex, precuneus, and insula; magnetic resonance imaging"
+     }
+    ]
+   }
+  },
+  {
+   "no": 524,
+   "title": "18F-FDG PET Combined With MR Spectroscopy Elucidates the Progressive Metabolic Cerebral Alterations After Blast-Induced Mild Traumatic Brain Injury in Rats",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33815036/",
    "abstract": true,
    "diff": {
     "cond": [
@@ -1714,508 +414,82 @@
       "Traumatic brain injury",
       "Cognitive problems and memory loss"
      ],
-     []
-    ],
-    "organs": [
      [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
+      "Traumatic brain injury"
      ]
-    ],
-    "preclinical": [
-     false,
-     false
     ]
    },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury, Cognitive problems and memory loss, Sleep disturbance, Dizziness, vertigo, and balance",
-    "organ system without supporting words: Brain and nervous system"
-   ],
+   "notes": [],
    "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
+    "preclinical": true,
+    "setting": "Not setting-specific",
     "exposure": "High-level blast",
-    "type": "Randomized trial"
+    "type": "Animal study"
    },
    "words": {
     "setting": "",
-    "exposure": "blast-induced traumatic brain injury",
+    "exposure": "exposed to a single blast (mTBI group)",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "Blast-induced traumatic brain injury; patients who have suffered blast-induced traumatic brain injury; mild traumatic brain injury"
+      "words": "blast-induced mild traumatic brain injury (mTBI) patients"
      },
      {
       "name": "Cognitive problems and memory loss",
-      "words": "recovery of cognitive functions; Addenbrooke’s Cognitive Examination III (ACE III); decreased cognitive performance"
-     },
-     {
-      "name": "Sleep disturbance",
-      "words": ""
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
       "words": ""
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "bioelectrical activity of the brain using electroencephalography (EEG); cognitive functions; autonomic nervous system function"
+      "words": "18F-FDG uptake showed a transient increase in the amygdala and somatosensory cortex; MR spectroscopy showed inflammation marker myo-inositol"
      }
     ]
    }
   },
   {
-   "no": 1744,
-   "title": "Quantifying Real-Time Dynamic Responses and Damage Mechanics of Human Tympanic Membranes Exposed to Blast Waves",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/40212103/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Auditory"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "setting": [
-     "Not stated in abstract",
-     "Not setting-specific"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury",
-    "organ system without supporting words: Auditory"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Laboratory or field test"
-   },
-   "words": {
-    "setting": "Not stated in abstract",
-    "exposure": "high-intensity acoustical events, such as blasts | exposed to blasts using a novel system | different levels of blast overpressures",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "blast-induced auditory injuries"
-     },
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast-induced auditory injuries"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "tympanic membrane (TM, or eardrum) response to high-intensity acoustical events"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1750,
-   "title": "Nebulized M2 macrophage-derived nanovesicles for the treatment of explosion-induced acute lung injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/40187079/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Pulmonary"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "setting": [
-     "Not stated in abstract",
-     "Not setting-specific"
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Pulmonary",
-    "exposure answer not supported: High-level blast"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "industrial and military contexts",
-    "exposure": "gas explosion-induced acute lung injury; established murine model of blast-induced ALI",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Pulmonary",
-      "words": "acute lung injury; lung injury scores; injured lung tissue"
-     }
-    ]
-   }
-  },
-  {
-   "no": 1792,
-   "title": "Military Traumatic Brain Injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/38945651/",
-   "abstract": true,
-   "diff": {
-    "exposure": [
-     "Blast exposure, multiple definitions",
-     "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Post-concussive syndrome",
-    "organ system without supporting words: Musculoskeletal and extremity",
-    "setting answer not supported: Military"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "Military TBIs of all severities; Military and veteran health settings",
-    "exposure": "Blast-related TBI in combat settings",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Traumatic brain injury (TBI) in the military"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "persistent sequelae"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "Traumatic brain injury (TBI) in the military"
-     },
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "Blast-related TBI in combat settings is often accompanied by other physical injuries"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2034,
-   "title": "Early Tympanoplasty Using a Synthetic Biomembrane for Military-Related Blast Induced Large Tympanic Membrane Perforation",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/29635523/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "military troops",
-    "exposure": "following a massive explosion",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "lower conductive hearing loss"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "large barotraumatic tympanic membrane perforation"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2035,
-   "title": "Lower Limb Posture Affects the Mechanism of Injury in Under-Body Blast",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/30276492/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     true,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Musculoskeletal and extremity"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Laboratory or field test"
-   },
-   "words": {
-    "setting": "Service Members",
-    "exposure": "a mine to injure the limb",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "lower limb posture; extremity injury; foot and ankle; tibia"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2082,
-   "title": "Experimental models and investigations of blast-induced traumatic brain injury",
-   "link": "https://doi.org/10.1007/s00193-017-0794-9",
-   "abstract": false,
-   "diff": {
-    "setting": [
-     "Not stated in abstract",
-     "Not setting-specific"
-    ],
-    "exposure": [
-     "Not stated in abstract",
-     "High-level blast"
-    ],
-    "type": [
-     "Animal study",
-     "Narrative review"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "blast-induced traumatic brain injury",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast-induced traumatic brain injury"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "blast-induced traumatic brain injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2088,
-   "title": "Experimental blunt chest trauma-induced myocardial inflammation and alteration of gap-junction protein connexin 43",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/29121655/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Cardiovascular",
-      "Pulmonary"
-     ],
-     [
-      "Pulmonary"
-     ]
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Cardiovascular"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "Not stated in abstract",
-    "exposure": "Experimental blunt chest trauma was induced by a blast wave in rats",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Cardiovascular",
-      "words": "myocardial inflammation; cardiac injury patterns; cardiac inflammation and structural alterations in cardiac tissue"
-     },
-     {
-      "name": "Pulmonary",
-      "words": "Severe blunt chest trauma in humans is associated with high mortality rates"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2181,
-   "title": "The Cornea after Primary Blast Trauma",
-   "link": "https://doi.org/10.23937/2378-346x/1410040",
+   "no": 535,
+   "title": "Development of a Blast Exposure Estimator from a Department of Defense-Wide Survey Study on Military Service Members",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33138683/",
    "abstract": true,
    "diff": {
     "cond": [
      [
-      "Vision problems"
-     ],
-     []
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "U.S. Army Soldiers",
-    "exposure": "combat-related blast injury involving the head, face and either eye|primary blast trauma",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Visual and ocular",
-      "words": "seemingly uninjured eye of soldiers with blast injuries involving the head, face, and fellow eye"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2231,
-   "title": "Characteristics of laser-induced shock wave injury to the inner ear of rats",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/25467523/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Auditory"
+      "Post-concussive syndrome",
+      "Cognitive problems and memory loss"
      ],
      [
-      "Auditory",
-      "Brain and nervous system"
+      "Post-concussive syndrome"
      ]
     ]
    },
    "notes": [
-    "condition without supporting words: Dizziness, vertigo, and balance"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "blast-induced inner ear injury",
-    "exposure": "a shock wave (SW) component in the blast wave",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "sensorineural hearing loss"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": ""
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "inner ear dysfunction"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "spiral ganglion neurons"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2263,
-   "title": "Heterotopic ossification: a systematic review",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/25015927/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Musculoskeletal and extremity",
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Musculoskeletal and extremity"
+    "condition may be background only: Post-concussive syndrome"
    ],
    "said": {
     "preclinical": false,
     "setting": "Military",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Systematic review or meta-analysis"
+    "exposure": "Low-level blast",
+    "type": "Cross-sectional"
    },
    "words": {
-    "setting": "injured service personnel",
-    "exposure": "blast, amputation through the zone of injury, increased injury severity | the characteristic injury of blast-related amputations",
+    "setting": "Military service members (n = 984) were surveyed",
+    "exposure": "Long-term, repeated exposure to low-intensity blast overpressure",
     "conditions": [
      {
-      "name": "Traumatic brain injury",
-      "words": "associated brain injuries are significant risk factors in HO formation"
+      "name": "Cognitive problems and memory loss",
+      "words": "No specific condition named"
      }
     ],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "heterotopic ossification (HO) is the formation of mature lamellar bone in extraskeletal soft tissues; blast-related amputations"
-     }
-    ]
+    "organs": []
    }
   },
   {
-   "no": 2323,
-   "title": "A computational model of blast loading on the human eye",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/23591604/",
+   "no": 706,
+   "title": "Towards Identification of Correspondence Rules to Relate Traumatic Brain Injury in Different Species",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/30465151/",
    "abstract": true,
-   "diff": {
-    "setting": [
-     "Not stated in abstract",
-     "Not setting-specific"
-    ],
-    "exposure": [
-     "High-level blast",
-     "Not stated in abstract"
-    ]
-   },
+   "diff": {},
    "notes": [],
    "said": {
     "preclinical": true,
@@ -2224,34 +498,209 @@
     "type": "Modeling or simulation"
    },
    "words": {
-    "setting": "",
+    "setting": "none",
     "exposure": "",
-    "conditions": [],
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Traumatic brain injury analysis in humans; injured brain volume"
+     }
+    ],
     "organs": [
      {
-      "name": "Visual and ocular",
-      "words": "blast loading on the human eye"
-     },
-     {
-      "name": "Visual and ocular",
-      "words": "Ocular injuries from blast have increased in recent wars"
+      "name": "Brain and nervous system",
+      "words": "Traumatic brain injury analysis in humans; injured brain volume; locations of injury in the brain"
      }
     ]
    }
   },
   {
-   "no": 2354,
-   "title": "Visual Dysfunction in Combat-related Mild Traumatic Brain Injury—A Review",
-   "link": "https://doi.org/10.17925/usn.2013.09.01.61",
+   "no": 718,
+   "title": "Nanometer ultrastructural brain damage following low intensity primary blast wave exposure",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/30127104/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Cognitive problems and memory loss"
+     ],
+     [
+      "Traumatic brain injury"
+     ]
+    ]
+   },
+   "notes": [
+    "exposure may be: Low-level blast",
+    "study type may be: Narrative review"
+   ],
+   "said": {
+    "preclinical": true,
+    "setting": "Military",
+    "exposure": "Low-level blast",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "Developing a military preclinical blast model",
+    "exposure": "primary low-intensity blast mediated pathophysiology; open-field blast exposures up to 46.6 kPa",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "blast-induced mild traumatic brain injury (mTBI); primary low-intensity blast-induced TBI"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "behavioral disorders"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "ultrastructural changes in the brain; behavioral disorders"
+     }
+    ]
+   }
+  },
+  {
+   "no": 830,
+   "title": "Behavioral and inflammatory response in animals exposed to a low-pressure blast wave and supplemented with β-alanine",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28161798/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Post-concussive syndrome",
+      "PTSD",
+      "Cognitive problems and memory loss"
+     ],
+     [
+      "Traumatic brain injury",
+      "PTSD",
+      "Cognitive problems and memory loss"
+     ]
+    ]
+   },
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "High-level blast",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "Not stated in abstract",
+    "exposure": "exposed to a low-pressure blast wave",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "mild traumatic brain injury (mTBI)"
+     },
+     {
+      "name": "PTSD",
+      "words": "post-traumatic stress disorder (PTSD)"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "behavioral and cognitive responses"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "brain-derived neurotrophic factor (BDNF), neuropeptide Y, glial fibrillary acidic protein (GFAP) and tau protein expressions; brain carnosine and histidine content"
+     }
+    ]
+   }
+  },
+  {
+   "no": 912,
+   "title": "Primary Explosive Blast-induced Traumatic Brain Injury Model in PC12 Cell Culture",
+   "link": "https://doi.org/10.21769/bioprotoc.1907",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "High-level blast",
+    "type": "Laboratory or field test"
+   },
+   "words": {
+    "setting": "battlefield blast exposure",
+    "exposure": "real military explosive charges to more accurately represent battlefield blast exposure",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "traumatic brain injury event"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "dissociated neurons; functional activity"
+     }
+    ]
+   }
+  },
+  {
+   "no": 953,
+   "title": "Concept to commercialization of a MEMS-based blast dosimetry system",
+   "link": "https://doi.org/10.1109/transducers.2015.7180916",
+   "abstract": true,
+   "diff": {
+    "organs": [
+     [
+      "Not stated in abstract"
+     ],
+     [
+      "Brain and nervous system"
+     ]
+    ]
+   },
+   "notes": [
+    "condition may be missing: Traumatic brain injury",
+    "condition may be missing: Cognitive problems and memory loss",
+    "organ system may be missing: Brain and nervous system",
+    "setting may be: Military and law enforcement",
+    "study type may be: Technical or surveillance report"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military and law enforcement",
+    "exposure": "High-level and low-level blast",
+    "type": "Technical or surveillance report"
+   },
+   "words": {
+    "setting": "Servicemembers; soldier-borne blast dosimeter; US DoD, law enforcement, and international militaries",
+    "exposure": "captured valuable information about IED exposures in theater; Widespread deployment of the technology has yielded new insight into previously unrecognized dangers of heavy weapons training",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Traumatic brain injury (TBI) has emerged as the signature injury of modern war"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "long-lasting neurocognitive and neuro-degenerative effects"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "Traumatic brain injury (TBI) has emerged as the signature injury of modern war; long-lasting neurocognitive and neuro-degenerative effects"
+     }
+    ]
+   }
+  },
+  {
+   "no": 973,
+   "title": "Combat Exposure, PTSD Symptoms, and Cognition Following Blast-Related Traumatic Brain Injury in OEF/OIF/OND Service Members and Veterans",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/25735018/",
    "abstract": true,
    "diff": {
     "exposure": [
      "High-level and low-level blast",
      "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
     ]
    },
    "notes": [],
@@ -2259,71 +708,142 @@
     "preclinical": false,
     "setting": "Military",
     "exposure": "High-level blast",
-    "type": "Narrative review"
+    "type": "Cross-sectional"
    },
    "words": {
-    "setting": "combat-related mild traumatic brain injury (TBI)",
-    "exposure": "blast-induced mild TBI",
+    "setting": "OEF/OIF/OND Service Members and Veterans",
+    "exposure": "blast-related mild TBI (mTBI)",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "combat-related mild traumatic brain injury (TBI)"
+      "words": "blast-related mild TBI (mTBI)"
      },
      {
-      "name": "Vision problems",
-      "words": "afferent and efferent visual dysfunction. Most commonly near vision problems and photophobia"
+      "name": "PTSD",
+      "words": "PTSD Checklist-Civilian Version (PCL-C)"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "objective cognitive outcomes; Controlled Oral Word Association Test, Trail Making Test, Color-Word Interference Test, and Verbal Selective Reminding Test"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "blast-induced mild TBI may be accompanied by prolonged symptoms and afferent and efferent visual dysfunction"
-     },
-     {
-      "name": "Visual and ocular",
-      "words": "Most commonly near vision problems and photophobia are the presenting symptoms. A complete eye exam including vision testing, oculomotor function"
+      "words": "objective cognitive outcomes; Controlled Oral Word Association Test, Trail Making Test, Color-Word Interference Test, and Verbal Selective Reminding Test"
      }
     ]
    }
   },
   {
-   "no": 2409,
-   "title": "Case Report Highlighting How Wound Path Identification on CT Can Help Identify Organ Damage in Abdominal Blast Injuries",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/22338990/",
+   "no": 1150,
+   "title": "Chronic Postconcussion Symptoms and Functional Outcomes in OEF/OIF Veterans with Self-Report of Blast Exposure",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/23095177/",
    "abstract": true,
    "diff": {
-    "preclinical": [
-     false,
-     false
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Post-concussive syndrome",
+      "PTSD",
+      "Depressive disorders",
+      "Cognitive problems and memory loss"
+     ],
+     [
+      "Traumatic brain injury",
+      "Post-concussive syndrome",
+      "PTSD",
+      "Depressive disorders"
+     ]
     ]
    },
-   "notes": [],
+   "notes": [
+    "condition may be missing: Adjustment disorder"
+   ],
    "said": {
     "preclinical": false,
     "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Cross-sectional"
    },
    "words": {
-    "setting": "forward deployed military combat hospitals",
-    "exposure": "abdominal blast injuries",
-    "conditions": [],
-    "organs": [
+    "setting": "OEF/OIF veterans",
+    "exposure": "reported histories of blast-exposure",
+    "conditions": [
      {
-      "name": "Abdominal and gastrointestinal",
-      "words": "abdominal blast injuries"
+      "name": "Traumatic brain injury",
+      "words": "mild traumatic brain injury (mTBI) with or without loss of consciousness (LOC)"
      },
      {
-      "name": "Cardiovascular",
-      "words": "vascular injury"
+      "name": "Post-concussive syndrome",
+      "words": "Postconcussion symptoms (PCS)"
+     },
+     {
+      "name": "PTSD",
+      "words": "post-traumatic stress disorder (PTSD)"
+     },
+     {
+      "name": "Depressive disorders",
+      "words": "depression"
+     },
+     {
+      "name": "Adjustment disorder",
+      "words": "long-term psychosocial adjustment"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "mild traumatic brain injury (mTBI) with or without loss of consciousness (LOC); post-traumatic stress disorder (PTSD)"
      }
     ]
    }
   },
   {
-   "no": 2501,
-   "title": "Neuropsychological test performance in soldiers with blast-related mild TBI.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/20230110/",
+   "no": 1313,
+   "title": "“Blast-related traumatic brain injury research gaps”",
+   "link": "https://doi.org/10.1109/bsec.2009.5090452",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "organ system may be missing: Abdominal and gastrointestinal",
+    "organ system may be missing: Pulmonary"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "DoD Blast Injury Research Program; warfighters",
+    "exposure": "blast overpressure can cause primary blast injuries; strong winds behind a blast can propel fragments; strong winds behind the blast front can also accelerate the body",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "blast-related traumatic brain injury; fully addresses traumatic brain injury (TBI); non-impact (primary) mTBI (concussion)"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "non-impact (primary) mTBI (concussion)"
+     },
+     {
+      "name": "Abdominal and gastrointestinal",
+      "words": "internal organs such as the lungs and gastrointestinal tract"
+     },
+     {
+      "name": "Pulmonary",
+      "words": "blast lung injury"
+     }
+    ]
+   }
+  },
+  {
+   "no": 1383,
+   "title": "The impact of adolescent drinking on traumatic brain injury‐induced cognitive deficits and alcohol preference in adult C57BL / 6J mice",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40123100/",
    "abstract": true,
    "diff": {
     "cond": [
@@ -2331,479 +851,55 @@
       "Traumatic brain injury",
       "Cognitive problems and memory loss",
       "PTSD",
-      "Post-concussive syndrome"
+      "Anxiety disorders"
      ],
      [
       "Traumatic brain injury",
       "Cognitive problems and memory loss",
-      "PTSD"
+      "Anxiety disorders"
      ]
     ],
     "exposure": [
-     "Not stated in abstract",
+     "High-level and low-level blast",
      "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Post-concussive syndrome"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "soldiers",
-    "exposure": "postblast mTBI",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "blast-related mild traumatic brain injury (mTBI)"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "neuropsychological test performance"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "enduring mTBI symptoms"
-     },
-     {
-      "name": "PTSD",
-      "words": "history of posttraumatic stress disorder (PTSD)"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "neuropsychological test performance"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2512,
-   "title": "Military traumatic brain injury and blast",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/20448307/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
     ]
    },
    "notes": [],
    "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "Not stated in abstract",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "Global War on Terror and Operation Iraqi Freedom and Operation Enduring Freedom",
-    "exposure": "",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "traumatic brain injury (TBI)"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "central nervous system (CNS) the mechanism of CNS injury following blast wave"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2581,
-   "title": "Characterizing Self-Reported Dizziness and Otovestibular Impairment among Blast-Injured Traumatic Amputees: A Pilot Study",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/17691686/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Dizziness, vertigo, and balance",
-      "Hearing loss"
-     ],
-     [
-      "Hearing loss"
-     ]
-    ],
-    "organs": [
-     [
-      "Auditory",
-      "Vestibular"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "setting": [
-     "Military",
-     "Not stated in abstract"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Dizziness, vertigo, and balance, Vision problems",
-    "organ system without supporting words: Vestibular, Auditory"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
-    "exposure": "Not stated in abstract",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "",
-    "conditions": [
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "self-reported otovestibular impairment; symptoms of vertigo or oscillopsia"
-     },
-     {
-      "name": "Hearing loss",
-      "words": "51% reported subjective hearing loss"
-     },
-     {
-      "name": "Vision problems",
-      "words": "oscillopsia"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Vestibular",
-      "words": "self-reported otovestibular impairment; vestibular and audiologic screening"
-     },
-     {
-      "name": "Auditory",
-      "words": "subjective hearing loss; audiologic screening"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2634,
-   "title": "Bone-preserving Granulation on Exposed Calvaria Using Combined Low-temperature Plasma and Negative-pressure Wound Therapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43095718/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Skin and burns",
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "exposure": [
-     "Not stated in abstract",
-     "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Skin and burns"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "infected blast-injury scalp defect",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Skin and burns",
-      "words": "scalp defect"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2700,
-   "title": "Multifaceted intestinal defense following experimental blunt abdominal trauma",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/41843126/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Abdominal and gastrointestinal",
-      "Not stated in abstract"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Abdominal and gastrointestinal"
-   ],
-   "said": {
     "preclinical": true,
-    "setting": "Not setting-specific",
+    "setting": "Military and law enforcement",
     "exposure": "High-level blast",
     "type": "Animal study"
    },
    "words": {
-    "setting": "Not stated in abstract",
-    "exposure": "murine blast-induced direct blunt AT",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Abdominal and gastrointestinal",
-      "words": "jejunal tissue 24 hours following a standardized murine blast-induced direct blunt AT"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2832,
-   "title": "The long-term association between exposure to wartime bombing earlier in life and post-traumatic stress later in life among today's older Vietnamese population",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/38670044/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "PTSD"
-     ],
-     []
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: PTSD",
-    "organ system without supporting words: Brain and nervous system",
-    "setting answer not supported: Civilian, non-occupational",
-    "exposure answer not supported: High-level blast"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Civilian, non-occupational",
-    "exposure": "High-level blast",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "Vietnamese aged 59+; civilians living in Vietnam during intense aerial bombing episodes",
-    "exposure": "American wartime bombardments; province-wide bombing intensity",
-    "conditions": [
-     {
-      "name": "PTSD",
-      "words": "later-life PTSD; PTSD measured using nine items from the PTSD Checklist"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "later-life PTSD; PTSD Checklist"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2845,
-   "title": "A systematic review of otologic injuries sustained in civilian terrorist explosions",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/38189970/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Auditory"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Auditory"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Civilian, non-occupational",
-    "exposure": "High-level blast",
-    "type": "Systematic review or meta-analysis"
-   },
-   "words": {
-    "setting": "civilian victims of terrorist explosions",
-    "exposure": "civilian terrorist explosions",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "hearing loss 83.0%"
-     },
-     {
-      "name": "Tinnitus",
-      "words": "tinnitus 84.7%"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "tympanic membrane perforation, hearing loss, tinnitus, ear fullness, sensorineural hearing loss"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2888,
-   "title": "Neuro-psychiatric symptoms in directly and indirectly blast exposed civilian survivors of urban missile attacks",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/37312064/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Post-concussive syndrome",
-      "Cognitive problems and memory loss",
-      "PTSD"
-     ],
-     [
-      "Traumatic brain injury",
-      "Post-concussive syndrome",
-      "PTSD",
-      "Cognitive problems and memory loss"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Cross-sectional",
-     "Prospective cohort"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Civilian, non-occupational",
-    "exposure": "High-level blast",
-    "type": "Prospective cohort"
-   },
-   "words": {
-    "setting": "civilian survivors of urban missile attacks",
-    "exposure": "Blast-explosion may cause traumatic brain injury (TBI)",
+    "setting": "Industrial workers and active military personnel within combat roles",
+    "exposure": "blast pressure wave traumatic brain injury (bTBI)",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "Blast-explosion may cause traumatic brain injury (TBI)"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "leading to post-concussion syndrome (PCS)"
-     },
-     {
-      "name": "PTSD",
-      "words": "PTSD symptomatology"
+      "words": "traumatic brain injury; bTBI; mild-bTBI, severe-bTBI"
      },
      {
       "name": "Cognitive problems and memory loss",
-      "words": "cognitive abilities were assessed"
+      "words": "traumatic brain injury-induced cognitive deficits; impaired fear extinction"
+     },
+     {
+      "name": "Anxiety disorders",
+      "words": "generalized anxiety"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "White-matter (WM) alterations and cognitive abilities were assessed"
+      "words": "traumatic brain injury-induced cognitive deficits; fear memory and anxiety; astrocyte changes"
      }
     ]
    }
   },
   {
-   "no": 2930,
-   "title": "The sensitivity of chest X-ray (CXR) for the detection of significant thoracic injury in children exposed to blast",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/36539310/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Pulmonary",
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Cardiovascular"
-     ]
-    ],
-    "exposure": [
-     "Not stated in abstract",
-     "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Validation study",
-     "Retrospective cohort"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury",
-    "organ system without supporting words: Pulmonary",
-    "setting answer not supported: Military"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "UK Role 3 Hospital, Camp Bastion, Helmand Province, during the recent conflict in Afghanistan",
-    "exposure": "children who were injured by blast",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": ""
-     }
-    ],
-    "organs": [
-     {
-      "name": "Pulmonary",
-      "words": "pneumothorax, haemothorax, pulmonary contusion or laceration, blast lung"
-     },
-     {
-      "name": "Cardiovascular",
-      "words": "aortic or great vessel injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 2976,
-   "title": "Seawater immersion exacerbates the pathological changes caused by incisive corneal injury in rabbit eyes",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/35722388/",
+   "no": 1421,
+   "title": "Experimental Study on Intracranial Pressure and Biomechanical Response in Rats Under the Blast Wave",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/35906796/",
    "abstract": true,
    "diff": {},
    "notes": [],
@@ -2814,973 +910,751 @@
     "type": "Animal study"
    },
    "words": {
-    "setting": "",
-    "exposure": "firecracker",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Visual and ocular",
-      "words": "corneal injury"
-     },
-     {
-      "name": "Visual and ocular",
-      "words": "ocular inflammation"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3108,
-   "title": "Management of Thoracoabdominal Blast Injuries",
-   "link": "https://doi.org/10.1007/978-3-030-40655-4_32",
-   "abstract": false,
-   "diff": {
-    "organs": [
-     [
-      "Pulmonary",
-      "Abdominal and gastrointestinal",
-      "Cardiovascular"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Other",
-     "Narrative review"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
     "setting": "Not stated in abstract",
-    "exposure": "Not stated in abstract",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Not stated in abstract",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 3134,
-   "title": "Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis",
-   "link": "https://doi.org/10.6084/m9.figshare.13031764",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "soldiers admitted to Walter Reed Army Medical Center (WRAMC) from 2001 to 2011 after sustaining combat injuries in Operation Iraqi Freedom (OIF) and Operation Enduring Freedom (OEF)",
-    "exposure": "The primary mechanism of injury was improvised explosive device (62.47%)",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Visual and ocular",
-      "words": "ocular injuries"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3273,
-   "title": "Development of the CAVEMAN Human Body Model: Validation of Lower Extremity Sub-Injurious Response to Vertical Accelerative Loading",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/29394439/",
-   "abstract": true,
-   "diff": {
-    "exposure": [
-     "High-level blast",
-     "Not stated in abstract"
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Military",
-    "exposure": "Not stated in abstract",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "mounted Warfighters",
-    "exposure": "",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "28 bones, 26 muscles, 40 ligaments, fascia, cartilage and skin"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3391,
-   "title": "Protection of Occupants Military Vehicles Against Mine Threats and Improvised Explosive Devices (IED) / Ochrona Załogi Pojazdu Wojskowego Przed Wybuchem Min i Improwizowanych Urządzeń Wybuchowych (IED)",
-   "link": "https://doi.org/10.1515/jok-2015-0009",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": true,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "military vehicle crew",
-    "exposure": "explosion under vehicle appears",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "soldier neck spine injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3404,
-   "title": "Retrograde Intramedullary Fixation of Long Bone Fractures Through Ipsilateral Traumatic Amputation Sites",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/25272202/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Post-concussive syndrome"
-     ],
-     []
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Retrospective cohort",
-     "Case series or case report"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Vision problems"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "tertiary-care military hospital setting",
-    "exposure": "All were male, and all were injured through improvised explosive device.",
-    "conditions": [
-     {
-      "name": "Vision problems",
-      "words": ""
-     }
-    ],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "retrograde intramedullary fixation of long bone fractures through ipsilateral traumatic amputation sites"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3414,
-   "title": "Antifungal wound penetration of amphotericin and voriconazole in combat-related injuries: case report",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/25886578/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Skin and burns"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Post-concussive syndrome",
-    "organ system without supporting words: Abdominal and gastrointestinal"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "combat-related blast injuries in southern Afghanistan",
-    "exposure": "combat-related blast injuries",
-    "conditions": [
-     {
-      "name": "Post-concussive syndrome",
-      "words": "NO"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Skin and burns",
-      "words": "wound effluent"
-     },
-     {
-      "name": "Abdominal and gastrointestinal",
-      "words": "NO"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3451,
-   "title": "Neuroprotective effects of vagus nerve stimulation on traumatic brain injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/25368644/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Brain and nervous system"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury",
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "brain explosive injury",
+    "exposure": "peak air overpressure ranging from 167 kPa to 482 kPa",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "traumatic brain injury; brain explosive injury"
+      "words": "craniocerebral injury; hemorrhage area of the rat's brain"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "brain explosive injury; brain edema; brain tissues"
+      "words": "intracranial pressure; craniocerebral injury; hemorrhage area of the rat's brain"
      }
     ]
    }
   },
   {
-   "no": 3529,
-   "title": "Incidence and morbidity of concomitant spine fractures in combat-related amputees",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/24071037/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "combat-related lower extremity amputees",
-    "exposure": "High-energy blasts are the most frequent cause of combat-related amputations",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "lower extremity amputation"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "spine fractures"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3553,
-   "title": "The use of a computer-assisted rehabilitation environment (CAREN) for enhancing wounded warrior rehabilitation regimens",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/23820145/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Other",
-     "Narrative review"
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Musculoskeletal and extremity"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "service members who have sustained improvised explosive device injuries during Operation Enduring Freedom, Operation Iraqi Freedom, and Operation New Dawn",
-    "exposure": "improvised explosive device injuries",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "prosthetic training"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3583,
-   "title": "The surgical anatomy of the perineum",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/23631319/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "military surgeon",
-    "exposure": "complicated pelvic and perineal injuries caused by the detonation of Improvised Explosive Devices",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Abdominal and gastrointestinal",
-      "words": "anal regions of the perineum"
-     },
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "complicated pelvic and perineal injuries"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3673,
-   "title": "Cognitive-communication rehabilitation for combat-related mild traumatic brain injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/23341288/",
+   "no": 1559,
+   "title": "Changes in mouse cognition and hippocampal gene expression observed in a mild physical- and blast-traumatic brain injury",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/23454194/",
    "abstract": true,
    "diff": {
     "cond": [
      [
       "Traumatic brain injury",
       "Cognitive problems and memory loss",
-      "Post-concussive syndrome"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Brain and nervous system"
+      "Anxiety disorders"
      ],
      [
-      "Not stated in abstract"
-     ]
-    ],
-    "exposure": [
-     "High-level blast and occupational proxy",
-     "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ],
-    "type": [
-     "Other",
-     "Narrative review"
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury, Cognitive problems and memory loss",
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "servicemembers (SMs) have served in two theaters of operation in Iraq",
-    "exposure": "exposure to improvised explosive devices",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "combat-related mild traumatic brain injury; mild traumatic brain injury (mTBI)"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "cognitive-communication disorders following TBI; difficulties with planning, problem solving, judgment, and decision making"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "cognitive-communication disorders following TBI; difficulties with planning, problem solving, judgment, and decision making"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3675,
-   "title": "Two Simultaneous Pseudoaneurysms of Superficial Palmar Arch and Ulnar Artery after Explosive Bomb Injury",
-   "link": "https://doi.org/10.7096/tjtsps.201112.0053",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Cardiovascular",
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Musculoskeletal and extremity, Cardiovascular"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "a military exercise",
-    "exposure": "suffered from a bomb incident with explosive injury on a military exercise. Multiple bomb fragments shot into his whole body",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "Pseudoaneurysms of Superficial Palmar Arch and Ulnar Artery; Multiple bomb fragments shot into his whole body, including his hand"
-     },
-     {
-      "name": "Cardiovascular",
-      "words": "Pseudoaneurysms; CT Angiography demonstrated saccular swellings around the superficial arch at the base of the common digital arteries and ulnar artery"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3918,
-   "title": "A Methodology for Assessing Blast Protection in Explosive Ordnance Disposal Bomb Suits",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/16329779/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Brain and nervous system",
-      "Pulmonary",
-      "Musculoskeletal and extremity"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "setting": [
-     "Military and law enforcement",
-     "Not setting-specific"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Brain and nervous system"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Laboratory or field test"
-   },
-   "words": {
-    "setting": "explosive ordnance disposal",
-    "exposure": "0.227 and 0.567 kg of spherical C-4 explosives",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "Not examined; the study assesses head, neck, and thorax protection by dummy injury risk, not brain or nervous system outcomes"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3932,
-   "title": "Blast injury caused by a booby-trapped cellular phone",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/15124808/",
-   "abstract": true,
-   "diff": {
-    "setting": [
-     "Civilian, non-occupational",
-     "Not stated in abstract"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Skin and burns"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "injured while assembling a bomb connected to a cellular phone",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "Amputation of the hand was required"
-     },
-     {
-      "name": "Skin and burns",
-      "words": "the facial injuries were reconstructed"
-     }
-    ]
-   }
-  },
-  {
-   "no": 3989,
-   "title": "A novel mouse model of combined blast and carbon monoxide-induced brain injury recapitulating coal mine gas explosions",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42431353/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
+      "Traumatic brain injury",
       "Cognitive problems and memory loss",
       "Anxiety disorders",
-      "Traumatic brain injury"
-     ],
-     [
-      "Anxiety disorders",
-      "Cognitive problems and memory loss"
+      "Delirium and dementia"
      ]
     ]
    },
-   "notes": [
-    "condition without supporting words: Dizziness, vertigo, and balance",
-    "exposure answer not supported: High-level blast and occupational proxy"
-   ],
+   "notes": [],
    "said": {
     "preclinical": true,
     "setting": "Not setting-specific",
-    "exposure": "High-level blast and occupational proxy",
+    "exposure": "High-level blast",
     "type": "Animal study"
    },
    "words": {
-    "setting": "Coal mine gas explosions",
-    "exposure": "methane-air blast exposure in a closed shock tube",
+    "setting": "",
+    "exposure": "high velocity blast shock wave generated by the detonation of an explosive device",
     "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "traumatic brain injury (TBI); physical- and blast-TBI"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "Cognitive dysfunction; indices of cognition"
+     },
      {
       "name": "Anxiety disorders",
       "words": "anxiety-like behavior"
      },
      {
-      "name": "Cognitive problems and memory loss",
-      "words": "spatial learning and memory, working memory"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "motor coordination"
+      "name": "Delirium and dementia",
+      "words": "pathways connected to Alzheimer's disease"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "neuronal loss, glial activation, neuronal injury marker expression"
+      "words": "hippocampal gene transcriptome; cognition and anxiety-like behavior"
      }
     ]
    }
   },
   {
-   "no": 3992,
-   "title": "THE IMPACT OF EUSTACHIAN TUBE DYSFUNCTION ON THE SEVERITY OF MIDDLE EAR INJURY IN SERVICEMEN WITH BLAST TRAUMA",
-   "link": "https://doi.org/10.37219/qay7wb52",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Hearing loss",
-      "Traumatic brain injury"
-     ],
-     [
-      "Hearing loss"
-     ]
-    ],
-    "organs": [
-     [
-      "Auditory"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "exposure": [
-     "Not stated in abstract",
-     "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury",
-    "organ system without supporting words: Auditory, Vestibular"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Cross-sectional"
-   },
-   "words": {
-    "setting": "The study examined 80 male servicemen aged 19–54 with documented middle ear blast injury",
-    "exposure": "Blast injury remains one of the leading causes of hearing organ damage among servicemen in modern armed conflicts.",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "mixed hearing loss was observed in 60.0% of patients"
-     },
-     {
-      "name": "Traumatic brain injury",
-      "words": ""
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "hearing organ damage; tympanic membrane perforation; pure-tone audiometry; air conduction threshold; bone conduction thresholds"
-     },
-     {
-      "name": "Vestibular",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 4001,
-   "title": "Estimating Brain Injury Risk from Shipborne Underwater Blasts Using a High-fidelity Finite Element Head Model",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/38877897/",
-   "abstract": true,
-   "diff": {
-    "preclinical": [
-     true,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Post-concussive syndrome"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Modeling or simulation"
-   },
-   "words": {
-    "setting": "military ships",
-    "exposure": "underwater blasts",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "traumatic brain injury (TBI)"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "risk of concussive injury"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "traumatic brain injury (TBI)"
-     }
-    ]
-   }
-  },
-  {
-   "no": 4016,
-   "title": "Diagnosis and management of blast injuries in the emergency department",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/36689354/",
+   "no": 1650,
+   "title": "Long-term impact of combat-related traumatic injury on heart rate variability: findings from the ADVANCE study",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40664473/",
    "abstract": true,
    "diff": {
     "exposure": [
-     "Not stated in abstract",
+     "High-level blast and occupational proxy",
      "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
     ]
    },
    "notes": [],
    "said": {
     "preclinical": false,
-    "setting": "Not stated in abstract",
+    "setting": "Military",
     "exposure": "High-level blast",
-    "type": "Narrative review"
+    "type": "Prospective cohort"
    },
    "words": {
-    "setting": "",
-    "exposure": "explosions",
+    "setting": "combat veterans and personnel; British servicemen; deployment in Afghanistan",
+    "exposure": "Blast injury and traumatic amputation were associated with significantly lower RMSSD",
     "conditions": [],
     "organs": [
      {
-      "name": "Not stated in abstract",
-      "words": ""
+      "name": "Cardiovascular",
+      "words": "heart rate variability; Root mean square of successive differences (RMSSD); sympathetic nervous system (SNS) index"
      }
     ]
    }
   },
   {
-   "no": 4063,
-   "title": "Long-Term Functional and Structural Consequences of Primary Blast Overpressure to the Eye",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/29648979/",
+   "no": 1655,
+   "title": "Persistent neuropathic pain symptoms after FPV drone–related thoracic blast injury without rib fractures: a pilot observational study from the Ukraine War",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42479227/",
    "abstract": true,
    "diff": {
     "cond": [
      [
-      "Vision problems"
+      "Headache"
      ],
-     [
-      "Vision problems",
-      "Cognitive problems and memory loss"
-     ]
+     []
     ]
    },
-   "notes": [],
+   "notes": [
+    "organ system may be missing: Brain and nervous system",
+    "study type may be: Case series or case report"
+   ],
    "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
+    "preclinical": false,
+    "setting": "Military",
     "exposure": "High-level blast",
-    "type": "Animal study"
+    "type": "Case series or case report"
    },
    "words": {
-    "setting": "Acoustic blast overpressure (ABO) injury in military personnel and civilians is often accompanied by delayed visual deficits.",
-    "exposure": "subjected to ABO from a single blast (approximately 190 dB SPL, ∼63 kPa, @80 psi), generated by a shock tube device",
-    "conditions": [
-     {
-      "name": "Vision problems",
-      "words": "delayed visual deficits"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "spatial cognition/exploratory motor behavior (Y-maze)"
-     }
-    ],
+    "setting": "Military patients (≥ 16 years old)",
+    "exposure": "FPV drone–related thoracic blast injury; blast-mechanism thoracic trauma",
+    "conditions": [],
     "organs": [
      {
-      "name": "Visual and ocular",
-      "words": "Long-Term Functional and Structural Consequences of Primary Blast Overpressure to the Eye"
+      "name": "Brain and nervous system",
+      "words": "Persistent neuropathic pain symptoms"
      },
      {
-      "name": "Brain and nervous system",
-      "words": "spatial cognition/exploratory motor behavior (Y-maze)"
+      "name": "Musculoskeletal and extremity",
+      "words": "without rib fractures"
      }
     ]
    }
   },
   {
-   "no": 4084,
-   "title": "Hyperbaric oxygen for mild traumatic brain injury: Design and baseline summary",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/28768069/",
+   "no": 1666,
+   "title": "Vertical Heterophoria and Vestibular Symptoms in Military Personnel with Chronic mTBI",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41206627/",
    "abstract": true,
    "diff": {
     "cond": [
      [
       "Traumatic brain injury",
       "Post-concussive syndrome",
-      "Cognitive problems and memory loss",
       "Dizziness, vertigo, and balance",
-      "Vision problems",
-      "PTSD",
-      "Sleep disturbance"
+      "Vision problems"
      ],
      [
       "Traumatic brain injury",
-      "PTSD",
-      "Cognitive problems and memory loss",
       "Dizziness, vertigo, and balance",
       "Vision problems"
      ]
-    ],
-    "organs": [
-     [
-      "Brain and nervous system",
-      "Vestibular",
-      "Visual and ocular"
-     ],
-     [
-      "Vestibular",
-      "Visual and ocular"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
     ]
    },
    "notes": [
-    "condition without supporting words: Post-concussive syndrome",
-    "organ system without supporting words: Brain and nervous system, Cardiovascular",
-    "exposure answer not supported: High-level and low-level blast"
+    "condition may be background only: Vision problems",
+    "study type may be: Cross-sectional"
    ],
    "said": {
     "preclinical": false,
     "setting": "Military",
-    "exposure": "High-level and low-level blast",
-    "type": "Randomized trial"
+    "exposure": "Not stated in abstract",
+    "type": "Cross-sectional"
    },
    "words": {
-    "setting": "Randomized military personnel",
-    "exposure": "32% blast injuries",
+    "setting": "military service members",
+    "exposure": "",
     "conditions": [
      {
       "name": "Traumatic brain injury",
-      "words": "mild traumatic brain injury (mTBI)"
-     },
-     {
-      "name": "Post-concussive syndrome",
-      "words": "Persistent Post-Concussive Symptoms|post-concussive syndrome"
-     },
-     {
-      "name": "PTSD",
-      "words": "49% diagnosed post-traumatic stress disorder"
-     },
-     {
-      "name": "Cognitive problems and memory loss",
-      "words": "neuropsychological"
+      "words": "chronic mTBI; mild traumatic brain injury (mTBI)"
      },
      {
       "name": "Dizziness, vertigo, and balance",
-      "words": "vestibular"
+      "words": "dizziness (40.5%), imbalance (23.8%)"
      },
      {
-      "name": "Vision problems",
-      "words": "visual systems evaluated"
+      "name": "Migraine",
+      "words": "motion sickness"
      }
     ],
     "organs": [
      {
       "name": "Brain and nervous system",
-      "words": "neuroimaging, neurological, electroencephalography, neuropsychological"
-     },
-     {
-      "name": "Vestibular",
-      "words": "vestibular"
+      "words": "chronic mTBI; visual and vestibular complaints"
      },
      {
       "name": "Visual and ocular",
-      "words": "visual systems evaluated"
+      "words": "vertical heterophoria; vertical vergence imbalance (VVI); alternating cover test; strabismus or other ocular pathologies"
      },
      {
-      "name": "Cardiovascular",
-      "words": "autonomic function"
+      "name": "Vestibular",
+      "words": "vestibular symptoms (dizziness, imbalance, visual motion hypersensitivity, and motion sickness)"
      }
     ]
    }
   },
   {
-   "no": 4187,
-   "title": "Blast injury: lessons learned from an autopsy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/19060350/",
+   "no": 1794,
+   "title": "An inverse analysis procedure for characterizing the homogeneous skull model used for predicting blast-induced brain response",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/38235754/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Modeling or simulation"
+   },
+   "words": {
+    "setting": "Not stated in abstract",
+    "exposure": "",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "skull/brain assembly"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2069,
+   "title": "Imaging of Combat-Related Thoracic Trauma – Blunt Trauma and Blast Lung Injury",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/29514343/",
    "abstract": true,
    "diff": {
-    "preclinical": [
-     false,
-     false
+    "cond": [
+     [
+      "Traumatic brain injury"
+     ],
+     []
+    ]
+   },
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast and occupational proxy",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "combat casualties from Operation Enduring Freedom (OEF) and Operation Iraqi Freedom (OIF)",
+    "exposure": "Blast injury is a defining injury of modern combat. Blast lung injury is initially diagnosed with chest radiography | Individual body armor converts penetrating trauma to blunt trauma",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": ""
+     }
+    ],
+    "organs": [
+     {
+      "name": "Pulmonary",
+      "words": "Pulmonary contusion; blast lung injury; pulmonary laceration; Flail chest"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2335,
+   "title": "Mild Traumatic Brain Injury in Translation",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/23046349/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "condition may be missing: Chronic traumatic encephalopathy and neurodegeneration"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military and law enforcement",
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "service members and veterans; civilian mTBI",
+    "exposure": "blast-related mTBI in service members and veterans; acceleration-deceleration and blast mechanisms of mTBI",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Mild Traumatic Brain Injury in Translation; mild traumatic brain injury (mTBI)"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "cognitive tasks; effects of mTBI on cognition"
+     },
+     {
+      "name": "Post-concussive syndrome",
+      "words": "modeling post-concussion symptoms is difficult"
+     },
+     {
+      "name": "Chronic traumatic encephalopathy and neurodegeneration",
+      "words": "repeated mTBI and repeated subconcussive head trauma may lead to neurodegenerative conditions"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "brain imaging; cognitive sequelae; neurodegenerative conditions"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2363,
+   "title": "Primary Blast Injury to the Eye and Orbit: Finite Element Modeling",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/23111614/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "condition may be background only: Vision problems",
+    "exposure may be: Blast exposure, multiple definitions"
+   ],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Modeling or simulation"
+   },
+   "words": {
+    "setting": "Not stated in abstract",
+    "exposure": "Primary blast injury (PBI) mostly affects air-filled organs",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Visual and ocular",
+      "words": "eye, orbit, and skull were generated; macular holes and optic nerve damage after ocular PBI"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2404,
+   "title": "Traumatic Brain Injury and Its Neuropsychiatric Sequelae in War Veterans",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/22248327/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Post-concussive syndrome",
+      "PTSD",
+      "Depressive disorders",
+      "Headache",
+      "Dizziness, vertigo, and balance"
+     ],
+     [
+      "Traumatic brain injury",
+      "PTSD"
+     ]
+    ],
+    "organs": [
+     [
+      "Brain and nervous system",
+      "Auditory",
+      "Visual and ocular"
+     ],
+     [
+      "Brain and nervous system"
+     ]
     ]
    },
    "notes": [
-    "setting answer not supported: Civilian, non-occupational"
+    "exposure may be: High-level blast"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "U.S. war veterans who participated in the current operations in and around Afghanistan and Iraq",
+    "exposure": "blast-induced mild TBI",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Traumatic Brain Injury; traumatic brain injury (TBI), particularly blast-induced mild TBI"
+     },
+     {
+      "name": "PTSD",
+      "words": "posttraumatic stress disorder"
+     },
+     {
+      "name": "Headache",
+      "words": ""
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "Traumatic Brain Injury and Its Neuropsychiatric Sequelae; Psychiatric disorders, particularly posttraumatic stress disorder"
+     },
+     {
+      "name": "Visual and ocular",
+      "words": "sensory impairments"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2469,
+   "title": "Blast Injuries",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/27365731/",
+   "abstract": true,
+   "diff": {
+    "organs": [
+     [
+      "Pulmonary",
+      "Auditory"
+     ],
+     [
+      "Pulmonary"
+     ]
+    ]
+   },
+   "notes": [
+    "exposure may be: High-level blast"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military and law enforcement",
+    "exposure": "High-level blast",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "military operation; terrorist activities",
+    "exposure": "Blasts injuries are responsible for about two-thirds of the conventional combat injuries during any military operation and account for a sizeable number during terrorist activities",
+    "conditions": [
+     {
+      "name": "Hearing loss",
+      "words": "deafness"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Pulmonary",
+      "words": "acute respiratory distress"
+     },
+     {
+      "name": "Auditory",
+      "words": "deafness"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2588,
+   "title": "Heterotopic Ossification Following Traumatic and Combat-Related Amputations",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/17332095/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Retrospective cohort"
+   },
+   "words": {
+    "setting": "combat-related amputations related to Operation Enduring Freedom and Operation Iraqi Freedom",
+    "exposure": "traumatic and combat-related amputations related to Operation Enduring Freedom and Operation Iraqi Freedom; those that are due to blast injuries",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Musculoskeletal and extremity",
+      "words": "traumatic and combat-related amputations; Heterotopic ossification was present in 134 (63%) of 213 residual limbs"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2608,
+   "title": "Modeling of weak blast wave propagation in the lung",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/16214154/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Modeling or simulation"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Pulmonary",
+      "words": "Blast injuries of the lung are the most life-threatening after an explosion"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2664,
+   "title": "Firecracker-related ocular injuries during the Diwali festival: A multicentric prospective study from Central and Western India",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42635454/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "condition may be background only: Vision problems"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Civilian, non-occupational",
+    "exposure": "Not stated in abstract",
+    "type": "Prospective cohort"
+   },
+   "words": {
+    "setting": "Diwali festival; firecracker-related ocular injuries; Self-handled injuries; bystanders",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Visual impairment",
+      "words": "visual impairment"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Visual and ocular",
+      "words": "ocular injuries; visual acuity worse than 6/60; ocular trauma"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2681,
+   "title": "Discovery of VU6066098: A Selective and CNS-Penetrant mGlu 2 NAM with Robust Antidepressant-, Antipsychotic-, and Procognitive-like Activity in Rodents",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42334485/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "blast-related traumatic brain injury (TBI) model"
+     },
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "procognitive-like activity in Rodents"
+     },
+     {
+      "name": "Depressive disorders",
+      "words": "antidepressant-, Antipsychotic-, and Procognitive-like Activity; Major Depressive Disorder"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "blast-related traumatic brain injury (TBI) model; novel object recognition memory; forced swim test"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2694,
+   "title": "Pediatric blast injuries: Distinguishing features and unique challenges",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42137065/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Hearing loss",
+      "Tinnitus"
+     ],
+     []
+    ]
+   },
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Civilian, non-occupational",
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "Children are frequently injured in terrorism-related explosions, explosive remnants of war, and accidental incidents such as fireworks",
+    "exposure": "Blast injuries are a major cause of morbidity and mortality in modern conflicts and terrorist incidents; Children are frequently injured in terrorism-related explosions, explosive remnants of war, and accidental incidents such as fireworks",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Head injuries are more common and severe in children"
+     },
+     {
+      "name": "Post-concussive syndrome",
+      "words": ""
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "Head injuries are more common and severe in children"
+     },
+     {
+      "name": "Visual and ocular",
+      "words": "Ocular trauma"
+     },
+     {
+      "name": "Auditory",
+      "words": "tympanic membrane rupture"
+     },
+     {
+      "name": "Pulmonary",
+      "words": "primary blast lung injury"
+     },
+     {
+      "name": "Abdominal and gastrointestinal",
+      "words": "Abdominal trauma, though less frequent, contributes disproportionately to mortality"
+     },
+     {
+      "name": "Musculoskeletal and extremity",
+      "words": "Extremity injuries are the most common overall, particularly upper limb amputations from unexploded ordnance and lower limb amputations from landmines"
+     },
+     {
+      "name": "Skin and burns",
+      "words": "Burn and inhalation injuries"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2698,
+   "title": "Pre-Clinical Models of Traumatic Brain Injury—A Narrative Review Towards “Animal Neuro-ICUs”",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41898332/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "animal models; blast injury paradigms",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "traumatic brain injury (TBI)"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "traumatic brain injury (TBI); neurocritical care; experimental TBI research"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2889,
+   "title": "The pattern and out come of lung contusion post bomb blast attack",
+   "link": "https://doi.org/10.21608/muj.2023.204528.1136",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Not stated in abstract",
+    "exposure": "High-level blast",
+    "type": "Retrospective cohort"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "bomb blast attack; blast-exposed victims",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Pulmonary",
+      "words": "lung contusion; blast lung injuries; primary blast lung injury; invasive mechanical ventilation"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2922,
+   "title": "Predicting blast injury to the torso",
+   "link": "https://doi.org/10.25560/126478",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Laboratory or field test"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Not stated in abstract",
+      "words": ""
+     }
+    ]
+   }
+  },
+  {
+   "no": 2923,
+   "title": "Blunt force trauma and blast injuries to head and chest caused by a potent pyrotechnic device: a case report",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/36609734/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury"
+     ],
+     []
+    ],
+    "organs": [
+     [
+      "Brain and nervous system",
+      "Pulmonary",
+      "Visual and ocular"
+     ],
+     [
+      "Pulmonary"
+     ]
+    ]
+   },
+   "notes": [
+    "organ system may be missing: Musculoskeletal and extremity"
    ],
    "said": {
     "preclinical": false,
@@ -3789,8 +1663,75 @@
     "type": "Case series or case report"
    },
    "words": {
-    "setting": "Blast injury is becoming more common in the non-military population",
-    "exposure": "accidentally detonated a diesel storage tank",
+    "setting": "The use of professional pyrotechnics by untrained persons poses a life-threatening hazard",
+    "exposure": "explosion of the burst charge; fatalities by explosions are rare",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Pulmonary",
+      "words": "massive contusion with a bloody edema of the lungs"
+     },
+     {
+      "name": "Musculoskeletal and extremity",
+      "words": "fractured mid face"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3081,
+   "title": "War-related ocular injuries in Damascus during the Syrian Crisis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33408056/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "setting has no supporting words: Civilian, non-occupational",
+    "study type may be: Case series or case report"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Not setting-specific",
+    "exposure": "High-level blast",
+    "type": "Case series or case report"
+   },
+   "words": {
+    "setting": "war-related ocular injuries in Damascus during the Syrian Crisis",
+    "exposure": "improvised explosive devices (IED) [37 eyes (41%)]; Explosive weaponry is the main culprit",
+    "conditions": [
+     {
+      "name": "Vision problems",
+      "words": "ocular injuries constitute a major cause of visual morbidity; final BCVA was available for 69 injured eyes; no light perception"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Visual and ocular",
+      "words": "ocular injuries; open globe injuries; best corrected visual acuity"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3118,
+   "title": "Use of Subtraction PET to Identify the Source of Recurrent Sepsis After Bomb Blast Injury. Case Report",
+   "link": "https://doi.org/10.1007/s42399-020-00295-z",
+   "abstract": false,
+   "diff": {
+    "exposure": [
+     "Not stated in abstract",
+     "High-level blast"
+    ]
+   },
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Not stated in abstract",
+    "exposure": "High-level blast",
+    "type": "Case series or case report"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "Bomb blast injury",
     "conditions": [],
     "organs": [
      {
@@ -3801,15 +1742,434 @@
    }
   },
   {
-   "no": 4273,
-   "title": "Tension Pneumoperitoneum after Blast Injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/9603099/",
+   "no": 3279,
+   "title": "Neuropathic pain treatment and research: experiences from the United Kingdom mission to Afghanistan and future prospects",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28883031/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "coalition personnel",
+    "exposure": "traumatic amputation from improvised explosive devices",
+    "conditions": [
+     {
+      "name": "Chronic traumatic encephalopathy and neurodegeneration",
+      "words": ""
+     }
+    ],
+    "organs": [
+     {
+      "name": "Musculoskeletal and extremity",
+      "words": "traumatic amputation from improvised explosive devices"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3466,
+   "title": "Biomechanics of Concussion",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/24923389/",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Post-concussive syndrome"
+     ],
+     [
+      "Traumatic brain injury"
+     ]
+    ]
+   },
+   "notes": [
+    "exposure may be: Blast exposure, multiple definitions"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "Blast exposure, multiple definitions",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "concussion in military personnel has notably increased in current conflicts",
+    "exposure": "overview of blast concussion mechanisms; improvised explosive devices and roadside bombs",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "mild traumatic brain injury (TBI), also known as concussion"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "mild traumatic brain injury (TBI), also known as concussion"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3575,
+   "title": "15 TESTOSTERONE RECOVERY IN POLY-TRAUMA AND SCROTAL INJURY IN PATIENTS FROM OPERATION ENDURING FREEDOM AND OPERATION IRAQI FREEDOM",
+   "link": "https://doi.org/10.1016/j.juro.2013.02.1389",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Retrospective cohort"
+   },
+   "words": {
+    "setting": "patients identified as OEF or OIF; wounded in action in Operation Iraqi Freedom (OIF) and Operation Enduring Freedom (OEF)",
+    "exposure": "The majority of injuries were caused by improvised explosive devices (IEDs) (N=104, 81.9%)",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Abdominal and gastrointestinal",
+      "words": "urologic surgery; genitourinary structures; scrotal injury; testicular loss; bilateral orchiectomy"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3702,
+   "title": "High-velocity penetrating thoracic trauma with suspected cardiac involvement in a combat support hospital",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/21850580/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Case series or case report"
+   },
+   "words": {
+    "setting": "United States Army hospital during Operation Iraqi Freedom",
+    "exposure": "fragment injury from improvised explosive devices (IED)",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Cardiovascular",
+      "words": "cardiac injuries; myocardial involvement; right ventricle; right atrium; left ventricle; ventricular septal defect"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3729,
+   "title": "Firearm Injuries and Bomb Blast Injuries",
+   "link": "https://doi.org/10.5005/jp/books/11334_10",
+   "abstract": false,
+   "diff": {},
+   "notes": [
+    "study type may be: Narrative review"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Not stated in abstract",
+    "exposure": "Not stated in abstract",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Not stated in abstract",
+      "words": "No abstract available"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3814,
+   "title": "MS03 BRAIN INJURIES",
+   "link": "https://doi.org/10.1111/j.1445-2197.2009.04923_3.x",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Traumatic brain injury",
+      "Post-concussive syndrome"
+     ],
+     [
+      "Traumatic brain injury"
+     ]
+    ],
+    "exposure": [
+     "Not stated in abstract",
+     "High-level blast"
+    ]
+   },
+   "notes": [
+    "condition may be missing: Vision problems",
+    "condition may be background only: Traumatic brain injury",
+    "organ system may be missing: Skin and burns"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Not stated in abstract",
+    "exposure": "High-level blast",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "Blast injuries to the head and neck comprise various combinations of primary blast injury to the brain",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "Blast injuries to the head and neck comprise various combinations of primary blast injury to the brain"
+     },
+     {
+      "name": "Vision problems",
+      "words": "orbit and eye injuries; Repair of ocular injury or eye removal is often deferred"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "primary blast injury to the brain with brain swelling and all types of intracranial haemorrhage"
+     },
+     {
+      "name": "Visual and ocular",
+      "words": "orbit and eye injuries; Repair of ocular injury or eye removal is often deferred"
+     },
+     {
+      "name": "Cardiovascular",
+      "words": "head and neck, cervical and facial vascular injury; repair of carotid artery injury"
+     },
+     {
+      "name": "Skin and burns",
+      "words": "facial and scalp burns, scalp defects"
+     },
+     {
+      "name": "Pulmonary",
+      "words": "pharyngo‐laryngeal injury, acute airway compromise"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3993,
+   "title": "Curcumin mitigates gas explosion-induced traumatic brain injury in male rats by regulating key molecular signatures: A multiomics analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41935781/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "rat GE-induced TBI model",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "gas explosion-induced traumatic brain injury (TBI)"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "traumatic brain injury (TBI); brain tissue; neuroinflammatory signaling molecules"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4052,
+   "title": "Functional and Structural Neuroimaging Correlates of Repetitive Low-Level Blast Exposure in Career Breachers",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/32928028/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military and law enforcement",
+    "exposure": "Low-level blast",
+    "type": "Cross-sectional"
+   },
+   "words": {
+    "setting": "Combat military and civilian law enforcement personnel; 14 military and law enforcement controls",
+    "exposure": "repetitive low-level blast exposure",
+    "conditions": [
+     {
+      "name": "Cognitive problems and memory loss",
+      "words": "neuropsychological assessments"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "cortical thickness, diffusion tensor imaging of white matter, functional connectivity, and perfusion"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4108,
+   "title": "[Efficacies of fluid resuscitation volume after combined burn-blast injury shock]",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/26178504/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Cardiovascular",
+      "words": "cardiac output (CO), intrathoracic blood volume (ITBV)"
+     },
+     {
+      "name": "Abdominal and gastrointestinal",
+      "words": ""
+     }
+    ]
+   }
+  },
+  {
+   "no": 4197,
+   "title": "Blast related neurotrauma: a review of cellular injury",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/18751525/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "organ system may be missing: Auditory",
+    "organ system may be missing: Pulmonary"
+   ],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Narrative review"
+   },
+   "words": {
+    "setting": "Returning veterans exposed to blast",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "mild traumatic brain injury (Warden 2006)"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "primary blast injury to the nervous system, particularly at the cellular level"
+     },
+     {
+      "name": "Auditory",
+      "words": "gas-containing organs such as the lung and ear"
+     },
+     {
+      "name": "Pulmonary",
+      "words": "gas-containing organs such as the lung and ear"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4306,
+   "title": "The effects of reverberant blast waves on the auditory system",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/8865633/",
+   "abstract": true,
+   "diff": {},
+   "notes": [],
+   "said": {
+    "preclinical": true,
+    "setting": "Not setting-specific",
+    "exposure": "Not stated in abstract",
+    "type": "Animal study"
+   },
+   "words": {
+    "setting": "Chinchillas were exposed to 1, 10, or 100 reverberant impulses",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Hearing loss",
+      "words": "permanent threshold shift"
+     },
+     {
+      "name": "Hearing loss",
+      "words": "Hearing thresholds were measured using auditory-evoked potentials"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Auditory",
+      "words": "auditory system; Hearing thresholds were measured using auditory-evoked potentials"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4385,
+   "title": "Blast injury to the thoracic esophagus",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/2025098/",
    "abstract": true,
    "diff": {
     "organs": [
      [
       "Pulmonary",
-      "Abdominal and gastrointestinal",
+      "Abdominal and gastrointestinal"
+     ],
+     [
+      "Pulmonary"
+     ]
+    ],
+    "exposure": [
+     "Not stated in abstract",
+     "High-level blast"
+    ]
+   },
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Not stated in abstract",
+    "exposure": "High-level blast",
+    "type": "Case series or case report"
+   },
+   "words": {
+    "setting": "",
+    "exposure": "Blast injury causing pneumatic disruption of the esophagus is a rare and potentially lethal injury",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Abdominal and gastrointestinal",
+      "words": "pneumatic disruption of the esophagus; midesophageal perforation"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4415,
+   "title": "Cloth Ballistic Vest Alters Response to Blast",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/3339678/",
+   "abstract": true,
+   "diff": {
+    "organs": [
+     [
+      "Pulmonary",
       "Cardiovascular"
      ],
      [
@@ -3818,217 +2178,71 @@
     ],
     "setting": [
      "Not setting-specific",
-     "Not stated in abstract"
-    ],
-    "preclinical": [
-     false,
-     false
+     "Military"
     ]
    },
-   "notes": [
-    "organ system without supporting words: Abdominal and gastrointestinal, Cardiovascular"
-   ],
+   "notes": [],
    "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
+    "preclinical": true,
+    "setting": "Military",
     "exposure": "High-level blast",
-    "type": "Case series or case report"
+    "type": "Animal study"
    },
    "words": {
-    "setting": "",
-    "exposure": "severe pulmonary blast injury",
+    "setting": "Ballistic wounds have been and will remain the principal cause of casualties in combat",
+    "exposure": "nominal blast levels of 115, 230, 295, and 420 kPa peak pressure",
     "conditions": [],
     "organs": [
      {
       "name": "Pulmonary",
-      "words": "severe pulmonary blast injury"
-     },
-     {
-      "name": "Abdominal and gastrointestinal",
-      "words": "tension pneumoperitoneum"
-     },
-     {
-      "name": "Cardiovascular",
-      "words": "in shock"
+      "words": "lung weight index (LWI), lung weight expressed as a percentage of body weight, was used as a measure of blast injury"
      }
     ]
    }
   },
   {
-   "no": 4302,
-   "title": "Explosion injuries in Finland 1991-1995",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/9435931/",
+   "no": 4486,
+   "title": "[The treatment of acute acoustic trauma (blast injury) with dextran 40 (author's transl)]",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/914661/",
    "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Hearing loss",
-      "Vision problems"
-     ],
-     []
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Hearing loss",
-    "exposure answer not supported: High-level blast"
-   ],
+   "diff": {},
+   "notes": [],
    "said": {
     "preclinical": false,
-    "setting": "Civilian, non-occupational",
+    "setting": "Not stated in abstract",
     "exposure": "High-level blast",
-    "type": "Retrospective cohort"
+    "type": "Prospective cohort"
    },
    "words": {
-    "setting": "Causes of the accidents were the following: various unspecified explosions in 32% of the cases, fireworks in 29%, explosive materials in 25%",
-    "exposure": "explosion injuries in the Finnish hospital records; injuries caused by explosions",
+    "setting": "",
+    "exposure": "deafness due to blast injury",
     "conditions": [
      {
       "name": "Hearing loss",
-      "words": "ear and eye injuries in 23%"
+      "words": "deafness due to blast injury"
+     },
+     {
+      "name": "Tinnitus",
+      "words": "disappearance of tinnitus"
      }
     ],
     "organs": [
      {
       "name": "Auditory",
-      "words": "ear and eye injuries in 23%"
-     },
-     {
-      "name": "Visual and ocular",
-      "words": "ear and eye injuries in 23%"
-     },
-     {
-      "name": "Skin and burns",
-      "words": "soft tissue wounds in 26%, burns in 25%"
-     },
-     {
-      "name": "Musculoskeletal and extremity",
-      "words": "crush and traumatic amputations in 14%, fractures in 10%"
-     },
-     {
-      "name": "Brain and nervous system",
-      "words": "neurological in 2%"
+      "words": "deafness due to blast injury; disappearance of tinnitus"
      }
     ]
    }
   },
   {
-   "no": 4408,
-   "title": "The 1983 Beirut Airport terrorist bombing. Injury patterns and implications for disaster management",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/2919835/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Traumatic brain injury"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Brain and nervous system",
-      "Pulmonary",
-      "Skin and burns"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Traumatic brain injury",
-    "organ system without supporting words: Brain and nervous system, Cardiovascular"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "U.S. Marine Corps facility",
-    "exposure": "terrorist truck bombing of the U.S. Marine Corps facility",
-    "conditions": [
-     {
-      "name": "Traumatic brain injury",
-      "words": "Head injury was the most common fatal injury"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Brain and nervous system",
-      "words": "Head injury was the most common fatal injury"
-     },
-     {
-      "name": "Cardiovascular",
-      "words": "Thoracic injury and burns each accounted for 29 per cent of survivor deaths"
-     }
-    ]
-   }
-  },
-  {
-   "no": 4425,
-   "title": "A Laboratory Model for Studying Blast Overpressure Injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/3494851/",
-   "abstract": true,
-   "diff": {
-    "organs": [
-     [
-      "Pulmonary",
-      "Cardiovascular",
-      "Abdominal and gastrointestinal"
-     ],
-     [
-      "Pulmonary",
-      "Cardiovascular"
-     ]
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Abdominal and gastrointestinal"
-   ],
-   "said": {
-    "preclinical": true,
-    "setting": "Not setting-specific",
-    "exposure": "High-level blast",
-    "type": "Animal study"
-   },
-   "words": {
-    "setting": "Blast injury remains an important source of trauma in both civilian and military settings.",
-    "exposure": "high intensity (60-375 psi) pressure wave",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Pulmonary",
-      "words": "lung blast injury of \"rib imprint\" hemorrhages, intra-alveolar hemorrhage, marked increase in lung weight"
-     },
-     {
-      "name": "Abdominal and gastrointestinal",
-      "words": "blunt abdominal trauma at the closest ranges, characteristic submucosal hemorrhages up to 4.0 cm from the blast nozzle"
-     },
-     {
-      "name": "Cardiovascular",
-      "words": "bradycardia"
-     }
-    ]
-   }
-  },
-  {
-   "no": 4505,
-   "title": "Orbital blast injury. A case report",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/4751908/",
+   "no": 4500,
+   "title": "Blast Injuries of the Ear",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/4821581/",
    "abstract": false,
    "diff": {
-    "preclinical": [
-     false,
-     false
+    "type": [
+     "",
+     "Narrative review"
     ]
    },
    "notes": [],
@@ -4036,7 +2250,7 @@
     "preclinical": false,
     "setting": "Not stated in abstract",
     "exposure": "Not stated in abstract",
-    "type": "Case series or case report"
+    "type": "Narrative review"
    },
    "words": {
     "setting": "",
@@ -4044,247 +2258,133 @@
     "conditions": [],
     "organs": [
      {
-      "name": "Visual and ocular",
-      "words": "Orbital blast injury"
-     }
-    ]
-   }
-  },
-  {
-   "no": 4515,
-   "title": "EFFECTS OF OVERPRESSURE ON THE EAR‐A REVIEW*",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/4896232/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Hearing loss",
-      "Dizziness, vertigo, and balance"
-     ],
-     [
-      "Dizziness, vertigo, and balance"
-     ]
-    ],
-    "organs": [
-     [
-      "Auditory",
-      "Vestibular"
-     ],
-     [
-      "Vestibular"
-     ]
-    ],
-    "exposure": [
-     "High-level blast",
-     "Blast exposure, multiple definitions"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Hearing loss",
-    "organ system without supporting words: Auditory"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Narrative review"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "levels of overpressure",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "effects of overpressure on the ear; damage to the middle and inner ear and other identifiable sequelae referable to cochlear or vestibular functions"
-     },
-     {
-      "name": "Dizziness, vertigo, and balance",
-      "words": "sequelae referable to cochlear or vestibular functions"
-     }
-    ],
-    "organs": [
-     {
       "name": "Auditory",
-      "words": "effects of overpressure on the ear; incidence of eardrum failure"
-     },
-     {
-      "name": "Vestibular",
-      "words": "cochlear or vestibular functions"
+      "words": "Blast Injuries of the Ear"
      }
     ]
    }
   },
   {
-   "no": 4565,
-   "title": "Early Evaluation Of Blast Injury",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/18883786/",
-   "abstract": false,
-   "diff": {
-    "exposure": [
-     "Not stated in abstract",
-     "Blast exposure, multiple definitions"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [],
-   "said": {
-    "preclinical": false,
-    "setting": "Not stated in abstract",
-    "exposure": "Blast exposure, multiple definitions",
-    "type": "Other"
-   },
-   "words": {
-    "setting": "",
-    "exposure": "Blast Injury",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Not stated in abstract",
-      "words": ""
-     }
-    ]
-   }
-  },
-  {
-   "no": 4625,
-   "title": "Characteristics of open eye injuries in the Beirut Port explosion",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/34332709/",
+   "no": 4601,
+   "title": "The Beirut Pager Explosions of 2024: A Systematic Review of an Unprecedented Mass Casualty Event",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41969238/",
    "abstract": true,
    "diff": {
-    "cond": [
-     [
-      "Vision problems"
-     ],
-     []
-    ],
     "organs": [
      [
+      "Musculoskeletal and extremity",
+      "Visual and ocular",
+      "Skin and burns"
+     ],
+     [
+      "Musculoskeletal and extremity",
       "Visual and ocular"
-     ],
-     [
-      "Not stated in abstract"
-     ]
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "organ system without supporting words: Visual and ocular"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Civilian, non-occupational",
-    "exposure": "High-level blast",
-    "type": "Case series or case report"
-   },
-   "words": {
-    "setting": "Most of the victims were indoors, near windows and less than 500m away of the explosion site",
-    "exposure": "Open eye injuries secondary to explosions occur most frequently due to glass fragments",
-    "conditions": [],
-    "organs": [
-     {
-      "name": "Visual and ocular",
-      "words": "open globe injuries; BCVA at presentation was hand motion or worse in 21 of 23 eyes; retinal detachment"
-     }
-    ]
-   }
-  },
-  {
-   "no": 4626,
-   "title": "It's all about timing, early treatment with hyperbaric oxygen therapy and corticosteroids is essential in acute acoustic trauma",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/34548870/",
-   "abstract": true,
-   "diff": {
-    "cond": [
-     [
-      "Hearing loss",
-      "Tinnitus"
-     ],
-     []
-    ],
-    "organs": [
-     [
-      "Auditory"
-     ],
-     [
-      "Not stated in abstract"
      ]
     ],
     "exposure": [
      "Not stated in abstract",
      "High-level blast"
-    ],
-    "preclinical": [
-     false,
-     false
-    ]
-   },
-   "notes": [
-    "condition without supporting words: Hearing loss",
-    "organ system without supporting words: Auditory"
-   ],
-   "said": {
-    "preclinical": false,
-    "setting": "Military",
-    "exposure": "High-level blast",
-    "type": "Retrospective cohort"
-   },
-   "words": {
-    "setting": "military patients diagnosed with AAT",
-    "exposure": "Blast injury",
-    "conditions": [
-     {
-      "name": "Hearing loss",
-      "words": "acute hearing impairment caused by intense noise-impact; substantial hearing loss; Noise-induced hearing loss"
-     }
-    ],
-    "organs": [
-     {
-      "name": "Auditory",
-      "words": "acute hearing impairment caused by intense noise-impact; substantial hearing loss"
-     }
-    ]
-   }
-  },
-  {
-   "no": 4706,
-   "title": "X-ray endovascular treatment of patients with posttraumatic aneurysms of the internal carotid artery",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43204720/",
-   "abstract": true,
-   "diff": {
-    "setting": [
-     "Military",
-     "Not stated in abstract"
-    ],
-    "preclinical": [
-     false,
-     false
     ]
    },
    "notes": [],
    "said": {
     "preclinical": false,
-    "setting": "Not stated in abstract",
+    "setting": "Civilian, non-occupational",
     "exposure": "High-level blast",
-    "type": "Case series or case report"
+    "type": "Systematic review or meta-analysis"
    },
    "words": {
-    "setting": "",
-    "exposure": "mine-blast injury",
+    "setting": "casualties from the pager explosions; mass casualty incident",
+    "exposure": "simultaneous detonation of thousands of weaponized pager devices; The incident exposed critical weaknesses",
     "conditions": [],
     "organs": [
      {
-      "name": "Cardiovascular",
-      "words": "posttraumatic aneurysms of the internal carotid artery"
+      "name": "Musculoskeletal and extremity",
+      "words": "hands, face, and eyes; upper extremity injuries were most common"
+     },
+     {
+      "name": "Visual and ocular",
+      "words": "severe ocular destruction"
+     },
+     {
+      "name": "Skin and burns",
+      "words": "face"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4651,
+   "title": "Static and dynamic postural stability in veterans with combat-related mild traumatic brain injury",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/26374930/",
+   "abstract": true,
+   "diff": {},
+   "notes": [
+    "study type may be: Cross-sectional"
+   ],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "Not stated in abstract",
+    "type": "Cross-sectional"
+   },
+   "words": {
+    "setting": "veterans of the Operations Enduring Freedom (OEF) and Iraqi Freedom (OIF)",
+    "exposure": "",
+    "conditions": [
+     {
+      "name": "Traumatic brain injury",
+      "words": "combat-related mild traumatic brain injury; mild traumatic brain injury (mTBI)"
+     },
+     {
+      "name": "Dizziness, vertigo, and balance",
+      "words": "disequilibrium, a sensation of impaired balance during standing and walking; persistent disequilibrium after mTBI"
+     },
+     {
+      "name": "Post-concussive syndrome",
+      "words": "Persistent post-concussive symptoms are reported by 10-15% of individuals who suffer mild traumatic brain injury"
+     }
+    ],
+    "organs": [
+     {
+      "name": "Brain and nervous system",
+      "words": "body sway during quiet standing; impaired vestibular processing; sensorimotor networks responsible for postural control"
+     },
+     {
+      "name": "Vestibular",
+      "words": "impaired vestibular processing; head impulse responses were normal in all groups; Disruption of semicircular canal inputs"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4725,
+   "title": "Effectiveness of virtual reality-based therapy in restoring walking ability and functional mobility by lower limb amputation level following mine-blast injuries",
+   "link": "https://doi.org/10.26641/2307-0404.2026.4.387047",
+   "abstract": true,
+   "diff": {
+    "cond": [
+     [
+      "Dizziness, vertigo, and balance"
+     ],
+     []
+    ]
+   },
+   "notes": [],
+   "said": {
+    "preclinical": false,
+    "setting": "Military",
+    "exposure": "High-level blast",
+    "type": "Randomized trial"
+   },
+   "words": {
+    "setting": "military personnel",
+    "exposure": "mine-blast-related lower limb amputation",
+    "conditions": [],
+    "organs": [
+     {
+      "name": "Musculoskeletal and extremity",
+      "words": "lower limb amputation; transfemoral or transtibial amputations; walking ability and functional mobility"
      }
     ]
    }
