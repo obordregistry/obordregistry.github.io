@@ -8,10 +8,11 @@
 // Usage: node indexer/obord-prompts.mjs
 
 import { readFileSync, writeFileSync } from "node:fs";
+import { WORDS, RULES } from "./obord-tagrules.mjs";
 const P = f => new URL("../" + f, import.meta.url);
 const read = f => readFileSync(P(f), "utf8").replace(/\r\n/g, "\n");
 const grab = (src, re, what) => { const m = src.match(re); if (!m) throw new Error("obord-prompts: could not find " + what); return m[1]; };
-const sys = (src, f) => grab(src, /const SYSTEM = `([\s\S]*?)`;/, "the instructions in " + f);
+const sys = (src, f) => grab(src, /const SYSTEM = `([\s\S]*?)`;/, "the instructions in " + f).replace("${WORDS}", () => WORDS).replace("${RULES}", () => RULES);
 const lit = (src, re, what) => new Function("return " + grab(src, re, what))();
 
 const scr = read("indexer/obord-screener.mjs"), enr = read("indexer/obord-enrich.mjs"), set = read("indexer/obord-setting.mjs");

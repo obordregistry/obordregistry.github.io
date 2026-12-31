@@ -1,28 +1,31 @@
 // OBORD tag check.
 //
 // Reads a record's title, author keywords, and abstract again under the tagging rules in
-// obord-tagrules.mjs and corrects its group, setting, exposure, study type, organ systems,
-// and conditions. A condition, organ system, setting, or low-level or proxy exposure tag is
-// written only when the words the model quotes are in the text and name that thing. The check
-// never includes or excludes a study. Curator corrections in data/overrides.json win, and
+// obord-tagrules.mjs and corrects its setting, exposure, organ systems,
+// and conditions. A tag changes only where the model's answer and a word check of the text
+// agree (mergeTags in obord-tagrules.mjs). Other doubts are listed for the operator. The
+// check never includes or excludes a study and never changes its group. Curator corrections in data/overrides.json win, and
 // curator-appraised records are not read. Settings found by the setting check are kept.
 //
 // Usage:
 //   node indexer/obord-tagcheck.mjs --trial    read a sample and write the report only; no record changes
 //   node indexer/obord-tagcheck.mjs --apply    read every record not yet checked and write the corrected tags
+//   TAG_NEW=1  reads only records screened after December 31, 2026.
 //   TAG_NOS="73,165"  limits the run to those records.  TAG_MAX  caps the records read.
 //
 // Writes data/tag-report.md and data/tag-report.json. Needs ANTHROPIC_API_KEY.
 // Needs Node 18 or later. No packages.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
-import { RULES, quoted, namesSetting, namesExposure, supportedTags } from "./obord-tagrules.mjs";
+import { WORDS, RULES, mergeTags } from "./obord-tagrules.mjs";
 
 const P = f => new URL("../" + f, import.meta.url);
 const UA = "OBORD-tagcheck/1.0 (https://obordregistry.org)";
 const MODEL = process.env.OBORD_MODEL || "claude-haiku-5-5";
 const APPLY = process.argv.includes("--apply");
 const MAX = process.env.TAG_MAX ? +process.env.TAG_MAX : APPLY ? 5000 : 60;
+// With NEW=1, only records screened since the rules took effect, so a scheduled run covers new works alone.
+const NEW = process.env.TAG_NEW === "1", FROM = "2026-12-31";
 const ONLY = new Set((process.env.TAG_NOS || "").split(",").map(s => +s.trim()).filter(Boolean));
 const CONCURRENCY = +(process.env.SCREEN_CONCURRENCY || 6);
 const BUDGET_MS = +(process.env.TAG_BUDGET_MIN || 170) * 60000, STARTED = Date.now();
@@ -61,6 +64,7 @@ const V = new Function("return " + readFileSync(P("indexer/obord-screener.mjs"),
 const SYSTEM = `You check the tags on one study in OBORD, the Occupational Blast Overpressure Research Database, a public registry used by clinicians and researchers. The study is already accepted; do not judge whether it belongs. Tag it afresh from the title, author keywords, and abstract. Accuracy matters more than coverage.
 
 TAGGING RULES
+${WORDS}
 ${RULES}
 
 When the text gives no basis for a tag, use "Not stated in abstract" for setting, exposure, or organ systems, and leave conditions empty. Tests of protective equipment and studies that measure blast exposure for the people exposed to it are human (preclinical=false), even when they use manikins, headforms, surrogates, or computer models.`;
@@ -78,13 +82,11 @@ const doc = JSON.parse(readFileSync(P("data/screened.json"), "utf8"));
 const fixes = existsSync(P("data/overrides.json")) ? JSON.parse(readFileSync(P("data/overrides.json"), "utf8")).records || {} : {};
 const fixed = r => (r.doi ? fixes[r.doi.toLowerCase()] : r.pmid ? fixes["pmid:" + r.pmid] : null) || {};
 const rank = no => { let s = (no * 48271 + 29) % 2147483647; for (let i = 0; i < 3; i++) s = (s * 48271) % 2147483647; return s; };
-const todo = doc.records.filter(r => !r.reportCategory && (ONLY.size ? ONLY.has(r.no) : !r.tagsChecked)).sort((a, b) => rank(a.no) - rank(b.no));
+const todo = doc.records.filter(r => !r.reportCategory && (ONLY.size ? ONLY.has(r.no) : !r.tagsChecked && (!NEW || (r.screenedOn || "") > FROM))).sort((a, b) => rank(a.no) - rank(b.no));
 const list = todo.slice(0, ONLY.size ? todo.length : MAX);
 
 const usage = { input: 0, output: 0 }, rows = [];
 let fatal = "", errors = 0, next = 0;
-const OPEN = new Set(["", "Not setting-specific", "Not stated in abstract"]);
-const same = (a, b) => JSON.stringify([...(a || [])].sort()) === JSON.stringify([...(b || [])].sort());
 
 async function check(r) {
   const abs = await abstractOf(r);
@@ -103,22 +105,9 @@ async function check(r) {
     if (!x || !V.setting.includes(x.setting) || !V.exposure.includes(x.exposure) || !Array.isArray(x.conditions) || !Array.isArray(x.organs)) throw new Error("no usable answer");
   }
   if (!x) throw new Error("rate limit");
-  const now = {}, notes = [], fix = fixed(r);
-  const c = supportedTags("condition", x.conditions.filter(t => V.cond.includes(t.name)), text), o = supportedTags("organ", x.organs.filter(t => V.organ.includes(t.name)), text);
-  now.cond = c.kept; now.organs = o.kept.length ? o.kept : ["Not stated in abstract"];
-  if (c.removed.length) notes.push("condition without supporting words: " + c.removed.join(", "));
-  if (o.removed.length) notes.push("organ system without supporting words: " + o.removed.join(", "));
-  // Setting: a named setting needs quoted words. An unsupported answer leaves the tag as it was.
-  const sOk = OPEN.has(x.setting) || (quoted(text, x.settingWords) && namesSetting(x.setting, x.settingWords));
-  now.setting = r.settingFrom ? r.setting : sOk ? x.setting : r.setting;
-  if (!sOk) notes.push("setting answer not supported: " + x.setting);
-  const parts = String(x.exposureWords || "").split("|").map(s => s.trim()).filter(Boolean);
-  const eOk = OPEN.has(x.exposure) || (parts.length > 0 && parts.every(p => quoted(text, p)) && namesExposure(x.exposure, x.exposureWords));
-  now.exposure = eOk ? x.exposure : r.exposure;
-  if (!eOk) notes.push("exposure answer not supported: " + x.exposure);
-  now.preclinical = !!x.preclinical; now.type = V.type.includes(x.type) ? x.type : r.type;
-  for (const k of Object.keys(now)) if (k in fix) now[k] = r[k];
-  const diff = Object.keys(now).filter(k => Array.isArray(now[k]) ? !same(now[k], r[k]) : (now[k] || "") !== (r[k] ?? (k === "preclinical" ? false : "")));
+  const fix = fixed(r), { set: now, suggest: notes } = mergeTags(r, x, text);
+  for (const k of Object.keys(now)) if (k in fix) delete now[k];
+  const diff = Object.keys(now);
   rows.push({ no: r.no, title: strip(r.title), link: r.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/` : r.doi ? "https://doi.org/" + r.doi : r.url, abstract: !!abs, diff: Object.fromEntries(diff.map(k => [k, [r[k] ?? "", now[k]]])), notes,
     said: { preclinical: !!x.preclinical, setting: x.setting, exposure: x.exposure, type: x.type }, words: { setting: x.settingWords, exposure: x.exposureWords, conditions: x.conditions, organs: x.organs } });
   if (APPLY) { for (const k of diff) r[k] = now[k]; r.tagsChecked = today; }
@@ -134,7 +123,7 @@ if (rows.length) {
   writeFileSync(P("data/tag-report.json"), JSON.stringify({ at: new Date().toISOString(), model: MODEL, applied: APPLY, usage, rows }, null, 1) + "\n");
   writeFileSync(P("data/tag-report.md"), [`# OBORD tag check`, ``, `Run ${new Date().toISOString()}. Model: ${MODEL}. ${APPLY ? "Changes applied." : "Trial: no record was changed."}`, ``,
     `- Records read: ${rows.length}`, `- With at least one tag to change: ${changed.length}`, ...Object.keys(NAME).map(k => `  - ${NAME[k]}: ${rows.filter(x => k in x.diff).length}`), `- Errors, to be read next run: ${errors}`, `- Tokens: ${usage.input} in, ${usage.output} out`, ``, `## Changes`, ``,
-    ...changed.map(x => `- No. ${x.no} | ${x.title} | ${x.link}\n${Object.entries(x.diff).map(([k, [a, b]]) => `  - ${NAME[k]}: ${val(k, a)} to ${val(k, b)}`).join("\n")}${x.notes.length ? "\n  - Not accepted: " + x.notes.join("; ") : ""}`), ``].join("\n"));
+    ...changed.map(x => `- No. ${x.no} | ${x.title} | ${x.link}\n${Object.entries(x.diff).map(([k, [a, b]]) => `  - ${NAME[k]}: ${val(k, a)} to ${val(k, b)}`).join("\n")}${x.notes.length ? "\n  - For the operator: " + x.notes.join("; ") : ""}`), ``].join("\n"));
 }
 console.log(`Tag check${APPLY ? "" : " (trial)"}: ${rows.length} read, ${changed.length} with a change, ${errors} errors, ${todo.length - rows.length} left. Tokens: ${usage.input} in, ${usage.output} out.`);
 if (fatal) console.log(fatal);

@@ -24,6 +24,7 @@
 // Needs Node 18 or later. No packages.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { RULES } from "./obord-tagrules.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const P = f => new URL(f, ROOT);
@@ -97,6 +98,9 @@ TAGGING (only for "include"):
 - Organ systems: list every organ system the study examined. Use "Not stated in abstract" alone when the abstract does not say.
 - Conditions: list a condition only if the study measured it as an outcome. A tag means the condition was measured, not that an effect was found. Do not tag conditions mentioned only as background. Leave the list empty when none was measured. One condition has a wider rule: tag "Chronic traumatic encephalopathy and neurodegeneration" when the study examines chronic traumatic encephalopathy, tau or other neurodegenerative pathology directly, or when the title or abstract interprets its findings in relation to CTE or neurodegeneration; a mention only as background does not count.
 - report=true only for government technical, surveillance, or conference reports.
+
+TAGGING RULES FROM THE DECEMBER 2026 AUDIT
+${RULES}
 
 REPORT FIELDS (only when report=true; these decide whether the work is listed on OBORD's Government and NATO reports page instead of with the studies):
 - reportCategory: "U.S. government reports" for reports issued by a U.S. federal department, agency, laboratory, or military command, or commissioned by one (for example RAND or National Academies studies); "Reports to Congress" for GAO reports, Congressional Research Service reports, reports an agency submits to Congress, and testimony before a congressional committee; "NATO" for NATO Science and Technology Organization, AGARD, or other NATO body reports; "NATO member-country reports" for reports issued by the government or national defence research establishment of a NATO member country other than the United States; "Allied nation reports" for reports issued or commissioned by the government of an allied nation that is not a NATO member, such as Australia, New Zealand, Japan, or the Republic of Korea. Choose "Not a government or NATO report" for a journal article, including an article that summarises a meeting, workshop, or report, and for any work whose issuing body is not a government, NATO, or a body it commissioned.

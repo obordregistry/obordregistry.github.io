@@ -1,13 +1,12 @@
 // OBORD tagging rules, shared by the screener and the tag check.
 //
 // Written from the December 2026 audit, in which most wrong tags named something the
-// abstract did not say. RULES is the text given to the model. supportedTags() is the
-// check made in code afterward: a condition, organ system, setting, or low-level or
-// proxy exposure tag stands only when the words the model quotes are in the title,
-// author keywords, or abstract and name that thing.
+// abstract did not say. RULES is the text given to the model in both. WORDS, used by the
+// tag check alone, asks for the supporting words, and mergeTags() decides in code which
+// changes those words justify.
 
+export const WORDS = `- Words: for each condition, organ system, setting, and exposure, copy the exact words, at most 12, that support it. A tag with no supporting words is removed. Separate two passages with a semicolon.`;
 export const RULES = `Tag what the title, author keywords, and abstract say. Never tag what is likely, typical, or implied.
-- Words: for each condition, organ system, setting, and exposure, copy the exact words, at most 12, that support it. A tag with no supporting words is removed.
 - Conditions: tag a condition only when the text names it and the study measured it, treated it, reported it in its participants, used it to define its participants, or, for a review, covers it as a topic. General phrases such as neurobehavioral symptoms, neurological deficits, sequelae, mental health problems, or behavioral outcomes do not support any specific condition. Never list the usual companions of traumatic brain injury because brain injury is present.
 - Add a condition the text names as an outcome, a diagnosis of the participants, or an author keyword, even when it is not the main subject. For example, a vestibular migraine diagnosis is tagged Migraine as well as Dizziness, vertigo, and balance.
 - Traumatic brain injury needs words such as brain injury, TBI, concussion, or neurotrauma. Head injury, facial injury, skull fracture, or exposure to blast alone is not enough.
@@ -16,7 +15,7 @@ export const RULES = `Tag what the title, author keywords, and abstract say. Nev
 - Setting: each group needs its own words. "Military and law enforcement" requires both groups to be named; military breachers or service members alone are "Military". For animal, laboratory, and modeling work, tag the group the study says it is meant to inform, or "Not setting-specific" when it names none.
 - Exposure: "Low-level blast" needs words that say so: low-level, low-intensity, subconcussive, or subclinical blast, or blast from the person's own weapons fire, breaching, demolition, or training. Mild brain injury is not low-level blast, and repeated blast is not low-level unless the text says so.
 - Exposure: "High-level and low-level blast" needs separate words for each. Combat blast injury or blast-related brain injury alone is "High-level blast".
-- Exposure: people injured or killed by an explosion had "High-level blast", even when the abstract does not use that term. Animal, laboratory, and modeling studies of blast injury are "High-level blast" unless the authors call the exposure low-level, low-intensity, subconcussive, or subclinical.
+- Exposure: people injured or killed by an explosion had "High-level blast", even when the abstract does not use that term. Acoustic trauma or noise from the person's own weapons is not a high-level blast.
 - Exposure: "Occupational proxy" is only for studies that assign exposure from a job, occupational specialty, or unit in place of measuring it or asking about it. A patient's occupation is not a proxy.
 - Group: a study of human patients, volunteers, or donated tissue from people who were exposed in life is human, including post-mortem case series. Cadavers or donated bodies exposed to blast in a laboratory are preclinical.
 - Study type: use the design the abstract describes. Work done only by computer is "Modeling or simulation".`;
@@ -38,7 +37,7 @@ const COND = {
   "Bipolar disorder": /bipolar/i,
   "Migraine": /migrain/i,
   "Dizziness, vertigo, and balance": /dizz|vertig|balanc|vestib|postur|gait|equilib|rot[ao]-?rod|canal dehiscence/i,
-  "Post-concussive syndrome": /concussi\w* (syndrome|symptom|disorder|complaint)|post-?concuss|\bPCS\b|\bPPCS\b|neurobehaviou?ral symptom inventory|\bNSI\b|Rivermead|persist\w* (post-?concuss|symptoms)/i,
+  "Post-concussive syndrome": /concussi\w* (syndrome|symptom|disorder|complaint)|post-?concuss|\bPCS\b|\bPPCS\b|neurobehaviou?ral symptom inventory|\bNSI\b|Rivermead|symptom checklist|persist\w* (post-?concuss|symptoms)/i,
   "Delirium and dementia": /delirium|dementia|alzheimer/i,
   "Chronic traumatic encephalopathy and neurodegeneration": /\bCTE\b|traumatic encephalopath|\btau\b|tauopath|p-?tau|neuro-?degenerat|amyloid|alzheimer|dementia|parkinson|synuclein|TDP-?43|neurofibrill|lewy|astroglial scar/i,
   "Vision problems": /vis(ion|ual)|ocul|\beyes?\b|ophthal|retin|cornea|optic|blind|photophob|saccad|accommodat|convergence|globe/i,
@@ -47,13 +46,13 @@ const COND = {
 };
 const ORGAN = {
   "Brain and nervous system": /brain|cereb|neur(o|al)|nerv(e|ous)|concuss|TBI|cognit|intracran|\bCNS\b|spinal cord|cortex|cortical|hippocamp|white matter|mental|psych|PTSD|stress disorder|headache|encephal|axon|glia|synap|memory|tau|\bEEG\b|sleep|depress|anxi/i,
-  "Auditory": /hear|audi|\bears?\b|tympan|tinnit|cochlea|oto|otitis|acoustic|threshold shift|eardrum|ossic/i,
+  "Auditory": /hear|audi|\bears?\b|tympan|tinnit|cochlea|oto|otitis|acoustic|threshold shift|eardrum|ossic|sound[- ]induced/i,
   "Vestibular": /vestib|vertig|dizz|balanc|semicircular|canal|postur|otolith/i,
   "Visual and ocular": /vis(ion|ual)|ocul|\beyes?\b|ophthal|retin|cornea|optic|orbit|blind|globe/i,
   "Pulmonary": /lung|pulmon|respirat|thora|chest|airway|bronch|alveol|pneumo|breath/i,
   "Cardiovascular": /cardi|heart|vascul|arter|h(a)?emodynam|blood pressure|aort|arrhythm|troponin|venous|thromb/i,
   "Abdominal and gastrointestinal": /abdom|gastro|bowel|intestin|liver|hepat|splen|spleen|colon|visceral|gut\b|kidney|renal|laparot|mesent|stomach|perine|genit|urolog|pelvi/i,
-  "Musculoskeletal and extremity": /muscul|bone|fractur|extremit|limb|amput|orthop|spin(e|al)|ossif|\blegs?\b|f(oo|ee)t\b|hand|ankle|tibi|femur|femor|pelvi|joint|vertebra|lumbar|calcane|maxillo|facial|face|mandib|osteo|\barms?\b|finger|knee|heel|muscle|neck|cervical|jaw|skelet|skull/i,
+  "Musculoskeletal and extremity": /muscul|bone|fractur|extremit|limb|amput|orthop|spin(e|al)|ossif|\blegs?\b|f(oo|ee)t\b|hand|ankle|tibi|femur|femor|pelvi|joint|vertebra|lumbar|calcane|maxillo|facial|face|mandib|osteo|\barms?\b|finger|knee|heel|muscle|neck|cervical|jaw|skelet|skull|prosthe/i,
   "Skin and burns": /burn|skin|derm|cutane|wound|soft[- ]tissue|lacerat|scar|graft|tattoo/i
 };
 const MIL = /militar|soldier|service[- ]?(members?|m[ae]n|women|personnel)|servicemember|veteran|warfight|warfare|\bwars?\b|combat|\barm(y|ed forces)|navy|naval|marines?\b|troops|battle|deploy|air force|ranger|special (operations|forces)|mortar|artiller|grenadier|weapon|howitzer|defen[cs]e|\bOEF\b|\bOIF\b|\bIEDs?\b|gunner|sniper|recoilless|helmet|body armou?r/i;
@@ -63,19 +62,71 @@ const SETTING = {
   "Civilian occupational": t => /worker|occupation|industr|\bmin(e|er|ers|ing)\b|quarr|factory|plant\b|employee|at work|workplace|labou?rer|technician|mechanic|demolition|construct|welder|firefight/i.test(t),
   "Civilian, non-occupational": t => /civilian|terror|bomb|bystander|firework|firecracker|resident|refugee|child|p(a)?ediatr|passenger|attack|public|domestic|household|victim|survivor|accident|explosion|landmine/i.test(t)
 };
-const LOW = /low[- ]?(er)?[- ]?(level|intensity|magnitude|pressure)|sub-?concuss|sub-?clinical|\bLLB|breach|muzzle|mortar|artiller|howitzer|recoil|shoulder[- ](fired|launched|mounted)|gun ?fire|gunner|\bguns?\b|rifle|cannon|weapons?|firing|shoot|sniper|small arms|training|demolition|grenade (throw|launch)|instructor|occupational|own/i;
-const PROXY = /occupation|\bMOS\b|specialt|\bjobs?\b|career|military (role|branch|unit)|units?\b|duties|high[- ]risk/i;
+const LOW = /low[- ]?(er)?[- ]?(level|intensity|magnitude|pressure)|sub-?concuss|sub-?clinical|\bLLB|breach|muzzle|mortar|artiller|howitzer|recoil|shoulder[- ](fired|launched|mounted)|gun ?fire|gunner|\bguns?\b|rifle|cannon|heavy weapon|weapons? (systems?|fire|firing|training|use|operat)|firing|shoot|sniper|small arms|(military|combat|weapons|tactical|field|live[- ]fire|explosives?) training|training (exercise|range|course|event)|demolition|instructor|occupational (blast|expos|overpressure)/i;
+// Words that leave open whether the exposure was low-level. They keep a present tag but do not support a new one.
+const LOW_MAYBE = /repetit|repeated|cumulative|multiple (blast|expos)|training|weapon|occupational|chronic (blast|expos)|lifetime|number of blast/i;
+const PROXY = /occupation|\bMOS\b|specialt|\bjobs?\b|career|military (role|branch|unit)|assigned units?|duties/i;
 
-// text: what the model was given. words: the words it quoted for this tag.
+const OWN = /muzzle|howitzer|recoilless|shoulder[- ](fired|launched)|breaching|breachers?|weapons? (fire|firing|training|systems?)|heavy weapon|firing range|live[- ]fire|mortar (fire|firing|crew|m[ae]n|training)|artillery (fire|firing|crew|personnel)|gunfire|small arms/i;
+const ATTACK = /\bIEDs?\b|improvised|bomb(ing|ed|s)?\b|landmine|attack|terror|combat|casualt/i;
+
+// text: what the model was given. words: what it quoted for one tag. It may join several
+// passages, so each is checked by itself and one good passage is enough.
+const passages = w => String(w || "").split(/\s*[;|]\s*|\s*\.\.\.\s*|\s*\u2026\s*/).filter(Boolean);
 export const quoted = (text, words) => { const w = flat(words); return w.length > 2 && (" " + flat(text) + " ").includes(" " + w + " "); };
-export const namesCondition = (c, words) => !!COND[c] && COND[c].test(N(words));
-export const namesOrgan = (o, words) => !!ORGAN[o] && ORGAN[o].test(N(words));
-export const namesSetting = (s, words) => !!SETTING[s] && SETTING[s](N(words));
-export const namesExposure = (e, words) => (!/low-level/i.test(e) || LOW.test(N(words))) && (!/proxy/i.test(e) || PROXY.test(N(words)));
+const backed = (text, words, names) => [words, ...passages(words)].some(p => quoted(text, p) && names(N(p)));
+export const conditionBacked = (c, words, text) => !!COND[c] && backed(text, words, p => COND[c].test(p));
+export const organBacked = (o, words, text) => !!ORGAN[o] && backed(text, words, p => ORGAN[o].test(p));
+export const conditionNamed = (c, text) => !COND[c] || COND[c].test(N(text));
+// Neuropathic pain is a pain type, not an examination of the nervous system.
+export const organNamed = (o, text) => !ORGAN[o] || ORGAN[o].test(N(text).replace(/neuropathic/gi, " "));
 
-// tags: [{ name, words }]. Returns the names that stand and those removed.
-export function supportedTags(kind, tags, text) {
-  const names = kind === "condition" ? namesCondition : namesOrgan, kept = [], removed = [];
-  for (const t of tags || []) { if (!t?.name || t.name === "Not stated in abstract") continue; (quoted(text, t.words) && names(t.name, t.words) ? kept : removed).push(t.name); }
-  return { kept: [...new Set(kept)], removed: [...new Set(removed)].filter(x => !kept.includes(x)) };
+const OPEN = new Set(["", "Not setting-specific", "Not stated in abstract"]);
+const NS = "Not stated in abstract";
+
+// Compares a record's tags with a second reading (x) and returns the changes to make and
+// the ones to leave for the operator. Changes are made only where two tests agree:
+// - a condition or organ system is removed when the model gives no supporting words and the
+//   text never names it. A condition is added when the model quotes it and the title or the
+//   author keywords name it. An organ system is added only when the record has none.
+// - a setting is changed when the text has no word for the present one and the model quotes
+//   words for another. A named setting is never replaced by an open one here.
+// - an exposure is changed when the present tag needs words the text does not have, or is
+//   "not stated" while a human study describes an explosion injury.
+// Group and study type are only suggested.
+export function mergeTags(r, x, text) {
+  const set = {}, suggest = [], head = N([r.title, (r.keywords || []).join("; ")].join(" . "));
+  const said = (list, ok) => new Set((list || []).filter(t => t?.name && t.name !== NS && ok(t.name, t.words, text)).map(t => t.name));
+  const c = said(x.conditions, conditionBacked), o = said(x.organs, organBacked);
+  const cond = (r.cond || []).filter(n => c.has(n) || conditionNamed(n, text));
+  for (const n of c) if (!cond.includes(n)) { if (conditionNamed(n, head)) cond.push(n); else suggest.push("condition may be missing: " + n); }
+  for (const n of cond) if (!c.has(n)) suggest.push("condition may be background only: " + n);
+  if (String(cond) !== String(r.cond || [])) set.cond = cond;
+  const had = (r.organs || []).filter(n => n !== NS), org = had.filter(n => o.has(n) || organNamed(n, text));
+  for (const n of o) if (!org.includes(n)) { if (!had.length && organNamed(n, head)) org.push(n); else suggest.push("organ system may be missing: " + n); }
+  if (!org.length) for (const n of o) if (organNamed(n, text)) org.push(n);
+  const organs = org.length ? org : [NS];
+  if (String(organs) !== String(r.organs || [])) set.organs = organs;
+  const sWas = r.setting || "", sBacked = !OPEN.has(x.setting) && SETTING[x.setting] && backed(text, x.settingWords, SETTING[x.setting]) || (!OPEN.has(x.setting) && quoted(text, x.settingWords) && SETTING[x.setting]?.(x.settingWords));
+  if (x.setting !== sWas) {
+    const held = OPEN.has(sWas) ? false : SETTING[sWas]?.(N(text));
+    if (sWas === "Military and law enforcement" && !held && MIL.test(N(text))) set.setting = "Military";
+    else if (!held && sBacked && !r.settingFrom) set.setting = x.setting;
+    else if (!OPEN.has(sWas) && !held && !sBacked) suggest.push("setting has no supporting words: " + sWas);
+    else if (sBacked) suggest.push("setting may be: " + x.setting);
+  }
+  const eWas = r.exposure || "", T = N(text), lowOk = !/low-level/i.test(eWas) || LOW.test(T) || LOW_MAYBE.test(T), proxyOk = !/proxy/i.test(eWas) || PROXY.test(T);
+  if (x.exposure !== eWas) {
+    const e = x.exposure, eBacked = e !== NS && backed(text, x.exposureWords, p => (!/low-level/i.test(e) || LOW.test(p)) && (!/proxy/i.test(e) || PROXY.test(p)));
+    if (eWas === "High-level and low-level blast" && !lowOk) set.exposure = "High-level blast";
+    else if (eWas === "High-level blast and occupational proxy" && !proxyOk) set.exposure = "High-level blast";
+    else if ((!lowOk || !proxyOk || !eWas) && eBacked) set.exposure = e;
+    else if (eWas === NS && e === "High-level blast" && eBacked && !r.preclinical && !/acoustic trauma|noise/i.test(T)) set.exposure = e;
+    else if (eBacked) suggest.push("exposure may be: " + e);
+    else if (!lowOk || !proxyOk) suggest.push("exposure has no supporting words: " + eWas);
+  }
+  if (eWas === "High-level blast" && !set.exposure && OWN.test(T) && !ATTACK.test(T)) suggest.push("exposure may be low-level: the text describes the person's own weapons, breaching, or training");
+  if (!!x.preclinical !== !!r.preclinical) suggest.push("group may be: " + (x.preclinical ? "Preclinical" : "Human"));
+  if (x.type && x.type !== r.type) { if (!r.type) set.type = x.type; else suggest.push("study type may be: " + x.type); }
+  return { set, suggest };
 }
