@@ -38,6 +38,13 @@ const BUDGET_MS = +(process.env.SCREEN_BUDGET_MIN || 170) * 60000;
 const STARTED = Date.now();
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const strip = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/&(amp|lt|gt|quot|#39|apos);/g, (m, k) => ({ amp: "&", lt: "<", gt: ">", quot: "\"", "#39": "'", apos: "'" })[k]).replace(/\s+/g, " ").trim();
+// Titles sometimes arrive with escaped formatting tags or doubly escaped characters.
+const NAMED = { amp: "&", lt: "<", gt: ">", quot: "\"", apos: "'", ndash: "\u2013", mdash: "\u2014", nbsp: " " };
+const cleanTitle = t => {
+  let s = String(t || "");
+  for (let i = 0; i < 3; i++) s = s.replace(/&#x([0-9a-f]+);/gi, (m, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&(amp|lt|gt|quot|apos|ndash|mdash|nbsp);/g, (m, k) => NAMED[k]);
+  return s.replace(/<\/?(b|i|em|strong|sup|sub|p|span|scp|u|br|jats:[a-z]+|mml:[a-z]+)(\s[^>]*)?\/?>/gi, " ").replace(/\s+/g, " ").replace(/ ([.,;:!?])/g, "$1").trim();
+};
 const today = () => new Date().toISOString().slice(0, 10);
 
 // ---- Controlled vocabulary (memo Sections 1 and 2) ----
@@ -159,7 +166,7 @@ function bibFromMedline(c, m) {
   const people = (m.authorList?.author || []).filter(a => a.lastName).map(a => [a.lastName, a.firstName || a.initials || ""]);
   const group = (m.authorList?.author || []).find(a => !a.lastName && a.collectiveName)?.collectiveName || "";
   return {
-    year: +m.pubYear || c.year || null, title: strip(m.title).replace(/\.$/, "") || c.title, authors: people, group,
+    year: +m.pubYear || c.year || null, title: cleanTitle(strip(m.title).replace(/\.$/, "") || c.title), authors: people, group,
     journal: strip(ji.journal?.title) || c.journal || "", volume: ji.volume || "", issue: ji.issue || "", pages: m.pageInfo || "",
     doi: "", pmid: String(m.pmid), url: "https://pubmed.ncbi.nlm.nih.gov/" + m.pmid + "/"
   };
@@ -198,7 +205,7 @@ function bib(c, cr) {
   const groupAuthor = (cr?.author || []).find(a => !a.family && a.name);
   return {
     year: p[0] || c.year || null,
-    title: strip(cr?.title?.[0]) || c.title,
+    title: cleanTitle(strip(cr?.title?.[0]) || c.title),
     authors: authorsFrom(cr, c).filter(a => !(groupAuthor && a[0] === groupAuthor.name)),
     group: groupAuthor ? groupAuthor.name : "",
     journal: strip(cr?.["container-title"]?.[0]) || c.journal || "",
