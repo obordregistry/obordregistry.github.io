@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-31T19:14:19.037Z",
+ "lastRun": "2026-12-31T19:36:00.028Z",
  "since": "2026-12-17",
  "fetched": {
   "Europe PMC": 13,
@@ -11,10 +11,10 @@
  "counts": {
   "unique": 8138,
   "alreadyInRegistry": 0,
-  "alreadyQueued": 95,
-  "offTopic": 8041,
-  "added": 2,
-  "addedHuman": 2,
+  "alreadyQueued": 103,
+  "offTopic": 8035,
+  "added": 0,
+  "addedHuman": 0,
   "addedPreclinical": 0,
   "addedUnclear": 0
  },
@@ -23,10 +23,10 @@
  "held": 615,
  "screened": 4172,
  "lastScreen": {
-  "at": "2026-12-31T19:14:22.403Z",
+  "at": "2026-12-31T19:36:01.255Z",
   "model": "claude-haiku-5-5",
-  "screened": 2,
-  "included": 2,
+  "screened": 0,
+  "included": 0,
   "includedPreclinical": 0,
   "excluded": 0,
   "held": 0,
@@ -36,8 +36,8 @@
   "pmidUnresolved": 0,
   "errors": 0,
   "tokens": {
-   "input": 12231,
-   "output": 910
+   "input": 0,
+   "output": 0
   }
  }
 }
