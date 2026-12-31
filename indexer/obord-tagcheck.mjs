@@ -13,7 +13,7 @@
 //   TAG_NEW=1  reads only records screened after December 31, 2026.
 //   TAG_NOS="73,165"  limits the run to those records.  TAG_MAX  caps the records read.
 //
-// Writes data/tag-report.md and data/tag-report.json. Needs ANTHROPIC_API_KEY.
+// Writes data/tag-report.md, and in a trial data/tag-report.json with the model's answers. Needs ANTHROPIC_API_KEY.
 // Needs Node 18 or later. No packages.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -120,7 +120,7 @@ const val = (k, v) => k === "preclinical" ? (v ? "Preclinical" : "Human") : Arra
 const changed = rows.filter(x => Object.keys(x.diff).length);
 if (APPLY && rows.length) writeFileSync(P("data/screened.json"), JSON.stringify(doc, null, 1) + "\n");
 if (rows.length) {
-  writeFileSync(P("data/tag-report.json"), JSON.stringify({ at: new Date().toISOString(), model: MODEL, applied: APPLY, usage, rows }, null, 1) + "\n");
+  if (!APPLY) writeFileSync(P("data/tag-report.json"), JSON.stringify({ at: new Date().toISOString(), model: MODEL, applied: APPLY, usage, rows }, null, 1) + "\n");
   writeFileSync(P("data/tag-report.md"), [`# OBORD tag check`, ``, `Run ${new Date().toISOString()}. Model: ${MODEL}. ${APPLY ? "Changes applied." : "Trial: no record was changed."}`, ``,
     `- Records read: ${rows.length}`, `- With at least one tag to change: ${changed.length}`, ...Object.keys(NAME).map(k => `  - ${NAME[k]}: ${rows.filter(x => k in x.diff).length}`), `- Errors, to be read next run: ${errors}`, `- Tokens: ${usage.input} in, ${usage.output} out`, ``, `## Changes`, ``,
     ...changed.map(x => `- No. ${x.no} | ${x.title} | ${x.link}\n${Object.entries(x.diff).map(([k, [a, b]]) => `  - ${NAME[k]}: ${val(k, a)} to ${val(k, b)}`).join("\n")}${x.notes.length ? "\n  - For the operator: " + x.notes.join("; ") : ""}`), ``].join("\n"));

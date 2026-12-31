@@ -83,6 +83,14 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           SETTING_MAX: ${{ github.event.inputs.setting_max }}
         run: node indexer/obord-setting.mjs
+      - name: Check the tags on newly screened records
+        if: always()
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          TAG_NEW: "1"
+        run: node indexer/obord-tagcheck.mjs --apply
       - name: Sort government and NATO reports and check report addresses
         if: always()
         run: node indexer/obord-reports.mjs

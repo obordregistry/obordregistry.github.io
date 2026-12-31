@@ -15,7 +15,7 @@ const grab = (src, re, what) => { const m = src.match(re); if (!m) throw new Err
 const sys = (src, f) => grab(src, /const SYSTEM = `([\s\S]*?)`;/, "the instructions in " + f).replace("${WORDS}", () => WORDS).replace("${RULES}", () => RULES);
 const lit = (src, re, what) => new Function("return " + grab(src, re, what))();
 
-const scr = read("indexer/obord-screener.mjs"), enr = read("indexer/obord-enrich.mjs"), set = read("indexer/obord-setting.mjs");
+const scr = read("indexer/obord-screener.mjs"), enr = read("indexer/obord-enrich.mjs"), set = read("indexer/obord-setting.mjs"), chk = read("indexer/obord-tagcheck.mjs");
 const model = grab(scr, /OBORD_MODEL \|\| "([^"]+)"/, "the model");
 const V = lit(scr, /const V = (\{[\s\S]*?\n\});/, "the vocabulary");
 const M = { approach: lit(enr, /const APPROACH = (\[.*?\]);/, "approach"), timing: lit(enr, /const TIMING = (\[.*?\]);/, "timing") };
@@ -52,7 +52,15 @@ Source: indexer/obord-setting.mjs. Read once for each human study whose setting 
 ${sys(set, "obord-setting.mjs")}
 \`\`\`
 
-## 4. Fixed vocabulary
+## 4. Tag check
+
+Source: indexer/obord-tagcheck.mjs and indexer/obord-tagrules.mjs. A second reading of each record's tags. The model must quote the words that support each tag. Code then compares its answer with a word check of the title, author keywords, and abstract, and changes a tag only where the two agree. Other doubts are listed for the operator in data/tag-report.md.
+
+\`\`\`text
+${sys(chk, "obord-tagcheck.mjs")}
+\`\`\`
+
+## 5. Fixed vocabulary
 
 The model can choose only from these values. Any other answer is discarded.
 

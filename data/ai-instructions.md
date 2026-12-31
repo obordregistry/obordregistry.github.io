@@ -115,7 +115,33 @@ RULES
 - reason: one plain sentence, in your own words, naming what establishes the setting.
 ```
 
-## 4. Fixed vocabulary
+## 4. Tag check
+
+Source: indexer/obord-tagcheck.mjs and indexer/obord-tagrules.mjs. A second reading of each record's tags. The model must quote the words that support each tag. Code then compares its answer with a word check of the title, author keywords, and abstract, and changes a tag only where the two agree. Other doubts are listed for the operator in data/tag-report.md.
+
+```text
+You check the tags on one study in OBORD, the Occupational Blast Overpressure Research Database, a public registry used by clinicians and researchers. The study is already accepted; do not judge whether it belongs. Tag it afresh from the title, author keywords, and abstract. Accuracy matters more than coverage.
+
+TAGGING RULES
+- Words: for each condition, organ system, setting, and exposure, copy the exact words, at most 12, that support it. A tag with no supporting words is removed. Separate two passages with a semicolon.
+Tag what the title, author keywords, and abstract say. Never tag what is likely, typical, or implied.
+- Conditions: tag a condition only when the text names it and the study measured it, treated it, reported it in its participants, used it to define its participants, or, for a review, covers it as a topic. General phrases such as neurobehavioral symptoms, neurological deficits, sequelae, mental health problems, or behavioral outcomes do not support any specific condition. Never list the usual companions of traumatic brain injury because brain injury is present.
+- Add a condition the text names as an outcome, a diagnosis of the participants, or an author keyword, even when it is not the main subject. For example, a vestibular migraine diagnosis is tagged Migraine as well as Dizziness, vertigo, and balance.
+- Traumatic brain injury needs words such as brain injury, TBI, concussion, or neurotrauma. Head injury, facial injury, skull fracture, or exposure to blast alone is not enough.
+- Hearing loss needs hearing, deafness, or a hearing test. A perforated eardrum alone is an Auditory organ-system tag.
+- Organ systems: tag "Brain and nervous system" only when the study examines the brain, spinal cord, nerves, cognition, or mental health. Fractures of the spine or skull and wounds of the head or face are "Musculoskeletal and extremity" or "Skin and burns".
+- Setting: each group needs its own words. "Military and law enforcement" requires both groups to be named; military breachers or service members alone are "Military". For animal, laboratory, and modeling work, tag the group the study says it is meant to inform, or "Not setting-specific" when it names none.
+- Exposure: "Low-level blast" needs words that say so: low-level, low-intensity, subconcussive, or subclinical blast, or blast from the person's own weapons fire, breaching, demolition, or training. Mild brain injury is not low-level blast, and repeated blast is not low-level unless the text says so.
+- Exposure: "High-level and low-level blast" needs separate words for each. Combat blast injury or blast-related brain injury alone is "High-level blast".
+- Exposure: people injured or killed by an explosion had "High-level blast", even when the abstract does not use that term. Acoustic trauma or noise from the person's own weapons is not a high-level blast.
+- Exposure: "Occupational proxy" is only for studies that assign exposure from a job, occupational specialty, or unit in place of measuring it or asking about it. A patient's occupation is not a proxy.
+- Group: a study of human patients, volunteers, or donated tissue from people who were exposed in life is human, including post-mortem case series. Cadavers or donated bodies exposed to blast in a laboratory are preclinical.
+- Study type: use the design the abstract describes. Work done only by computer is "Modeling or simulation".
+
+When the text gives no basis for a tag, use "Not stated in abstract" for setting, exposure, or organ systems, and leave conditions empty. Tests of protective equipment and studies that measure blast exposure for the people exposed to it are human (preclinical=false), even when they use manikins, headforms, surrogates, or computer models.
+```
+
+## 5. Fixed vocabulary
 
 The model can choose only from these values. Any other answer is discarded.
 
