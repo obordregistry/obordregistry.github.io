@@ -5127,61 +5127,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 86,
-   "year": 2026,
-   "title": "Auditory deficits and brain injury (Koerner et al., 2026)",
-   "authors": [
-    [
-     "Koerner",
-     "Tess K."
-    ],
-    [
-     "Papesh",
-     "Melissa A."
-    ],
-    [
-     "Gallun",
-     "Frederick J."
-    ]
-   ],
-   "group": "",
-   "journal": "figshare ASHA Publications",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.23641/asha.32060232",
-   "pmid": "",
-   "url": "https://doi.org/10.23641/asha.32060232",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Cross-sectional",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Auditory",
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "Hearing loss",
-    "Post-concussive syndrome"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Cross-sectional",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 87,
    "year": 2026,
    "title": "Analgesic Modulation of Neuroendocrine and Region-Specific Neuropathological Responses Following Blast-Induced Traumatic Brain Injury in Rats",
@@ -64493,7 +64438,7 @@
      ""
     ]
    ],
-   "group": "AuD",
+   "group": "",
    "journal": "Journal of Rehabilitation Research and Development",
    "volume": "53",
    "issue": "3",
@@ -69891,7 +69836,7 @@
      "Cheryl"
     ]
    ],
-   "group": "NCS",
+   "group": "",
    "journal": "Journal of Rehabilitation Research and Development",
    "volume": "52",
    "issue": "5",
@@ -75405,7 +75350,7 @@
      "Bruce"
     ]
    ],
-   "group": "BCBA-D",
+   "group": "",
    "journal": "Journal of Rehabilitation Research and Development",
    "volume": "51",
    "issue": "10",
@@ -94741,81 +94686,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 1366,
-   "year": 2026,
-   "title": "Time-dependent metabolomic profile following repeated non-penetrating mild blast traumatic brain injury on male C57BL/6J-Tyr mice",
-   "authors": [
-    [
-     "Laye",
-     "Cortney J."
-    ],
-    [
-     "Stroede",
-     "Branden"
-    ],
-    [
-     "Gard",
-     "Jaycie"
-    ],
-    [
-     "Alareidi",
-     "Alaa"
-    ],
-    [
-     "Ye",
-     "Shaojing"
-    ],
-    [
-     "Wood",
-     "Cecily R."
-    ],
-    [
-     "Velmurugan",
-     "Gopal V."
-    ],
-    [
-     "Johnson",
-     "Lance A."
-    ],
-    [
-     "Hubbard",
-     "W. Brad"
-    ]
-   ],
-   "group": "",
-   "journal": "UC San Diego",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.34945/f5s89w",
-   "pmid": "",
-   "url": "https://doi.org/10.34945/f5s89w",
-   "setting": "Not setting-specific",
-   "exposure": "Low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 1368,
    "year": 2025,
    "title": "Neurotrauma induced retinal basement membrane COL4A1 defects are restored by adipose tissue derived mesenchymal stem cell concentrated conditioned medium",
@@ -97396,67 +97266,6 @@
    ],
    "approach": "Quantitative",
    "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 1412,
-   "year": 2023,
-   "title": "Supplemental Material for Distress Tolerance Mitigates Effects of Posttraumatic Stress, Traumatic Brain Injury, and Blast Exposure on Psychiatric and Health Outcomes",
-   "authors": [
-    [
-     "Martindale",
-     "Sarah L."
-    ],
-    [
-     "Vujanovic",
-     "Anka A."
-    ],
-    [
-     "Ord",
-     "Anna S."
-    ],
-    [
-     "Cary",
-     "Amanda"
-    ],
-    [
-     "Rowland",
-     "Jared A."
-    ]
-   ],
-   "group": "",
-   "journal": "Rehabilitation Psychology",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1037/rep0000502.supp",
-   "pmid": "",
-   "url": "https://doi.org/10.1037/rep0000502.supp",
-   "setting": "Not stated in abstract",
-   "exposure": "Blast exposure, multiple definitions",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Cross-sectional",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "PTSD"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "settingRead": "2026-12-31",
    "tagsChecked": "2026-12-31"
   },
   {
@@ -109757,66 +109566,6 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "Crossref",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 1630,
-   "year": 2001,
-   "title": "Cognitive deficits following blast injury-induced neurotrauma: possible involvement of nitric oxide",
-   "authors": [
-    [
-     "Cernak",
-     "I"
-    ],
-    [
-     "Wang",
-     "Z"
-    ],
-    [
-     "Jiang",
-     "J"
-    ],
-    [
-     "Bian",
-     "X"
-    ],
-    [
-     "Savic",
-     "J"
-    ]
-   ],
-   "group": "",
-   "journal": "Brain Injury",
-   "volume": "15",
-   "issue": "7",
-   "pages": "593-612",
-   "doi": "10.1080/02699050119009",
-   "pmid": "",
-   "url": "https://doi.org/10.1080/02699050119009",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Cognitive problems and memory loss",
-    "Traumatic brain injury"
    ],
    "preclinical": true,
    "preprint": false,
@@ -130944,74 +130693,6 @@
    "keywords": [],
    "approach": "Quantitative",
    "timing": "Cross-sectional",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 1962,
-   "year": 2020,
-   "title": "Supplemental Material for Examining Posttraumatic Stress Disorder as a Key Postinjury Risk Factor in OIF/OEF Veterans With Blast-Induced Mild Traumatic Brain Injury",
-   "authors": [
-    [
-     "Kim",
-     "Seong-Hyeon"
-    ],
-    [
-     "Lee",
-     "Narae"
-    ],
-    [
-     "Martin",
-     "Bess"
-    ],
-    [
-     "Suh",
-     "Joy"
-    ],
-    [
-     "Walters",
-     "Darrell"
-    ],
-    [
-     "Silverman",
-     "Daniel H."
-    ],
-    [
-     "Berenji",
-     "Gholam R."
-    ]
-   ],
-   "group": "",
-   "journal": "Neuropsychology",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1037/neu0000678.supp",
-   "pmid": "",
-   "url": "https://doi.org/10.1037/neu0000678.supp",
-   "setting": "Military",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Other",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "PTSD"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
    "tagsChecked": "2026-12-31"
   },
   {
@@ -178769,7 +178450,7 @@
      "Adarsh"
     ]
    ],
-   "group": "Peoples College of Forensic Science and Cyber Security,  Aurangabad, Maharashtra, India",
+   "group": "",
    "journal": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
    "volume": "07",
    "issue": "12",
@@ -183353,7 +183034,7 @@
      "Christine"
     ]
    ],
-   "group": "Honolulu, HI USA",
+   "group": "",
    "journal": "Southwest Journal of Pulmonary, Critical Care & Sleep",
    "volume": "25",
    "issue": "1",
@@ -190864,67 +190545,6 @@
    ],
    "approach": "Quantitative",
    "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 3134,
-   "year": 2020,
-   "title": "Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis",
-   "authors": [
-    [
-     "Harvey",
-     "Morgan M."
-    ],
-    [
-     "Justin",
-     "Grant A."
-    ],
-    [
-     "Brooks",
-     "Daniel I."
-    ],
-    [
-     "Ryan",
-     "Denise S."
-    ],
-    [
-     "Weichel",
-     "Eric D."
-    ],
-    [
-     "Colyer",
-     "Marcus H."
-    ]
-   ],
-   "group": "",
-   "journal": "Figshare",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.6084/m9.figshare.13031764",
-   "pmid": "",
-   "url": "https://doi.org/10.6084/m9.figshare.13031764",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Retrospective cohort",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Visual and ocular"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Not stated in abstract",
    "tagsChecked": "2026-12-31"
   },
   {
@@ -225433,57 +225053,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 3978,
-   "year": 2026,
-   "title": "Timecourse Single Nucleus RNA Sequencing of Murine Raphe Nucleus Following Blast-Induced Mild Traumatic Brain Injury",
-   "authors": [
-    [
-     "Schwierling",
-     "Hana C."
-    ],
-    [
-     "Specht",
-     "Kathleen M."
-    ],
-    [
-     "Robson",
-     "Matthew James"
-    ]
-   ],
-   "group": "",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.5281/zenodo.25062178",
-   "pmid": "",
-   "url": "https://doi.org/10.5281/zenodo.25062178",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 3979,
    "year": 2026,
    "title": "Retinal Structure Reflects Cumulative Blast Exposure and Blast-Related Mild Traumatic Brain Injury",
@@ -230280,78 +229849,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 4061,
-   "year": 2018,
-   "title": "Supplemental Material for Latent Factor Structure of PTSD Symptoms in Veterans With a History of Mild Traumatic Brain Injury and Close-Range Blast Exposure",
-   "authors": [
-    [
-     "Rosenblatt",
-     "Andrew S."
-    ],
-    [
-     "Li",
-     "Ruosha"
-    ],
-    [
-     "Fortier",
-     "Catherine"
-    ],
-    [
-     "Liu",
-     "Xiangyu"
-    ],
-    [
-     "Fonda",
-     "Jennifer R."
-    ],
-    [
-     "Villalon",
-     "Audri"
-    ],
-    [
-     "McGlinchey",
-     "Regina E."
-    ],
-    [
-     "Jorge",
-     "Ricardo E."
-    ]
-   ],
-   "group": "",
-   "journal": "Psychological Trauma: Theory, Research, Practice, and Policy",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1037/tra0000399.supp",
-   "pmid": "",
-   "url": "https://doi.org/10.1037/tra0000399.supp",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Cross-sectional",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "PTSD",
-    "Traumatic brain injury"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Not stated in abstract",
-   "timing": "Not stated in abstract",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 4062,
    "year": 2019,
    "title": "Latent factor structure of PTSD symptoms in veterans with a history of mild traumatic brain injury and close-range blast exposure.",
@@ -233766,57 +233263,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 4114,
-   "year": 2015,
-   "title": "A Two-Model Approach to Investigate the Mechanisms Underlying Blast-Induced Traumatic Brain Injury",
-   "authors": [
-    [
-     "Chen",
-     "Haoxing"
-    ],
-    [
-     "Constantini",
-     "Shlomi"
-    ],
-    [
-     "Chen",
-     "Yun"
-    ]
-   ],
-   "group": "",
-   "journal": "PubMed",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "",
-   "pmid": "26269892",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26269892/",
-   "setting": "Not setting-specific",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Animal study",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 4115,
    "year": 2015,
    "title": "Associations between operationally estimated blast exposures and postdeployment diagnoses of postconcussion syndrome and posttraumatic stress disorder",
@@ -233869,57 +233315,6 @@
    ],
    "approach": "Quantitative",
    "timing": "Longitudinal",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 4116,
-   "year": 2015,
-   "title": "Modeling the Neurobehavioral Consequences of Blast-Induced Traumatic Brain Injury Spectrum Disorder and Identifying Related Biomarkers",
-   "authors": [
-    [
-     "Agoston",
-     "Denes V"
-    ],
-    [
-     "Kamnaksh",
-     "Alaa"
-    ]
-   ],
-   "group": "",
-   "journal": "CRC Press/Taylor & Francis, Boca Raton (FL)",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "",
-   "pmid": "26269904",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26269904/",
-   "setting": "Military",
-   "exposure": "High-level and low-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Cognitive problems and memory loss",
-    "PTSD",
-    "Sleep disturbance",
-    "Depressive disorders"
-   ],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-12",
-   "indexedFrom": "Europe PMC, OpenAlex",
-   "keywords": [],
-   "approach": "Not applicable",
-   "timing": "Not applicable",
    "tagsChecked": "2026-12-31"
   },
   {

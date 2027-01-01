@@ -959,7 +959,7 @@
   },
   {
    "key": "doi:10.5281/zenodo.25062178",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Timecourse Single Nucleus RNA Sequencing of Murine Raphe Nucleus Following Blast-Induced Mild Traumatic Brain Injury",
    "year": 2026,
@@ -976,10 +976,9 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-29",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical murine study of blast/acceleration-deceleration mTBI with sham comparator and brain tissue snRNA-seq outcomes at 3, 10, and 30 days post-injury, meeting population, exposure, and comparator criteria.",
-   "abstractSeen": true,
-   "recordNo": 3978
+   "screenedBy": "curator",
+   "screenReason": "A dataset, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.36604/1998-5029-2026-102-138-148",
@@ -8233,7 +8232,7 @@
   },
   {
    "key": "doi:10.23641/asha.32060232",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Auditory deficits and brain injury (Koerner et al., 2026)",
    "year": 2026,
@@ -8250,10 +8249,9 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Study of Veterans with a history of blast exposure, nonblast mTBI, and controls measuring central auditory processing, self-report, and cognitive outcomes, so the population, exposure (blast history), and outcome criteria are met.",
-   "abstractSeen": true,
-   "recordNo": 86
+   "screenedBy": "curator",
+   "screenReason": "Supplementary files for an article, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.1093/milmed/usag153",
@@ -11402,7 +11400,7 @@
   },
   {
    "key": "doi:10.34945/f5s89w",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Time-dependent metabolomic profile following repeated non-penetrating mild blast traumatic brain injury on male C57BL/6J-Tyr mice",
    "year": 2026,
@@ -11419,10 +11417,9 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Preclinical mouse study of repeated mild blast TBI (McMillan blast device, ~11 psi overpressure) with sham comparator and cortical metabolomic outcomes at 1 and 30 days, meeting the preclinical inclusion rule for blast overpressure with a biological outcome.",
-   "abstractSeen": true,
-   "recordNo": 1366
+   "screenedBy": "curator",
+   "screenReason": "A dataset, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "t:microbial mediators of trauma the gut brain axis in adverse outcomes following blast injury",
@@ -32317,7 +32314,7 @@
   },
   {
    "key": "doi:10.1037/rep0000502.supp",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Supplemental Material for Distress Tolerance Mitigates Effects of Posttraumatic Stress, Traumatic Brain Injury, and Blast Exposure on Psychiatric and Health Outcomes",
    "year": 2023,
@@ -32334,10 +32331,9 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title establishes blast exposure with TBI, PTSD, and psychiatric/health outcomes in a military-type cohort (supplemental material to a study of blast-exposed individuals); no abstract is available, so unstated tags are marked as not stated.",
-   "abstractSeen": false,
-   "recordNo": 1412
+   "screenedBy": "curator",
+   "screenReason": "Supplemental material for No. 344, not a separate study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.1021/acsanm.3c00370",
@@ -55328,7 +55324,7 @@
   },
   {
    "key": "doi:10.1037/neu0000678.supp",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Supplemental Material for Examining Posttraumatic Stress Disorder as a Key Postinjury Risk Factor in OIF/OEF Veterans With Blast-Induced Mild Traumatic Brain Injury",
    "year": 2020,
@@ -55345,10 +55341,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Title alone establishes a military population (OIF/OEF veterans) with blast-induced mild TBI, an in-scope outcome area, and PTSD as a postinjury risk factor; no abstract is available so unstated tags are marked as not stated.",
-   "abstractSeen": false,
-   "recordNo": 1962
+   "screenedBy": "curator",
+   "screenReason": "Supplemental material for No. 1961, not a separate study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.1080/02699052.2020.1797171",
@@ -59198,7 +59193,7 @@
   },
   {
    "key": "doi:10.6084/m9.figshare.13031764",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Ocular Trauma in Operation Iraqi Freedom and Operation Enduring Freedom from 2001 to 2011: A Bayesian Network Analysis",
    "year": 2020,
@@ -59214,11 +59209,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Soldiers with combat globe/adnexal injuries from OIF/OEF (67.47% IED-caused per abstract, 62.47% stated) treated at WRAMC are studied for ocular injury and visual outcomes, meeting the military blast-injury population and exposure criteria.",
+   "screenedOn": "2027-01-01",
+   "screenedBy": "rules",
+   "screenReason": "Duplicate of No. 3095 (repository or media copy; the published version is kept).",
    "abstractSeen": true,
-   "recordNo": 3134
+   "removedRecordNo": 3134
   },
   {
    "key": "doi:10.1177/1179069519892933",
@@ -68341,7 +68336,7 @@
   },
   {
    "key": "doi:10.1037/tra0000399.supp",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Supplemental Material for Latent Factor Structure of PTSD Symptoms in Veterans With a History of Mild Traumatic Brain Injury and Close-Range Blast Exposure",
    "year": 2018,
@@ -68358,10 +68353,9 @@
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The title establishes a veteran population with mild TBI and close-range blast exposure, and PTSD symptom structure is an in-scope outcome, so the study is included with unstated tags marked as not stated in the abstract.",
-   "abstractSeen": false,
-   "recordNo": 4061
+   "screenedBy": "curator",
+   "screenReason": "Supplemental material for No. 4062, not a separate study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.24200/sci.2018.20888",
@@ -95986,7 +95980,7 @@
   },
   {
    "key": "t:a two model approach to investigate the mechanisms underlying blast induced traumatic brain injury",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "A Two-Model Approach to Investigate the Mechanisms Underlying Blast-Induced Traumatic Brain Injury",
    "year": 2015,
@@ -96002,11 +95996,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-12",
-   "screenReason": "Preclinical animal study of blast overpressure from shock tube versus C4 blast generator, using protective \"iron lung\" devices to separate head versus thoracoabdominal exposure, with brain TBI as the outcome of interest.",
-   "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
+   "screenReason": "Duplicate of No. 978 (PubMed-only record; the published version is kept).",
+   "screenedOn": "2027-01-01",
+   "screenedBy": "rules",
    "abstractSeen": true,
-   "recordNo": 4114
+   "removedRecordNo": 4114
   },
   {
    "key": "doi:10.16966/2379-7150.104",
@@ -96177,7 +96171,7 @@
   },
   {
    "key": "t:modeling the neurobehavioral consequences of blast induced traumatic brain injury spectrum disorder and identifying related biomarkers",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "preclinical",
    "title": "Modeling the Neurobehavioral Consequences of Blast-Induced Traumatic Brain Injury Spectrum Disorder and Identifying Related Biomarkers",
    "year": 2015,
@@ -96194,11 +96188,11 @@
    "hasAbstract": true,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
-   "screenReason": "Book chapter reviewing blast-induced TBI in service members and experimental bTBI animal models, including neurobehavioral consequences and biomarkers, which satisfies the review and preclinical inclusion rules.",
-   "screenedOn": "2026-12-12",
-   "screenedBy": "claude-haiku-5-5",
+   "screenReason": "Duplicate of No. 2220 (PubMed-only record; the published version is kept).",
+   "screenedOn": "2027-01-01",
+   "screenedBy": "rules",
    "abstractSeen": true,
-   "recordNo": 4116
+   "removedRecordNo": 4116
   },
   {
    "key": "doi:10.1016/j.cjtee.2014.10.001",
@@ -155953,7 +155947,7 @@
   },
   {
    "key": "doi:10.1080/02699050119009",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Cognitive deficits following blast injury-induced neurotrauma: possible involvement of nitric oxide",
    "year": 2001,
@@ -155970,10 +155964,9 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-08",
    "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Animal study (Wistar rats) of whole-body blast overpressure from a shock tube with measured cognitive deficits, brain neurotrauma, and nitric oxide outcomes, so it meets the preclinical inclusion rule.",
-   "abstractSeen": true,
-   "recordNo": 1630
+   "screenedBy": "curator",
+   "screenReason": "Duplicate of No. 1629, the same article under a second DOI. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "t:the role of tracheotomy in saving the patients suffered from lung blast injury",

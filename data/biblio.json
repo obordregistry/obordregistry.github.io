@@ -33,24 +33,6 @@
    ],
    "source": "DataCite"
   },
-  "10.23641/asha.32060232": {
-   "no": 86,
-   "authors": [
-    [
-     "Koerner",
-     "Tess K."
-    ],
-    [
-     "Papesh",
-     "Melissa A."
-    ],
-    [
-     "Gallun",
-     "Frederick J."
-    ]
-   ],
-   "source": "DataCite"
-  },
   "10.7249/cta3250-1": {
    "no": 285,
    "authors": [
@@ -272,74 +254,6 @@
    "pages": "155-167",
    "source": "Crossref and OpenAlex"
   },
-  "10.34945/f5s89w": {
-   "no": 1366,
-   "authors": [
-    [
-     "Laye",
-     "Cortney J."
-    ],
-    [
-     "Stroede",
-     "Branden"
-    ],
-    [
-     "Gard",
-     "Jaycie"
-    ],
-    [
-     "Alareidi",
-     "Alaa"
-    ],
-    [
-     "Ye",
-     "Shaojing"
-    ],
-    [
-     "Wood",
-     "Cecily R."
-    ],
-    [
-     "Velmurugan",
-     "Gopal V."
-    ],
-    [
-     "Johnson",
-     "Lance A."
-    ],
-    [
-     "Hubbard",
-     "W. Brad"
-    ]
-   ],
-   "source": "DataCite"
-  },
-  "10.1037/rep0000502.supp": {
-   "no": 1412,
-   "authors": [
-    [
-     "Martindale",
-     "Sarah L."
-    ],
-    [
-     "Vujanovic",
-     "Anka A."
-    ],
-    [
-     "Ord",
-     "Anna S."
-    ],
-    [
-     "Cary",
-     "Amanda"
-    ],
-    [
-     "Rowland",
-     "Jared A."
-    ]
-   ],
-   "source": "OpenAlex"
-  },
   "10.3760/cma.j.issn.1673-436x.2019.02.016": {
    "no": 1472,
    "authors": [
@@ -413,32 +327,6 @@
    ],
    "source": "DataCite"
   },
-  "10.1080/02699050119009": {
-   "no": 1630,
-   "authors": [
-    [
-     "Cernak",
-     "I"
-    ],
-    [
-     "Wang",
-     "Z"
-    ],
-    [
-     "Jiang",
-     "J"
-    ],
-    [
-     "Bian",
-     "X"
-    ],
-    [
-     "Savic",
-     "J"
-    ]
-   ],
-   "source": "PubMed"
-  },
   "10.25394/pgs.33071945": {
    "no": 1652,
    "authors": [
@@ -508,40 +396,6 @@
     ]
    ],
    "source": "DataCite"
-  },
-  "10.1037/neu0000678.supp": {
-   "no": 1962,
-   "authors": [
-    [
-     "Kim",
-     "Seong-Hyeon"
-    ],
-    [
-     "Lee",
-     "Narae"
-    ],
-    [
-     "Martin",
-     "Bess"
-    ],
-    [
-     "Suh",
-     "Joy"
-    ],
-    [
-     "Walters",
-     "Darrell"
-    ],
-    [
-     "Silverman",
-     "Daniel H."
-    ],
-    [
-     "Berenji",
-     "Gholam R."
-    ]
-   ],
-   "source": "OpenAlex"
   },
   "10.3760/cma.j.cn121430-20200106-00091": {
    "no": 1970,
@@ -1130,62 +984,6 @@
    "volume": "15",
    "source": "OpenAlex"
   },
-  "10.5281/zenodo.25062178": {
-   "no": 3978,
-   "authors": [
-    [
-     "Schwierling",
-     "Hana C."
-    ],
-    [
-     "Specht",
-     "Kathleen M."
-    ],
-    [
-     "Robson",
-     "Matthew James"
-    ]
-   ],
-   "source": "DataCite"
-  },
-  "10.1037/tra0000399.supp": {
-   "no": 4061,
-   "authors": [
-    [
-     "Rosenblatt",
-     "Andrew S."
-    ],
-    [
-     "Li",
-     "Ruosha"
-    ],
-    [
-     "Fortier",
-     "Catherine"
-    ],
-    [
-     "Liu",
-     "Xiangyu"
-    ],
-    [
-     "Fonda",
-     "Jennifer R."
-    ],
-    [
-     "Villalon",
-     "Audri"
-    ],
-    [
-     "McGlinchey",
-     "Regina E."
-    ],
-    [
-     "Jorge",
-     "Ricardo E."
-    ]
-   ],
-   "source": "OpenAlex"
-  },
   "10.1016/0305-4179(84)90007-x": {
    "no": 4451,
    "authors": [
@@ -1268,6 +1066,31 @@
    ],
    "pages": "45-58",
    "source": "PubMed"
+  },
+  "10.1682/jrrd.2015.02.0031": {
+   "no": 908,
+   "group": "",
+   "source": "group name removed: it was a credential or an address"
+  },
+  "10.1682/jrrd.2014.08.0197": {
+   "no": 986,
+   "group": "",
+   "source": "group name removed: it was a credential or an address"
+  },
+  "10.1682/jrrd.2013.12.0266": {
+   "no": 1067,
+   "group": "",
+   "source": "group name removed: it was a credential or an address"
+  },
+  "10.55041/ijsrem27681": {
+   "no": 2854,
+   "group": "",
+   "source": "group name removed: it was a credential or an address"
+  },
+  "10.13175/swjpccs027-22": {
+   "no": 2964,
+   "group": "",
+   "source": "group name removed: it was a credential or an address"
   }
  }
 }

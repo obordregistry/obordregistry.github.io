@@ -32,7 +32,7 @@ async function get(url) {
 }
 const doc = JSON.parse(readFileSync(P("data/screened.json"), "utf8"));
 const fixes = existsSync(P("data/biblio.json")) ? JSON.parse(readFileSync(P("data/biblio.json"), "utf8")).records || {} : {};
-const FIELDS = ["authors", "journal", "volume", "issue", "pages"];
+const FIELDS = ["authors", "group", "journal", "volume", "issue", "pages"];
 let applied = 0, cleaned = 0; const report = [];
 for (const r of doc.records) {
   const j = plain(r.journal); if (r.journal && j !== r.journal) { r.journal = j; cleaned++; }
