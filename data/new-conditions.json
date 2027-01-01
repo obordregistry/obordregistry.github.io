@@ -1,0 +1,4592 @@
+{
+ "at": "2027-01-01T03:00:00.296Z",
+ "model": "claude-haiku-5-5",
+ "conditions": [
+  "Pain",
+  "Peripheral nerve disorders",
+  "Motor function problems"
+ ],
+ "usage": {
+  "input": 823870,
+  "output": 88440
+ },
+ "rows": [
+  {
+   "no": 26,
+   "title": "Repetitive blast TBI drives chronic sex-dependent paroxysmal motor behaviors and sleep disruption",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "chronic paroxysmal motor behaviors; myoclonic jerks, wet-dog shakes, and rapid circling/running",
+     "reason": "The study measured spontaneous paroxysmal motor behaviors (myoclonic jerks, wet-dog shakes, circling) as outcomes after repetitive blast TBI in rats, which are abnormal movements from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 30,
+   "title": "Neurological and cognitive-behavioral consequences of mild blast-induced traumatic brain injury in an experimental model",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Modelling of mbTBI significantly affects the motor, behavioural and cognitive functions of mice; The injury causes an acute deficit of locomotor coordination on day 1",
+     "reason": "The study measured motor function in mice after blast-induced brain injury using rotarod and beam-walking tests, and reports locomotor coordination deficits."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 45,
+   "title": "Single-Exposure Prophylactic Transcranial Nano-Pulsed Laser Therapy Promotes Functional Resilience Following Mild Blast-Induced Neurotrauma",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "deficits in fine motor coordination; fine motor dysfunction; vestibulomotor function",
+     "reason": "The study assessed neurological reflexes and vestibulomotor function and reports blast-associated fine motor coordination deficits and dysfunction, which are motor impairments from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 64,
+   "title": "Occupational Risk of Low-Level Blast Exposure and Health Outcomes: A Longitudinal Study of Postdeployment Army Enlisted Active Duty Soldiers",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain; back pain",
+     "reason": "Back pain is a health outcome measured in the cohort and pain is an author keyword, so pain was examined as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 65,
+   "title": "Neuropsychological markers of recovery trajectories in patients with closed traumatic brain injury following mine-blast exposure",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "dynamic characteristics of motor functions; significant disturbances in the dynamic characteristics of motor activity",
+     "reason": "The study measured motor function with a computerized tapping test in patients with mine-blast closed TBI and reported significant motor impairments (productivity decline, asymmetry inversion), attributed to brain dysfunction."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 67,
+   "title": "Some Characteristics of the Long-Term Consequences of Traumatic Brain Injuries Sustained in Combat Conditions",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain",
+     "reason": "Abstract lists chronic pain among long-term manifestations of combat-related TBI covered by the review."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 73,
+   "title": "Cryoneurolysis of auriculotemporal nerve for treatment of otalgia",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic right otalgia; Auriculotemporal nerve block produced complete but short-lived pain relief; Cryoneurolysis of the auriculotemporal nerve resulted in complete resolution of otalgia",
+     "reason": "The case treats and measures chronic ear pain (otalgia) with nerve block and cryoneurolysis, with pain relief as the outcome."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Auriculotemporal neuralgia (ATN) is a rare and overlooked cause of secondary otalgia; Peripheral nerve disease",
+     "reason": "The diagnosed condition is auriculotemporal neuralgia, a peripheral nerve disorder, confirmed by nerve block and treated by cryoneurolysis; the author keyword Peripheral nerve disease also names it."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 122,
+   "title": "Repetitive Blast Exposure Drives Chronic Pain in Female Rats",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Repetitive Blast Exposure Drives Chronic Pain in Female Rats; repeated blast traumatic brain injury (rbTBI) can result in chronic pain conditions",
+     "reason": "Title and abstract state chronic pain is the studied outcome; mechanical and thermal hypersensitivity and pain-related behaviors were measured in rats."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 148,
+   "title": "Characterization of a Ferret Model of Traumatic Brain Injury due to Under‐Vehicle Blast, Controlled Cortical Impact, or Blast Plus Impact",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Anxiety-like behavior, mood, and motor function approached statistical significance",
+     "reason": "Motor control was assessed as a neurobehavioral outcome in ferrets after brain injury (UVB, CCI, BCCI), though the abstract reports the motor result only as approaching significance."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 149,
+   "title": "Hyperbaric Oxygen Therapy for Traumatic Brain Injury in an Iraq War Veteran",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "significant improvement in neurocognitive function, motor skills",
+     "reason": "The abstract reports motor skills as a measured outcome before and after HBOT and physical therapy in a patient with blast-related brain injury, so motor function was assessed as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 163,
+   "title": "Blast injury syndrome. Migraine of vestibular origin",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "Study examines headache, migraine, vertigo and dizziness; pain is only mentioned in the mechanistic conclusion (pain impulse at trigeminal nucleus) rather than measured or reported as an outcome. Headache alone is not tagged as Pain."
+    }
+   ]
+  },
+  {
+   "no": 165,
+   "title": "Longitudinal Assessment of Selective Motor Dysfunction in Service Members With Combat-Related Mild TBI",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Selective Motor Dysfunction; gross motor function was found to be significantly different across groups at all time points; Fine motor function performance reflected a similar significant difference pattern",
+     "reason": "The study measured gross and fine motor function in service members with mild TBI and reported significantly slower motor performance versus controls, which fits motor function problems from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 198,
+   "title": "Glial activation and nociceptive neuropeptide elevation associated with the development of chronic post-traumatic headache following repetitive blast exposure",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Chronic headaches and pain are prevalent; facial hypersensitivity developed as early as week two following bTBI",
+     "reason": "The study tested chronic pain behaviors (facial hypersensitivity) in rats after repeated blast, and the title and abstract focus on post-traumatic headache, which is pain other than headache only in part; facial hypersensitivity is a pain measure."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 215,
+   "title": "microRNA Profile Changes in Brain, Cerebrospinal Fluid, and Blood Following Low-Level Repeated Blast Exposure in a Rat Model",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The abstract mentions a nerve injury model only as background for miRNA expression patterns from other studies; the study itself did not examine nerve disorders in its rats."
+    }
+   ]
+  },
+  {
+   "no": 220,
+   "title": "Alterations in Endogenous Stem Cell Populations in the Acute Phase of Blast-Induced Spinal Cord Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "increased pain-like behavior",
+     "reason": "Behavioral tests in a preclinical model reported increased pain-like behavior post-bSCI, so pain was measured."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "reduced proprioception and coordination",
+     "reason": "Behavioral deficits in coordination reported after blast-induced spinal cord injury count as impaired movement from spinal cord injury; the abstract also describes sensorimotor dysfunction from bSCI."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 231,
+   "title": "Anxiety-like Characteristics, Forepaw Thermal Sensitivity Changes and Glial Alterations 1 Month After Repetitive Blast Traumatic Brain Injury in Male Rats",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "behavioural signs of pain indicated by reduced thermal withdrawal latency of the forepaw",
+     "reason": "Abstract reports behavioral signs of pain measured as forepaw thermal withdrawal latency in rats, and pain is an author keyword."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 251,
+   "title": "Increased [ 18 F]Fluorodeoxyglucose Uptake in the Left Pallidum in Military Veterans with Blast-Related Mild Traumatic Brain Injury: Potential as an Imaging Biomarker and Mediation with Executive Dysfunction and Cognitive Impairment",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor, and behavioral assessments; motor activity assessed using the Unified Parkinson's Disease Rating Scale",
+     "reason": "The abstract says motor assessments were compared with PET uptake and that motor activity was assessed with the UPDRS, and it reports that uptake did not covary with motor activity. Motor function was measured in the participants, so it counts as examined even though no motor deficit was found."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 255,
+   "title": "Blast injury: Impact to the cornea",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "increased pain mediators in animal models; TBI is associated with dry eyes and pain in veterans",
+     "reason": "Review covers pain as a topic: pain mediators in blast-exposed animals and pain in veterans with TBI."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 267,
+   "title": "Twenty Years of Blast-Induced Neurotrauma: Current State of Knowledge",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "poor motor skills",
+     "reason": "The abstract lists poor motor skills as behavioral changes in human cohorts, which is a reported motor outcome from blast exposure in a review covering human clinical findings."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 274,
+   "title": "MCC950 Attenuates Microglial NLRP3-Mediated Chronic Neuroinflammation and Memory Impairment in a Rat Model of Repeated Low-Level Blast Exposure",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor coordination",
+     "reason": "The abstract says the authors assessed motor coordination as a function of time after repeated low-level blast, which is a motor outcome from blast exposure to the brain."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 287,
+   "title": "Neurotrauma: 2024 update.",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Motor weakness or impaired movement is not named as an outcome. Parkinson Disease is a diagnosis discussed for Muhammad Ali, but it is not a motor-function outcome term in the tagging rules, and the abstract does not describe motor testing."
+    }
+   ]
+  },
+  {
+   "no": 302,
+   "title": "[Neurobehavioral effects of explosion exposure on acute and chronic traumatic brain injury in rats].",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The abstract says 'nerve injury' and 'neurological function' in a brain-focused sense; no peripheral nerve injury, neuropathy, or nerve-root injury was measured."
+    }
+   ]
+  },
+  {
+   "no": 304,
+   "title": "57 Olfaction in Veterans with a History of Deployment-Related Mild Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic headaches, and pain were more common among these participants as well",
+     "reason": "Abstract reports comorbid chronic pain diagnoses among participants with hyposmia and concludes about chronic pain in veterans; pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 307,
+   "title": "4 TBI and Blast Disrupt Normal Relationships Between Brain Function, Cognitive Performance, and Psychiatric Symptom Severity",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "PROMIS Pain Interference Scale (PROMIS-PI)",
+     "reason": "The PROMIS-PI was administered as a symptom measure in the 181 veterans, so pain interference was measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 314,
+   "title": "Reduction of epinephrine in the lumbar spinal cord following repetitive blast-induced traumatic brain injury in rats",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "spasticity; muscle tone; motor and cardiovascular function",
+     "reason": "Keywords list spasticity and muscle tone, but the study only measured epinephrine levels and the motor impact is stated as a speculative implication ('could negatively impact'), not measured in animals."
+    }
+   ]
+  },
+  {
+   "no": 319,
+   "title": "Repetitive, but Not Single, Mild Blast TBI Causes Persistent Neurological Impairments and Selective Cortical Neuronal Loss in Rats",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "RotaRod performance; persistent neurologic impairments; neuronal loss was observed in the motor cortex",
+     "reason": "RotaRod is a motor coordination test in rats, and the study measured persistent neurologic impairments after repeated blast, with motor cortex neuronal loss; this supports impaired motor function from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 327,
+   "title": "Cerebrospinal Fluid Levels of Lysophosphatidic Acids Can Provide Suitable Biomarkers of Blast-Induced Traumatic Brain Injury",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "No peripheral nerve injury, neuropathy, or nerve-root condition is named or studied; the focus is brain injury and circulating lipid biomarkers."
+    }
+   ]
+  },
+  {
+   "no": 341,
+   "title": "Evans Blue and Fluorescein Isothiocyanate-Dextran Double Labeling Reveals Precise Sequence of Vascular Leakage and Glial Responses After Exposure to Mild-Level Blast-Associated Shock Waves",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The study examines brain BBB breakdown and glia; no peripheral nerve injury or disease is named or measured."
+    }
+   ]
+  },
+  {
+   "no": 344,
+   "title": "Distress tolerance mitigates effects of posttraumatic stress, traumatic brain injury, and blast exposure on psychiatric and health outcomes.",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain interference",
+     "reason": "Self-report pain interference was measured as a functional indicator in the veterans."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 351,
+   "title": "0285 Sleep health in veteran population with and without mild traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "sleep disturbance by pain (1.5 vs. 0.7 vs. 0.1, p< 0.0001)",
+     "reason": "The PSQI sleep disturbance-by-pain component was measured and reported in participants, so pain was examined as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 378,
+   "title": "A pilot study of olfactory function in veterans with a history of deployment-related mild traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Comorbid diagnoses of posttraumatic stress disorder, depression, chronic headaches, and pain were more common among them",
+     "reason": "Abstract reports chronic pain as a comorbid diagnosis more common in participants with hyposmia, so pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 384,
+   "title": "The dynorphin/kappa opioid receptor mediates adverse immunological and behavioral outcomes induced by repetitive blast trauma",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "chronic pain are common following blast exposure",
+     "reason": "Chronic pain appears only in the background as a common outcome; the mouse study did not measure or treat pain."
+    }
+   ]
+  },
+  {
+   "no": 387,
+   "title": "Effects of Isolated and Combined Exposure of the Brain and Lungs to a Laser-Induced Shock Wave(s) on Physiological and Neurological Responses in Rats",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Motor dysfunction was observed in all exposure groups; motor function assessments for up to seven days post-exposure",
+     "reason": "The study measured motor function after brain and lung shock wave exposure in rats and reported motor dysfunction as a main outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 401,
+   "title": "Vestibular and balance function in veterans with chronic dizziness associated with mild traumatic brain injury and blast exposure",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Gait and balance are assessed, but these are balance and gait measures rather than weakness, paralysis, or slowed or uncoordinated movement from nerve or brain injury; the rules exclude balance alone."
+    }
+   ]
+  },
+  {
+   "no": 403,
+   "title": "Tourniquet use following blast-associated complex lower limb injury and traumatic amputation promotes end organ dysfunction and amplified heterotopic ossification formation",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "pain, and reduced range of motion",
+     "reason": "Pain appears only in the background description of tHO symptoms; the study did not measure, treat, or report pain in its animals."
+    }
+   ]
+  },
+  {
+   "no": 430,
+   "title": "Factors associated with recovery from posttraumatic stress disorder in combat veterans: The role of deployment mild traumatic brain injury (mTBI).",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain interference",
+     "reason": "Pain interference is a measured outcome (functional pain interference) in the combat veterans."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 448,
+   "title": "Clinical research findings from the long-term impact of military-relevant brain injury consortium-Chronic Effects of Neurotrauma Consortium (LIMBIC-CENC) 2013-2021",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "increases in a range of chronic difficulties, including neurosensory, sleep, pain, cognitive deficits",
+     "reason": "The abstract summarizes studies that found pain as a chronic difficulty associated with mTBI and TBI, so pain was examined as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "No weakness, paralysis, or impaired movement is named as a studied outcome; the listed outcomes are neurosensory, sleep, pain, cognitive, behavioral, and neurodegenerative."
+    }
+   ]
+  },
+  {
+   "no": 460,
+   "title": "Repeated Occupational Exposure to Low-level Blast in the Canadian Armed Forces: Effects on Hearing, Balance, and Ataxia",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Balance and ataxia tests are not weakness, paralysis, or impaired movement from nervous system injury as defined; the study did not measure motor function problems. Balance alone does not count."
+    }
+   ]
+  },
+  {
+   "no": 465,
+   "title": "Characterization of Million Veteran Program (MVP) enrollees with Comprehensive Traumatic Brain Injury Evaluation (CTBIE) data: An analysis of neurobehavioral symptoms",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "presence of psychiatric symptoms, pain, post-traumatic amnesia, loss of consciousness, and blast exposure significantly predicted Comorbid symptom etiology group membership",
+     "reason": "Pain is named as a predictor of symptom etiology group membership, so it was measured in the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 468,
+   "title": "Animal model of repeated low-level blast traumatic brain injury displays acute and chronic neurobehavioral and neuropathological changes",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Motor incoordination; motor and short-term memory impairments",
+     "reason": "Rat model assessed motor coordination and reported motor impairments after repeated low-level blast, a brain-directed injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 480,
+   "title": "The Neurobehavioral Effects of Buprenorphine and Meloxicam on a Blast-Induced Traumatic Brain Injury Model in the Rat",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "analgesics to alleviate possible pain from the blast; Rats treated with analgesics to alleviate possible pain",
+     "reason": "Pain relieving medications were given to treat possible pain; the study's design centers on analgesics, but pain itself was not directly measured, and the text only describes pain as possible. Pain was treated as the rationale for analgesic use, so it is a borderline case."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "meloxicam protected repeated blast-exposed rats from vestibulomotor dysfunctions up to day 14",
+     "reason": "Vestibulomotor dysfunction after blast-induced TBI was measured as an outcome, which is an impairment of movement coordination from brain injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 536,
+   "title": "Electrophysiological assessment and pharmacological treatment of blast-induced tinnitus",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "tinnitus-related neuropathy",
+     "reason": "The abstract reports histopathological evidence of tinnitus-related neuropathy, an outcome in the blast-exposed rats. This is a nerve disorder outside the brain, but the neuropathy is described in the central auditory pathway and cochlear synapses, so it is a weak match; the cochlear synaptopathy (auditory nerve input) is the peripheral nerve-related finding. Tagged with low confidence."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 551,
+   "title": "Antibodies Against Lysophosphatidic Acid Protect Against Blast-Induced Ocular Injuries",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The study examines retina and visual function; no peripheral nerve injury or neuropathy is named or measured."
+    }
+   ]
+  },
+  {
+   "no": 565,
+   "title": "DNA Methylation Patterns of Chronic Explosive Breaching in U.S. Military Warfighters",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "those within FMOD and TNXB track with pain and headache; sleep disturbances, as well as tinnitus and chronic pain, are widely reported",
+     "reason": "Chronic pain and pain are named as symptoms examined via self-reported symptoms and DMRs associated with pain; keyword 'pain' also listed."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 576,
+   "title": "The Effects of Mild Traumatic Brain Injury on Cognitive-Motor Integration for Skilled Performance",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Overall, we have observed impairments in rule-based skilled performance as a function of both physical impact and blast exposure",
+     "reason": "The review covers motor control and visuomotor performance impairments after impact and blast exposure, as stated in the abstract and keywords (motor psychophysics, movement, eye-hand coordination). Impairments in skilled movement from brain injury count as motor function problems."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 577,
+   "title": "Behavioral Deficits in Animal Models of Blast Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor deficits; assess the most common behavioral tests done to measure cognitive, motor",
+     "reason": "As a review, it covers motor deficits from blast TBI in rodents as an explicit topic, via the keyword and the stated aim of assessing motor tests."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 578,
+   "title": "Testosterone and Resting State Connectivity of the Parahippocampal Gyrus in Men With History of Deployment-Related Mild Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "symptoms such as sleep disturbance, fatiguability, pain, anxiety, irritability",
+     "reason": "Pain is named among persisting symptoms the study aimed to address in veterans; it is listed as a symptom under study, though not separately measured in the methods (measured symptoms were testosterone, sleep, mood, PTSD symptoms)."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 579,
+   "title": "A-138 Lifetime Repetitive Blast Overpressure Exposure Has Negative Impact on Quality of Life after Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain (p = 0.016)",
+     "reason": "Pain was one of the QOL measures on which HeavyRBE was associated with worse outcomes, so it was measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 580,
+   "title": "Altered monoaminergic levels, spasticity, and balance disability following repetitive blast-induced traumatic brain injury in rats",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "spasticity and balance disability following repetitive blast-induced traumatic brain injury",
+     "reason": "The study measured spasticity and balance deficits after blast TBI in rats, which are motor impairments from brain injury, and it examined motor system monoamine levels."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 583,
+   "title": "Updating and Refining Prevalence Rates of Traumatic Brain Injury–Related Communication Disorders Among Post-9/11 Veterans: A Chronic Effects of Neurotrauma Consortium Study",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain, headache, substance use disorder, and auditory problems",
+     "reason": "Pain is named as a postconcussion symptom the secondary aim evaluated in veterans with and without a communication disorder diagnosis, so it was examined as an outcome."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "apraxia of speech and dysarthria",
+     "reason": "Apraxia of speech and dysarthria are speech motor disorders from TBI-related neurological injury and were diagnosed and analyzed as outcomes in the veteran cohort, so they count as impaired movement from brain injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 602,
+   "title": "Nitric oxide synthase mediates cerebellar dysfunction in mice exposed to repetitive blast-induced mild traumatic brain injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "sensorimotor impairment on a rotarod task 30 days later",
+     "reason": "The study measured sensorimotor impairment on a rotarod task in blast-exposed mice, a motor test following brain injury from blast, so it counts as a motor function problem."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 606,
+   "title": "Blast exposure predisposes the brain to increased neurological deficits in a model of blast plus blunt traumatic brain injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Motor deficits; neurological deficits",
+     "reason": "Motor deficits is an author keyword, so motor function impairment from brain injury was examined as an outcome in this animal study. The abstract's 'neurological deficits' is general, but the keyword names motor deficits specifically."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 610,
+   "title": "Longitudinal trajectories and risk factors for persistent postconcussion symptom reporting following uncomplicated mild traumatic brain injury in U.S. Military service members",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain, and headaches at baseline",
+     "reason": "Abstract names pain as a baseline factor associated with persistent PCD trajectories, so pain was measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 614,
+   "title": "Oral ascorbic acid 2-glucoside prevents coordination disorder induced via laser-induced shock waves in rat brain",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor function assessed by accelerating rotarod test; Motor coordination disorder was also observed in the group; mitigated the motor dysfunction",
+     "reason": "Motor function was measured with rotarod testing in rats exposed to brain shock waves, and motor coordination disorder and motor dysfunction were reported as outcomes."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 638,
+   "title": "Traumatic Brain Injury and Posttraumatic Stress Disorder: Comorbid Consequences of War",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain and insomnia, other physical complaints",
+     "reason": "The abstract names chronic pain as a constituent of the consequence of war syndrome, and the review covers it as a topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 643,
+   "title": "Long-Term Effects of Blast Exposure: A Functional Study in Rats Using an Advanced Blast Simulator",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Significant neuromotor impairments occurred at early stages after blast exposure; a rotarod balance test for motor coordination",
+     "reason": "Rats exposed to blast were tested for neuromotor impairment and motor coordination, with functional deficits reported after blast exposure."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 682,
+   "title": "Chronic pain after blast-induced traumatic brain injury in awake rats",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Chronic pain after blast-induced traumatic brain injury in awake rats",
+     "reason": "Study measured persistent ongoing spontaneous pain in rats three weeks after blast-TBI (Rat Grimace Scale, chronic pain focus)."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 709,
+   "title": "Blast-induced brain injury in rats leads to transient vestibulomotor deficits and persistent orofacial pain",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "signs of pain that last at least 8 weeks after injury; persistent orofacial pain",
+     "reason": "The title and abstract report pain signs measured in the rats over 8 weeks, and the title names persistent orofacial pain as an outcome."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "transient vestibulomotor deficits; transient vestibulomotor abnormalities that resolve within 3 weeks of injury",
+     "reason": "The study reports vestibulomotor deficits after blast-TBI in rats, which are motor impairments from brain injury, measured over time."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 749,
+   "title": "Nano-Pulsed Laser Therapy Is Neuroprotective in a Rat Model of Blast-Induced Neurotrauma",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Vestibulomotor function was assessed on post-injury days (PIDs) 1-3 on the beam balance and beam walking tasks",
+     "reason": "Vestibulomotor function after blast-induced neurotrauma was measured as an outcome; beam walking measures motor coordination impairment from brain injury, so it counts as a motor function outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 753,
+   "title": "Autonomic responses to blast overpressure can be elicited by exclusively exposing the ear in rats",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "Vagal denervation is used as an experimental manipulation to test autonomic reflex pathways, not as a nerve injury or disorder being examined as an outcome. No nerve injury or neuropathy is measured or reported."
+    }
+   ]
+  },
+  {
+   "no": 763,
+   "title": "Verbal Memory Deficits in OEF/OIF/OND Veterans Exposed to Blasts at Close Range",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "after adjusting for age, education, PTSD diagnosis, sleep quality, substance abuse disorder, and pain",
+     "reason": "Pain was a covariate measured in the participants, so it was assessed, though it was not an outcome of interest."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 774,
+   "title": "Increased sensibility to acute acoustic and blast trauma among patients with acoustic neuroma",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The study concerns acoustic neuroma (a cranial nerve tumor) and hearing loss; no peripheral nerve injury, neuropathy, or nerve-root disorder is named as studied or reported."
+    }
+   ]
+  },
+  {
+   "no": 783,
+   "title": "The effects of repeated low-level blast exposure on hearing in marines",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "peripheral nerve injury",
+     "reason": "The author keywords include peripheral nerve injury, which is named as a keyword of the study. The abstract itself does not measure nerve injury, so this rests on the keyword alone, which the rules accept as an examined condition."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 792,
+   "title": "Repeat low-level blast exposure increases transient receptor potential vanilloid 1 (TRPV1) and endothelin-1 (ET-1) expression in the trigeminal ganglion",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "enhanced nociception; Increased nocifensive responses were also observed",
+     "reason": "Study measured nocifensive behavior (pain-related behavior in rodents) and TRPV1 pain-mediating proteins; the abstract names pain transmission as the focus, so pain was examined as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 803,
+   "title": "Lasting Retinal Injury in a Mouse Model of Blast-Induced Trauma",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "no detectable cognitive or motor deficits",
+     "reason": "The study assessed motor function in mice and reported no detectable motor deficits, so motor function was measured even though no impairment was found."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 807,
+   "title": "Understanding blast-induced neurotrauma: how far have we come?",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "Postconflict recovery mechanisms seemingly include the suppression of painful experiences, such as explosive injuries",
+     "reason": "Pain is mentioned only in passing about suppression of painful experiences after conflict; the review does not cover pain as a topic."
+    }
+   ]
+  },
+  {
+   "no": 812,
+   "title": "Symptom Trajectories After Military Blast Exposure and the Influence of Mild Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "symptom inventories for PCS, pain, posttraumatic stress disorder, and depression were taken serially",
+     "reason": "Pain symptom inventory was administered serially at enrollment, 6 months, and 12 months, so pain was measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 813,
+   "title": "Aeromedical evacuation-relevant hypobaria worsens axonal and neurologic injury in rats after underbody blast-induced hyperacceleration",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "impaired motor function compared to those subjected to blast and hypobaria under 21% O2; balance beam foot-faults",
+     "reason": "The abstract reports impaired motor function after blast and hypobaria, measured by balance beam foot-faults in rats with blast-induced brain axonal injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 831,
+   "title": "Traumatic Brain Injury in Iraq and Afghanistan Veterans: New Results From a National Random Sample Study",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain; back pain",
+     "reason": "Pain is an author keyword and back pain is reported as an associated outcome in the abstract."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 846,
+   "title": "Post-blast treatment with Nociceptin/Orphanin FQ peptide (NOP) receptor antagonist reduces brain injury-induced hypoxia and signaling proteins in vestibulomotor-related brain regions",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "A single post-blast treatment with the NOP receptor antagonist, SB-612111, transiently improved acute vestibulomotor performance; Rotarod",
+     "reason": "The study measured vestibulomotor performance with a rotarod test in rats after brain blast injury, which is a motor coordination outcome from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "No pain outcome, measure, or population is named in the title, keywords, or abstract; pain is not mentioned."
+    }
+   ]
+  },
+  {
+   "no": 850,
+   "title": "Sensory coding and cognitive processing of sound in Veterans with blast exposure",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Cochlear neuropathy; Envelope following response; neural coding fidelity of the auditory brainstem",
+     "reason": "Author keyword 'Cochlear neuropathy' is named and the study assessed auditory nerve coding (EFRs) in participants, though it concludes periphery is not compromised; the condition was examined as a hypothesis tested with measurements."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 856,
+   "title": "Cerebrospinal Fluid Chemokine (C-C Motif) Ligand 2 Is an Early-Response Biomarker for Blast-Overpressure-Wave–Induced Neurotrauma in Rats",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "neuromotor impairment; motor deficits",
+     "reason": "The abstract says the study examined motor deficits and neuromotor impairment resulting from blast exposures in rats, which are motor function problems from CNS injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 857,
+   "title": "Mild Traumatic Brain Injury Produces Neuron Loss That Can Be Rescued by Modulating Microglial Activation Using a CB2 Receptor Inverse Agonist",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "to better understand the basis of motor deficits and increased fearfulness after TBI",
+     "reason": "The study names motor deficits after mild TBI from cranial blast as a focus and treatment target, with SMM-189 intended to rescue them; the motor deficits are examined in the mice after brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 861,
+   "title": "Self-Reported Sleep Disturbance Mediates the Relationship Between PTSD and Cognitive Outcome in Blast-Exposed OEF/OIF Veterans",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Traumatic brain injury with loss of consciousness was associated with lower manual dexterity",
+     "reason": "Lower manual dexterity after TBI with loss of consciousness is a reported outcome, an impaired movement function from brain injury, so it counts as a motor function problem."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 868,
+   "title": "Pathophysiology of the inner ear after blast injury caused by laser-induced shock wave",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "cochlear neuropathy; loss of the synaptic ribbon; reduction in wave I amplitude",
+     "reason": "The study examines cochlear neuropathy (auditory nerve dysfunction, indicated by ABR wave I reduction and synaptic ribbon loss) as an outcome in the rat model. The cochlear nerve is a cranial nerve outside the brain and spinal cord, so this counts as a peripheral nerve disorder."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 884,
+   "title": "Low-Level Blast Exposure Increases Transient Receptor Potential Vanilloid 1 (TRPV1) Expression in the Rat Cornea",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "effects of single and repeated blast exposure on pain and inflammatory mediators in ocular tissues",
+     "reason": "Title keyword and abstract state the study examines pain signaling mediators (TRPV1, CGRP, SP, ET-1) in ocular tissue; pain is an author keyword, though the measured outcomes are pain-related mediators in rat corneas rather than pain behavior."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 888,
+   "title": "Influence of Mild Traumatic Brain Injury (TBI) and Posttraumatic Stress Disorder (PTSD) on Pain Intensity Levels in OEF/OIF/OND Veterans",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Chronic Pain; Visual Analog Scale (VAS) was used to assess pain intensity over the previous month",
+     "reason": "Pain intensity was measured with a VAS and chronic pain is an author keyword; pain is the main outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 889,
+   "title": "Controlled Low-Pressure Blast-Wave Exposure Causes Distinct Behavioral and Morphological Responses Modelling Mild Traumatic Brain Injury, Post-Traumatic Stress Disorder, and Comorbid Mild Traumatic Brain Injury–Post-Traumatic Stress Disorder",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "There were no significant differences between blast- and sham-exposed rats on motor coordination and strength",
+     "reason": "The study measured motor coordination and strength in blast-exposed rats, reporting no significant differences, so motor function was examined as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 904,
+   "title": "Cellular Mechanisms and Behavioral Outcomes in Blast-Induced Neurotrauma: Comparing Experimental Setups",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Behavioral measures examining motor function, anxiety traits, and cognition/memory problems",
+     "reason": "As a review of blast neurotrauma, it covers motor function as a behavioral outcome measure used to determine injury severity, and states that the collective injury can lead to functional deficits."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 938,
+   "title": "Pain Descriptors Used by Military Personnel Deployed to Iraq and Afghanistan Following Combat-Related Blast Experience",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain complaints are highly prevalent among military personnel; The present study examined the factor structure of the Short Form–McGill Pain Questionnaire",
+     "reason": "The study examined pain descriptors in 209 service members and veterans, and pain was the central measured condition."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 941,
+   "title": "Blast traumatic brain injury–induced cognitive deficits are attenuated by preinjury or postinjury treatment with the glucagon‐like peptide‐1 receptor agonist, exendin‐4",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "The outcomes are cognition and memory deficits and neurodegeneration; no weakness, paralysis, or impaired movement is named or measured."
+    }
+   ]
+  },
+  {
+   "no": 949,
+   "title": "Association of Chronic Pain and Community Integration of Returning Veterans With and Without Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Association of Chronic Pain and Community Integration; Pain interference was significantly associated with CIQ social integration",
+     "reason": "Title and abstract show pain was measured with the Brief Pain Inventory and analyzed as a main exposure and outcome in the veterans."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 964,
+   "title": "Chronic Histopathological and Behavioral Outcomes of Experimental Traumatic Brain Injury in Adult Male Animals",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Behavioral outcomes included are overall neurological function, motor function, cognitive function",
+     "reason": "The review surveys motor function as a behavioral outcome of experimental TBI in animals, so motor function problems are examined as a topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 967,
+   "title": "Discriminating military and civilian traumatic brain injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "commonly report chronic pain and posttraumatic stress symptoms",
+     "reason": "Abstract names chronic pain as a symptom that is part of the polytrauma triad being explored to discriminate TBI groups, so chronic pain is examined as a study variable."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1001,
+   "title": "Close‐range blast exposure is associated with altered functional connectivity in Veterans independent of concussion symptoms at time of exposure",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain",
+     "reason": "Chronic pain was included as a clinical factor in the statistical model, so it was measured in the participants and covered by the analysis."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1010,
+   "title": "P7C3 Neuroprotective Chemicals Block Axonal Degeneration and Preserve Function after Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "preserves normal synaptic activity, learning and memory, and motor coordination in mice",
+     "reason": "Motor coordination is measured in blast-injured mice and treatment is reported to preserve it, which counts as an examined motor function outcome from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1012,
+   "title": "Effect of clinical characteristics on cognitive performance in service members and veterans with histories of blast-related mild traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain intensity",
+     "reason": "Abstract says measures of pain intensity were obtained from participants at testing."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1021,
+   "title": "Longitudinal Interactions of Pain and Posttraumatic Stress Disorder Symptoms in U.S. Military Service Members Following Blast Exposure",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Longitudinal Interactions of Pain and Posttraumatic Stress Disorder Symptoms; Chronic pain; self-reported pain and PTSD symptoms over a 1-year period",
+     "reason": "Pain is in the title and keywords and was measured longitudinally as a self-reported outcome in the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1029,
+   "title": "Military‐related traumatic brain injury and neurodegeneration",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Motor neuron disease is named only as a risk from a background literature finding, not as a condition measured or diagnosed in the participants. Motor dysfunction is not reported as an outcome in the veterans."
+    }
+   ]
+  },
+  {
+   "no": 1062,
+   "title": "Too hard to control: compromised pain anticipation and modulation in mild traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "compromised pain anticipation and modulation; cued high or low intensity painful heat stimuli",
+     "reason": "Study measured brain response to experimental pain anticipation and modulation of pain in MTBI and control participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1064,
+   "title": "Correlates of pain symptoms among Iraq and Afghanistan military personnel following combat-related blast exposure",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Correlates of pain symptoms among Iraq and Afghanistan military personnel; identify correlates of current pain",
+     "reason": "Pain is the main outcome studied; self-reported pain symptoms in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1074,
+   "title": "Neuropsychological outcomes in OEF/OIF veterans with self-report of blast exposure: Associations with mental health, but not MTBI.",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "They were administered tests of executive function, memory, and motor function at least 6 months after the index event.",
+     "reason": "Motor function was tested as an outcome in the participants, but the abstract does not report motor impairment or slowing as a finding, so this is a weak tag based on the measured motor function test."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1127,
+   "title": "Cerebellar White Matter Abnormalities following Primary Blast Injury in US Military Personnel",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "none of the subjects had ataxia or other detected evidence of cerebellar dysfunction",
+     "reason": "Ataxia is mentioned only as an absent finding, and the study did not measure motor function; the paper reports no motor deficits in participants."
+    }
+   ]
+  },
+  {
+   "no": 1128,
+   "title": "Blast Wave Exposure Impairs Memory and Decreases Axon Initial Segment Length",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "we found that motor performance was unaffected",
+     "reason": "Motor performance was measured in blast-exposed rats and reported as unaffected; the study examined motor function but found no impairment, so it counts as examined."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1135,
+   "title": "Identification of Transient Altered Consciousness Induced by Military-Related Blast Exposure and Its Relation to Postconcussion Symptoms",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain (Short Form McGill Pain Questionnaire)",
+     "reason": "Pain was measured as a current symptom domain in participants using the Short Form McGill Pain Questionnaire and was associated with AOC items."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1147,
+   "title": "Electrophysiological white matter dysfunction and association with neurobehavioral deficits following low-level primary blast trauma",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Blast exposed rats had significantly lower rotarod latency times relative to sham rats",
+     "reason": "Rotarod latency is a motor coordination test in rats after blast exposure, and the study links it to white matter dysfunction from brain exposure."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1168,
+   "title": "Current Perspectives on Blast Injury and Inner Ear Function",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "review recent research that has provided some insight about blast exposure and vestibular and ocular motor function",
+     "reason": "As a review, it covers ocular motor function after blast exposure as a topic. Ocular motor function is a movement-control measure tied to brain and nerve injury, which fits the motor function category, though it is the weaker match here."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1172,
+   "title": "Health Outcomes Associated With Military Deployment: Mild Traumatic Brain Injury, Blast, Trauma, and Combat Associations in the Florida National Guard",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "abdominal pain, pain on deep breathing",
+     "reason": "Abstract reports associations between blast exposure and abdominal pain and pain on deep breathing, so pain was an outcome measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1188,
+   "title": "Assessment of the Effects of Acute and Repeated Exposure to Blast Overpressure in Rodents: Toward a Greater Understanding of Blast and the Potential Ramifications for Injury in Humans Exposed to Blast",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "We first measured BOP effects on gross motor function on a balance beam.",
+     "reason": "The study measured gross motor function in exposed rats on a balance beam, with increased latencies reported after 116.7 kPa exposure, which fits impaired movement from brain injury in animal motor tests."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1213,
+   "title": "Controlled Blast Exposure During Forced Explosive Entry Training and Mild Traumatic Brain Injury",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Postural stability and vestibular ataxia are balance measures, which do not count as motor function problems on their own; no weakness, paralysis, or impaired movement from injury is named."
+    }
+   ]
+  },
+  {
+   "no": 1224,
+   "title": "Prevalence and Treatment of Headaches in Veterans With Mild Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Self-reported head pain occurring 30 days prior to initial mild TBI screening",
+     "reason": "Head pain was a main outcome measure self-reported by participants. Head pain is headache-type pain; the pain criterion excludes headache alone, but the study's 'head pain' outcome is a pain measure rather than headache only, so tagging is borderline. Headache is the focus, and the text uses 'head pain' as the defined outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1225,
+   "title": "Rodent Model of Direct Cranial Blast Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "abnormalities on the accelerating Rotarod that persisted for the 1 week period of observation",
+     "reason": "Rotarod performance is a motor coordination test in animals following blast injury to the head, so it measures impaired motor function from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1236,
+   "title": "A Mouse Model of Blast Injury to Brain: Initial Pathological, Neuropathological, and Behavioral Characterization",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "We also found prolonged behavioral and motor abnormalities, including deficits in social recognition and spatial memory and in motor coordination.",
+     "reason": "The study measured motor coordination deficits in mice after blast exposure, which are impaired movement from injury to the brain and spinal cord."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1278,
+   "title": "Blast‐induced traumatic brain injury reduces rotarod performance in Sprague‐Dawley male rats",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "reduced rotarod performance compared to sham rats; Rotarod performance on days 1, 2, 7 and 8 post-blast in 80 psi blast-injured rats was significantly reduced",
+     "reason": "Motor function was measured with the rotarod in blast-injured rats, and performance was significantly impaired after 80 psi blast, which is impaired movement from brain injury in animals."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1291,
+   "title": "Antioxidant micronutrient impact on hearing disorders: concept, rationale, and evidence",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "No weakness, paralysis, or impaired movement is measured or named; Parkinson's disease in rodents is a neurodegenerative model, not a motor outcome named in the text."
+    }
+   ]
+  },
+  {
+   "no": 1300,
+   "title": "Blast Overpressure in Rats: Recreating a Battlefield Injury in the Laboratory",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "beam walking and spatial navigation acquisition in the Morris water maze",
+     "reason": "Beam walking is a motor test in rats, and airblast was reported to disrupt neurologic performance on it, so motor function was measured as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1308,
+   "title": "Comparison of Pain and Emotional Symptoms in Soldiers with Polytrauma: Unique Aspects of Blast Exposure",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Comparison of Pain and Emotional Symptoms; Pain intensity ratings; pain treatment outcomes",
+     "reason": "Pain is in the title and pain intensity was a measured outcome in the polytrauma patients with concomitant pain."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1323,
+   "title": "Blast Injury of the Ear: Clinical Update from the Global War on Terror",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "otalgia (ear pain)",
+     "reason": "Abstract reports ear pain (otalgia) as an otologic complaint in the patients, so pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1343,
+   "title": "Mapping the Evidence for Operator Syndrome Among Special Operations Forces: A Scoping Review",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "musculoskeletal and pain",
+     "reason": "Scoping review lists 'musculoskeletal and pain' as a recurring construct, and chronic pain syndromes are named as overlapping conditions; pain is a topic covered by the review."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1344,
+   "title": "The Anticoagulation Dilemma: Concurrent Traumatic Brain Hemorrhage and Cerebral Venous Thrombosis in a Blast Injury Patient",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "marked quadriparesis with muscle power of 2/5 in all four limbs; blast-related TBI can produce severe central motor deficits without spinal injury",
+     "reason": "The patient presented with quadriparesis, a motor weakness from brain injury, and the abstract reports it as a main finding; it persisted at discharge."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1347,
+   "title": "Integrative Rehabilitation for War-Related Polytrauma: A Narrative Review of Multidimensional Strategies and Implementation Challenges",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain; reduced pain and psychological symptom burden; phantom limb pain; neuropathic pain",
+     "reason": "Narrative review covers pain as a topic: chronic pain in polytrauma, acupuncture evidence for neuropathic pain and phantom limb pain, and reduced pain from integrated rehabilitation."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "dose-dependent motor benefits in selected rehabilitation populations",
+     "reason": "Review covers robotic exoskeletons and tele-rehabilitation with demonstrated motor benefits, so motor outcomes are a topic of the review."
+    }
+   ],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "Neuropathic pain is mentioned only as an acupuncture evidence area; no peripheral nerve injury, neuropathy, or nerve disorder is named as a studied condition. Phantom limb pain is an amputation-related pain, not a nerve disorder named in the text."
+    }
+   ]
+  },
+  {
+   "no": 1359,
+   "title": "Radiolucent shrapnel injuries in war veterans: a retrospective clinical observational study from a rehabilitation medicine perspective",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Persistent focal pain was documented in 30 patients (94%); chronic pain",
+     "reason": "Persistent focal pain was documented as an outcome in the participants, and chronic pain is an author keyword."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1389,
+   "title": "Low-Intensity Blast Exposure Induces Multifaceted Long-Lasting Anxiety-Related Behaviors in Mice",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Erasmus Ladder paradigm to assess motor functions",
+     "reason": "The Erasmus Ladder test was used to assess motor functions in LIB-exposed mice after blast-induced mTBI, so motor outcomes were measured, though no motor impairment was explicitly reported."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1390,
+   "title": "Traumatic Thoracic Blast Injury With Extensive Soft Tissue Damage, Volumetric Muscle Loss, and Full-Thickness Burns From a Flashbang Detonation: A Case Report",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "The initial treatment involved wound debridement, IV antibiotics, and pain management; Postoperative care included pain management",
+     "reason": "Pain management was given as treatment for the patient, so pain was treated in a participant."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "mild sensory nerve damage",
+     "reason": "The case patient had sensory nerve damage, which is peripheral nerve injury outside the brain and spinal cord, and it is named as a diagnosis in the abstract."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1409,
+   "title": "An automated rat grimace scale for the assessment of pain",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "An automated rat grimace scale for the assessment of pain",
+     "reason": "The study develops and validates an automated tool to assess pain behaviors in rats using the rat grimace scale, measuring pain in animals."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1416,
+   "title": "Functional Hearing Difficulties in Veterans: Retrospective Chart Review of Auditory Processing Assessments in the VA Health Care System",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain disorders were common",
+     "reason": "Abstract reports pain disorders among the patients, so pain was reported in the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1433,
+   "title": "Military Traumatic Brain Injury: Special Considerations",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "associated with cognitive complaints, posttraumatic stress disorder, depression, anxiety, pain, and headaches; High levels of comorbidities, especially mental health difficulties and pain-related disorders",
+     "reason": "Review covering pain-related disorders and pain as comorbidities of military TBI, which the abstract names as a topic and outcome in service members."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1434,
+   "title": "Systemic Elevation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Is Associated with Protection against Visual, Motor, and Emotional Deficits in Mice following Closed-Head Mild Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor and sensory (visual) deficits; decline in motor functions",
+     "reason": "The study measured motor function decline after closed-head mild TBI in mice, as stated in the abstract and title (visual, motor, and emotional deficits)."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1437,
+   "title": "Psychosocial impairment following mild blast-induced traumatic brain injury in rats",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "absence of confounding physical polytrauma, post-injury motor deficits, affective abnormalities",
+     "reason": "The abstract names post-injury motor deficits and says the injury did not cause them, so motor function was assessed in the rats as a screened outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1440,
+   "title": "Different forms of traumatic brain injuries cause different tactile hypersensitivity profiles",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "tactile allodynia; tactile hypersensitivity; widespread sensitization",
+     "reason": "The study measured tactile hypersensitivity and allodynia in mice, which is pain-related sensory behavior (not headache per se). Allodynia is a pain phenomenon measured in animals and is the main outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1443,
+   "title": "Secondary-blast injury in rodents produces cognitive sequelae and distinct motor recovery trajectories",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "distinct motor recovery trajectories",
+     "reason": "The title names motor recovery after secondary-blast injury in rodents, which indicates motor function was measured as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1466,
+   "title": "Acrolein-mediated alpha-synuclein pathology involvement in the early post-injury pathogenesis of mild blast-induced Parkinsonian neurodegeneration",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Parkinson's disease is named as the study focus, but the abstract reports molecular and dopaminergic markers (alpha-synuclein, TH, acrolein), not weakness, paralysis, or impaired movement or motor testing."
+    }
+   ]
+  },
+  {
+   "no": 1483,
+   "title": "Tai Chi as a Potential Intervention for Symptoms of Mild Traumatic Brain Injury in Veterans",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "musculoskeletal pain",
+     "reason": "Musculoskeletal pain is listed only as a symptom of post-concussive symptoms in the background; the proposed study is a future controlled trial and does not measure or treat pain."
+    }
+   ]
+  },
+  {
+   "no": 1521,
+   "title": "Validation of an Acoustic Wave Induced Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "The Rotarod test was used to monitor rat motor skills; caused a decrease in motor skills ability",
+     "reason": "The study measured motor skills in rats after acoustic wave brain injury and reports a decrease in motor ability, which fits motor impairment from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1533,
+   "title": "High interindividual variability in dose-dependent reduction in speed of movement after exposing C. elegans to shock waves",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "decreased mean speed of movement while increasing the proportion of worms rendered paralyzed",
+     "reason": "The study measured slowed movement and paralysis after shock wave exposure in C. elegans, which are motor function impairments from blast exposure; the paralysis and locomotion outcomes fit the motor function definition, including motor tests in animals."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1542,
+   "title": "Chronic Traumatic Encephalopathy: Where Are We and Where Are We Going?",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor function (parkinsonism)",
+     "reason": "The review covers motor function deficits (parkinsonism) as a clinical feature of CTE, a topic the abstract describes as characteristic of the disease."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1553,
+   "title": "Post‐Traumatic Headache in Veterans",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "The abstract is a review about post-traumatic headache; pain is mentioned only in passing (sleep disturbance and pain processing, headache pain disrupting sleep) as background, not as a condition the study examines as a topic in its own right. Headache is tagged separately and does not count as pain."
+    }
+   ]
+  },
+  {
+   "no": 1556,
+   "title": "Influence of vagal injury on acute traumatic reaction after blast injury",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "vagal injury; vagal nerve was injured",
+     "reason": "The vagus nerve, a peripheral cranial nerve, was injured by blast-fragment exposure and its histomorphologic changes were measured, so nerve injury was examined as the main outcome."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1585,
+   "title": "Evaluating US Service Members for Traumatic Brain Injury (TBI): Describing Prevalent Symptoms and Treatment Implications for Mild to Moderate TBI",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "the frequently occurring co-morbidities of pain, PTSD, and other mental health issues",
+     "reason": "Review article that names pain as a frequently co-occurring condition discussed as a topic of diagnosis and treatment in Service Members with TBI."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1593,
+   "title": "Traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "persistent post-concussive symptoms are commonly associated with post-traumatic stress disorder and chronic pain",
+     "reason": "Abstract names chronic pain as a co-occurring finding in the polytrauma triad that the review covers, so it is a topic, though not in depth."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1600,
+   "title": "The importance of systemic response in the pathobiology of blast-induced neurotrauma",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "memory decline, motor function and balance impairments, and behavioral alterations",
+     "reason": "The abstract names motor function impairments as long-term neurological deficits due to blast, framed as a background to the hypothesis about inflammation. It is a review topic covering motor deficits after blast, so it counts as examined under the review rule."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1632,
+   "title": "Blast brain injuries",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Motor function is mentioned only as part of a neurological assessment used to diagnose TBI, not as a measured or reported outcome of the study's participants."
+    }
+   ]
+  },
+  {
+   "no": 1655,
+   "title": "Persistent neuropathic pain symptoms after FPV drone–related thoracic blast injury without rib fractures: a pilot observational study from the Ukraine War",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Persistent neuropathic pain symptoms after FPV drone–related thoracic blast injury",
+     "reason": "Title and abstract centre on persistent neuropathic pain symptoms measured with PainDETECT at three months in the patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "Neuropathic pain symptoms are measured, but no nerve injury, neuropathy, neuralgia, or plexus injury is named as a diagnosis or outcome; the pain is not tagged as a nerve disorder."
+    }
+   ]
+  },
+  {
+   "no": 1659,
+   "title": "Post-traumatic cervical dystonia treated with botulinum toxin type A injections to the cranial and cervical muscles",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "debilitating chronic neck pain; improvement in pain, spasms and headache frequency",
+     "reason": "Chronic neck pain is the presenting complaint and pain improvement was reported as an outcome, and 'Pain' is an author keyword."
+    },
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "involuntary cervical muscle spasms, rightward head tilt; post-traumatic cervical dystonia",
+     "reason": "Cervical dystonia is an involuntary movement disorder after cervical trauma from blast exposures, and spasms and head tilt were treated and measured as outcomes."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1663,
+   "title": "Soft tissue reconstruction of the foot after mine-explosion injury: a case report",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "without chronic ulceration, infection, or neuropathic pain",
+     "reason": "Neuropathic pain is mentioned only as an absent outcome at follow-up; the study did not measure or treat pain as a condition in the patient."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "neuropathic pain",
+     "reason": "Neuropathic pain is named only as a negative outcome; no nerve injury or neuropathy was diagnosed, treated, or measured."
+    }
+   ]
+  },
+  {
+   "no": 1665,
+   "title": "ВПЛИВ ЛЕГКОЇ ВИБУХОВОЇ ЗАКРИТОЇ ЧЕРЕПНО-МОЗКОВОЇ ТРАВМИ НА КОГНІТИВНІ ФУНКЦІЇ ТА НЕРВОВО-М’ЯЗОВІ Й РЕФЛЕКТОРНІ ПОКАЗНИКИ У МИШЕЙ",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Forelimb grip strength significantly decreased on day 3 after injury modeling; may reflect disturbances in the regulation of muscle tone and coordination",
+     "reason": "Forelimb grip strength, a motor measure in mice, was measured and reported as decreased after the brain injury, indicating impaired motor function; neurological status was also evaluated."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1670,
+   "title": "Safety and Feasibility of Early Aquatic Physical Therapy for Military Survivors of Gunshot Wounds and Blast Injuries: A Case Series",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "manual muscle test; muscle weakness",
+     "reason": "The study used the manual muscle test to evaluate progress in patients with gunshot wounds and blast injuries, and muscle weakness appears in the background as a rehabilitation target. The manual muscle test is a strength measure tracking motor function after injury."
+    }
+   ],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "Pain is mentioned only as a condition APT is helpful for in background; the study did not measure or treat pain in its participants."
+    }
+   ]
+  },
+  {
+   "no": 1673,
+   "title": "Beyond Blast Injury: Occupational Hygiene, Safety, and Toxicology Considerations for Mixed-Metal and Energetic-Chemical Exposures to Explosive Ordnance Disposal Personnel",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Tremor is listed as an acute neurotoxic symptom, but the abstract does not describe weakness, paralysis, or impaired movement from injury to the brain, spinal cord, or nerves as an examined outcome."
+    }
+   ]
+  },
+  {
+   "no": 1700,
+   "title": "Explosive shock wave exposure leads to age-accelerated motor and sensory decline in C. elegans",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Motor behavior, mechanosensory function; induced immediate but reversible motor and sensory deficits, followed by an accelerated age-dependent decline in movement",
+     "reason": "Shock wave exposure is reported to induce motor deficits and age-dependent decline in movement in C. elegans, which are measured outcomes of the study."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1715,
+   "title": "Features of cognitive impairments in different mechanisms of mild traumatic brain injury: a literature review",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain",
+     "reason": "Abstract names chronic pain as a comorbidity that can exacerbate recovery outcomes, and the review covers it as a topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1718,
+   "title": "BIOCHEMICAL AND SPECTROSCOPIC ANALYSIS OF MICE BRAIN AFTER BLAST TRAUMATIC BRAIN INJURY",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Neurological impairment, neurobehavioral deficits; Neurological Severity Scores (NSS); beam walk",
+     "reason": "The study measures neurological impairment after blast TBI using the Neurological Severity Scores, which include motor tasks, and uses a beam walk test. These assess movement deficits from brain injury in mice, though the abstract does not explicitly name weakness or motor impairment."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1722,
+   "title": "Meralgia paresthetica resulting from iatrogenic ligation of the lateral femoral cutaneous nerve: illustrative case",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "right anterolateral thigh pain that he described as excruciating; author keywords: pain",
+     "reason": "Patient presented with thigh pain as the main symptom, treated by nerve decompression and followed for resolution; pain is a keyword."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Meralgia paresthetica resulting from iatrogenic ligation of the lateral femoral cutaneous nerve",
+     "reason": "Case of entrapment/ligation injury of the lateral femoral cutaneous nerve, a peripheral nerve, with decompression and follow-up."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1735,
+   "title": "Oral Supplementation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Can Prevent TBI-Induced Visual, Motor, and Emotional Deficits in Mice",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Visual, Motor, and Emotional Deficits; protection against motor impairment",
+     "reason": "The title and abstract report motor impairment measured with motor tests after blast TBI and protection from it with PUFA feeding."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "oculomotor nerve degeneration",
+     "reason": "The abstract reports oculomotor nerve degeneration as an outcome in the blast-exposed mice, and the oculomotor nerve is a cranial nerve outside the brain and spinal cord."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1754,
+   "title": "Effectiveness of applying the bioacoustic correction method in therapy of phantom pain syndrome in amputees after mine-blast injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "phantom pain syndrome; visual analog pain scale (VAS); neuropathic pain",
+     "reason": "Study treats and measures phantom pain syndrome and pain via VAS, DN4, Pain Detect, and McGill questionnaires in patients."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Peripheral pacemakers; hyperexcitable neuronal aggregates",
+     "reason": "Phantom pain is a post-amputation neuropathic condition; the abstract discusses peripheral pacemakers as the pathogenic target, but does not name a nerve injury or neuropathy as a condition measured or treated. Weak support, so not tagged."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1775,
+   "title": "Combat‐related peripheral nerve injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Surgical techniques can improve pain control",
+     "reason": "Abstract says surgical techniques can improve pain control; as a review, pain control in nerve injury is a covered topic, though pain is not the central focus."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Combat‐related peripheral nerve injuries; combat-associated neuropathies",
+     "reason": "Review of combat-related peripheral nerve injuries and neuropathies, the core topic of the study."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "restoration of function",
+     "reason": "Review mentions restoration of function after nerve injury, but motor weakness or impaired movement is not named explicitly; the mention is weak and generic."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1792,
+   "title": "Military Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "complex interplay between TBI, pain, and mental health conditions",
+     "reason": "Review abstract names pain as a topic alongside TBI and mental health, so it is covered as a topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1798,
+   "title": "Landmine Injury Resulting in Comminuted Lumbar Facet Fracture as a Cause of Lumbar Stenosis and Spondylolisthesis",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "He had low back pain since that time, which was initially managed conservatively",
+     "reason": "Patient reported chronic low back pain that progressed over decades and was treated conservatively and surgically; pain is a reported clinical outcome in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1817,
+   "title": "Self-Reported Symptoms in U.S. Marines Following Blast- and Impact-Related Concussion",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "Pain is not named as a studied condition; symptoms examined are neurological, musculoskeletal, and immunological items such as headache and chest pain, but no pain condition is measured as an outcome. Chest pain is a symptom item but the study does not frame pain as a condition examined."
+    }
+   ]
+  },
+  {
+   "no": 1823,
+   "title": "A Case Report of Combat Blast Injury Requiring Combat Casualty Care, Far-Forward ECMO, Air Transport, and All Levels of Military Critical Care",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "cervical spine and cord injury with tetraplegia",
+     "reason": "Tetraplegia is paralysis from spinal cord injury, which is a motor function problem named as a diagnosis of the patient."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1824,
+   "title": "Treatment of limb combat blast wounds using negative pressure",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "reduces pain syndrome",
+     "reason": "Abstract says NPWT reduces pain syndrome, a reported outcome of the treated patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1843,
+   "title": "Dexmedetomidine-mediated sleep phase modulation ameliorates motor and cognitive performance in a chronic blast-injured mouse model",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "prominent motor and cognitive impairment during acute stage after secondary blast injury; motor task execution in chronically injured mice",
+     "reason": "The study measured motor task performance and motor impairment after blast injury in mice, which is motor dysfunction from brain injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1865,
+   "title": "Delayed-Onset Neuropathological Complications From a Foramen Magnum and Occipital Crest Focused Traumatic Brain Injury of the Vietnam War and Other Conflicts: Part I, Case Report",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "severe nasopharynx pain and difficulty swallowing, pain in right posterior and occipital area of the head",
+     "reason": "Abstract reports pain in the nasopharynx and occipital head area as clinical symptoms of the patient."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "diagnosis of 9th and 10th cranial nerve traumatic schwannomas",
+     "reason": "Cranial nerve schwannomas from blast are cranial nerve injury outside the brain, which counts as peripheral nerve disorder; the patient was diagnosed with them."
+    },
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "dysdiadochokinesis",
+     "reason": "Dysdiadochokinesis is impaired coordinated movement reported in the patient, attributed to blast injury to the brain."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1868,
+   "title": "Excitability of the Nociceptive System in Rats after Blast-Induced Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Excitability of the Nociceptive System",
+     "reason": "Title names nociceptive system excitability in rats after blast TBI, which indicates pain-pathway testing; the text does not say pain was measured directly, but nociception is the study focus. Pain is inferred from the title's nociceptive focus."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1896,
+   "title": "Greater Severity and Functional Impact of Post-traumatic Headache in Veterans With Comorbid Neck Pain Following Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "comorbid neck pain (NP); greater bodily pain (d = 0.762, P = .012)",
+     "reason": "Neck pain was the defining comorbidity and bodily pain was measured and compared between groups, so pain was examined in the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1903,
+   "title": "Persistent posttraumatic headaches and functioning in veterans: Injury type can matter",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Posttraumatic headaches (PTHs), the most common sequelae of traumatic brain injury (TBI), are painful and disabling",
+     "reason": "Headache is studied as the primary outcome, and the abstract describes PTHs as painful. Headache alone maps to Headache, but the abstract explicitly frames the headaches as painful, which supports a Pain tag."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1920,
+   "title": "Lower Extremity Combat Sustained Peripheral Nerve Injury in US Military Personnel",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "combat sustained peripheral nerve injuries (CSPNI) have been documented; Lower Extremity Combat Sustained Peripheral Nerve Injury",
+     "reason": "The study describes and treats peripheral nerve injuries in 104 service members, with 144 PNIs as the study population."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Medical Research Council (MRC) final motor and sensory outcomes; Higher Sunderland classifications were found to be correlated with worse final motor",
+     "reason": "Final motor outcomes were measured and correlated with injury severity, so motor impairment from nerve injury was examined."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 1921,
+   "title": "Craniocerebral Dynamic Response and Cumulative Effect of Damage Under Repetitive Blast",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The abstract mentions brain nerve damage only in background about animal studies; the study itself models brain dynamic response, skull stress, and intracranial pressure, not peripheral nerve injury."
+    }
+   ]
+  },
+  {
+   "no": 1925,
+   "title": "Pattern of upper limb amputation associated with lower limb amputation: the UK military experience from Iraq and Afghanistan",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Dexterity loss is mentioned as a context for prosthetics, but no weakness, paralysis, or impaired movement from neural injury is measured or reported as an outcome."
+    }
+   ]
+  },
+  {
+   "no": 1931,
+   "title": "Axonal damage and behavioral deficits in rats with repetitive exposure of the brain to laser-induced shock waves: Effects of inter-exposure time",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor dysfunction; poorer motor function",
+     "reason": "Rats were tested for motor dysfunction after brain laser-induced shock wave exposure, and the double-exposure group showed poorer motor function, so motor impairment from brain injury was measured."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1935,
+   "title": "Interventional pain management for a patient with chronic post-traumatic headaches after a traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Interventional pain management for a patient with chronic post-traumatic headaches",
+     "reason": "Title names pain management as the treatment studied; the patient's chronic headaches were treated with nerve blocks, so pain is treated in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "greater occipital and auriculotemporal nerve blocks",
+     "reason": "Nerve blocks are used as a treatment for headache, but the text does not name a nerve injury or nerve disease as a diagnosis or outcome of the patient."
+    }
+   ]
+  },
+  {
+   "no": 1948,
+   "title": "Hindfoot blast injuries caused by improvised explosive devices: long-term functional assessment in French military personnel",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "late amputation for chronic pain; patients who underwent amputation reported significantly lower levels of pain",
+     "reason": "Chronic pain was a reason for late amputation and pain levels were compared between groups, so pain was measured and reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1952,
+   "title": "A Comparison of Improvised and Commercially Available Point-of-Wounding Tourniquets in Simulated Traumatic Amputation with Catastrophic Hemorrhage",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "The only mention is that the Tourni-key's antipinch card seems helpful in reducing local pain under the windlass. This is a speculative comment about a device feature, not a measured or reported outcome in participants. The study is a silicone simulation with no pain measurement."
+    }
+   ]
+  },
+  {
+   "no": 1955,
+   "title": "Clinical Presentation of Chronic Traumatic Encephalopathy",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "These features include diverse and nonspecific changes in cognition, mood, behavior, and motor functioning.",
+     "reason": "This is a review covering the clinical presentation of CTE, which the abstract says includes changes in motor functioning, so motor function problems are a covered topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1959,
+   "title": "Small molecule inhibition of non-canonical (TAK1-mediated) BMP signaling results in reduced chondrogenic ossification and heterotopic ossification in a rat model of blast-associated combat-related lower limb trauma",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "increased pain and diminished quality of life",
+     "reason": "Pain appears only as a background consequence of heterotopic ossification in the introduction; the study did not measure or treat pain."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "central nerve injuries",
+     "reason": "Nerve injury is named only as a background cause of heterotopic ossification; the study did not examine nerve disorders as an outcome or in participants."
+    }
+   ]
+  },
+  {
+   "no": 1960,
+   "title": "Multifactorial and closed head impact traumatic brain injuries cause distinct tactile hypersensitivity profiles",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "post-traumatic headache (PTH), which is typically associated with tactile allodynia; produces long term tactile hypersensitivity and central sensitization",
+     "reason": "The study measured tactile allodynia and hypersensitivity in mice as pain-related outcomes in cephalic and extracephalic regions, and PTH is a pain condition."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 1967,
+   "title": "Multimorbidity and quality of life after blast-related injury among US military personnel: a cluster analysis of retrospective data",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "musculoskeletal pain",
+     "reason": "Abstract names musculoskeletal pain as a diagnosis category in the clusters (lowest QOL cluster triad and highest QOL clusters), so pain was a reported condition in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2037,
+   "title": "Study of Radial Nerve Injury Caused By Gunshot Wounds and Explosive Injuries among Iraqi Soldiers",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Study of Radial Nerve Injury Caused By Gunshot Wounds and Explosive Injuries; pattern of peripheral nerve injuries among Iraqi soldiers",
+     "reason": "The study is a retrospective cohort of radial nerve injuries (transected, axonotmesis, neurotmesis) in patients with gunshot and blast wounds, so peripheral nerve injury is the central condition."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "complete motor and sensory radial nerve palsy; presenting with weakness or sensory loss of radial nerve",
+     "reason": "Patients were defined by complete motor radial nerve palsy and weakness, and motor recovery was tracked, so motor weakness from nerve injury was examined."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2039,
+   "title": "Painful Craniofacial/Cervical Surface Area and Continuous Headache After Military Concussion: A Morphometric Retrospective Cohort Study",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Painful craniofacial/cervical surface area; extent of headache pain depicted on head/neck diagrams",
+     "reason": "Study assesses headache pain extent via pain diagrams in patients; pain other than headache is not the focus, but the pain drawings measure pain extent, so pain is examined as a measured outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2044,
+   "title": "Combat Injury of the Sciatic Nerve – An Institutional Experience",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "severe neuropathic pain; Reduction of neuropathic pain was significant, 7/10 points",
+     "reason": "Neuropathic pain was measured with a pain intensity scale and reported as an outcome in the patients treated."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "combat injury of the sciatic nerve; combat-acquired sciatic nerve injury; sciatic nerve exploration and repair",
+     "reason": "The study treated and reported outcomes of combat-acquired sciatic nerve injury, a peripheral nerve injury, in its 13 patients."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "only 3 of 10 patients had detectable motor units distal to the knee; functional recovery was poor",
+     "reason": "Motor unit recovery from sciatic nerve injury was assessed by electrodiagnostic testing and reported as poor, which is a motor function outcome."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2106,
+   "title": "Case control study: Hyperbaric oxygen treatment of mild traumatic brain injury persistent post-concussion syndrome and post-traumatic stress disorder",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "dominant hand motor speed and dexterity",
+     "reason": "Motor speed and dexterity were measured as outcomes in the veterans with blast-induced brain injury, which is a slowed or impaired movement outcome tied to brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "No pain outcome or pain-related condition is named as measured, treated, or a participant diagnosis; the text covers PPCS, PTSD, symptoms, and neurological exam only."
+    }
+   ]
+  },
+  {
+   "no": 2128,
+   "title": "Visual Dysfunctions at Different Stages after Blast and Non‐blast Mild Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "eye pain",
+     "reason": "Abstract reports eye pain as a visual symptom that differed significantly between mechanism and stage groups, so it was measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2191,
+   "title": "A modified beam-walking apparatus for assessment of anxiety in a rodent model of blast traumatic brain injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Further, these effects were dissociated from the effects of bTBI on motor function simultaneously measured on MBW.",
+     "reason": "The study measured motor function on the modified beam-walking task in rats after blast TBI, and the abstract reports bTBI effects on motor function."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2199,
+   "title": "Traumatic Ulnar Artery Pseudoaneurysm Following a Grenade Blast: Report of a Case",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "persistent ulnar neuropathy",
+     "reason": "The patient developed persistent ulnar neuropathy after the grenade blast, a peripheral nerve disorder reported in the participant."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "hypothenar atrophy",
+     "reason": "Hypothenar atrophy is a motor (intrinsic hand muscle) deficit from ulnar nerve injury reported in the patient, so it counts as an impaired motor function outcome."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2206,
+   "title": "Neuroprotective strategies for traumatic brain injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "impaired learning, memory, and motor coordination in mice",
+     "reason": "The abstract reports that blast-injured mice had impaired motor coordination, and P7C3-S243 treatment reduced it; this is a motor deficit from brain injury measured in animals."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2218,
+   "title": "Onabotulinum Toxin A for the Treatment of Headache in Service Members With a History of Mild Traumatic Brain Injury: A Cohort Study",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "48 (75%) patients had continuous pain",
+     "reason": "Abstract reports continuous pain in participants, a pain outcome beyond headache; the study reports this as a characteristic of its patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2233,
+   "title": "Significant Reduction in Phantom Limb Pain After Low-Frequency Repetitive Transcranial Magnetic Stimulation to the Primary Sensory Cortex",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Phantom limb pain (PLP); Pain intensity was assessed with the Visual Analogue Scale",
+     "reason": "Phantom limb pain is the treated and measured condition in the single patient."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2239,
+   "title": "Moderate-to-Severe Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "spasticity management",
+     "reason": "Review covers spasticity management as a subtopic of TBI care. Spasticity is a motor impairment from brain injury, so the review covers motor function problems as a topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2240,
+   "title": "A rodent model of mild traumatic brain blast injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Assessments of motor coordination relying on beam-balance and foot-fault assays and reference memory showed significant impairment in animals exposed to mBBI",
+     "reason": "Motor coordination was measured with beam-balance and foot-fault assays and showed impairment after blast brain injury, which fits impaired movement from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2304,
+   "title": "A Critical Review of Anaesthetised Animal Models and Alternatives for Military Research, Testing and Training, with a Focus on Blast Damage, Haemorrhage and Resuscitation",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Welfare issues relate mainly to the possibility of acute pain as a side-effect of traumatisation in recovered animals",
+     "reason": "The review addresses acute pain in recovered animals as a welfare concern arising from traumatisation, so pain is a covered topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2307,
+   "title": "Blast-related traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain are a clinical triad in this patient group",
+     "reason": "The abstract names chronic pain as part of a clinical triad in the patient group, so it is a condition the review covers as a topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2313,
+   "title": "Descriptive Characteristics and Rehabilitation Outcomes in Active Duty Military Personnel and Veterans With Disorders of Consciousness With Combat- and Noncombat-Related Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Average gains ± SD on the FIM cognitive and motor subscales were 19 ± 25 and 7 ± 8; Common medical complications included spasticity (70%)",
+     "reason": "The FIM motor subscale was measured as an outcome, and spasticity is a reported complication of brain injury, which is a motor impairment from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2332,
+   "title": "Outcomes of IED Foot and Ankle Blast Injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "amputated because of chronic pain eighteen months following injury",
+     "reason": "Abstract reports chronic pain as the reason for six amputations, so pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2364,
+   "title": "Ten years of war",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "nerve injuries",
+     "reason": "Injury classification explicitly includes nerve injuries to the craniomaxillofacial region, which were reported in the patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2382,
+   "title": "Post Deployment Care for Returning Combat Veterans",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic musculoskeletal pain",
+     "reason": "Review abstract names chronic musculoskeletal pain as one of the health concerns covered and managed in the paper."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2386,
+   "title": "Mild Traumatic Brain Injury from Primary Blast vs. Blunt Forces: Post-Concussion Consequences and Functional Neuroimaging (P01.178)",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "SF36-V subscale scores on Bodily Pain",
+     "reason": "Bodily Pain subscale of the SF36-V Health Survey was compared between groups, so pain was measured as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2404,
+   "title": "Traumatic Brain Injury and Its Neuropsychiatric Sequelae in War Veterans",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain, and sensory impairments are prevalent in war veterans with TBI",
+     "reason": "Abstract names pain as prevalent among veterans with TBI, so it is reported as a condition in the study population, in a review."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2417,
+   "title": "A Phase I Study of Low-Pressure Hyperbaric Oxygen Therapy for Blast-Induced Post-Concussion Syndrome and Post-Traumatic Stress Disorder",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Neurological exam and Grooved Pegboard are mentioned, but the abstract does not name weakness, paralysis, or motor impairment as a measured condition; Grooved Pegboard is a fine motor test without a stated motor problem outcome. Not clearly examined as a motor function problem."
+    }
+   ]
+  },
+  {
+   "no": 2422,
+   "title": "Mild Neurotrauma Indicates a Range-Specific Pressure Response to Low Level Shock Wave Exposure",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "motor dysfunction using the horizontal ladder test",
+     "reason": "Motor dysfunction in rats was assessed with the horizontal ladder test after shock wave exposure, which is a motor test in animals from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2433,
+   "title": "Penetrating Blast Injury to the Knee of a United States Soldier Treated with Allograft Mosaicplasty",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "The patient continued to experience pain, mechanical symptoms, and repeated effusions",
+     "reason": "Pain after initial treatment is reported in the single patient and is a symptom that was treated with mosaicplasty and followed up."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2442,
+   "title": "Retrospective Review of Lumbosacral Dissociations in Blast Injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "11 patients (48%) still reported residual pain; mean VAS at latest follow-up was 1.7",
+     "reason": "Residual pain was reported in participants and VAS pain scores were measured at follow-up."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2462,
+   "title": "Complex Regional Pain Syndrome Type II Associated with Lumbosacral Plexopathy: A Case Report",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "complained of weakness, sensory changes, and pain in his left lower extremity; decreased pain",
+     "reason": "Patient had pain in the left lower extremity as a presenting complaint and pain decrease was a reported outcome; CRPS itself is a pain syndrome."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "CRPS Type II ... with a definable nerve injury; widespread left sided lumbosacral plexopathy",
+     "reason": "Lumbosacral plexopathy is a plexus injury/disease outside the brain and spinal cord, diagnosed by EMG/NCS in the patient and named as the cause of CRPS Type II."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "He complained of weakness, sensory changes, and pain in his left lower extremity",
+     "reason": "Weakness of the left lower extremity was a reported presenting problem in the patient, attributed to blast injury and evaluated with EMG/NCS; the text does not name it as a diagnosed motor deficit, but it is a reported finding."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2474,
+   "title": "Military traumatic brain injury: an examination of important differences a",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "pain issues",
+     "reason": "The abstract names pain issues as a difference in blast-induced brain injury patients, so pain is a reported condition in the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2494,
+   "title": "Behavioral Activation for Treatment of PTSD and Depression in an Iraqi Combat Veteran with Multiple Physical Injuries",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "Pain is named only as a symptom in the background and as a physical limitation the treatment was tailored to; it was not measured, treated, or reported as an outcome in the participant."
+    }
+   ]
+  },
+  {
+   "no": 2498,
+   "title": "Recent Advances in Lower Extremity Amputations and Prosthetics for the Combat Injured Patient",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Amputation can be a reliable means toward pain relief",
+     "reason": "The abstract names pain relief as an outcome of amputation, so pain is addressed as an outcome topic, though only briefly."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2534,
+   "title": "Antibiotic-impregnated Calcium Sulfate Use in Combat-related Open Fractures",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "2 for severe neurogenic pain",
+     "reason": "Abstract reports two transtibial amputations performed for severe neurogenic pain, so pain was reported as an outcome in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2544,
+   "title": "Assessment and Treatment of Pain Associated with Combat-Related Polytrauma",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Assessment and Treatment of Pain Associated with Combat-Related Polytrauma",
+     "reason": "Title and abstract center on pain assessment and treatment in polytrauma patients, who have high pain prevalence; the review covers pain care as its topic."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2546,
+   "title": "Improving sleep: Initial headache treatment in OIF/OEF veterans with blast-induced mild traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Peak headache pain (0-10 scale) decreased from 7.28 +/- 0.27 to 4.08 +/- 0.19",
+     "reason": "Headache pain is the measured outcome; the rules say headache alone is tagged Headache, not Pain, and the abstract reports no pain other than headache."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2556,
+   "title": "Modeling Primary Blast Injury in Isolated Spinal Cord White Matter",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "physical deficits of spinal cords exposed to blast injury were measured; functional recovery",
+     "reason": "The study measures functional deficits and recovery after blast injury to spinal cord white matter, which is a measured impairment of nerve conduction and function from injury to the spinal cord. This is a reasonable match for impaired movement/function from spinal cord injury, though the abstract does not name weakness, paralysis, or motor tests explicitly."
+    }
+   ],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The study uses isolated spinal cord white matter, which is central nervous system tissue. Spinal cord axonal damage is not a peripheral nerve disorder, and no peripheral nerve injury is named."
+    }
+   ]
+  },
+  {
+   "no": 2573,
+   "title": "Characteristics and Rehabilitation Outcomes Among Patients With Blast and Other Injuries Sustained During the Global War on Terror",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "associated pain; need for assessment and treatment of pain",
+     "reason": "Results state most patients had associated pain, and conclusions call for assessment and treatment of pain, indicating pain was a reported condition in the participants."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Cognitive and motor FIM instrument gain scores",
+     "reason": "Motor FIM gain scores were a main outcome measured in the participants, reflecting motor function after injury to the brain or nerves."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2582,
+   "title": "Akute einseitige Ertaubung und pathologische Vestibularisbefunde nach Knalltrauma durch Gewehrschüsse",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "otalgia",
+     "reason": "Otalgia (ear pain) is reported as an immediate symptom in the single patient described, so pain is named as an outcome in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2588,
+   "title": "Heterotopic Ossification Following Traumatic and Combat-Related Amputations",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "preoperative and follow-up pain medication requirements; decreased medication requirements",
+     "reason": "Pain medication requirements were an outcome measured in patients, and symptomatic lesions were treated; pain is named as an outcome via medication use, though the pain itself is only indirectly measured."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2591,
+   "title": "Gait rehabilitation with body weight-supported treadmill training for a blast injury survivor with traumatic brain injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "patients with hemi-paresis; Missouri Assisted Gait scores, six-minute walk distances",
+     "reason": "The case participant has TBI with gait impairment, and the study measured gait quality and walking outcomes in a patient with hemi-paresis-related gait deficits, which counts as impaired movement from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2605,
+   "title": "Blast Lung Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chest pain",
+     "reason": "Chest pain is listed as a patient presenting symptom in the abstract, so pain is reported in participants, though it is not the study's focus."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2635,
+   "title": "Postoperative Infections in Titanium Mesh Cranioplasty After Penetrating Brain Injury in a Conflict-Affected Setting: A Single-Institution Experience from Yemen",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "persistent pain at the cranial defect site (10%)",
+     "reason": "Persistent pain at the cranial defect site was reported as a complication outcome in the patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2649,
+   "title": "Extensive Craniofacial Trauma Caused by an Intraoral Pyrotechnic Explosion in a Patient with Paranoid Schizophrenia",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The abstract mentions only the risk of iatrogenic facial nerve injury as a concern that led to conservative management. The patient is not reported as having a facial nerve injury, so this is not an examined condition."
+    }
+   ]
+  },
+  {
+   "no": 2655,
+   "title": "Surgery under fire: war injuries and the consequences of delayed care in Ethiopia’s Tigray region",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "blast injuries were more frequently linked to fractures, soft tissue defects, pain, and scars or wounds",
+     "reason": "Pain is reported as a clinical finding associated with blast injuries in the study's patients."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Peripheral nerve injuries were identified in 54.3% of patients.",
+     "reason": "The study measured and reported peripheral nerve injuries in its patients and made them a central focus."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Bullet injuries were more strongly associated with movement restriction, functional deficits, and peripheral nerve damage",
+     "reason": "Movement restriction and functional deficits from conflict injuries to limbs and nerves were reported as outcomes, which fits impaired movement from nerve injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2714,
+   "title": "Primary Reconstruction of Combined Anorectal and Vaginal Blast Injury in a Pediatric Patient without Fecal Diversion: A Case Report",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "no pain",
+     "reason": "The abstract says at 8-week follow-up there was no pain, which reports absence of pain rather than measuring or treating pain as a condition of the participant. Pain was not examined as an outcome; the case mentions no pain only in passing."
+    }
+   ]
+  },
+  {
+   "no": 2717,
+   "title": "Blast-Related Otologic and Facial Nerve Injuries in Gaza",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "facial nerve palsy; craniofacial nerves; Facial palsy was documented in 10.9% of patients",
+     "reason": "Facial nerve palsy is a peripheral cranial nerve injury that was an author keyword and was documented as an outcome in the 110 patients."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Facial palsy was documented in 10.9% of patients",
+     "reason": "Facial palsy is weakness of facial muscles from injury to the facial nerve, which is a motor deficit reported as an outcome in participants."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2726,
+   "title": "Operative management of a nail wound projectile to the skull base with unusual trajectory: illustrative case",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Ophthalmoplegia is an extraocular eye-movement deficit, not a weakness or impaired movement from brain, spinal cord, or nerve injury named as a motor outcome; no motor function problem is named."
+    }
+   ]
+  },
+  {
+   "no": 2743,
+   "title": "Sciatic Nerve Injury Secondary to Blast Trauma: A Case Report",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Sciatic Nerve Injury Secondary to Blast Trauma; distal sciatic nerve injury caused by bone fragments",
+     "reason": "The case is a peripheral nerve injury of the sciatic nerve, the participant's diagnosis, confirmed by nerve conduction studies and treated surgically."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2807,
+   "title": "Use of Augmentative and Alternative Communication Technology to Retrain Attention and Enhance Functional Communication Following Severe Traumatic Brain Injury: A Clinical Case Report",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "spastic anarthria, probable apraxia of speech",
+     "reason": "The patient was diagnosed with spastic anarthria and probable apraxia of speech, which are speech motor impairments from brain injury, and the study assessed and treated them."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2810,
+   "title": "Vape grenade: a patient with maxillofacial injuries with C1-C2 fracture secondary to electronic cigarette blast injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "oral and neck pain",
+     "reason": "The patient reported oral and neck pain after the e-cigarette explosion, so pain was reported in the participant."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "transient bilateral upper extremity weakness",
+     "reason": "The patient had transient bilateral upper extremity weakness after the blast, which is weakness from injury and counts as a motor function problem."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2817,
+   "title": "Symptomatic Recovery from Concussion in Military Service Members with and Without Associated Bodily Injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "level of subjective pain was a determinant of postconcussive symptom severity",
+     "reason": "Subjective pain was measured as a predictor of postconcussive symptoms, and pain is a named hypothesized mechanism in the title-level keywords (pain)."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2863,
+   "title": "Role of Deployment History on the Association Between Epilepsy and Traumatic Brain Injury in Post–9/11 Era US Veterans",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Motor weakness, paralysis, or impaired movement is not named or measured; the study focuses on epilepsy and TBI."
+    }
+   ]
+  },
+  {
+   "no": 2864,
+   "title": "Characteristics and mechanism of lower limb injury induced by landmine blast: A research in a rabbit model",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "The site of the sciatic nerve lesion was higher than the muscle; Landmine blast can cause typical damage on lower limbs including nerve lesion",
+     "reason": "The study reports sciatic nerve injury/lesion as a finding in the animals, which is a peripheral nerve injury outside the brain and spinal cord."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2870,
+   "title": "Clinical Courses and Outcome in Patients with Blast Injuries: An Observational Case Series Study",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "",
+     "reason": "Burn treatment is described as painful in the background only; pain is not measured or reported as an outcome in the 6 patients."
+    }
+   ]
+  },
+  {
+   "no": 2874,
+   "title": "Chronic pain and satisfaction with treatment outcomes in patients with mine-blast injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Chronic pain and satisfaction with treatment outcomes; Chronic pain in patients after mine-explosive wounds occurs, on average, in 83.3% of cases",
+     "reason": "Chronic pain is in the title and abstract as a measured and reported outcome in the 280 patients, and the study's conclusions centre on it."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "the neuropathic component of pain",
+     "reason": "The abstract mentions the neuropathic component of pain only as prior findings and does not name or measure nerve injury or neuropathy in this study's participants, so it is not examined."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 2929,
+   "title": "Chronic pain in patients with mine-explosive wounds",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Chronic pain was observed in 240 (83.3% 95% CI 78.8%-87.4%) patients",
+     "reason": "Chronic pain is the main outcome, measured by VAS and reported in the 280 patients with mine-explosive injuries."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "For DN4, a neuropathic component of pain was detected; neuropathic pain – pain diagnostic questionnaire",
+     "reason": "Neuropathic pain was assessed with DN4 and a pain diagnostic questionnaire and reported in participants. Neuropathic pain is pain with a nerve-related component, but the study does not name a nerve injury, neuropathy, or neuralgia as a diagnosis, so this is a borderline call; the tag is set to false because the study did not examine nerve injury or disease itself."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2932,
+   "title": "Calcaneal reconstruction using a femoral head allograft and biologic adjuncts: A case report",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "the patient denied pain",
+     "reason": "Pain is reported as an outcome at final follow-up, so it was reported in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 2999,
+   "title": "Immediate rotationplasty for a severely crushed floating knee in a blast injury: A case report",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "due to the injured tibial nerve from the initial accident, he continued to experience numbness of the left foot",
+     "reason": "The patient had an injured tibial nerve from the blast, treated with neurovascular bundle anastomosis, and reported ongoing numbness; this is a peripheral nerve injury in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3001,
+   "title": "Late development of giant hepatic artery pseudoaneurysm following abdominal trauma due to tire blast: case report and literature review",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "developed abdominal pain with deep epigastric tenderness",
+     "reason": "Patient developed abdominal pain as a presenting symptom of the pseudoaneurysm, reported in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3029,
+   "title": "Human Thoracolumbar Spine Tolerance to Injury and Mechanisms From Caudo-Cephalad Impacts",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "low back pain issues",
+     "reason": "Low back pain is mentioned only as background for clinical studies; the study itself examines spinal fracture mechanics and injury risk, not pain."
+    }
+   ]
+  },
+  {
+   "no": 3034,
+   "title": "Better be prepared: the spectrum of neuropsychiatric impairment among Libyan war victims transferred to Germany for trauma rehabilitation",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "47 motor deficits",
+     "reason": "The abstract reports 47 patients with motor deficits, a reported outcome in participants."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "50 peripheral nervous damage",
+     "reason": "The abstract reports 50 patients with peripheral nervous damage and compares explosion and gunshot groups on it, so it was measured in participants."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3061,
+   "title": "Development of a rodent high-energy blast injury model for investigating conditions associated with traumatic amputations",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "phantom limb pain (PLP)",
+     "reason": "PLP is named only as a consequence motivating the model; the study used cadaveric rats and did not measure or treat pain."
+    }
+   ]
+  },
+  {
+   "no": 3076,
+   "title": "Pain management in paediatric blast injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain management in paediatric blast injury",
+     "reason": "Title names pain management as the topic, so the study addresses pain in children with blast injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3096,
+   "title": "Veterans' Health Issues",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain is a common presenting problem for people seeking medical care, and this finding is consistent in the veteran population",
+     "reason": "Abstract names pain as a health concern of veterans and a common presenting problem in this population; it is a topic of the review."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3136,
+   "title": "Retained Shrapnel from a Blast Injury as a Rare Cause of Secondary Osteoarthritis of the Hip Joint: A Case Report and Review of Literature",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "isolated, right sided mild hip pain",
+     "reason": "Patient presented with hip pain, which is a reported clinical finding in the participant; pain is not headache, so it qualifies as a reported condition."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3162,
+   "title": "Direct muscle neurotization with long acellular nerve allograft: A case report",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "segmental injury to the deep peroneal nerve",
+     "reason": "The patient had a segmental injury to the deep peroneal nerve, a peripheral nerve injury that was the diagnosis and was treated with nerve allograft."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "complete foot drop with 0/5 dorsiflexion and toe extension",
+     "reason": "Paralysis-type weakness of dorsiflexion and toe extension from peripheral nerve injury was the diagnosis, and strength recovery to 5/5 was reported as the outcome."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3177,
+   "title": "Association of Specific Lower Extremity Injuries With Delayed Amputation",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "frequencies of specific LE fractures and nerve and vessel injuries were determined; LE nerve injury",
+     "reason": "The study measured lower extremity nerve injuries as a key exposure variable and examined their association with delayed amputation in service members."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3201,
+   "title": "The shipboard Beirut terrorist bombing experience: a historical account and recommendations for preparedness in events of mass neurological injuries",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "9 had peripheral nerve injuries",
+     "reason": "The historical account reports peripheral nerve injuries among the survivors, so it is a reported condition in its participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3256,
+   "title": "An investigation into trauma related amputations from recent military operations regarding the formation of heterotopic ossification",
+   "add": [],
+   "unsupported": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "HO causes difficulty to the patient during rehabilitation through pain, pressure sores and infections",
+     "reason": "Pain is named as a clinical consequence of HO in the abstract, but it is background motivation rather than a measured outcome of the study population. The thesis's aims center on HO risk factors, burden, and pathophysiology, so pain is not clearly examined."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3266,
+   "title": "A case of traumatic infraorbital neuroma",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "traumatic neuroma of the infraorbital nerve; Infraorbital nerve; Neuroma",
+     "reason": "The case reports a traumatic neuroma of the infraorbital nerve, a peripheral nerve disorder diagnosed in the patient and confirmed histopathologically."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3279,
+   "title": "Neuropathic pain treatment and research: experiences from the United Kingdom mission to Afghanistan and future prospects",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Many patients who had suffered extensive tissue damage experienced both nociceptive and neuropathic pain (NeuP)",
+     "reason": "Abstract and keywords centre on neuropathic and nociceptive pain in injured personnel, including assessment and treatment of NeuP; pain is a topic of the review."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "neuropathic pain treatment; traumatic amputation from improvised explosive devices",
+     "reason": "Neuropathic pain arising from traumatic limb injury is a nerve-related condition discussed as a topic, but the abstract does not name nerve injury, neuropathy, or neuralgia explicitly. Treated as not clearly named."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3309,
+   "title": "From blast to bench: A translational mini‐review of posttraumatic headache",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "hyperalgesia; pain; posttraumatic headache",
+     "reason": "Author keywords list pain and hyperalgesia; review covers posttraumatic headache, a pain disorder, as its topic, including pain-related hypersensitivity in rodent models."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3319,
+   "title": "Amputation: Not a failure for severe lower extremity combat injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "amputees experienced higher physical well-being and less pain compared to those treated with limb salvage surgery",
+     "reason": "Abstract reports pain as an outcome compared between amputation and limb salvage groups."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3322,
+   "title": "Numerical Analysis of the Risk of Neck Injuries Caused By IED Explosion under the Vehicle in Military Environments",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "No weakness, paralysis, or impaired movement is measured; the outcome is cervical spine injury risk in a simulated Hybrid III dummy."
+    }
+   ]
+  },
+  {
+   "no": 3338,
+   "title": "Operative management of complex lumbosacral dissociations in combat injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Fifteen patients reported chronic low back pain",
+     "reason": "Chronic low back pain was reported in the patients at follow-up, and the conclusions cite chronic pain as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3347,
+   "title": "Demographics of Lower Limb Amputations in the Pakistan Military: A Single Center, Three-Year Prospective Survey",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Seventy-nine patients had at least one complication with phantom pain being the commonest in 25% cases",
+     "reason": "Phantom pain was a complication reported in the enrolled amputee patients, so pain was examined as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3394,
+   "title": "Traumatic brain injury in the US military: epidemiology and key clinical and research programs",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "long term cognitive and pain symptoms suffered by some",
+     "reason": "Review covers long-term pain symptoms from TBI as a topic, named in the abstract as a consequence of TBI."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3411,
+   "title": "Outcomes following Complex Combat-Related Lumbosacral Dissociation Injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "45% complained of chronic low back pain",
+     "reason": "Abstract reports chronic low back pain in patients at follow-up, and chronic pain is a stated outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3412,
+   "title": "Pathophysiology of microwave-induced traumatic brain injury",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "The study examines brain neural cells, hippocampus, motor cortex, and choroid plexus; no peripheral nerve injury or disease is named or measured."
+    }
+   ]
+  },
+  {
+   "no": 3423,
+   "title": "Operative Treatment of New Onset Radiculopathy Secondary to Combat Injury",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "new onset radiculopathy; All patients were diagnosed with herniated nucleus pulposus",
+     "reason": "Radiculopathy, a nerve-root disorder from spine trauma, is the primary condition the participants had and was treated surgically, which fits the peripheral nerve root injury/disease category."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3424,
+   "title": "Outcomes after Long-Term Follow-Up of Combat-Related Extremity Injuries in a Multidisciplinary Limb Salvage Clinic",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "The most common reasons for delayed amputation included chronic pain",
+     "reason": "Chronic pain is named in the abstract as a reason for delayed amputation among the treated patients, so it was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3527,
+   "title": "Faculty Opinions recommendation of Blast-related traumatic brain injury.",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain are a clinical triad in this patient group",
+     "reason": "Abstract names chronic pain as part of the clinical triad in the patient group, so it is a reported condition in participants (review topic)."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3529,
+   "title": "Incidence and morbidity of concomitant spine fractures in combat-related amputees",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "rate of narcotic/neuropathic pain use",
+     "reason": "Narcotic/neuropathic pain use was an outcome measure in the patients, so pain was examined as a physiologic outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "Neuropathic pain use is mentioned only as a pain-medication outcome; no nerve injury or neuropathy was named as a condition measured or diagnosed in the participants."
+    }
+   ]
+  },
+  {
+   "no": 3534,
+   "title": "Right Traumatic Transradial Amputation and Left Brachial Plexus Injury in a Dismounted Improvised Explosive Device Blast: A Case Report",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "was left with significant neuropathic pain",
+     "reason": "Patient had significant neuropathic pain that was treated with a DREZ procedure and neuromodulators, so pain was measured and treated in the participant."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "severe brachial plexus injury with nerve root avulsion",
+     "reason": "Brachial plexus injury with nerve root avulsion is a peripheral nerve injury outside the brain and spinal cord, and the patient was treated with a nerve transfer."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "EMG of the left upper extremity demonstrated absence of any motor units in all fields tested",
+     "reason": "Loss of the left arm's use from brachial plexus injury was assessed with EMG showing absent motor units, and the arm has no functional movement, which is motor impairment from nerve injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3550,
+   "title": "Editorial",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "ear pain",
+     "reason": "Patients arrived to be evaluated for ear pain, which is named as a presenting complaint in the patient population, though the study does not specifically measure pain as an outcome; the text names it as a reason for evaluation in the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3568,
+   "title": "Battlefield scrotal trauma: How should it be managed in a deployed military hospital?",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain and delayed presentation of a disrupted testis",
+     "reason": "The abstract reports two delayed orchidectomy cases with chronic pain among the outcomes in the patients, so pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3571,
+   "title": "Acute and chronic traumatic encephalopathies: pathogenesis and biomarkers",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "parkinsonism",
+     "reason": "This is a review covering CTE as a topic, and the abstract names parkinsonism as a feature of CTE, which is a movement disorder from brain injury. Its mention as a CTE feature counts as covered topic, though it is a clinical feature rather than a measured outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3582,
+   "title": "Managing endocrine dysfunction following blast injury to the male external genitalia",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "chronic pain or those on opiate medication",
+     "reason": "Chronic pain is mentioned only as a context for considering secondary hypogonadism, not as a condition measured, treated, or reported in participants."
+    }
+   ]
+  },
+  {
+   "no": 3588,
+   "title": "Pain After Trauma (Including PTSD)",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain After Trauma; with all this pain and nightmares; Consultation was requested by the pain consult service",
+     "reason": "Title names pain as the focus, and the patient's pain was assessed and treated by the pain consult service."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "disc injury with L4-L5 radiculopathy",
+     "reason": "Radiculopathy is nerve-root injury from a disc herniation, which is a peripheral nerve disorder diagnosed in the patient."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3625,
+   "title": "Reoperations Following Combat-Related Upper-Extremity Amputations",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "phantom and residual limb pain, pain medication use",
+     "reason": "Abstract measures phantom and residual limb pain as outcomes and reports pain medication use, with a relative risk for phantom limb pain."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "neuropathic pain medications",
+     "reason": "Neuropathic pain medication use is an outcome, but the abstract does not name a nerve injury or neuropathy diagnosis as a studied condition; the tag is weak and the text does not name a peripheral nerve disorder directly."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3664,
+   "title": "Death Rescued Him from Pain – a Report of Complex Therapy of an ISAF Polish Soldier with an Extreme Multi-Organ Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Death Rescued Him from Pain",
+     "reason": "Title refers to pain, but the abstract describes injuries and treatment of a soldier without reporting pain as a measured outcome or diagnosis; the title mention is not a measured or treated condition."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "spinal cord damage resulting in the dysfunction of sphincters, disorders of peristalsis and a partial limitation of breathing activity",
+     "reason": "Spinal cord injury with impaired function is reported in the patient; the abstract describes dysfunction of sphincters, peristalsis, and partial limitation of breathing, but does not explicitly name weakness, paralysis, or impaired limb movement. The elbow faulty functioning is a joint injury, not a motor deficit from nervous system injury."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3684,
+   "title": "The Modern “Deck-Slap” Injury—Calcaneal Blast Fractures From Vehicle Explosions",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "delayed amputation for chronic pain (mean, 19.5 months)",
+     "reason": "Abstract reports delayed amputation performed for chronic pain in four casualties, so chronic pain is a reported outcome in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3721,
+   "title": "Suicide bombing as an unusual cause of spinal cord injury: a case series from Pakistan",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "brachial plexus injury",
+     "reason": "Associated injury to the brachial plexus, a peripheral nerve structure, is reported in the participants."
+    },
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "thoracic complete paraplegia; neurological improvement at 1-year follow-up",
+     "reason": "Paraplegia from spinal cord injury is a motor impairment reported in all participants, and neurological improvement was followed up."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3738,
+   "title": "Esophageal perforation caused by external air-blast injury",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Pain",
+     "examined": false,
+     "words": "chest pain",
+     "reason": "Chest pain is listed as a common presentation in the review of cases, but it is a symptom description rather than a studied condition; the study did not measure or treat pain as an outcome."
+    }
+   ]
+  },
+  {
+   "no": 3739,
+   "title": "Arthroscopic Removal of Improvised Explosive Device (IED) Debris From the Wrist: A Case Report",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "The patient had noted pain for 6 months; He had pain on examination at the ulnar fovea",
+     "reason": "Patient's presenting symptom of wrist pain was measured on examination and resolved after treatment, so pain was examined in this participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3755,
+   "title": "Management of a Massive Stage IV Sacral Decubitus Ulcer With Anterior Flap Hip Disarticulation and Myocutaneous Gastrocnemius Fillet Flap In-Continuity",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "bilateral sciatic nerve injuries",
+     "reason": "The patient had bilateral sciatic nerve injuries from the blast, a diagnosis of the participant, and the absence of gluteal nerve function was reported."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "minimal left lower extremity function; absence of superior and inferior gluteal nerve function",
+     "reason": "The patient had minimal left lower extremity function after blast injury to nerves, which is a motor function problem reported in the participant."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3799,
+   "title": "Systematic Review of the Literature on Pain in Patients with Polytrauma Including Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Systematic Review of the Literature on Pain in Patients with Polytrauma; assessment and management of pain in patients with polytraumatic injuries",
+     "reason": "Title and objective focus on pain as the review topic, covering pain assessment, management, and pain-related outcomes."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3823,
+   "title": "Neuropsychiatric diagnosis and management of chronic sequelae of war-related mild to moderate traumatic brain injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "somatic symptoms: headache and chronic pain",
+     "reason": "The abstract names chronic pain as one of the symptom clusters the review covers in soldiers with TBI."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3824,
+   "title": "Treatment of Chronic Pain with Buprenorphine in a Veteran with Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Treatment of Chronic Pain with Buprenorphine; intractable headache and shoulder pain unresponsive to non-steroidal anti-inflammatory agents",
+     "reason": "Title and abstract describe a patient treated for chronic pain, including shoulder pain, with buprenorphine."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3829,
+   "title": "Case Report: Implementation of Hand Prosthosis as Part of Rehabilitation Team Effort Secondary to Blast Injury for US Iraq-War Veteran",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "suffers from paralysis and contractures of bilateral upper limbs, bilateral foot drop/paralysis; paralyzed and partially amputated hand",
+     "reason": "The patient had paralysis of both upper limbs and both feet after blast-related brain and nerve injury, and the hybrid device was fitted to restore grip in the paralyzed hand. Paralysis is a reported diagnosis of the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3831,
+   "title": "Prevalence of Chronic Pain After Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Prevalence of Chronic Pain After Traumatic Brain Injury",
+     "reason": "The study's title and abstract center on measuring the prevalence of chronic pain in TBI patients, with pooled prevalence rates calculated."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3838,
+   "title": "Simultaneous Revascularization and Coverage of a Complex Volar Hand Blast Injury: Case Report Using a Contralateral Radial Forearm Flow-through Flap",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "median and ulnar nerve reconstruction",
+     "reason": "The patient underwent median and ulnar nerve reconstruction after the IED hand blast injury, so a peripheral nerve injury was treated."
+    },
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Recovery of motor function was satisfactory",
+     "reason": "The abstract reports motor function recovery after blast hand injury, so motor function was assessed in the patient."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3845,
+   "title": "Long-Term Functional Outcome of Penetrating Sciatic Nerve Injury",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "lesser pain and better walking ability among the operated group",
+     "reason": "Abstract reports pain as an outcome compared between operated and nonoperated patients."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Penetrating sciatic nerve injuries resulting from gunshot wounds (GSW) or blast injuries",
+     "reason": "Study population consists of patients with penetrating sciatic nerve injury, a peripheral nerve injury, and it evaluates their neurologic recovery."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "neurologic recovery (Clawson and LSUHSC) and functional outcome (Brooks & Healey score, SF-36) scores; functional neurologic recovery of the peroneal division",
+     "reason": "Neurologic recovery of the peroneal and tibial divisions was measured, which reflects motor deficits after nerve injury, and walking ability was assessed; however, the abstract does not explicitly name weakness or paralysis, so this is a judgment call."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3854,
+   "title": "Bilateral traumatic hypoglossal nerve transection in a blast injury",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Bilateral traumatic hypoglossal nerve transection; hypoglossal nerve injury; end-to-end coaptation of right injured nerve",
+     "reason": "The hypoglossal cranial nerve was bilaterally transected and surgically repaired, and the outcome was followed up; this is injury to a nerve outside the brain."
+    },
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "supplies motor function to the tongue; normal motor activity; Only speech, mastication, and swallowing did not return to normal",
+     "reason": "Motor function of the tongue was impaired by nerve injury and assessed at 11-year follow-up, with force and motor activity reported."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3862,
+   "title": "Long Bone Fractures Caused by Penetrating Injuries in Terrorists Attacks",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "as well as more nerve injuries",
+     "reason": "The abstract reports nerve injuries as an outcome compared between the gunshot and blast groups, which are peripheral nerve injuries in patients with limb fractures."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3928,
+   "title": "Otologic consequences of blast exposure: a finnish case study of a shopping mall bomb explosion",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "41% pain in the ears",
+     "reason": "Ear pain was a reported symptom in the 29 patients, so pain was examined and reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3945,
+   "title": "Orbital Osteoma Arising Adjacent to a Foreign Body",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "recurrent attacks of swelling, redness, and pain at the right medial canthal area",
+     "reason": "Pain is named as a presenting symptom of the patient, i.e., reported in the participant, though not the focus of study."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3951,
+   "title": "Unusual primary and secondary facial blast injuries",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "complained of pain in the temporomandibular joint",
+     "reason": "Patient complained of pain in the temporomandibular joint, which was reported in a participant and led to discovery of the retained shrapnel."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "indirect damage to the facial nerve from a piece of shrapnel; nerves are susceptible to damage",
+     "reason": "Facial nerve injury from shrapnel in the first patient is a peripheral nerve injury and a reported outcome of the participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3965,
+   "title": "Physical Medicine and Rehabilitation in the Military: The Bosnian Mass Casualty Experience",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "8 were peripheral neuropathies",
+     "reason": "Peripheral neuropathies are named as diagnoses of the 28 participants, so they are a tagged condition."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Ambulatory impairments were present in all of the patients, and 4 patients had major impairments in activities of daily living",
+     "reason": "The study reports functional limitations in participants, including ambulatory and daily-living impairments. These are mobility limitations from fractures, amputations, and injuries, not clearly weakness or paralysis from nervous system injury, so this tag is uncertain. The abstract also names 3 spinal cord injuries among the diagnoses, which is a brain and spinal cord injury that can cause motor deficits, but the abstract does not describe motor weakness or paralysis directly."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 3984,
+   "title": "Orthopedic trauma and psychosocial burden in conflict-affected civilian populations of the Middle East: a systematic review and meta-analysis",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "chronic pain",
+     "reason": "Abstract says psychiatric morbidity, chronic pain, and socioeconomic vulnerability were frequently reported, so chronic pain was a reported outcome in the pooled patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 3989,
+   "title": "A novel mouse model of combined blast and carbon monoxide-induced brain injury recapitulating coal mine gas explosions",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Compared with either BW or CO alone, BW + CO injury produced broader and more persistent deficits in anxiety-like behavior, spatial learning and memory, working memory, and motor coordination.",
+     "reason": "Motor coordination deficits were measured behaviorally in mice after combined blast and CO brain injury, meeting the impaired movement criterion."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4063,
+   "title": "Long-Term Functional and Structural Consequences of Primary Blast Overpressure to the Eye",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Motor function problems",
+     "examined": false,
+     "words": "",
+     "reason": "Y-maze measures exploratory motor behavior and spatial cognition, but no weakness, paralysis, or impaired movement from injury is named or measured; optomotor response measures visual function, not motor function."
+    }
+   ]
+  },
+  {
+   "no": 4090,
+   "title": "Baseline neurological evaluations in a hyperbaric trial of post-concussive syndrome",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "abnormal tandem gait (13%), and tremor (11%)",
+     "reason": "The neurological exam measured motor abnormalities such as abnormal tandem gait and tremor in participants with mild TBI, which are movement impairments from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4091,
+   "title": "A Novel Method to Induce Blast Traumatic Brain Injury in Rodents (P6.083)",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Garcia test, beam walking",
+     "reason": "Neurological assessments including beam walking, a motor test in rats, were performed after brain injury, which measures motor function; the abstract notes beam walking did not correlate with OHS but it was still measured."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4100,
+   "title": "A Novel Closed-Head Model of Mild Traumatic Brain Injury Using Focal Primary Overpressure Blast to the Cranium in Mice",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "produces significant visual, motor, and neuropsychiatric impairments; motor deficits",
+     "reason": "The abstract reports motor deficits after blast (slight at 25-40 psi, significant at 50-60 psi), and 'motor deficits' is an author keyword, so motor function was measured."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4102,
+   "title": "Structural and biochemical abnormalities in the absence of acute deficits in mild primary blast-induced head trauma",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Locomotor behavior, motor performance, and short-term memory were assessed with open field, rotarod",
+     "reason": "Rotarod motor performance and open-field locomotor behavior were measured in blast-exposed rats to test for motor deficits after blast-induced brain injury, though none were found."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4106,
+   "title": "A novel closed-body model of spinal cord injury caused by high-pressure air blasts produces extensive axonal injury and motor impairments",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Motor impairments; motor deficits were mild and largely transient, some aspects of motor function gradually worsened",
+     "reason": "The title and abstract report motor impairments measured after spinal cord blast injury in mice, with motor function tracked over several weeks."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4112,
+   "title": "A Novel Preclinical Model of Moderate Primary Blast-Induced Traumatic Brain Injury",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "Neurological and behavioral assessments (Garcia's test, beam walking, Rotarod, and elevated plus maze) were performed",
+     "reason": "Garcia's test, beam walking, and Rotarod are motor tests in rats after brain injury, and the abstract reports them as outcomes. Beam walking's correlation is reported as not significant, but it was still measured."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4151,
+   "title": "A new model for mild blast injury utilizing Drosophila melanogaster - biomed 2013",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "negative geotaxis, a measurement of motor function, was measured in flies after blast injury; motor function was initially reduced",
+     "reason": "Motor function was measured with negative geotaxis and reported as initially reduced after blast, then recovered; this is motor impairment from blast injury in animals."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4152,
+   "title": "Air Gun Impactor—A Novel Model of Graded White Matter Spinal Cord Injury in Rodents",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "transient hindlimb paresis; permanent neurological deficit",
+     "reason": "Rats were assessed for hindlimb paresis (weakness) after spinal cord injury, which is motor impairment from injury to the spinal cord."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4162,
+   "title": "Effect of Blast Exposure on the Brain Structure and Cognition in Macaca fascicularis",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "changes in motor coordination and working memory of the affected monkeys",
+     "reason": "The abstract reports motor coordination changes after blast exposure in the monkeys, which is an impaired movement outcome from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4180,
+   "title": "Injuries of the thoracolumbar spine from tertiary blast injury in Thai military personnel during conflict in southern Thailand",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "The back pain score returned to normal in 9.3 weeks in the fracture group and 6 weeks in the back sprain-strain group.",
+     "reason": "Back pain score was tracked as an outcome in the patients, so pain was measured in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4189,
+   "title": "Blunt and blast head trauma: different entities",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "a higher percentage of blast-exposed patients exhibited a significantly increased latency on motor control testing",
+     "reason": "Patients with mTBI were measured on motor control testing, and blast-exposed patients showed significantly increased latency, which is slowed movement from brain injury."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4252,
+   "title": "One-Year Audiologic Monitoring of Individuals Exposed to the 1995 Oklahoma City Bombing",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "otalgia were common symptoms",
+     "reason": "Otalgia (ear pain) was reported as a common symptom in the explosion survivors, so pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4259,
+   "title": "Recognizing, Scoring, and Predicting Blast Injuries RID=\"\" ID=\"\" This International Association for the Surgery of Trauma and Surgical Intensive Care (IATSIC) article was presented at the 37th World Congress of Surgery International Surgical Week (ISW97), Acapulco, Mexico, August 24–30, 1997.",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "subjective sensations in blasted patients (deafness, thoracic pain, vertigo)",
+     "reason": "Thoracic pain is named among the subjective sensations recorded in the blasted patients, so pain was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4270,
+   "title": "[Therapeutic approach in blast injuries of the ear]",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Main symptoms, presented in Table 1 were: pain, deafness and otohaematorrhoea",
+     "reason": "Pain is listed as a main presenting symptom of the 74 blast-injured patients, so it was reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4272,
+   "title": "Salvage of Foot Amputation Stumps of Chopart Level by Free Medial Plantar Flap",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Temporary donor foot pain, which existed by walking for 3 months",
+     "reason": "Donor foot pain is reported as an observed outcome in the four patients."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4339,
+   "title": "[Therapy of middle ear injuries caused by explosive devices]",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "paralysis of the facial nerve (4.77%); injuries of facial nerve by decompression and neuro suture",
+     "reason": "Facial nerve paralysis from blast injury was a reported diagnosis in participants and was surgically treated, and facial nerve is a cranial nerve outside the brain, so it counts as a peripheral nerve injury."
+    },
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "paralysis of the facial nerve (4.77%)",
+     "reason": "Facial paralysis is a weakness of movement caused by injury to a nerve, and it was reported in participants and treated."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4420,
+   "title": "Acute acoustic trauma",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "some pain and hyperacusis",
+     "reason": "Abstract says many patients experienced tinnitus and some pain, so pain is reported in the study's patients as an outcome."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4427,
+   "title": "131. Versorgung einer Explosionsverletzung des Gesichtes",
+   "add": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "could walk with only slight hemiparesis; learned to write with his left hand",
+     "reason": "The patient had hemiparesis after destruction of the left cerebral hemisphere, a reported motor impairment in the participant."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4436,
+   "title": "The Beirut Terrorist Bombing",
+   "add": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Three categories of neurological injuries are described: head injuries, spine and spinal cord injuries, and peripheral nerve injuries; 9 peripheral nerve injuries--1 facial nerve palsy, 2 brachial plexus palsies, 1 median and 1 radial nerve palsy, and 4 peroneal nerve palsies",
+     "reason": "The study reports peripheral nerve injuries (palsies of facial, brachial plexus, median, radial, and peroneal nerves) among survivors as a named outcome category."
+    }
+   ],
+   "unsupported": [
+    {
+     "name": "Motor function problems",
+     "examined": true,
+     "words": "2 spine or spinal cord injuries--1 cervical and 1 thoracolumbar spine fracture associated with neurological deficit; 2 brachial plexus palsies",
+     "reason": "Spinal fractures with neurological deficit and nerve palsies are injuries to the spinal cord and nerves producing weakness or paralysis, which counts as motor function problems."
+    }
+   ],
+   "no_": []
+  },
+  {
+   "no": 4467,
+   "title": "Acute myocardial infarction caused by blast injury of the chest.",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "He felt immediate chest pain",
+     "reason": "The patient reported immediate chest pain after the blast, which is a reported symptom in a participant, so pain is named as an outcome in the case."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4564,
+   "title": "Blast Injury of the Lungs",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Pain is present, but is not a prominent feature",
+     "reason": "Abstract describes pain as a symptom observed in blast-injured patients, so it is reported in participants."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4612,
+   "title": "The Scope and Distribution of Upper Extremity Nerve Injuries Associated With Combat-Related Extremity Limb Salvage",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Chronic pain and functional limitations secondary to nerve injuries; chronic pain and functional limitation were common following nerve injury",
+     "reason": "Chronic pain was a collected and reported outcome in the patients."
+    },
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": true,
+     "words": "Upper extremity peripheral nerve injury is common following high-energy combat-related trauma; Thirty-three of the 49 extremities (67%) sustained associated nerve injuries",
+     "reason": "The study's central focus is peripheral nerve injuries in the patients, including location, surgical repair, and reconstruction."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4642,
+   "title": "Examining the relationship and clinical management between traumatic brain injury and pain in military and civilian populations",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "comorbidity of traumatic brain injury (TBI) and pain; one of the most common post-TBI symptoms is pain; chronic pain",
+     "reason": "Review covering pain as a topic: comorbidity of TBI and pain, common causes of pain from TBI, and pain management."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4703,
+   "title": "EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management",
+   "add": [
+    {
+     "name": "Pain",
+     "examined": true,
+     "words": "Key recommendations address pain management",
+     "reason": "The guideline names pain management as one of its key recommendation topics, so pain is covered as a topic of the review."
+    }
+   ],
+   "unsupported": [],
+   "no_": []
+  },
+  {
+   "no": 4708,
+   "title": "SURGICAL MANAGEMENT OF GUNSHOT AND MINE-BLAST INJURIES TO THE CENTRAL AND PERIPHERAL NERVOUS SYSTEM (BASED ON THE SPECIAL MILITARY OPERATION). PART 1: GENERAL CHARACTERISTICS OF NEUROTRAUMA AND SURGERY FOR PENETRATING CRANIOCEREBRAL WOUNDS",
+   "add": [],
+   "unsupported": [],
+   "no_": [
+    {
+     "name": "Peripheral nerve disorders",
+     "examined": false,
+     "words": "",
+     "reason": "Peripheral nerve injuries are named only as the topic of Part 2, which is not covered by this part; this part addresses penetrating brain injuries."
+    }
+   ]
+  }
+ ]
+}
