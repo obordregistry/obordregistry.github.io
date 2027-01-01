@@ -73009,7 +73009,7 @@
   },
   {
    "key": "doi:10.1177/0194599817728921",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Commentary on \"Tympanoplasty following Blast Injury\".",
    "year": 2018,
@@ -73026,10 +73026,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Commentary on tympanoplasty after blast injury; title establishes blast injury to the ear (auditory organ) in an occupational or military context with an in-scope auditory/tympanic outcome, though no abstract is available, so setting and conditions are tagged as not stated.",
-   "abstractSeen": false,
-   "recordNo": 3257
+   "screenedBy": "curator",
+   "screenReason": "A commentary on another paper, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "t:tissue perfusion and organ dysfunction following traumatic injury",
@@ -73336,7 +73335,7 @@
   },
   {
    "key": "doi:10.1016/j.bbi.2017.11.021",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "unclassified",
    "title": "Corrigendum to \"Moderate blast exposure results in increased IL-6 and TNFa in peripheral blood\" [Brain Behav. Immun. 65 (2017) 90-94].",
    "year": 2018,
@@ -73353,10 +73352,9 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-07",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The title identifies a corrigendum to a study of moderate blast exposure and peripheral IL-6 and TNF-alpha, a blast overpressure biomarker outcome in what is presumably an animal model, so it falls under the registry's scope despite no abstract.",
-   "abstractSeen": false,
-   "recordNo": 1490
+   "screenedBy": "curator",
+   "screenReason": "A correction notice, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": false
   },
   {
    "key": "doi:10.3389/fmats.2017.00041",
@@ -84773,7 +84771,7 @@
   },
   {
    "key": "doi:10.1016/j.cjtee.2015.09.010",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Comment on the \"fatal accident due to anti-personnel ARGES EM01 rifle grenade explosion\".",
    "year": 2016,
@@ -84790,10 +84788,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "The comment reviews blast injury clinical approaches and strategies in the context of a fatal accidental rifle grenade explosion in combat casualties, which is a review of blast effects on military personnel.",
-   "abstractSeen": true,
-   "recordNo": 2157
+   "screenedBy": "curator",
+   "screenReason": "A comment on another paper, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.1097/ta.0000000000001040",
@@ -106949,7 +106946,7 @@
   },
   {
    "key": "doi:10.3410/f.718047105.793484373",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Faculty Opinions recommendation of Blast-related traumatic brain injury.",
    "year": 2013,
@@ -106966,10 +106963,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "This is a clinical review (Faculty Opinions recommendation of a review on blast-related TBI) describing mild-to-severe TBI from bomb blast in war-zone military personnel, covering post-concussive syndrome, PTSD, and chronic pain outcomes.",
-   "abstractSeen": true,
-   "recordNo": 3527
+   "screenedBy": "curator",
+   "screenReason": "A recommendation of another paper, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.1002/ana.23958",
@@ -108947,7 +108943,7 @@
   },
   {
    "key": "doi:10.1097/01.hj.0000432404.08326.ac",
-   "screening": "included",
+   "screening": "excluded",
    "lane": "human",
    "title": "Editorial: Boston Marathon Bombings",
    "year": 2013,
@@ -108964,10 +108960,9 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "screenedOn": "2026-12-08",
-   "screenedBy": "claude-haiku-5-5",
-   "screenReason": "Editorial-style piece, but it describes civilian victims physically exposed to the Boston Marathon bombing blasts and reports their ear outcomes (tympanic membrane perforation, sensorineural and conductive hearing loss, mild disequilibrium, tinnitus) plus an ongoing multicenter outcome study, so it meets the civilian-victim criteria despite the \"Editorial\" title.",
-   "abstractSeen": true,
-   "recordNo": 3550
+   "screenedBy": "curator",
+   "screenReason": "An editorial, not a study. Confirmed by the curator December 31, 2026.",
+   "abstractSeen": true
   },
   {
    "key": "doi:10.3928/00485713-20130703-05",

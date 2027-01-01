@@ -102178,83 +102178,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 1490,
-   "year": 2018,
-   "title": "Corrigendum to “Moderate blast exposure results in increased IL-6 and TNFa in peripheral blood” [Brain Behav. Immun. 65 (2017) 90–94]",
-   "authors": [
-    [
-     "Gill",
-     "Jessica"
-    ],
-    [
-     "Motamedi",
-     "Vida"
-    ],
-    [
-     "Osier",
-     "Nicole"
-    ],
-    [
-     "Dell",
-     "Kristine"
-    ],
-    [
-     "Arcurio",
-     "Lindsay"
-    ],
-    [
-     "Carr",
-     "Walter"
-    ],
-    [
-     "Walker",
-     "Peter"
-    ],
-    [
-     "Ahlers",
-     "Stephen"
-    ],
-    [
-     "Lopresti",
-     "Matthew"
-    ],
-    [
-     "Yarnell",
-     "Angela"
-    ]
-   ],
-   "group": "",
-   "journal": "Brain, Behavior, and Immunity",
-   "volume": "69",
-   "issue": "",
-   "pages": "631",
-   "doi": "10.1016/j.bbi.2017.11.021",
-   "pmid": "29249637",
-   "url": "https://doi.org/10.1016/j.bbi.2017.11.021",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Brain injury mechanisms",
-   "type": "Other",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": true,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-07",
-   "indexedFrom": "Europe PMC",
-   "keywords": [],
-   "approach": "Not applicable",
-   "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 1491,
    "year": 2017,
    "title": "Exploration of the molecular basis of blast injury in a biofidelic model of traumatic brain injury",
@@ -142996,51 +142919,6 @@
    ],
    "approach": "Quantitative",
    "timing": "Cross-sectional",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 2157,
-   "year": 2016,
-   "title": "Comment on the “fatal accident due to anti-personnel ARGES EM01 rifle grenade explosion”",
-   "authors": [
-    [
-     "Zhang",
-     "Lian-Yang"
-    ]
-   ],
-   "group": "",
-   "journal": "Chinese Journal of Traumatology",
-   "volume": "19",
-   "issue": "3",
-   "pages": "139-140",
-   "doi": "10.1016/j.cjtee.2015.09.010",
-   "pmid": "27321292",
-   "url": "https://doi.org/10.1016/j.cjtee.2015.09.010",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Epidemiology",
-   "category": "Occupational blast and health outcomes",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Not stated in abstract"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC",
-   "keywords": [
-    "Explosion",
-    "Blast injury",
-    "Injury mechanism"
-   ],
-   "approach": "Not applicable",
-   "timing": "Not applicable",
    "tagsChecked": "2026-12-31"
   },
   {
@@ -195948,48 +195826,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 3257,
-   "year": 2018,
-   "title": "Commentary on “Tympanoplasty following Blast Injury”",
-   "authors": [
-    [
-     "Lou",
-     "Zheng‐Cai"
-    ]
-   ],
-   "group": "",
-   "journal": "Otolaryngology–Head and Neck Surgery",
-   "volume": "158",
-   "issue": "1",
-   "pages": "197-198",
-   "doi": "10.1177/0194599817728921",
-   "pmid": "29297271",
-   "url": "https://doi.org/10.1177/0194599817728921",
-   "setting": "Not stated in abstract",
-   "exposure": "Not stated in abstract",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Other",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Auditory"
-   ],
-   "cond": [],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "Europe PMC",
-   "keywords": [],
-   "approach": "Not applicable",
-   "timing": "Not applicable",
-   "settingRead": "2026-12-31",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 3259,
    "year": 2017,
    "title": "Analyses of Combat-Related Injuries of Maxillofacial and Cervical Regions and Experiences in Operational Field Hospital",
@@ -206254,51 +206090,6 @@
    "tagsChecked": "2026-12-31"
   },
   {
-   "no": 3527,
-   "year": 2013,
-   "title": "Faculty Opinions recommendation of Blast-related traumatic brain injury.",
-   "authors": [
-    [
-     "Bilotta",
-     "Federico"
-    ]
-   ],
-   "group": "",
-   "journal": "Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.3410/f.718047105.793484373",
-   "pmid": "",
-   "url": "https://doi.org/10.3410/f.718047105.793484373",
-   "setting": "Military",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Narrative review",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Brain and nervous system"
-   ],
-   "cond": [
-    "Traumatic brain injury",
-    "Post-concussive syndrome",
-    "PTSD"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Not applicable",
-   "timing": "Not applicable",
-   "tagsChecked": "2026-12-31"
-  },
-  {
    "no": 3528,
    "year": 2013,
    "title": "Current issues with lower extremity amputations in a country at war: experience from the National Military Hospital of Kabul",
@@ -207185,59 +206976,6 @@
    "keywords": [],
    "approach": "Quantitative",
    "timing": "Cross-sectional",
-   "tagsChecked": "2026-12-31"
-  },
-  {
-   "no": 3550,
-   "year": 2013,
-   "title": "Editorial",
-   "authors": [
-    [
-     "Remenschneider",
-     "Aaron"
-    ],
-    [
-     "Lee",
-     "Daniel"
-    ],
-    [
-     "Quesnel",
-     "Alicia"
-    ]
-   ],
-   "group": "",
-   "journal": "The Hearing Journal",
-   "volume": "66",
-   "issue": "7",
-   "pages": "2",
-   "doi": "10.1097/01.hj.0000432404.08326.ac",
-   "pmid": "",
-   "url": "https://doi.org/10.1097/01.hj.0000432404.08326.ac",
-   "setting": "Civilian, non-occupational",
-   "exposure": "High-level blast",
-   "stream": "Exposure and outcome",
-   "category": "Occupational blast and health outcomes",
-   "type": "Case series or case report",
-   "population": "",
-   "finding": "",
-   "organs": [
-    "Auditory"
-   ],
-   "cond": [
-    "Hearing loss",
-    "Tinnitus",
-    "Dizziness, vertigo, and balance"
-   ],
-   "preclinical": false,
-   "preprint": false,
-   "report": false,
-   "status": "screened",
-   "screenedBy": "claude-haiku-5-5",
-   "screenedOn": "2026-12-08",
-   "indexedFrom": "OpenAlex",
-   "keywords": [],
-   "approach": "Quantitative",
-   "timing": "Longitudinal",
    "tagsChecked": "2026-12-31"
   },
   {
