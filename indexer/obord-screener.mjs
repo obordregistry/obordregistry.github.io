@@ -25,6 +25,7 @@
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { RULES } from "./obord-tagrules.mjs";
+import { ORG, splitName } from "./obord-names.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const P = f => new URL(f, ROOT);
@@ -198,15 +199,15 @@ async function abstractFor(c, cr) {
 
 // ---- Bibliographic record from Crossref, falling back to the queue fields ----
 function authorsFrom(cr, c) {
-  if (cr?.author?.length) return cr.author.map(a => a.family ? [a.family, a.given || ""] : [a.name || "", ""]).filter(a => a[0]);
+  if (cr?.author?.length) return cr.author.map(a => a.family ? [a.family, a.given || ""] : ORG.test(a.name || "") ? [a.name, ""] : splitName(a.name)).filter(a => a[0]);
   // Europe PMC style "Family AB, Family CD." or a plain comma list
   return String(c.authors || "").replace(/\.$/, "").split(/,\s*/).filter(Boolean).map(s => {
-    const m = s.match(/^(.*\S)\s+([A-Z]{1,4})$/); return m ? [m[1], m[2]] : [s, ""];
+    const m = s.match(/^(.*\S)\s+([A-Z]{1,4})$/); return m ? [m[1], m[2]] : splitName(s);
   });
 }
 function bib(c, cr) {
   const p = cr?.issued?.["date-parts"]?.[0] || cr?.published?.["date-parts"]?.[0] || [];
-  const groupAuthor = (cr?.author || []).find(a => !a.family && a.name);
+  const groupAuthor = (cr?.author || []).find(a => !a.family && a.name && ORG.test(a.name));
   return {
     year: p[0] || c.year || null,
     title: cleanTitle(strip(cr?.title?.[0]) || c.title),

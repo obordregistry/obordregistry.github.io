@@ -1,0 +1,1273 @@
+{
+ "schema": "obord-biblio/1",
+ "note": "Corrections to citation fields (authors, journal, volume, issue, pages), keyed by lower-case DOI, each with the source it was taken from. Applied on every indexing run by indexer/obord-biblio.mjs.",
+ "updated": "2026-12-31",
+ "records": {
+  "10.48550/arxiv.2609.25279": {
+   "no": 40,
+   "authors": [
+    [
+     "Zeng",
+     "Albert"
+    ],
+    [
+     "Horng",
+     "Iris"
+    ],
+    [
+     "Park",
+     "David"
+    ],
+    [
+     "Gray",
+     "Nic"
+    ],
+    [
+     "Swanson",
+     "Randel L."
+    ],
+    [
+     "Small",
+     "Dylan S."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.23641/asha.32060232": {
+   "no": 86,
+   "authors": [
+    [
+     "Koerner",
+     "Tess K."
+    ],
+    [
+     "Papesh",
+     "Melissa A."
+    ],
+    [
+     "Gallun",
+     "Frederick J."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.7249/cta3250-1": {
+   "no": 285,
+   "authors": [
+    [
+     "McBirney",
+     "Samantha"
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.7249/cta3250-2": {
+   "no": 288,
+   "authors": [
+    [
+     "McBirney",
+     "Samantha"
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.31038/edmj.2023722": {
+   "no": 339,
+   "authors": [
+    [
+     "Zimering",
+     "Mark B."
+    ]
+   ],
+   "pages": "1-12",
+   "source": "PubMed"
+  },
+  "10.25560/90009": {
+   "no": 587,
+   "authors": [
+    [
+     "de Victoria Pereira Rebelo",
+     "Eduardo Afonso"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.13140/rg.2.2.31188.01923": {
+   "no": 635,
+   "authors": [
+    [
+     "Sharma",
+     "Sumit"
+    ]
+   ],
+   "journal": "Wayne State University Theses",
+   "source": "DataCite and OpenAlex"
+  },
+  "10.48550/arxiv.1809.05095": {
+   "no": 715,
+   "authors": [
+    [
+     "Yazdani",
+     "Akram"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.3877/cma.j.issn.2095-655x.2016.01.005": {
+   "no": 895,
+   "authors": [
+    [
+     "Gao",
+     "Jie"
+    ],
+    [
+     "Wang",
+     "Yong-tang"
+    ],
+    [
+     "Liu",
+     "Yuan"
+    ],
+    [
+     "Wang",
+     "Li"
+    ],
+    [
+     "Wu",
+     "Ya-min"
+    ],
+    [
+     "Lai",
+     "Xi-nan"
+    ],
+    [
+     "Jiang",
+     "Jianxin"
+    ]
+   ],
+   "journal": "Chinese Journal of Diagnostics (Electronic Edition)",
+   "volume": "4",
+   "issue": "1",
+   "pages": "13-18",
+   "source": "OpenAlex"
+  },
+  "10.7916/d8d21xqd": {
+   "no": 913,
+   "authors": [
+    [
+     "Effgen",
+     "Gwen B."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.1201/b18126-24": {
+   "no": 978,
+   "authors": [
+    [
+     "Chen",
+     "Haoxing"
+    ],
+    [
+     "Constantini",
+     "Shlomi"
+    ],
+    [
+     "Chen",
+     "Yun"
+    ]
+   ],
+   "source": "PubMed"
+  },
+  "10.1016/b978-0-444-52892-6.00006-4": {
+   "no": 987,
+   "authors": [
+    [
+     "Bandak",
+     "Faris A."
+    ],
+    [
+     "Ling",
+     "Geoffrey S.F."
+    ],
+    [
+     "Bandak",
+     "A."
+    ],
+    [
+     "de Lanerolle",
+     "Nihal C."
+    ]
+   ],
+   "volume": "127",
+   "source": "PubMed"
+  },
+  "10.7916/d8416w5w": {
+   "no": 990,
+   "authors": [
+    [
+     "Hue",
+     "Christopher D."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.3233/978-1-60750-797-0-126": {
+   "no": 1246,
+   "authors": [
+    [
+     "Campbell",
+     "Justin S."
+    ],
+    [
+     "Greenberg",
+     "Jeffrey H."
+    ],
+    [
+     "Wolde",
+     "Mikias"
+    ],
+    [
+     "Tsao",
+     "Jack W."
+    ]
+   ],
+   "pages": "126-128",
+   "source": "Crossref and OpenAlex"
+  },
+  "10.25772/h6jn-cf54": {
+   "no": 1248,
+   "authors": [
+    [
+     "Corwin",
+     "Frank D."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.3233/978-1-60750-797-0-155": {
+   "no": 1250,
+   "authors": [
+    [
+     "Vermetten",
+     "Eric"
+    ],
+    [
+     "Eland",
+     "Pieter F."
+    ],
+    [
+     "Wertheim",
+     "Wim"
+    ],
+    [
+     "Smith",
+     "Yolande"
+    ],
+    [
+     "Linn",
+     "Cisca F.H.H."
+    ]
+   ],
+   "pages": "155-167",
+   "source": "Crossref and OpenAlex"
+  },
+  "10.34945/f5s89w": {
+   "no": 1366,
+   "authors": [
+    [
+     "Laye",
+     "Cortney J."
+    ],
+    [
+     "Stroede",
+     "Branden"
+    ],
+    [
+     "Gard",
+     "Jaycie"
+    ],
+    [
+     "Alareidi",
+     "Alaa"
+    ],
+    [
+     "Ye",
+     "Shaojing"
+    ],
+    [
+     "Wood",
+     "Cecily R."
+    ],
+    [
+     "Velmurugan",
+     "Gopal V."
+    ],
+    [
+     "Johnson",
+     "Lance A."
+    ],
+    [
+     "Hubbard",
+     "W. Brad"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.1037/rep0000502.supp": {
+   "no": 1412,
+   "authors": [
+    [
+     "Martindale",
+     "Sarah L."
+    ],
+    [
+     "Vujanovic",
+     "Anka A."
+    ],
+    [
+     "Ord",
+     "Anna S."
+    ],
+    [
+     "Cary",
+     "Amanda"
+    ],
+    [
+     "Rowland",
+     "Jared A."
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.3760/cma.j.issn.1673-436x.2019.02.016": {
+   "no": 1472,
+   "authors": [
+    [
+     "Su",
+     "Shizhen"
+    ],
+    [
+     "Lai",
+     "Guoxiang"
+    ]
+   ],
+   "journal": "International Journal of Respiration",
+   "volume": "39",
+   "issue": "2",
+   "pages": "156-160",
+   "source": "OpenAlex; journal from the ISSN record for 1673-436X"
+  },
+  "10.3760/cma.j.issn.1671-0282.2019.01.009": {
+   "no": 1473,
+   "authors": [
+    [
+     "Tong",
+     "Changci"
+    ],
+    [
+     "Liu",
+     "Yunen"
+    ],
+    [
+     "Zhang",
+     "Yubiao"
+    ],
+    [
+     "Cong",
+     "Peifang"
+    ],
+    [
+     "Shi",
+     "Lin"
+    ],
+    [
+     "Shi",
+     "Xiuyun"
+    ],
+    [
+     "Liu",
+     "Ying"
+    ],
+    [
+     "Hou",
+     "Mingxiao"
+    ],
+    [
+     "Jin",
+     "Hongxu"
+    ]
+   ],
+   "volume": "28",
+   "issue": "1",
+   "pages": "44-49",
+   "source": "OpenAlex"
+  },
+  "10.20381/ruor-5270": {
+   "no": 1525,
+   "authors": [
+    [
+     "Dennis",
+     "Kadeem"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.1080/02699050119009": {
+   "no": 1630,
+   "authors": [
+    [
+     "Cernak",
+     "I"
+    ],
+    [
+     "Wang",
+     "Z"
+    ],
+    [
+     "Jiang",
+     "J"
+    ],
+    [
+     "Bian",
+     "X"
+    ],
+    [
+     "Savic",
+     "J"
+    ]
+   ],
+   "source": "PubMed"
+  },
+  "10.25394/pgs.33071945": {
+   "no": 1652,
+   "authors": [
+    [
+     "Tan",
+     "Thomas"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.7302/dspace/29799": {
+   "no": 1696,
+   "authors": [
+    [
+     "Fonkwa Kamga",
+     "Baudouin"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.62019/kyj0ae30": {
+   "no": 1718,
+   "authors": [
+    [
+     "Fatima",
+     "Ayisha"
+    ],
+    [
+     "Barlas",
+     "Aneeza"
+    ],
+    [
+     "Ullah",
+     "Ikram"
+    ],
+    [
+     "Younas",
+     "Farhan"
+    ],
+    [
+     "Iftikhar",
+     "Eman"
+    ],
+    [
+     "Fatima",
+     "Ummara"
+    ]
+   ],
+   "source": "Crossref"
+  },
+  "10.25560/130482": {
+   "no": 1806,
+   "authors": [
+    [
+     "Tsikonofilos",
+     "Konstantinos"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.25677/e4eq-pk15": {
+   "no": 1841,
+   "authors": [
+    [
+     "Cralley",
+     "Alexis L."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.1037/neu0000678.supp": {
+   "no": 1962,
+   "authors": [
+    [
+     "Kim",
+     "Seong-Hyeon"
+    ],
+    [
+     "Lee",
+     "Narae"
+    ],
+    [
+     "Martin",
+     "Bess"
+    ],
+    [
+     "Suh",
+     "Joy"
+    ],
+    [
+     "Walters",
+     "Darrell"
+    ],
+    [
+     "Silverman",
+     "Daniel H."
+    ],
+    [
+     "Berenji",
+     "Gholam R."
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.3760/cma.j.cn121430-20200106-00091": {
+   "no": 1970,
+   "authors": [
+    [
+     "Li",
+     "Kaiyuan"
+    ],
+    [
+     "Feng",
+     "Cong"
+    ],
+    [
+     "Chen",
+     "Li"
+    ],
+    [
+     "Pan",
+     "Fei"
+    ],
+    [
+     "Zhang",
+     "Heng"
+    ],
+    [
+     "Li",
+     "Tanshi"
+    ]
+   ],
+   "journal": "Zhonghua wei zhong bing ji jiu yi xue",
+   "volume": "32",
+   "issue": "5",
+   "pages": "632-635",
+   "source": "PubMed"
+  },
+  "10.25560/81033": {
+   "no": 1990,
+   "authors": [
+    [
+     "Magnus",
+     "Danyal"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.3877/cma.j.issn.2095-655x.2016.01.008": {
+   "no": 2164,
+   "authors": [
+    [
+     "Duan",
+     "Zhaoxia"
+    ],
+    [
+     "Zhang",
+     "Jieyuan"
+    ],
+    [
+     "Chen",
+     "Kuijun"
+    ],
+    [
+     "Li",
+     "Guanhua"
+    ]
+   ],
+   "journal": "Chinese Journal of Diagnostics (Electronic Edition)",
+   "volume": "4",
+   "issue": "1",
+   "pages": "26-29",
+   "source": "OpenAlex"
+  },
+  "10.3877/cma.j.issn.2095-655x.2016.01.006": {
+   "no": 2179,
+   "authors": [
+    [
+     "Chen",
+     "Kuijun"
+    ]
+   ],
+   "journal": "Chinese Journal of Diagnostics (Electronic Edition)",
+   "volume": "4",
+   "issue": "1",
+   "pages": "19-22",
+   "source": "OpenAlex"
+  },
+  "10.1201/b18126-30": {
+   "no": 2220,
+   "authors": [
+    [
+     "Agoston",
+     "Denes V"
+    ],
+    [
+     "Kamnaksh",
+     "Alaa"
+    ]
+   ],
+   "source": "PubMed"
+  },
+  "10.1109/embc.2014.6943813": {
+   "no": 2293,
+   "authors": [
+    [
+     "Lee",
+     "Kihyuck"
+    ],
+    [
+     "Yoon",
+     "Jungmin"
+    ],
+    [
+     "Min",
+     "Kyeongran"
+    ],
+    [
+     "Lee",
+     "Jungchang"
+    ],
+    [
+     "Kang",
+     "Shinil"
+    ],
+    [
+     "Hong",
+     "Sung Jun"
+    ],
+    [
+     "Yoon",
+     "Sung Hoon"
+    ],
+    [
+     "Lee",
+     "Jong-Shill"
+    ],
+    [
+     "Nam",
+     "Kyoung Won"
+    ],
+    [
+     "Cho",
+     "Seok Hyun"
+    ],
+    [
+     "Park",
+     "Hoonki"
+    ],
+    [
+     "Kim",
+     "In Young"
+    ]
+   ],
+   "source": "PubMed"
+  },
+  "10.25560/39482": {
+   "no": 2373,
+   "authors": [
+    [
+     "Ramasamy",
+     "Arul"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.1201/b10562-19": {
+   "no": 2400,
+   "authors": [
+    [
+     "Ziejewski",
+     "Mariusz"
+    ],
+    [
+     "Karami",
+     "Ghodrat"
+    ]
+   ],
+   "source": "Crossref"
+  },
+  "10.5281/zenodo.21832908": {
+   "no": 2658,
+   "authors": [
+    [
+     "Karunarathna",
+     "Indunil"
+    ],
+    [
+     "Karunarathna",
+     "Asoka"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.25335/tmre-8r22": {
+   "no": 2680,
+   "authors": [
+    [
+     "Morales-Torres",
+     "Gerardo L."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.3303/cet25116071": {
+   "no": 2758,
+   "authors": [
+    [
+     "Laamarti",
+     "El Mehdi"
+    ],
+    [
+     "Heymes",
+     "Frédéric"
+    ],
+    [
+     "Chanut",
+     "Clément"
+    ],
+    [
+     "Birk",
+     "Albrecht Michael"
+    ]
+   ],
+   "volume": "116",
+   "pages": "421-426",
+   "source": "OpenAlex"
+  },
+  "10.25560/126478": {
+   "no": 2922,
+   "authors": [
+    [
+     "Tsukada",
+     "Hirotaka"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.37506/ijfmt.v16i3.18245": {
+   "no": 2962,
+   "authors": [
+    [
+     "Das",
+     "Nani Gopal"
+    ],
+    [
+     "Singh",
+     "Thoidingjam Bijoy"
+    ]
+   ],
+   "source": "Crossref"
+  },
+  "10.37506/ijfmt.v15i2.14474": {
+   "no": 3056,
+   "authors": [
+    [
+     "Moorthy",
+     "T. Nataraja"
+    ],
+    [
+     "Baskaran",
+     "M."
+    ]
+   ],
+   "source": "Crossref"
+  },
+  "10.37506/mlu.v20i4.2022": {
+   "no": 3089,
+   "authors": [
+    [
+     "Wankhade",
+     "Toshal D."
+    ],
+    [
+     "Bhagwat",
+     "Deepak"
+    ],
+    [
+     "Ambedkar Ranjan",
+     ""
+    ],
+    [
+     "Tirpude",
+     "B.H."
+    ],
+    [
+     "Murkey",
+     "P.N."
+    ],
+    [
+     "Khandekar",
+     "I.L."
+    ]
+   ],
+   "pages": "1381-1385",
+   "source": "OpenAlex"
+  },
+  "10.6084/m9.figshare.13031764": {
+   "no": 3134,
+   "authors": [
+    [
+     "Harvey",
+     "Morgan M."
+    ],
+    [
+     "Justin",
+     "Grant A."
+    ],
+    [
+     "Brooks",
+     "Daniel I."
+    ],
+    [
+     "Ryan",
+     "Denise S."
+    ],
+    [
+     "Weichel",
+     "Eric D."
+    ],
+    [
+     "Colyer",
+     "Marcus H."
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.2760/685": {
+   "no": 3135,
+   "authors": [
+    [
+     "Solomos",
+     "George"
+    ],
+    [
+     "Larcher",
+     "Martin"
+    ],
+    [
+     "Valsamos",
+     "Georgios"
+    ],
+    [
+     "Karlos",
+     "Vasileios"
+    ],
+    [
+     "Casadei",
+     "Folco"
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.3877/cma.j.issn.1672-6448.2019.12.015": {
+   "no": 3139,
+   "authors": [
+    [
+     "Zhao",
+     "Yuanyuan"
+    ],
+    [
+     "Zhang",
+     "Xia"
+    ],
+    [
+     "Feng",
+     "Cong"
+    ],
+    [
+     "Wu",
+     "Dongdong"
+    ],
+    [
+     "Teng",
+     "Yue"
+    ],
+    [
+     "Zhao",
+     "Yuzhuo"
+    ],
+    [
+     "Li",
+     "Tanshi"
+    ],
+    [
+     "Lv",
+     "Faqin"
+    ]
+   ],
+   "journal": "Chinese Journal of Medical Ultrasound (Electronic Edition)",
+   "volume": "16",
+   "issue": "12",
+   "pages": "963-966",
+   "source": "OpenAlex"
+  },
+  "10.7249/cfa807-2": {
+   "no": 3142,
+   "authors": [
+    [
+     "Hoch",
+     "Emily"
+    ],
+    [
+     "McBirney",
+     "Samantha E."
+    ],
+    [
+     "Engel",
+     "Charles C."
+    ],
+    [
+     "Piquado",
+     "Tepring"
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.30491/tm.2020.105838": {
+   "no": 3145,
+   "authors": [
+    [
+     "Molaie",
+     "Seyed Hamideh"
+    ],
+    [
+     "Mahmoudi",
+     "Sadrollah"
+    ],
+    [
+     "Goodarzi",
+     "Hassan"
+    ],
+    [
+     "Danial",
+     "Zahra"
+    ],
+    [
+     "Abbasi Farajzadeh",
+     "Mohsen"
+    ],
+    [
+     "Pakravesh",
+     "Mehdi"
+    ],
+    [
+     "Heidari",
+     "Fatemeh"
+    ]
+   ],
+   "volume": "25",
+   "issue": "1",
+   "pages": "8-13",
+   "source": "OpenAlex"
+  },
+  "10.25560/74961": {
+   "no": 3297,
+   "authors": [
+    [
+     "Christou",
+     "Alexandros"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.24423/engtrans.797.2017": {
+   "no": 3315,
+   "authors": [
+    [
+     "Burkacki",
+     "Michał"
+    ],
+    [
+     "Suchoń",
+     "Sławomir"
+    ],
+    [
+     "Joszko",
+     "Kamil"
+    ],
+    [
+     "Gzik-Zroska",
+     "Bożena"
+    ],
+    [
+     "Wojtkowski",
+     "Marcin"
+    ],
+    [
+     "Wolański",
+     "Wojciech"
+    ],
+    [
+     "Gzik",
+     "Marek"
+    ]
+   ],
+   "volume": "65",
+   "issue": "4",
+   "pages": "579-585",
+   "source": "DataCite"
+  },
+  "10.3877/cma.j.issn.2095-655x.2016.01.001": {
+   "no": 3363,
+   "authors": [
+    [
+     "Wang",
+     "Zhengguo"
+    ]
+   ],
+   "journal": "Chinese Journal of Diagnostics (Electronic Edition)",
+   "volume": "4",
+   "issue": "1",
+   "pages": "1-3",
+   "source": "OpenAlex"
+  },
+  "10.25560/25576": {
+   "no": 3563,
+   "authors": [
+    [
+     "Newell",
+     "Nicolas"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.3233/978-1-60750-986-8-131": {
+   "no": 3664,
+   "authors": [
+    [
+     "Tworus",
+     "Radosław"
+    ],
+    [
+     "Ilnicki",
+     "Stanisław"
+    ],
+    [
+     "Szymańska",
+     "Sylwia"
+    ],
+    [
+     "Daciuk",
+     "Joanna"
+    ],
+    [
+     "Rączkowska",
+     "Anna"
+    ],
+    [
+     "Janczewska",
+     "Katarzyna"
+    ],
+    [
+     "Wachowiec",
+     "Anna"
+    ],
+    [
+     "Barański",
+     "Mariusz"
+    ]
+   ],
+   "pages": "131-147",
+   "source": "Crossref and OpenAlex"
+  },
+  "10.3970/icces.2010.015.037": {
+   "no": 3805,
+   "authors": [
+    [
+     "Zhang",
+     "L."
+    ],
+    [
+     "Boulet",
+     "T."
+    ],
+    [
+     "Hein",
+     "J."
+    ],
+    [
+     "Arnoult",
+     "M."
+    ],
+    [
+     "Negahban",
+     "M."
+    ]
+   ],
+   "volume": "15",
+   "source": "OpenAlex"
+  },
+  "10.5281/zenodo.25062178": {
+   "no": 3978,
+   "authors": [
+    [
+     "Schwierling",
+     "Hana C."
+    ],
+    [
+     "Specht",
+     "Kathleen M."
+    ],
+    [
+     "Robson",
+     "Matthew James"
+    ]
+   ],
+   "source": "DataCite"
+  },
+  "10.1037/tra0000399.supp": {
+   "no": 4061,
+   "authors": [
+    [
+     "Rosenblatt",
+     "Andrew S."
+    ],
+    [
+     "Li",
+     "Ruosha"
+    ],
+    [
+     "Fortier",
+     "Catherine"
+    ],
+    [
+     "Liu",
+     "Xiangyu"
+    ],
+    [
+     "Fonda",
+     "Jennifer R."
+    ],
+    [
+     "Villalon",
+     "Audri"
+    ],
+    [
+     "McGlinchey",
+     "Regina E."
+    ],
+    [
+     "Jorge",
+     "Ricardo E."
+    ]
+   ],
+   "source": "OpenAlex"
+  },
+  "10.1016/0305-4179(84)90007-x": {
+   "no": 4451,
+   "authors": [
+    [
+     "Cheng",
+     "Tian-Min"
+    ],
+    [
+     "Lin",
+     "Yuan"
+    ],
+    [
+     "Gu",
+     "De-Quan"
+    ],
+    [
+     "Luo",
+     "Chang-Kun"
+    ],
+    [
+     "Zheng",
+     "Huai-En"
+    ]
+   ],
+   "source": "Crossref and PubMed"
+  },
+  "10.18999/nagjms.18.4.187": {
+   "no": 4532,
+   "authors": [
+    [
+     "Kurokawa",
+     "Yoshiyasu"
+    ]
+   ],
+   "journal": "Nagoya Journal of Medical Science",
+   "volume": "18",
+   "issue": "4",
+   "pages": "187-202",
+   "source": "OpenAlex"
+  },
+  "10.37190/abb-02427-2024-04": {
+   "no": 4611,
+   "authors": [
+    [
+     "Fan",
+     "Zhuangqing"
+    ],
+    [
+     "Zhang",
+     "Shuangbo"
+    ],
+    [
+     "Gan",
+     "Huifang"
+    ],
+    [
+     "Chen",
+     "Jing"
+    ],
+    [
+     "Dai",
+     "Changkai"
+    ],
+    [
+     "Zhang",
+     "Benwen"
+    ],
+    [
+     "Lu",
+     "Fangyun"
+    ],
+    [
+     "Qiu",
+     "Jinlong"
+    ],
+    [
+     "Kang",
+     "Jianyi"
+    ]
+   ],
+   "pages": "45-58",
+   "source": "PubMed"
+  }
+ }
+}

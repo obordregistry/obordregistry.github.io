@@ -62,6 +62,9 @@ jobs:
             organ|included|all|excluded|human|every|nodoi|reports|engineering|cte) node indexer/obord-screener.mjs --rescreen "$RESCREEN" ;;
             *) node indexer/obord-screener.mjs ;;
           esac
+      - name: Check citation fields
+        if: always()
+        run: node indexer/obord-biblio.mjs
       - name: Remove duplicates and non-study documents
         if: always()
         run: node indexer/obord-dedupe.mjs
