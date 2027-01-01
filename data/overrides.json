@@ -93,7 +93,9 @@
     "Headache",
     "Migraine",
     "Tinnitus",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Pain",
+    "Peripheral nerve disorders"
    ],
    "reason": "December 2026 audit: the abstract reports blast-related mild TBI and a vestibular migraine diagnosis; Occupational proxy was wrong and Migraine was missing."
   },
@@ -182,7 +184,8 @@
   },
   "10.1016/j.pmr.2024.02.008": {
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "reason": "December 2026 audit, confirmed by the curator December 31, 2026: the title and abstract name no other condition."
   },
@@ -256,6 +259,10 @@
     "Visual and ocular"
    ],
    "reason": "Checked against the abstract and confirmed by the curator December 31, 2026: the patients were civilians and firefighters; the abstract supports burns, inhalation injury, and eye care, and names no brain injury."
+  },
+  "10.26641/2307-0404.2026.4.387047": {
+   "include": true,
+   "reason": "Kept by the curator, December 31, 2026: the trial measures how service members with mine-blast amputations respond to treatment."
   }
  }
 }

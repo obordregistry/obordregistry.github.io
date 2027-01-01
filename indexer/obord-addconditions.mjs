@@ -6,7 +6,7 @@
 // data/new-conditions.json, and the tags are then entered.
 //
 // Usage: node indexer/obord-addconditions.mjs
-//   NEW_CONDS="Pain|Motor function problems" limits the conditions. Default: the three added in January 2027.
+//   NEW_CONDS="Pain|Motor function problems" limits the conditions. Default: the three added December 31, 2026.
 //
 // Needs ANTHROPIC_API_KEY. Needs Node 18 or later. No packages.
 

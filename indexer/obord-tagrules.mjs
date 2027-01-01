@@ -47,8 +47,8 @@ const COND = {
   "Syncope": /syncop|faint/i,
   "Fatigue": /fatigu|tired|exhaust/i,
   "Pain": /\bpain(ful)?\b|nocicept|allodyn|hyperalges|(mechanical|thermal|tactile|pain) hypersensitiv|neuralgia|otalgia|arthralg|myalg/i,
-  "Peripheral nerve disorders": /peripheral nerve|(?<!optic )nerve (injur|pals|damage|lesion|deficit|repair|graft|compress|transect)|(?<!optic |auditory )neuropath(y|ies)\b|neuropathic pain|neuralgia|radiculopath|plexopath|plexus|(ulnar|median|radial|sciatic|facial|tibial|peroneal|auriculotemporal) nerve|neuroma\b|denervat/i,
-  "Motor function problems": /\bmotor (function|deficit|impair|dysfunction|slow|coordinat|perform|control|skill|symptom|recover|behavio|abnormal|disabilit|weakness|speed)|movement disorder|parkinson|tremor|ataxia|paralys|pares(is|es)\b|plegi|dexterity|grip strength|finger tapping|pegboard|dystonia|bradykines|spastic|beam walk|rot[ao]-?rod/i
+  "Peripheral nerve disorders": /peripheral nerv|(?<!optic |cochlear |auditory |oculomotor )nerve (injur|pals|damage|lesion|deficit|repair|graft|compress|transect|allograft)|(?<!optic |auditory |cochlear |-related )neuropath(y|ies)\b|neuralgia|paresthetica|radiculopath|plexopath|plexus|(ulnar|median|radial|sciatic|facial|tibial|peroneal|auriculotemporal|hypoglossal|cutaneous|cranial) nerve|neuroma\b|schwannoma|denervat/i,
+  "Motor function problems": /(?<!ocular )\b(neuro|vestibulo|senso|sensori)?motor (function|deficit|impair|dysfunction|slow|coordinat|incoordinat|perform|control|skill|symptom|recover|behavio|abnormal|disabilit|weakness|speed|outcome|and sensory)|movement disorder|parkinsonism|tremor|ataxia|paralys|paralyz|pares(is|es)\b|plegi|weakness|foot drop|dexterity|grip strength|finger tapping|pegboard|dystonia|bradykines|spastic|beam walk|rot[ao]-?rod/i
 };
 const ORGAN = {
   "Brain and nervous system": /brain|cereb|neur(o|al)|nerv(e|ous)|concuss|TBI|cognit|intracran|\bCNS\b|spinal cord|cortex|cortical|hippocamp|white matter|mental|psych|PTSD|stress disorder|headache|encephal|axon|glia|synap|memory|\btau(\b|opath)|\bEEG\b|sleep|depress|anxi/i,

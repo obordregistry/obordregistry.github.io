@@ -691,7 +691,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -1022,7 +1023,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Dizziness, vertigo, and balance",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -2207,7 +2209,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -3568,7 +3571,8 @@
    "cond": [
     "Headache",
     "Migraine",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -3634,7 +3638,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -3693,7 +3698,8 @@
     "Sleep disturbance",
     "PTSD",
     "Post-concussive syndrome",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -4192,7 +4198,9 @@
     "Headache",
     "Migraine",
     "Tinnitus",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Pain",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -7820,7 +7828,8 @@
    "cond": [
     "Traumatic brain injury",
     "Anxiety disorders",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -9716,7 +9725,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Anxiety disorders",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -9798,7 +9808,8 @@
    "cond": [
     "Traumatic brain injury",
     "PTSD",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -10878,7 +10889,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -13232,7 +13244,8 @@
    "cond": [
     "Headache",
     "Traumatic brain injury",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -14853,7 +14866,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -15673,7 +15687,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -17233,7 +17248,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -18385,7 +18401,8 @@
     "Cognitive problems and memory loss",
     "Sleep disturbance",
     "Depressive disorders",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -18872,7 +18889,8 @@
     "Cognitive problems and memory loss",
     "Anxiety disorders",
     "Sleep disturbance",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -20918,7 +20936,8 @@
     "Traumatic brain injury",
     "Headache",
     "PTSD",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -21103,7 +21122,8 @@
     "PTSD",
     "Depressive disorders",
     "Sleep disturbance",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -21982,7 +22002,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -23616,7 +23637,8 @@
     "Traumatic brain injury",
     "PTSD",
     "Depressive disorders",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -24164,7 +24186,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -26132,7 +26155,8 @@
     "Traumatic brain injury",
     "Headache",
     "PTSD",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -26827,7 +26851,8 @@
     "Pulmonary"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -29647,7 +29672,8 @@
     "Cognitive problems and memory loss",
     "PTSD",
     "Depressive disorders",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -31098,7 +31124,8 @@
     "Cognitive problems and memory loss",
     "Sleep disturbance",
     "Chronic traumatic encephalopathy and neurodegeneration",
-    "Delirium and dementia"
+    "Delirium and dementia",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -32370,7 +32397,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -32595,7 +32623,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -33457,7 +33486,8 @@
     "Cognitive problems and memory loss",
     "Dizziness, vertigo, and balance",
     "Depressive disorders",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -39623,7 +39653,8 @@
    "cond": [
     "Tinnitus",
     "Sleep disturbance",
-    "Headache"
+    "Headache",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -40463,7 +40494,8 @@
     "Cognitive problems and memory loss",
     "Anxiety disorders",
     "Hearing loss",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -40530,7 +40562,8 @@
     "Sleep disturbance",
     "PTSD",
     "Anxiety disorders",
-    "Fatigue"
+    "Fatigue",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -40596,7 +40629,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Headache",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -40673,7 +40707,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -40879,7 +40914,8 @@
     "PTSD",
     "Depressive disorders",
     "Anxiety disorders",
-    "Hearing loss"
+    "Hearing loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -42270,7 +42306,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -42544,7 +42581,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Chronic traumatic encephalopathy and neurodegeneration"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -42886,7 +42924,8 @@
     "Headache",
     "PTSD",
     "Depressive disorders",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -43211,7 +43250,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -44948,7 +44988,8 @@
     "PTSD",
     "Anxiety disorders",
     "Depressive disorders",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -45354,7 +45395,8 @@
     "Cognitive problems and memory loss",
     "Anxiety disorders",
     "Depressive disorders",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -48076,7 +48118,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Headache"
+    "Headache",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -50119,7 +50162,9 @@
     "Traumatic brain injury",
     "Headache",
     "Dizziness, vertigo, and balance",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -53001,7 +53046,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -54055,7 +54101,8 @@
     "Cognitive problems and memory loss",
     "Traumatic brain injury",
     "PTSD",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -56209,7 +56256,9 @@
     "Brain and nervous system",
     "Visual and ocular"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -56962,7 +57011,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -57576,7 +57626,8 @@
     "Traumatic brain injury",
     "Post-concussive syndrome",
     "PTSD",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -57649,7 +57700,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -58935,7 +58987,8 @@
    "cond": [
     "Traumatic brain injury",
     "PTSD",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -59968,7 +60021,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -60730,7 +60784,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -60807,7 +60862,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -61078,7 +61134,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Sleep disturbance",
-    "PTSD"
+    "PTSD",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -62761,7 +62818,9 @@
    "organs": [
     "Visual and ocular"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -63053,7 +63112,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -63139,7 +63199,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "PTSD"
+    "PTSD",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -64144,7 +64205,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -66417,7 +66479,9 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -67263,7 +67327,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -68246,7 +68311,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -68459,7 +68525,8 @@
    "cond": [
     "Traumatic brain injury",
     "Post-concussive syndrome",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -70740,7 +70807,8 @@
     "Traumatic brain injury",
     "Post-concussive syndrome",
     "Sleep disturbance",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -71482,7 +71550,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -71620,7 +71689,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "PTSD",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -72229,7 +72299,8 @@
    ],
    "cond": [
     "PTSD",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -75033,7 +75104,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -75182,7 +75254,8 @@
    "cond": [
     "Traumatic brain injury",
     "Depressive disorders",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -75812,7 +75885,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "PTSD",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -79783,7 +79857,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -80251,7 +80326,8 @@
     "Post-concussive syndrome",
     "PTSD",
     "Depressive disorders",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -81053,7 +81129,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -82816,7 +82893,8 @@
     "PTSD",
     "Hearing loss",
     "Tinnitus",
-    "Headache"
+    "Headache",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -84015,7 +84093,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -86418,7 +86497,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -87215,7 +87295,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -89840,7 +89921,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -91091,7 +91173,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -91440,7 +91523,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -92225,7 +92309,8 @@
    "cond": [
     "Hearing loss",
     "Tinnitus",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -93336,7 +93421,8 @@
     "Cognitive problems and memory loss",
     "Sleep disturbance",
     "PTSD",
-    "Fatigue"
+    "Fatigue",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -93404,7 +93490,8 @@
     "Pulmonary"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -93620,7 +93707,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -94337,7 +94425,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -95890,7 +95980,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -95942,7 +96033,9 @@
     "Musculoskeletal and extremity",
     "Skin and burns"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -97177,7 +97270,9 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -97548,7 +97643,8 @@
    "cond": [
     "Traumatic brain injury",
     "Hearing loss",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -98620,7 +98716,8 @@
     "PTSD",
     "Depressive disorders",
     "Anxiety disorders",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -98706,7 +98803,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -98922,7 +99020,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -99135,7 +99234,8 @@
    "cond": [
     "Traumatic brain injury",
     "Headache",
-    "Migraine"
+    "Migraine",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -99327,7 +99427,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -103947,7 +104048,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -104538,7 +104640,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -104977,7 +105080,8 @@
     "Cognitive problems and memory loss",
     "Depressive disorders",
     "Chronic traumatic encephalopathy and neurodegeneration",
-    "Delirium and dementia"
+    "Delirium and dementia",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -107266,7 +107370,8 @@
    "cond": [
     "Traumatic brain injury",
     "Post-concussive syndrome",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -107679,7 +107784,8 @@
     "Post-concussive syndrome",
     "PTSD",
     "Hearing loss",
-    "Vision problems"
+    "Vision problems",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -108050,7 +108156,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -111080,7 +111187,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -111299,7 +111408,9 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Headache"
+    "Headache",
+    "Pain",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -111603,7 +111714,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -113460,7 +113572,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": true,
@@ -114447,7 +114560,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Depressive disorders",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -114629,7 +114743,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -114893,7 +115008,10 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -115679,7 +115797,8 @@
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
     "Depressive disorders",
-    "Vision problems"
+    "Vision problems",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -117108,7 +117227,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -118391,7 +118511,9 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -119511,7 +119633,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -119944,7 +120067,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -121610,7 +121735,8 @@
     "Abdominal and gastrointestinal"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -121677,7 +121803,9 @@
     "Skin and burns",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -122890,7 +123018,8 @@
    ],
    "cond": [
     "Sleep disturbance",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -124374,7 +124503,9 @@
     "Tinnitus",
     "Hearing loss",
     "Dizziness, vertigo, and balance",
-    "Vision problems"
+    "Vision problems",
+    "Pain",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -124550,7 +124681,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -126381,7 +126513,8 @@
     "Traumatic brain injury",
     "Headache",
     "Sleep disturbance",
-    "Fatigue"
+    "Fatigue",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -127901,7 +128034,10 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -128689,7 +128825,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -129714,7 +129851,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -130199,7 +130338,8 @@
    "cond": [
     "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -130612,7 +130752,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Headache"
+    "Headache",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": true,
@@ -130998,7 +131139,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -135382,7 +135524,10 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -135493,7 +135638,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Headache"
+    "Headache",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -135822,7 +135968,10 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -139763,7 +139912,8 @@
     "PTSD",
     "Cognitive problems and memory loss",
     "Depressive disorders",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -141213,7 +141363,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Vision problems"
+    "Vision problems",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -144888,7 +145039,8 @@
    "cond": [
     "Traumatic brain injury",
     "Anxiety disorders",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -145448,7 +145600,9 @@
     "Cardiovascular",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -145846,7 +146000,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -147562,7 +147717,9 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -147886,7 +148043,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -147967,7 +148125,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Chronic traumatic encephalopathy and neurodegeneration"
+    "Chronic traumatic encephalopathy and neurodegeneration",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -151901,7 +152060,8 @@
    "cond": [
     "Traumatic brain injury",
     "Post-concussive syndrome",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -152292,7 +152452,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -153235,7 +153396,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -154985,7 +155148,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -155925,7 +156090,8 @@
     "Traumatic brain injury",
     "PTSD",
     "Depressive disorders",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -156167,7 +156333,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -157255,7 +157422,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -158318,7 +158486,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -158838,7 +159007,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -159406,7 +159577,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -160527,7 +160700,11 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -161142,7 +161319,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -164150,7 +164328,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -164721,7 +164901,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -166043,7 +166224,8 @@
     "PTSD",
     "Hearing loss",
     "Cognitive problems and memory loss",
-    "Vision problems"
+    "Vision problems",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -166535,7 +166717,8 @@
    "cond": [
     "Hearing loss",
     "Tinnitus",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -166844,7 +167027,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -166979,7 +167164,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -167508,7 +167694,9 @@
    "organs": [
     "Pulmonary"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -168987,7 +169175,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -169842,7 +170031,10 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -172472,7 +172664,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Hearing loss"
+    "Hearing loss",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -173901,7 +174094,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -176392,7 +176587,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -176503,7 +176699,10 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -176754,7 +176953,8 @@
    ],
    "cond": [
     "Post-concussive syndrome",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -178988,7 +179188,9 @@
     "Cardiovascular",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -179436,7 +179638,9 @@
    "organs": [
     "Not stated in abstract"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -181411,7 +181615,8 @@
    ],
    "cond": [
     "Anxiety disorders",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": true,
@@ -184324,7 +184529,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -184479,7 +184686,9 @@
     "Abdominal and gastrointestinal",
     "Cardiovascular"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -185979,7 +186188,9 @@
    "cond": [
     "Headache",
     "Dizziness, vertigo, and balance",
-    "Vision problems"
+    "Vision problems",
+    "Peripheral nerve disorders",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -187955,7 +188166,9 @@
    "organs": [
     "Not stated in abstract"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -189066,7 +189279,8 @@
    "cond": [
     "Traumatic brain injury",
     "Sleep disturbance",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -190662,7 +190876,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -191655,7 +191871,10 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -192315,7 +192534,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -193354,7 +193575,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -196017,7 +196239,9 @@
     "Visual and ocular",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -196577,7 +196801,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -197595,7 +197821,8 @@
    "cond": [
     "Headache",
     "Traumatic brain injury",
-    "Migraine"
+    "Migraine",
+    "Pain"
    ],
    "preclinical": true,
    "preprint": false,
@@ -198029,7 +198256,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -198985,7 +199213,9 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -199396,7 +199626,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -201238,7 +201470,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -202028,7 +202261,9 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -202343,7 +202578,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -202401,7 +202638,9 @@
     "Musculoskeletal and extremity",
     "Cardiovascular"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -206181,7 +206420,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -206330,7 +206571,9 @@
     "Cognitive problems and memory loss",
     "PTSD",
     "Depressive disorders",
-    "Vision problems"
+    "Vision problems",
+    "Pain",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -207619,7 +207862,9 @@
    "organs": [
     "Abdominal and gastrointestinal"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -207727,7 +207972,8 @@
     "Traumatic brain injury",
     "Chronic traumatic encephalopathy and neurodegeneration",
     "Cognitive problems and memory loss",
-    "Depressive disorders"
+    "Depressive disorders",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -208430,7 +208676,9 @@
     "Traumatic brain injury",
     "Headache",
     "PTSD",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Pain",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -209607,7 +209855,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -211000,7 +211250,9 @@
     "Abdominal and gastrointestinal",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -211684,7 +211936,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -213127,7 +213381,10 @@
     "Abdominal and gastrointestinal",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -213753,7 +214010,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -214286,7 +214545,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -215727,7 +215988,8 @@
     "Sleep disturbance",
     "Fatigue",
     "Depressive disorders",
-    "PTSD"
+    "PTSD",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -216996,7 +217258,8 @@
     "Depressive disorders",
     "Anxiety disorders",
     "Dizziness, vertigo, and balance",
-    "Vision problems"
+    "Vision problems",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -217049,7 +217312,8 @@
    "cond": [
     "Traumatic brain injury",
     "Headache",
-    "Anxiety disorders"
+    "Anxiety disorders",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -217337,7 +217601,8 @@
     "Skin and burns"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -217443,7 +217708,8 @@
     "Headache",
     "PTSD",
     "Depressive disorders",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -217908,7 +218174,10 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -218299,7 +218568,10 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -218832,7 +219104,10 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders",
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -219255,7 +219530,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -222666,7 +222943,8 @@
    ],
    "cond": [
     "Tinnitus",
-    "Hearing loss"
+    "Hearing loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -223521,7 +223799,9 @@
    "organs": [
     "Visual and ocular"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -223781,7 +224061,10 @@
     "Brain and nervous system",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -224445,7 +224728,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -225408,7 +225692,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -225810,7 +226096,8 @@
    "cond": [
     "Cognitive problems and memory loss",
     "Anxiety disorders",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -231652,7 +231939,8 @@
     "Post-concussive syndrome",
     "Dizziness, vertigo, and balance",
     "Vision problems",
-    "PTSD"
+    "PTSD",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -231716,7 +232004,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -232346,7 +232635,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Vision problems"
+    "Vision problems",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -232473,7 +232763,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -232790,7 +233081,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -233194,7 +233486,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -235438,7 +235731,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -235528,7 +235822,9 @@
    "organs": [
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Motor function problems"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -236143,7 +236439,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Motor function problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -237258,7 +237555,9 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -237764,7 +238063,8 @@
     "Traumatic brain injury",
     "Dizziness, vertigo, and balance",
     "Headache",
-    "Migraine"
+    "Migraine",
+    "Motor function problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -241138,7 +241438,8 @@
    ],
    "cond": [
     "Tinnitus",
-    "Hearing loss"
+    "Hearing loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -241544,7 +241845,8 @@
    ],
    "cond": [
     "Hearing loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -242134,7 +242436,8 @@
     "Auditory"
    ],
    "cond": [
-    "Hearing loss"
+    "Hearing loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -242254,7 +242557,9 @@
    "organs": [
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -245822,7 +246127,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Hearing loss"
+    "Hearing loss",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -249853,7 +250159,8 @@
    ],
    "cond": [
     "Hearing loss",
-    "Tinnitus"
+    "Tinnitus",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -250222,7 +250529,9 @@
     "Skin and burns",
     "Musculoskeletal and extremity"
    ],
-   "cond": [],
+   "cond": [
+    "Motor function problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -250700,7 +251009,8 @@
     "Brain and nervous system"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Peripheral nerve disorders"
    ],
    "preclinical": false,
    "preprint": false,
@@ -252158,7 +252468,9 @@
    "organs": [
     "Cardiovascular"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -256706,7 +257018,9 @@
     "Auditory",
     "Abdominal and gastrointestinal"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -259360,7 +259674,10 @@
     "Musculoskeletal and extremity",
     "Brain and nervous system"
    ],
-   "cond": [],
+   "cond": [
+    "Pain",
+    "Peripheral nerve disorders"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -261502,7 +261819,8 @@
     "Headache",
     "PTSD",
     "Depressive disorders",
-    "Cognitive problems and memory loss"
+    "Cognitive problems and memory loss",
+    "Pain"
    ],
    "preclinical": false,
    "preprint": false,
@@ -264494,7 +264812,9 @@
     "Musculoskeletal and extremity",
     "Skin and burns"
    ],
-   "cond": [],
+   "cond": [
+    "Pain"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,

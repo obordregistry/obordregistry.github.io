@@ -1,0 +1,236 @@
+# Conditions added December 31, 2026
+
+Pain (other than headache), peripheral nerve disorders, and motor function problems. The model read the 299 records whose title, author keywords, or abstract mention one of them. Its answers were then checked against the tagging rules, and 23 were not used.
+
+- No. 26 | Repetitive blast TBI drives chronic sex-dependent paroxysmal motor behaviors and sleep disruption | Motor function problems
+- No. 30 | Neurological and cognitive-behavioral consequences of mild blast-induced traumatic brain injury in an experimental model | Motor function problems
+- No. 45 | Single-Exposure Prophylactic Transcranial Nano-Pulsed Laser Therapy Promotes Functional Resilience Following Mild Blast-Induced Neurotrauma | Motor function problems
+- No. 64 | Occupational Risk of Low-Level Blast Exposure and Health Outcomes: A Longitudinal Study of Postdeployment Army Enlisted Active Duty Soldiers | Pain
+- No. 65 | Neuropsychological markers of recovery trajectories in patients with closed traumatic brain injury following mine-blast exposure | Motor function problems
+- No. 67 | Some Characteristics of the Long-Term Consequences of Traumatic Brain Injuries Sustained in Combat Conditions | Pain
+- No. 73 | Cryoneurolysis of auriculotemporal nerve for treatment of otalgia | Pain; Peripheral nerve disorders
+- No. 122 | Repetitive Blast Exposure Drives Chronic Pain in Female Rats | Pain
+- No. 148 | Characterization of a Ferret Model of Traumatic Brain Injury due to Under‐Vehicle Blast, Controlled Cortical Impact, or Blast Plus Impact | Motor function problems
+- No. 149 | Hyperbaric Oxygen Therapy for Traumatic Brain Injury in an Iraq War Veteran | Motor function problems
+- No. 165 | Longitudinal Assessment of Selective Motor Dysfunction in Service Members With Combat-Related Mild TBI | Motor function problems
+- No. 198 | Glial activation and nociceptive neuropeptide elevation associated with the development of chronic post-traumatic headache following repetitive blast exposure | Pain
+- No. 220 | Alterations in Endogenous Stem Cell Populations in the Acute Phase of Blast-Induced Spinal Cord Injury | Pain
+- No. 231 | Anxiety-like Characteristics, Forepaw Thermal Sensitivity Changes and Glial Alterations 1 Month After Repetitive Blast Traumatic Brain Injury in Male Rats | Pain
+- No. 251 | Increased [ 18 F]Fluorodeoxyglucose Uptake in the Left Pallidum in Military Veterans with Blast-Related Mild Traumatic Brain Injury: Potential as an Imaging Biomarker and Mediation with Executive Dysfunction and Cognitive Impairment | Motor function problems
+- No. 267 | Twenty Years of Blast-Induced Neurotrauma: Current State of Knowledge | Motor function problems
+- No. 274 | MCC950 Attenuates Microglial NLRP3-Mediated Chronic Neuroinflammation and Memory Impairment in a Rat Model of Repeated Low-Level Blast Exposure | Motor function problems
+- No. 304 | 57 Olfaction in Veterans with a History of Deployment-Related Mild Traumatic Brain Injury | Pain
+- No. 307 | 4 TBI and Blast Disrupt Normal Relationships Between Brain Function, Cognitive Performance, and Psychiatric Symptom Severity | Pain
+- No. 319 | Repetitive, but Not Single, Mild Blast TBI Causes Persistent Neurological Impairments and Selective Cortical Neuronal Loss in Rats | Motor function problems
+- No. 344 | Distress tolerance mitigates effects of posttraumatic stress, traumatic brain injury, and blast exposure on psychiatric and health outcomes. | Pain
+- No. 351 | 0285 Sleep health in veteran population with and without mild traumatic brain injury | Pain
+- No. 378 | A pilot study of olfactory function in veterans with a history of deployment-related mild traumatic brain injury | Pain
+- No. 387 | Effects of Isolated and Combined Exposure of the Brain and Lungs to a Laser-Induced Shock Wave(s) on Physiological and Neurological Responses in Rats | Motor function problems
+- No. 430 | Factors associated with recovery from posttraumatic stress disorder in combat veterans: The role of deployment mild traumatic brain injury (mTBI). | Pain
+- No. 448 | Clinical research findings from the long-term impact of military-relevant brain injury consortium-Chronic Effects of Neurotrauma Consortium (LIMBIC-CENC) 2013-2021 | Pain
+- No. 465 | Characterization of Million Veteran Program (MVP) enrollees with Comprehensive Traumatic Brain Injury Evaluation (CTBIE) data: An analysis of neurobehavioral symptoms | Pain
+- No. 468 | Animal model of repeated low-level blast traumatic brain injury displays acute and chronic neurobehavioral and neuropathological changes | Motor function problems
+- No. 480 | The Neurobehavioral Effects of Buprenorphine and Meloxicam on a Blast-Induced Traumatic Brain Injury Model in the Rat | Motor function problems
+- No. 565 | DNA Methylation Patterns of Chronic Explosive Breaching in U.S. Military Warfighters | Pain
+- No. 577 | Behavioral Deficits in Animal Models of Blast Traumatic Brain Injury | Motor function problems
+- No. 578 | Testosterone and Resting State Connectivity of the Parahippocampal Gyrus in Men With History of Deployment-Related Mild Traumatic Brain Injury | Pain
+- No. 579 | A-138 Lifetime Repetitive Blast Overpressure Exposure Has Negative Impact on Quality of Life after Traumatic Brain Injury | Pain
+- No. 580 | Altered monoaminergic levels, spasticity, and balance disability following repetitive blast-induced traumatic brain injury in rats | Motor function problems
+- No. 583 | Updating and Refining Prevalence Rates of Traumatic Brain Injury–Related Communication Disorders Among Post-9/11 Veterans: A Chronic Effects of Neurotrauma Consortium Study | Pain
+- No. 602 | Nitric oxide synthase mediates cerebellar dysfunction in mice exposed to repetitive blast-induced mild traumatic brain injury | Motor function problems
+- No. 606 | Blast exposure predisposes the brain to increased neurological deficits in a model of blast plus blunt traumatic brain injury | Motor function problems
+- No. 610 | Longitudinal trajectories and risk factors for persistent postconcussion symptom reporting following uncomplicated mild traumatic brain injury in U.S. Military service members | Pain
+- No. 614 | Oral ascorbic acid 2-glucoside prevents coordination disorder induced via laser-induced shock waves in rat brain | Motor function problems
+- No. 638 | Traumatic Brain Injury and Posttraumatic Stress Disorder: Comorbid Consequences of War | Pain
+- No. 643 | Long-Term Effects of Blast Exposure: A Functional Study in Rats Using an Advanced Blast Simulator | Motor function problems
+- No. 682 | Chronic pain after blast-induced traumatic brain injury in awake rats | Pain
+- No. 709 | Blast-induced brain injury in rats leads to transient vestibulomotor deficits and persistent orofacial pain | Pain; Motor function problems
+- No. 749 | Nano-Pulsed Laser Therapy Is Neuroprotective in a Rat Model of Blast-Induced Neurotrauma | Motor function problems
+- No. 763 | Verbal Memory Deficits in OEF/OIF/OND Veterans Exposed to Blasts at Close Range | Pain
+- No. 792 | Repeat low-level blast exposure increases transient receptor potential vanilloid 1 (TRPV1) and endothelin-1 (ET-1) expression in the trigeminal ganglion | Pain
+- No. 803 | Lasting Retinal Injury in a Mouse Model of Blast-Induced Trauma | Motor function problems
+- No. 812 | Symptom Trajectories After Military Blast Exposure and the Influence of Mild Traumatic Brain Injury | Pain
+- No. 813 | Aeromedical evacuation-relevant hypobaria worsens axonal and neurologic injury in rats after underbody blast-induced hyperacceleration | Motor function problems
+- No. 831 | Traumatic Brain Injury in Iraq and Afghanistan Veterans: New Results From a National Random Sample Study | Pain
+- No. 846 | Post-blast treatment with Nociceptin/Orphanin FQ peptide (NOP) receptor antagonist reduces brain injury-induced hypoxia and signaling proteins in vestibulomotor-related brain regions | Motor function problems
+- No. 856 | Cerebrospinal Fluid Chemokine (C-C Motif) Ligand 2 Is an Early-Response Biomarker for Blast-Overpressure-Wave–Induced Neurotrauma in Rats | Motor function problems
+- No. 857 | Mild Traumatic Brain Injury Produces Neuron Loss That Can Be Rescued by Modulating Microglial Activation Using a CB2 Receptor Inverse Agonist | Motor function problems
+- No. 861 | Self-Reported Sleep Disturbance Mediates the Relationship Between PTSD and Cognitive Outcome in Blast-Exposed OEF/OIF Veterans | Motor function problems
+- No. 884 | Low-Level Blast Exposure Increases Transient Receptor Potential Vanilloid 1 (TRPV1) Expression in the Rat Cornea | Pain
+- No. 888 | Influence of Mild Traumatic Brain Injury (TBI) and Posttraumatic Stress Disorder (PTSD) on Pain Intensity Levels in OEF/OIF/OND Veterans | Pain
+- No. 889 | Controlled Low-Pressure Blast-Wave Exposure Causes Distinct Behavioral and Morphological Responses Modelling Mild Traumatic Brain Injury, Post-Traumatic Stress Disorder, and Comorbid Mild Traumatic Brain Injury–Post-Traumatic Stress Disorder | Motor function problems
+- No. 904 | Cellular Mechanisms and Behavioral Outcomes in Blast-Induced Neurotrauma: Comparing Experimental Setups | Motor function problems
+- No. 938 | Pain Descriptors Used by Military Personnel Deployed to Iraq and Afghanistan Following Combat-Related Blast Experience | Pain
+- No. 949 | Association of Chronic Pain and Community Integration of Returning Veterans With and Without Traumatic Brain Injury | Pain
+- No. 964 | Chronic Histopathological and Behavioral Outcomes of Experimental Traumatic Brain Injury in Adult Male Animals | Motor function problems
+- No. 967 | Discriminating military and civilian traumatic brain injuries | Pain
+- No. 1001 | Close‐range blast exposure is associated with altered functional connectivity in Veterans independent of concussion symptoms at time of exposure | Pain
+- No. 1010 | P7C3 Neuroprotective Chemicals Block Axonal Degeneration and Preserve Function after Traumatic Brain Injury | Motor function problems
+- No. 1012 | Effect of clinical characteristics on cognitive performance in service members and veterans with histories of blast-related mild traumatic brain injury | Pain
+- No. 1021 | Longitudinal Interactions of Pain and Posttraumatic Stress Disorder Symptoms in U.S. Military Service Members Following Blast Exposure | Pain
+- No. 1062 | Too hard to control: compromised pain anticipation and modulation in mild traumatic brain injury | Pain
+- No. 1064 | Correlates of pain symptoms among Iraq and Afghanistan military personnel following combat-related blast exposure | Pain
+- No. 1074 | Neuropsychological outcomes in OEF/OIF veterans with self-report of blast exposure: Associations with mental health, but not MTBI. | Motor function problems
+- No. 1128 | Blast Wave Exposure Impairs Memory and Decreases Axon Initial Segment Length | Motor function problems
+- No. 1135 | Identification of Transient Altered Consciousness Induced by Military-Related Blast Exposure and Its Relation to Postconcussion Symptoms | Pain
+- No. 1147 | Electrophysiological white matter dysfunction and association with neurobehavioral deficits following low-level primary blast trauma | Motor function problems
+- No. 1172 | Health Outcomes Associated With Military Deployment: Mild Traumatic Brain Injury, Blast, Trauma, and Combat Associations in the Florida National Guard | Pain
+- No. 1188 | Assessment of the Effects of Acute and Repeated Exposure to Blast Overpressure in Rodents: Toward a Greater Understanding of Blast and the Potential Ramifications for Injury in Humans Exposed to Blast | Motor function problems
+- No. 1225 | Rodent Model of Direct Cranial Blast Injury | Motor function problems
+- No. 1236 | A Mouse Model of Blast Injury to Brain: Initial Pathological, Neuropathological, and Behavioral Characterization | Motor function problems
+- No. 1278 | Blast‐induced traumatic brain injury reduces rotarod performance in Sprague‐Dawley male rats | Motor function problems
+- No. 1300 | Blast Overpressure in Rats: Recreating a Battlefield Injury in the Laboratory | Motor function problems
+- No. 1308 | Comparison of Pain and Emotional Symptoms in Soldiers with Polytrauma: Unique Aspects of Blast Exposure | Pain
+- No. 1323 | Blast Injury of the Ear: Clinical Update from the Global War on Terror | Pain
+- No. 1343 | Mapping the Evidence for Operator Syndrome Among Special Operations Forces: A Scoping Review | Pain
+- No. 1344 | The Anticoagulation Dilemma: Concurrent Traumatic Brain Hemorrhage and Cerebral Venous Thrombosis in a Blast Injury Patient | Motor function problems
+- No. 1347 | Integrative Rehabilitation for War-Related Polytrauma: A Narrative Review of Multidimensional Strategies and Implementation Challenges | Pain
+- No. 1359 | Radiolucent shrapnel injuries in war veterans: a retrospective clinical observational study from a rehabilitation medicine perspective | Pain
+- No. 1389 | Low-Intensity Blast Exposure Induces Multifaceted Long-Lasting Anxiety-Related Behaviors in Mice | Motor function problems
+- No. 1390 | Traumatic Thoracic Blast Injury With Extensive Soft Tissue Damage, Volumetric Muscle Loss, and Full-Thickness Burns From a Flashbang Detonation: A Case Report | Peripheral nerve disorders
+- No. 1409 | An automated rat grimace scale for the assessment of pain | Pain
+- No. 1416 | Functional Hearing Difficulties in Veterans: Retrospective Chart Review of Auditory Processing Assessments in the VA Health Care System | Pain
+- No. 1433 | Military Traumatic Brain Injury: Special Considerations | Pain
+- No. 1434 | Systemic Elevation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Is Associated with Protection against Visual, Motor, and Emotional Deficits in Mice following Closed-Head Mild Traumatic Brain Injury | Motor function problems
+- No. 1437 | Psychosocial impairment following mild blast-induced traumatic brain injury in rats | Motor function problems
+- No. 1440 | Different forms of traumatic brain injuries cause different tactile hypersensitivity profiles | Pain
+- No. 1443 | Secondary-blast injury in rodents produces cognitive sequelae and distinct motor recovery trajectories | Motor function problems
+- No. 1521 | Validation of an Acoustic Wave Induced Traumatic Brain Injury | Motor function problems
+- No. 1533 | High interindividual variability in dose-dependent reduction in speed of movement after exposing C. elegans to shock waves | Motor function problems
+- No. 1542 | Chronic Traumatic Encephalopathy: Where Are We and Where Are We Going? | Motor function problems
+- No. 1585 | Evaluating US Service Members for Traumatic Brain Injury (TBI): Describing Prevalent Symptoms and Treatment Implications for Mild to Moderate TBI | Pain
+- No. 1593 | Traumatic brain injury | Pain
+- No. 1600 | The importance of systemic response in the pathobiology of blast-induced neurotrauma | Motor function problems
+- No. 1655 | Persistent neuropathic pain symptoms after FPV drone–related thoracic blast injury without rib fractures: a pilot observational study from the Ukraine War | Pain
+- No. 1659 | Post-traumatic cervical dystonia treated with botulinum toxin type A injections to the cranial and cervical muscles | Pain; Motor function problems
+- No. 1665 | ВПЛИВ ЛЕГКОЇ ВИБУХОВОЇ ЗАКРИТОЇ ЧЕРЕПНО-МОЗКОВОЇ ТРАВМИ НА КОГНІТИВНІ ФУНКЦІЇ ТА НЕРВОВО-М’ЯЗОВІ Й РЕФЛЕКТОРНІ ПОКАЗНИКИ У МИШЕЙ | Motor function problems
+- No. 1700 | Explosive shock wave exposure leads to age-accelerated motor and sensory decline in C. elegans | Motor function problems
+- No. 1715 | Features of cognitive impairments in different mechanisms of mild traumatic brain injury: a literature review | Pain
+- No. 1718 | BIOCHEMICAL AND SPECTROSCOPIC ANALYSIS OF MICE BRAIN AFTER BLAST TRAUMATIC BRAIN INJURY | Motor function problems
+- No. 1722 | Meralgia paresthetica resulting from iatrogenic ligation of the lateral femoral cutaneous nerve: illustrative case | Pain; Peripheral nerve disorders
+- No. 1735 | Oral Supplementation of n-3 Polyunsaturated Fatty Acids (n-3-PUFA) Can Prevent TBI-Induced Visual, Motor, and Emotional Deficits in Mice | Motor function problems
+- No. 1754 | Effectiveness of applying the bioacoustic correction method in therapy of phantom pain syndrome in amputees after mine-blast injuries | Pain
+- No. 1775 | Combat‐related peripheral nerve injuries | Peripheral nerve disorders
+- No. 1792 | Military Traumatic Brain Injury | Pain
+- No. 1798 | Landmine Injury Resulting in Comminuted Lumbar Facet Fracture as a Cause of Lumbar Stenosis and Spondylolisthesis | Pain
+- No. 1823 | A Case Report of Combat Blast Injury Requiring Combat Casualty Care, Far-Forward ECMO, Air Transport, and All Levels of Military Critical Care | Motor function problems
+- No. 1824 | Treatment of limb combat blast wounds using negative pressure | Pain
+- No. 1843 | Dexmedetomidine-mediated sleep phase modulation ameliorates motor and cognitive performance in a chronic blast-injured mouse model | Motor function problems
+- No. 1865 | Delayed-Onset Neuropathological Complications From a Foramen Magnum and Occipital Crest Focused Traumatic Brain Injury of the Vietnam War and Other Conflicts: Part I, Case Report | Pain; Peripheral nerve disorders
+- No. 1868 | Excitability of the Nociceptive System in Rats after Blast-Induced Traumatic Brain Injury | Pain
+- No. 1896 | Greater Severity and Functional Impact of Post-traumatic Headache in Veterans With Comorbid Neck Pain Following Traumatic Brain Injury | Pain
+- No. 1920 | Lower Extremity Combat Sustained Peripheral Nerve Injury in US Military Personnel | Peripheral nerve disorders; Motor function problems
+- No. 1931 | Axonal damage and behavioral deficits in rats with repetitive exposure of the brain to laser-induced shock waves: Effects of inter-exposure time | Motor function problems
+- No. 1948 | Hindfoot blast injuries caused by improvised explosive devices: long-term functional assessment in French military personnel | Pain
+- No. 1955 | Clinical Presentation of Chronic Traumatic Encephalopathy | Motor function problems
+- No. 1960 | Multifactorial and closed head impact traumatic brain injuries cause distinct tactile hypersensitivity profiles | Pain
+- No. 1967 | Multimorbidity and quality of life after blast-related injury among US military personnel: a cluster analysis of retrospective data | Pain
+- No. 2037 | Study of Radial Nerve Injury Caused By Gunshot Wounds and Explosive Injuries among Iraqi Soldiers | Peripheral nerve disorders; Motor function problems
+- No. 2039 | Painful Craniofacial/Cervical Surface Area and Continuous Headache After Military Concussion: A Morphometric Retrospective Cohort Study | Pain
+- No. 2044 | Combat Injury of the Sciatic Nerve – An Institutional Experience | Pain; Peripheral nerve disorders
+- No. 2106 | Case control study: Hyperbaric oxygen treatment of mild traumatic brain injury persistent post-concussion syndrome and post-traumatic stress disorder | Motor function problems
+- No. 2128 | Visual Dysfunctions at Different Stages after Blast and Non‐blast Mild Traumatic Brain Injury | Pain
+- No. 2191 | A modified beam-walking apparatus for assessment of anxiety in a rodent model of blast traumatic brain injury | Motor function problems
+- No. 2199 | Traumatic Ulnar Artery Pseudoaneurysm Following a Grenade Blast: Report of a Case | Peripheral nerve disorders
+- No. 2206 | Neuroprotective strategies for traumatic brain injury | Motor function problems
+- No. 2233 | Significant Reduction in Phantom Limb Pain After Low-Frequency Repetitive Transcranial Magnetic Stimulation to the Primary Sensory Cortex | Pain
+- No. 2239 | Moderate-to-Severe Traumatic Brain Injury | Motor function problems
+- No. 2240 | A rodent model of mild traumatic brain blast injury | Motor function problems
+- No. 2307 | Blast-related traumatic brain injury | Pain
+- No. 2313 | Descriptive Characteristics and Rehabilitation Outcomes in Active Duty Military Personnel and Veterans With Disorders of Consciousness With Combat- and Noncombat-Related Brain Injury | Motor function problems
+- No. 2332 | Outcomes of IED Foot and Ankle Blast Injuries | Pain
+- No. 2364 | Ten years of war | Peripheral nerve disorders
+- No. 2382 | Post Deployment Care for Returning Combat Veterans | Pain
+- No. 2386 | Mild Traumatic Brain Injury from Primary Blast vs. Blunt Forces: Post-Concussion Consequences and Functional Neuroimaging (P01.178) | Pain
+- No. 2404 | Traumatic Brain Injury and Its Neuropsychiatric Sequelae in War Veterans | Pain
+- No. 2422 | Mild Neurotrauma Indicates a Range-Specific Pressure Response to Low Level Shock Wave Exposure | Motor function problems
+- No. 2433 | Penetrating Blast Injury to the Knee of a United States Soldier Treated with Allograft Mosaicplasty | Pain
+- No. 2442 | Retrospective Review of Lumbosacral Dissociations in Blast Injuries | Pain
+- No. 2462 | Complex Regional Pain Syndrome Type II Associated with Lumbosacral Plexopathy: A Case Report | Pain; Peripheral nerve disorders; Motor function problems
+- No. 2474 | Military traumatic brain injury: an examination of important differences a | Pain
+- No. 2534 | Antibiotic-impregnated Calcium Sulfate Use in Combat-related Open Fractures | Pain
+- No. 2544 | Assessment and Treatment of Pain Associated with Combat-Related Polytrauma | Pain
+- No. 2573 | Characteristics and Rehabilitation Outcomes Among Patients With Blast and Other Injuries Sustained During the Global War on Terror | Pain
+- No. 2582 | Akute einseitige Ertaubung und pathologische Vestibularisbefunde nach Knalltrauma durch Gewehrschüsse | Pain
+- No. 2588 | Heterotopic Ossification Following Traumatic and Combat-Related Amputations | Pain
+- No. 2591 | Gait rehabilitation with body weight-supported treadmill training for a blast injury survivor with traumatic brain injury | Motor function problems
+- No. 2605 | Blast Lung Injury | Pain
+- No. 2635 | Postoperative Infections in Titanium Mesh Cranioplasty After Penetrating Brain Injury in a Conflict-Affected Setting: A Single-Institution Experience from Yemen | Pain
+- No. 2655 | Surgery under fire: war injuries and the consequences of delayed care in Ethiopia’s Tigray region | Pain; Peripheral nerve disorders
+- No. 2717 | Blast-Related Otologic and Facial Nerve Injuries in Gaza | Peripheral nerve disorders
+- No. 2743 | Sciatic Nerve Injury Secondary to Blast Trauma: A Case Report | Peripheral nerve disorders
+- No. 2807 | Use of Augmentative and Alternative Communication Technology to Retrain Attention and Enhance Functional Communication Following Severe Traumatic Brain Injury: A Clinical Case Report | Motor function problems
+- No. 2810 | Vape grenade: a patient with maxillofacial injuries with C1-C2 fracture secondary to electronic cigarette blast injury | Pain; Motor function problems
+- No. 2817 | Symptomatic Recovery from Concussion in Military Service Members with and Without Associated Bodily Injuries | Pain
+- No. 2864 | Characteristics and mechanism of lower limb injury induced by landmine blast: A research in a rabbit model | Peripheral nerve disorders
+- No. 2874 | Chronic pain and satisfaction with treatment outcomes in patients with mine-blast injuries | Pain
+- No. 2929 | Chronic pain in patients with mine-explosive wounds | Pain
+- No. 2999 | Immediate rotationplasty for a severely crushed floating knee in a blast injury: A case report | Peripheral nerve disorders
+- No. 3001 | Late development of giant hepatic artery pseudoaneurysm following abdominal trauma due to tire blast: case report and literature review | Pain
+- No. 3034 | Better be prepared: the spectrum of neuropsychiatric impairment among Libyan war victims transferred to Germany for trauma rehabilitation | Motor function problems; Peripheral nerve disorders
+- No. 3076 | Pain management in paediatric blast injury | Pain
+- No. 3096 | Veterans' Health Issues | Pain
+- No. 3136 | Retained Shrapnel from a Blast Injury as a Rare Cause of Secondary Osteoarthritis of the Hip Joint: A Case Report and Review of Literature | Pain
+- No. 3162 | Direct muscle neurotization with long acellular nerve allograft: A case report | Peripheral nerve disorders; Motor function problems
+- No. 3177 | Association of Specific Lower Extremity Injuries With Delayed Amputation | Peripheral nerve disorders
+- No. 3201 | The shipboard Beirut terrorist bombing experience: a historical account and recommendations for preparedness in events of mass neurological injuries | Peripheral nerve disorders
+- No. 3266 | A case of traumatic infraorbital neuroma | Peripheral nerve disorders
+- No. 3279 | Neuropathic pain treatment and research: experiences from the United Kingdom mission to Afghanistan and future prospects | Pain
+- No. 3309 | From blast to bench: A translational mini‐review of posttraumatic headache | Pain
+- No. 3319 | Amputation: Not a failure for severe lower extremity combat injury | Pain
+- No. 3338 | Operative management of complex lumbosacral dissociations in combat injuries | Pain
+- No. 3347 | Demographics of Lower Limb Amputations in the Pakistan Military: A Single Center, Three-Year Prospective Survey | Pain
+- No. 3394 | Traumatic brain injury in the US military: epidemiology and key clinical and research programs | Pain
+- No. 3411 | Outcomes following Complex Combat-Related Lumbosacral Dissociation Injuries | Pain
+- No. 3423 | Operative Treatment of New Onset Radiculopathy Secondary to Combat Injury | Peripheral nerve disorders
+- No. 3424 | Outcomes after Long-Term Follow-Up of Combat-Related Extremity Injuries in a Multidisciplinary Limb Salvage Clinic | Pain
+- No. 3529 | Incidence and morbidity of concomitant spine fractures in combat-related amputees | Pain
+- No. 3534 | Right Traumatic Transradial Amputation and Left Brachial Plexus Injury in a Dismounted Improvised Explosive Device Blast: A Case Report | Pain; Peripheral nerve disorders
+- No. 3568 | Battlefield scrotal trauma: How should it be managed in a deployed military hospital? | Pain
+- No. 3571 | Acute and chronic traumatic encephalopathies: pathogenesis and biomarkers | Motor function problems
+- No. 3588 | Pain After Trauma (Including PTSD) | Pain; Peripheral nerve disorders
+- No. 3625 | Reoperations Following Combat-Related Upper-Extremity Amputations | Pain
+- No. 3664 | Death Rescued Him from Pain – a Report of Complex Therapy of an ISAF Polish Soldier with an Extreme Multi-Organ Injury | Pain
+- No. 3684 | The Modern “Deck-Slap” Injury—Calcaneal Blast Fractures From Vehicle Explosions | Pain
+- No. 3721 | Suicide bombing as an unusual cause of spinal cord injury: a case series from Pakistan | Peripheral nerve disorders; Motor function problems
+- No. 3739 | Arthroscopic Removal of Improvised Explosive Device (IED) Debris From the Wrist: A Case Report | Pain
+- No. 3755 | Management of a Massive Stage IV Sacral Decubitus Ulcer With Anterior Flap Hip Disarticulation and Myocutaneous Gastrocnemius Fillet Flap In-Continuity | Peripheral nerve disorders
+- No. 3799 | Systematic Review of the Literature on Pain in Patients with Polytrauma Including Traumatic Brain Injury | Pain
+- No. 3823 | Neuropsychiatric diagnosis and management of chronic sequelae of war-related mild to moderate traumatic brain injury | Pain
+- No. 3824 | Treatment of Chronic Pain with Buprenorphine in a Veteran with Traumatic Brain Injury | Pain
+- No. 3829 | Case Report: Implementation of Hand Prosthosis as Part of Rehabilitation Team Effort Secondary to Blast Injury for US Iraq-War Veteran | Motor function problems
+- No. 3831 | Prevalence of Chronic Pain After Traumatic Brain Injury | Pain
+- No. 3838 | Simultaneous Revascularization and Coverage of a Complex Volar Hand Blast Injury: Case Report Using a Contralateral Radial Forearm Flow-through Flap | Peripheral nerve disorders; Motor function problems
+- No. 3845 | Long-Term Functional Outcome of Penetrating Sciatic Nerve Injury | Pain; Peripheral nerve disorders
+- No. 3854 | Bilateral traumatic hypoglossal nerve transection in a blast injury | Peripheral nerve disorders; Motor function problems
+- No. 3862 | Long Bone Fractures Caused by Penetrating Injuries in Terrorists Attacks | Peripheral nerve disorders
+- No. 3928 | Otologic consequences of blast exposure: a finnish case study of a shopping mall bomb explosion | Pain
+- No. 3945 | Orbital Osteoma Arising Adjacent to a Foreign Body | Pain
+- No. 3951 | Unusual primary and secondary facial blast injuries | Pain; Peripheral nerve disorders
+- No. 3965 | Physical Medicine and Rehabilitation in the Military: The Bosnian Mass Casualty Experience | Peripheral nerve disorders
+- No. 3984 | Orthopedic trauma and psychosocial burden in conflict-affected civilian populations of the Middle East: a systematic review and meta-analysis | Pain
+- No. 3989 | A novel mouse model of combined blast and carbon monoxide-induced brain injury recapitulating coal mine gas explosions | Motor function problems
+- No. 4090 | Baseline neurological evaluations in a hyperbaric trial of post-concussive syndrome | Motor function problems
+- No. 4091 | A Novel Method to Induce Blast Traumatic Brain Injury in Rodents (P6.083) | Motor function problems
+- No. 4100 | A Novel Closed-Head Model of Mild Traumatic Brain Injury Using Focal Primary Overpressure Blast to the Cranium in Mice | Motor function problems
+- No. 4102 | Structural and biochemical abnormalities in the absence of acute deficits in mild primary blast-induced head trauma | Motor function problems
+- No. 4106 | A novel closed-body model of spinal cord injury caused by high-pressure air blasts produces extensive axonal injury and motor impairments | Motor function problems
+- No. 4112 | A Novel Preclinical Model of Moderate Primary Blast-Induced Traumatic Brain Injury | Motor function problems
+- No. 4151 | A new model for mild blast injury utilizing Drosophila melanogaster - biomed 2013 | Motor function problems
+- No. 4152 | Air Gun Impactor—A Novel Model of Graded White Matter Spinal Cord Injury in Rodents | Motor function problems
+- No. 4162 | Effect of Blast Exposure on the Brain Structure and Cognition in Macaca fascicularis | Motor function problems
+- No. 4180 | Injuries of the thoracolumbar spine from tertiary blast injury in Thai military personnel during conflict in southern Thailand | Pain
+- No. 4189 | Blunt and blast head trauma: different entities | Motor function problems
+- No. 4252 | One-Year Audiologic Monitoring of Individuals Exposed to the 1995 Oklahoma City Bombing | Pain
+- No. 4259 | Recognizing, Scoring, and Predicting Blast Injuries RID="" ID="" This International Association for the Surgery of Trauma and Surgical Intensive Care (IATSIC) article was presented at the 37th World Congress of Surgery International Surgical Week (ISW97), Acapulco, Mexico, August 24–30, 1997. | Pain
+- No. 4270 | [Therapeutic approach in blast injuries of the ear] | Pain
+- No. 4272 | Salvage of Foot Amputation Stumps of Chopart Level by Free Medial Plantar Flap | Pain
+- No. 4339 | [Therapy of middle ear injuries caused by explosive devices] | Peripheral nerve disorders
+- No. 4420 | Acute acoustic trauma | Pain
+- No. 4427 | 131. Versorgung einer Explosionsverletzung des Gesichtes | Motor function problems
+- No. 4436 | The Beirut Terrorist Bombing | Peripheral nerve disorders
+- No. 4467 | Acute myocardial infarction caused by blast injury of the chest. | Pain
+- No. 4564 | Blast Injury of the Lungs | Pain
+- No. 4612 | The Scope and Distribution of Upper Extremity Nerve Injuries Associated With Combat-Related Extremity Limb Salvage | Pain; Peripheral nerve disorders
+- No. 4642 | Examining the relationship and clinical management between traumatic brain injury and pain in military and civilian populations | Pain
+- No. 4703 | EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management | Pain
