@@ -11,6 +11,9 @@ export const RULES = `Tag what the title, author keywords, and abstract say. Nev
 - Add a condition the text names as an outcome, a diagnosis of the participants, or an author keyword, even when it is not the main subject. For example, a vestibular migraine diagnosis is tagged Migraine as well as Dizziness, vertigo, and balance.
 - Traumatic brain injury needs words such as brain injury, TBI, concussion, or neurotrauma. Head injury, facial injury, skull fracture, or exposure to blast alone is not enough.
 - Hearing loss needs hearing, deafness, or a hearing test. A perforated eardrum alone is an Auditory organ-system tag.
+- Pain is pain other than headache, including pain-related behavior in animals. Headache alone is Headache.
+- Peripheral nerve disorders are injury or disease of nerves outside the brain and spinal cord, such as nerve injury, neuropathy, neuralgia, and plexus or nerve-root injury. Optic nerve injury is Vision problems.
+- Motor function problems are weakness, paralysis, or slowed, impaired, or uncoordinated movement from injury to the brain, spinal cord, or nerves, including motor tests in animals. Walking ability after limb loss or fracture, and balance alone, do not count.
 - Organ systems: tag "Brain and nervous system" only when the study examines the brain, spinal cord, nerves, cognition, or mental health. Fractures of the spine or skull and wounds of the head or face are "Musculoskeletal and extremity" or "Skin and burns".
 - Setting: each group needs its own words. "Military and law enforcement" requires both groups to be named; military breachers or service members alone are "Military". Firefighters, rescue workers, and emergency medical crews exposed on the job are "Civilian occupational"; police and bomb disposal teams outside the military are "Law enforcement". Guidance written for responders does not make them the people exposed. For animal, laboratory, and modeling work, tag the group the study says it is meant to inform, or "Not setting-specific" when it names none.
 - Exposure: "Low-level blast" needs words that say so: low-level, low-intensity, subconcussive, or subclinical blast, or blast from the person's own weapons fire, breaching, demolition, or training. Mild brain injury is not low-level blast, and repeated blast is not low-level unless the text says so.
@@ -42,7 +45,10 @@ const COND = {
   "Chronic traumatic encephalopathy and neurodegeneration": /\bCTE\b|traumatic encephalopath|\btau\b|tauopath|p-?tau|neuro-?degenerat|amyloid|alzheimer|dementia|parkinson|synuclein|TDP-?43|neurofibrill|lewy|astroglial scar/i,
   "Vision problems": /\bvis(ion|ual)|\bocul|(intra|peri|extra|oto|naso)ocul|\beyes?\b|ophthal|retin|cornea|optic|blind|photophob|saccad|accommodat|convergence|globe|seeing|sensitivity to light|light sensitivity|blurr/i,
   "Syncope": /syncop|faint/i,
-  "Fatigue": /fatigu|tired|exhaust/i
+  "Fatigue": /fatigu|tired|exhaust/i,
+  "Pain": /\bpain(ful)?\b|nocicept|allodyn|hyperalges|(mechanical|thermal|tactile|pain) hypersensitiv|neuralgia|otalgia|arthralg|myalg/i,
+  "Peripheral nerve disorders": /peripheral nerve|(?<!optic )nerve (injur|pals|damage|lesion|deficit|repair|graft|compress|transect)|(?<!optic |auditory )neuropath(y|ies)\b|neuropathic pain|neuralgia|radiculopath|plexopath|plexus|(ulnar|median|radial|sciatic|facial|tibial|peroneal|auriculotemporal) nerve|neuroma\b|denervat/i,
+  "Motor function problems": /\bmotor (function|deficit|impair|dysfunction|slow|coordinat|perform|control|skill|symptom|recover|behavio|abnormal|disabilit|weakness|speed)|movement disorder|parkinson|tremor|ataxia|paralys|pares(is|es)\b|plegi|dexterity|grip strength|finger tapping|pegboard|dystonia|bradykines|spastic|beam walk|rot[ao]-?rod/i
 };
 const ORGAN = {
   "Brain and nervous system": /brain|cereb|neur(o|al)|nerv(e|ous)|concuss|TBI|cognit|intracran|\bCNS\b|spinal cord|cortex|cortical|hippocamp|white matter|mental|psych|PTSD|stress disorder|headache|encephal|axon|glia|synap|memory|\btau(\b|opath)|\bEEG\b|sleep|depress|anxi/i,

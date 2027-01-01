@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "trial or apply"
+        description: "trial, apply, or conditions (reads records for newly added conditions; changes nothing)"
         required: true
         default: "trial"
       nos:
@@ -42,7 +42,7 @@ jobs:
           TAG_MAX: ${{ github.event.inputs.max }}
           SCREEN_CONCURRENCY: 14
         run: |
-          if [ "$MODE" = "apply" ]; then node indexer/obord-tagcheck.mjs --apply; else node indexer/obord-tagcheck.mjs --trial; fi
+          if [ "$MODE" = "conditions" ]; then node indexer/obord-addconditions.mjs; elif [ "$MODE" = "apply" ]; then node indexer/obord-tagcheck.mjs --apply; else node indexer/obord-tagcheck.mjs --trial; fi
       - name: Commit the report and any corrected tags
         if: always()
         run: |
