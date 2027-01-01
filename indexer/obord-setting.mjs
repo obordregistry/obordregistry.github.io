@@ -46,7 +46,7 @@ SETTINGS
 - Military: service members, veterans, or military training, weapons, or combat are the population or the stated purpose of the study. A review counts as Military when the exposure it discusses is mainly that of service members or veterans.
 - Law enforcement: police, SWAT, or bomb-disposal personnel outside the armed forces.
 - Military and law enforcement: both groups are part of the population or purpose, each named in the text.
-- Civilian occupational: people exposed at work outside the military and law enforcement, for example in mining, demolition, or industry.
+- Civilian occupational: people exposed at work outside the military and law enforcement, for example in mining, demolition, or industry. Firefighters, rescue workers, and emergency medical crews exposed on the job belong here. Guidance written for responders does not make them the people exposed.
 - Civilian, non-occupational: civilians exposed to bombings, attacks, war, fireworks, or accidents outside work.
 - Not setting-specific: the text names two or more different settings with no main one, or addresses blast exposure in general.
 - Not stated in abstract: the text gives no basis for a setting.
@@ -102,7 +102,7 @@ async function textOf(r) {
 // name that population.
 const MIL = /militar|soldier|service ?-?(members?|m[ae]n|women|personnel)|servicemember|veteran|warfight|combat|\barm(y|ed forces)|navy|naval|marines?\b|troops|battlefield|deploy|air force|ranger|special (operations|forces)|mortar(men|man)|artillery|grenadier|weapons? training/i;
 const LAW = /police|law[- ]enforcement|\bSWAT\b|bomb (disposal|squad|technician)|officers?\b/i;
-const WORK = /worker|occupational|industr|miner|mining|quarry|factory|plant\b|employee|at work|workplace|labou?rer|technician|mechanic|demolition|construction/i;
+const WORK = /worker|occupational|industr|miner|mining|quarry|factory|plant\b|employee|at work|workplace|labou?rer|technician|mechanic|demolition|construction|firefight|firem[ae]n|rescue (work|team|person)|paramedic|first responder|ambulance|emergency medical/i;
 const CIV = /civilian|terror|bombing|bystander|firework|firecracker|resident|refugee|child|pediatric|paediatric|passenger|peace-?time|attack|public|domestic|household/i;
 const NAMES = { "Military": t => MIL.test(t), "Law enforcement": t => LAW.test(t), "Military and law enforcement": t => MIL.test(t) && LAW.test(t), "Civilian occupational": t => WORK.test(t), "Civilian, non-occupational": t => CIV.test(t) };
 const norm = t => String(t || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();

@@ -231,6 +231,24 @@
   "10.1177/20414196261519400": {
    "exposure": "Low-level blast",
    "reason": "Confirmed by the curator December 31, 2026: the study concerns blast from a person's own weapons fire or breaching, which is low-level exposure."
+  },
+  "10.1097/opx.0b013e31827f15a1": {
+   "setting": "Military",
+   "cond": [
+    "Traumatic brain injury",
+    "Vision problems"
+   ],
+   "reason": "Checked against the abstract and confirmed by the curator December 31, 2026: the title names military and veteran populations and no law enforcement; vision was measured and cognition was not."
+  },
+  "10.1016/j.burns.2016.03.004": {
+   "setting": "Not setting-specific",
+   "cond": [],
+   "organs": [
+    "Skin and burns",
+    "Pulmonary",
+    "Visual and ocular"
+   ],
+   "reason": "Checked against the abstract and confirmed by the curator December 31, 2026: the patients were civilians and firefighters; the abstract supports burns, inhalation injury, and eye care, and names no brain injury."
   }
  }
 }

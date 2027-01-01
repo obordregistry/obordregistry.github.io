@@ -30209,7 +30209,8 @@
     "weapons systems"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 436,
@@ -70034,7 +70035,8 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 989,
@@ -125670,7 +125672,8 @@
     "Intraocular Pressure"
    ],
    "approach": "Not applicable",
-   "timing": "Not applicable"
+   "timing": "Not applicable",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 1882,
@@ -154077,7 +154080,7 @@
    "doi": "10.1097/opx.0b013e31827f15a1",
    "pmid": "23314131",
    "url": "https://doi.org/10.1097/opx.0b013e31827f15a1",
-   "setting": "Military and law enforcement",
+   "setting": "Military",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -154090,7 +154093,6 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "Cognitive problems and memory loss",
     "Vision problems"
    ],
    "preclinical": false,
@@ -154102,7 +154104,9 @@
    "indexedFrom": "Europe PMC",
    "keywords": [],
    "approach": "Quantitative",
-   "timing": "Cross-sectional"
+   "timing": "Cross-sectional",
+   "correctedBy": "curator",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 2344,
@@ -199399,7 +199403,7 @@
    "doi": "10.1016/j.burns.2016.03.004",
    "pmid": "27311537",
    "url": "https://doi.org/10.1016/j.burns.2016.03.004",
-   "setting": "Not stated in abstract",
+   "setting": "Not setting-specific",
    "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
@@ -199409,15 +199413,9 @@
    "organs": [
     "Skin and burns",
     "Pulmonary",
-    "Visual and ocular",
-    "Brain and nervous system",
-    "Auditory",
-    "Musculoskeletal and extremity",
-    "Abdominal and gastrointestinal"
+    "Visual and ocular"
    ],
-   "cond": [
-    "Traumatic brain injury"
-   ],
+   "cond": [],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -199432,7 +199430,9 @@
    ],
    "approach": "Quantitative",
    "timing": "Cross-sectional",
-   "settingRead": "2026-12-31"
+   "settingRead": "2026-12-31",
+   "correctedBy": "curator",
+   "tagsChecked": "2026-12-31"
   },
   {
    "no": 3340,
