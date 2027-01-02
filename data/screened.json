@@ -2993,13 +2993,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Brain and nervous system",
+    "Abdominal and gastrointestinal"
    ],
    "cond": [
     "Traumatic brain injury",
     "Anxiety disorders",
     "PTSD",
-    "Post-concussive syndrome"
+    "Post-concussive syndrome",
+    "Gastrointestinal problems"
    ],
    "preclinical": true,
    "preprint": true,
@@ -4875,7 +4877,8 @@
    "cond": [
     "Traumatic brain injury",
     "Cognitive problems and memory loss",
-    "Dizziness, vertigo, and balance"
+    "Dizziness, vertigo, and balance",
+    "Gastrointestinal problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -15388,11 +15391,13 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Brain and nervous system",
+    "Abdominal and gastrointestinal"
    ],
    "cond": [
     "Traumatic brain injury",
-    "PTSD"
+    "PTSD",
+    "Gastrointestinal problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -18181,7 +18186,8 @@
     "Headache",
     "Dizziness, vertigo, and balance",
     "Cognitive problems and memory loss",
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Gastrointestinal problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -24841,7 +24847,8 @@
    "cond": [
     "Traumatic brain injury",
     "Anxiety disorders",
-    "PTSD"
+    "PTSD",
+    "Gastrointestinal problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -27168,7 +27175,8 @@
    "cond": [
     "Traumatic brain injury",
     "Anxiety disorders",
-    "PTSD"
+    "PTSD",
+    "Gastrointestinal problems"
    ],
    "preclinical": true,
    "preprint": true,
@@ -43083,7 +43091,8 @@
    ],
    "cond": [
     "Traumatic brain injury",
-    "PTSD"
+    "PTSD",
+    "Gastrointestinal problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -82894,7 +82903,8 @@
     "Hearing loss",
     "Tinnitus",
     "Headache",
-    "Pain"
+    "Pain",
+    "Gastrointestinal problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -94369,17 +94379,19 @@
    "pmid": "",
    "url": "https://doi.org/10.1016/j.biopsych.2026.03.463",
    "setting": "Military",
-   "exposure": "Not stated in abstract",
+   "exposure": "High-level blast",
    "stream": "Exposure and outcome",
    "category": "Occupational blast and health outcomes",
    "type": "Cross-sectional",
    "population": "",
    "finding": "",
    "organs": [
-    "Not stated in abstract"
+    "Brain and nervous system",
+    "Abdominal and gastrointestinal"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Gastrointestinal problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -94391,7 +94403,8 @@
    "keywords": [],
    "approach": "Not stated in abstract",
    "timing": "Not stated in abstract",
-   "tagsChecked": "2026-12-31"
+   "tagsChecked": "2026-12-31",
+   "correctedBy": "curator"
   },
   {
    "no": 1359,
@@ -121503,7 +121516,8 @@
     "Abdominal and gastrointestinal"
    ],
    "cond": [
-    "Traumatic brain injury"
+    "Traumatic brain injury",
+    "Gastrointestinal problems"
    ],
    "preclinical": true,
    "preprint": false,
@@ -123711,7 +123725,9 @@
    "organs": [
     "Abdominal and gastrointestinal"
    ],
-   "cond": [],
+   "cond": [
+    "Gastrointestinal problems"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -158673,7 +158689,9 @@
     "Pulmonary",
     "Abdominal and gastrointestinal"
    ],
-   "cond": [],
+   "cond": [
+    "Gastrointestinal problems"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -169855,7 +169873,9 @@
     "Abdominal and gastrointestinal",
     "Pulmonary"
    ],
-   "cond": [],
+   "cond": [
+    "Gastrointestinal problems"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -171795,7 +171815,9 @@
    "organs": [
     "Abdominal and gastrointestinal"
    ],
-   "cond": [],
+   "cond": [
+    "Gastrointestinal problems"
+   ],
    "preclinical": true,
    "preprint": false,
    "report": false,
@@ -199047,10 +199069,12 @@
    "finding": "",
    "organs": [
     "Brain and nervous system",
-    "Musculoskeletal and extremity"
+    "Musculoskeletal and extremity",
+    "Abdominal and gastrointestinal"
    ],
    "cond": [
-    "Pain"
+    "Pain",
+    "Gastrointestinal problems"
    ],
    "preclinical": false,
    "preprint": false,
@@ -212763,7 +212787,9 @@
    "organs": [
     "Abdominal and gastrointestinal"
    ],
-   "cond": [],
+   "cond": [
+    "Gastrointestinal problems"
+   ],
    "preclinical": false,
    "preprint": false,
    "report": false,
@@ -260304,13 +260330,15 @@
    "population": "",
    "finding": "",
    "organs": [
-    "Brain and nervous system"
+    "Brain and nervous system",
+    "Abdominal and gastrointestinal"
    ],
    "cond": [
     "Traumatic brain injury",
     "Post-concussive syndrome",
     "Headache",
-    "Sleep disturbance"
+    "Sleep disturbance",
+    "Gastrointestinal problems"
    ],
    "preclinical": false,
    "preprint": false,

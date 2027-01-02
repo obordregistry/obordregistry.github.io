@@ -130,7 +130,7 @@
   var SETS=[["","All"],["mil","Military"],["mle","Military and law enforcement"],["le","Law enforcement"],["civ","Civilian"]];
   var EXPS=[["","All"],["hlb","High-level blast"],["llb","Low-level blast"],["mix","Mixed exposure"]];
   var EXPG={hlb:["High-level blast"],llb:["Low-level blast","Occupational proxy"],mix:["High-level and low-level blast","High-level blast and occupational proxy","Blast exposure, multiple definitions"]};
-  var CONDS=["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue","Pain","Peripheral nerve disorders","Motor function problems"];
+  var CONDS=["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue","Pain","Peripheral nerve disorders","Motor function problems","Gastrointestinal problems"];
   var METH={approach:["Quantitative","Qualitative","Mixed methods"],timing:["Longitudinal","Cross-sectional"]};
   function methText(d){ return ["approach","timing"].map(function(k){ return METH[k].indexOf(d[k])!==-1?d[k]:""; }).filter(Boolean).map(function(v,i){ return i?v.toLowerCase():v; }).join(", "); }
   function inSet(d,k){

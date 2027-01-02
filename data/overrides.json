@@ -268,6 +268,18 @@
   "10.26641/2307-0404.2026.4.387047": {
    "include": true,
    "reason": "Kept by the curator, December 31, 2026: the trial measures how service members with mine-blast amputations respond to treatment."
+  },
+  "10.1016/j.biopsych.2026.03.463": {
+   "exposure": "High-level blast",
+   "organs": [
+    "Brain and nervous system",
+    "Abdominal and gastrointestinal"
+   ],
+   "cond": [
+    "Traumatic brain injury",
+    "Gastrointestinal problems"
+   ],
+   "reason": "Confirmed by the curator January 2, 2027: the title names blast-related traumatic brain injury and leaky gut in veterans."
   }
  }
 }

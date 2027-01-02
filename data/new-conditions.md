@@ -234,3 +234,25 @@ Pain (other than headache), peripheral nerve disorders, and motor function probl
 - No. 4612 | The Scope and Distribution of Upper Extremity Nerve Injuries Associated With Combat-Related Extremity Limb Salvage | Pain; Peripheral nerve disorders
 - No. 4642 | Examining the relationship and clinical management between traumatic brain injury and pain in military and civilian populations | Pain
 - No. 4703 | EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management | Pain
+
+# Condition added January 2, 2027
+
+Gastrointestinal problems (gut permeability, microbiome changes, bowel dysfunction, and digestive symptoms). The abstracts that mention one of these were read and 17 records were tagged.
+
+- No. 55 | Non-invasive Vagal Nerve Stimulation as a Potential Treatment for Repetitive Blast Trauma
+- No. 82 | Associations Between Blast Exposures and Intestinal Permeability and Neurotrauma Symptoms During Mortar Fire Military Tactical Training Operations
+- No. 227 | The effect of dietary omega-6 fatty acid enrichment in rodent models of military-relevant acute traumatic psychological stress and traumatic brain injury
+- No. 264 | Association of Blast Exposure in Military Breaching with Intestinal Permeability Blood Biomarkers Associated with Leaky Gut
+- No. 360 | Timing matters: Sex differences in inflammatory and behavioral outcomes following repetitive blast mild traumatic brain injury
+- No. 391 | Timing matters: Sex differences in acute and chronic outcomes following repetitive blast mild traumatic brain injury
+- No. 612 | Microbiome Signatures Associated with Rodent Model of Traumatic Brain Injury vs. Psychological Stress
+- No. 1172 | Health Outcomes Associated With Military Deployment: Mild Traumatic Brain Injury, Blast, Trauma, and Combat Associations in the Florida National Guard
+- No. 1358 | 229. Associations of Blast-Related TBI With Negative Psychological Symptoms and Leaky Gut in Veterans
+- No. 1821 | Visceral hypersensitivity induced by mild traumatic brain injury via the corticotropin‐releasing hormone receptor: An animal model
+- No. 1854 | INTESTINAL DAMAGE AND IMMUNE RESPONSE AFTER EXPERIMENTAL BLUNT ABDOMINAL TRAUMA
+- No. 2428 | Effects of bilateral adrenalectomy on the innate immune responses following trauma in rats
+- No. 2652 | Remote intestinal changes following blast-induced thoracic trauma with transient hemorrhagic shock and hind-limb ischemia
+- No. 2700 | Multifaceted intestinal defense following experimental blunt abdominal trauma
+- No. 3338 | Operative management of complex lumbosacral dissociations in combat injuries
+- No. 3712 | Combination of a free jejunal flap and a Roux‐en‐Y colojejunostomy for reconstruction of esophageal stricture secondary to a distant blast injury: A case report
+- No. 4624 | Health symptoms after war zone deployment-related mild traumatic brain injury: contributions of mental disorders and lifetime brain injuries

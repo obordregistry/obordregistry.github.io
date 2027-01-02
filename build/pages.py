@@ -143,7 +143,7 @@ PAGES["methods.html"] = ("Methods and AI Disclosure", "How OBORD finds, screens,
       <ul>
         <li><em>Tier 1, supported for both high-level and low-level exposure:</em> traumatic brain injury; cognitive problems and memory loss; headache; tinnitus; hearing loss; PTSD.</li>
         <li><em>Tier 2, supported for high-level blast and mixed or absent for low-level exposure:</em> sleep disturbance; adjustment disorder; depressive disorders; anxiety disorders; bipolar disorder; migraine; dizziness, vertigo, and balance; post-concussive syndrome; delirium and dementia; vision problems; syncope; fatigue.</li>
-        <li><em>Tier 3, under investigation, with mixed evidence for blast exposure:</em> chronic traumatic encephalopathy and neurodegeneration, tagged when a study examines CTE, tau, or other neurodegenerative pathology directly, or interprets its findings in relation to them; pain other than headache; peripheral nerve disorders; and motor function problems. The last three were added December 31, 2026, and OBORD has not yet weighed the evidence for them.</li>
+        <li><em>Tier 3, under investigation, with mixed evidence for blast exposure:</em> chronic traumatic encephalopathy and neurodegeneration, tagged when a study examines CTE, tau, or other neurodegenerative pathology directly, or interprets its findings in relation to them; pain other than headache; peripheral nerve disorders; motor function problems; and gastrointestinal problems, meaning gut permeability, microbiome changes, bowel dysfunction, and digestive symptoms. The last four were added between December 31, 2026, and January 2, 2027, and OBORD has not yet weighed the evidence for them.</li>
       </ul>
       <p>Terms without a supporting record are held out of the vocabulary until one is found.</p>""",
   S("Auditing and limits", "Every screening decision, with its reason, is logged in OBORD's public repository at <a href=\"https://github.com/obordregistry/obordregistry.github.io\">github.com/obordregistry/obordregistry.github.io</a>. Each run also produces a report listing a random sample of decisions for human review. The operator can exclude a study by its DOI with a stated reason, and the automated screening never reverses that decision. Apart from the setting check described above, the model works from titles and abstracts alone. It can misclassify a study or mistag it. Records can be corrected at any time, and the <a href=\"corrections.html\">Corrections page</a> explains how to report an error."),
@@ -183,7 +183,7 @@ PAGES["corrections.html"] = ("Corrections and Contact", "How to report an error,
 def footer(): return FOOTER.replace("THEMEATTR", "data-theme-toggle")
 
 # Pages revised after the common date carry their own.
-DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 15, 2026", "methods.html": "December 31, 2026", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
+DATES = {"disclaimer.html": "December 14, 2026", "terms.html": "December 15, 2026", "methods.html": "January 2, 2027", "corrections.html": "December 12, 2026", "privacy.html": "December 12, 2026"}
 for fname, (title, desc, body) in PAGES.items():
     out = HEAD.format(title=html.escape(title), desc=html.escape(desc), fname=fname, updated=DATES.get(fname, UPDATED), body=body, footer=footer(), extra="")
     (ROOT / fname).write_text(out, encoding="utf-8")
@@ -541,7 +541,7 @@ out = HEAD.format(title="Government and NATO reports", desc="Official U.S. gover
 
 # ---- Embed page ----
 EMBED_UPDATED = "December 30, 2026"
-CONDS = ["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue","Pain","Peripheral nerve disorders","Motor function problems"]
+CONDS = ["Traumatic brain injury","Cognitive problems and memory loss","Headache","Tinnitus","Hearing loss","Sleep disturbance","PTSD","Adjustment disorder","Depressive disorders","Anxiety disorders","Bipolar disorder","Migraine","Dizziness, vertigo, and balance","Post-concussive syndrome","Delirium and dementia","Chronic traumatic encephalopathy and neurodegeneration","Vision problems","Syncope","Fatigue","Pain","Peripheral nerve disorders","Motor function problems","Gastrointestinal problems"]
 cond_opts = "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in CONDS)
 embed_body = "\n".join([
   P("You can place an OBORD search on your own website at no charge. Visitors can search by keyword, filter by population, exposure, condition, methodology, and year, sort the results, page through them, and copy a citation for any study. Choose the starting settings below, then copy the code into any page that accepts HTML. On WordPress, paste it into a Custom HTML block."),
